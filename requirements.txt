@@ -1,0 +1,44 @@
+# FastParse environment (Python 3.12). Install with:
+#   uv venv --python 3.12 .venv && uv pip install -r requirements.txt
+#
+# Pins follow third_party/OmniParser/requirements.txt where it pins, plus:
+#   - transformers 4.45.2: Florence-2's remote code predates the 4.50 change
+#     that removed GenerationMixin from PreTrainedModel (breaks .generate()).
+#   - paddleocr < 3: OmniParser calls the 2.x API (use_gpu=, show_log=, cls=).
+#     2.10.0 is the last 2.x release. paddlepaddle 2.6.2 segfaults on macOS 26
+#     (arm64) at the first inference call and 3.0.0 crashes intermittently
+#     ("No allocator found" in matmul); 3.3.1 is stable. Same OCR models either way
+#     (en_PP-OCRv3_det + en_PP-OCRv4_rec). Paddle 3 imports setuptools at runtime.
+
+# --- OmniParser baseline ---
+torch
+torchvision
+numpy==1.26.4
+ultralytics==8.3.70
+supervision==0.18.0
+transformers==4.45.2
+timm
+einops==0.8.0
+accelerate
+huggingface_hub
+easyocr
+paddlepaddle==3.3.1
+paddleocr==2.10.0
+setuptools
+opencv-python-headless
+matplotlib
+openai==1.3.5          # imported at module level by OmniParser util/utils.py
+dill
+
+# --- FastParse evaluation ---
+pycocotools            # detector mAP
+rapidfuzz              # OCR character error rate (Levenshtein)
+pandas
+tabulate
+
+# --- Data collection (macOS) ---
+mss                    # fast screenshots
+pynput                 # input-event logging for interaction sequences
+pyobjc-framework-ApplicationServices ; sys_platform == "darwin"   # accessibility tree auto-labels
+pyobjc-framework-Quartz ; sys_platform == "darwin"
+pytest

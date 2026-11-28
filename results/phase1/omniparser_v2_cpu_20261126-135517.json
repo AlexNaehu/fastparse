@@ -1,0 +1,681 @@
+{
+ "run": "omniparser_v2_cpu_20261126-135517",
+ "pipeline": "omniparser_v2",
+ "device": "cpu",
+ "split": "dev",
+ "time": "2026-11-26T14:01:36",
+ "env": {
+  "host": "LRW04255XQ.tld",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.14",
+  "cpu": "Apple M2 Pro",
+  "logical_cores": 12,
+  "torch": "2.15.0",
+  "torch_threads": 8,
+  "device": "cpu",
+  "omniparser_commit": "a25511420c0785b4d1b92c0809aabf29cbb01285",
+  "ultralytics": "8.3.70",
+  "transformers": "4.45.2",
+  "easyocr": "1.7.2",
+  "git_commit": null
+ },
+ "protocol": {
+  "warmup": 2,
+  "repeats": 3,
+  "det_conf_map": 0.001
+ },
+ "components": {
+  "detector": "yolo11m_v2",
+  "ocr": "easyocr_fullscreen",
+  "captioner": "florence2_v2"
+ },
+ "model_size_mb": {
+  "detector": 40.6,
+  "ocr": 98.3,
+  "captioner": 1083.9,
+  "total": 1222.8
+ },
+ "ocr_dynamic_int8": false,
+ "speed": {
+  "overall": {
+   "annotate": {
+    "median": 82.234,
+    "p90": 211.21,
+    "n": 11
+   },
+   "caption": {
+    "median": 2344.746,
+    "p90": 2704.579,
+    "n": 11
+   },
+   "caption.crop": {
+    "median": 1.386,
+    "p90": 2.199,
+    "n": 11
+   },
+   "caption.generate": {
+    "median": 2335.902,
+    "p90": 2693.641,
+    "n": 11
+   },
+   "caption.preprocess": {
+    "median": 5.51,
+    "p90": 8.678,
+    "n": 11
+   },
+   "detector": {
+    "median": 289.503,
+    "p90": 466.047,
+    "n": 11
+   },
+   "detector.inference": {
+    "median": 272.446,
+    "p90": 415.208,
+    "n": 11
+   },
+   "detector.postprocess": {
+    "median": 1.323,
+    "p90": 1.617,
+    "n": 11
+   },
+   "detector.preprocess": {
+    "median": 4.431,
+    "p90": 5.936,
+    "n": 11
+   },
+   "merge": {
+    "median": 15.945,
+    "p90": 32.516,
+    "n": 11
+   },
+   "ocr": {
+    "median": 5508.08,
+    "p90": 15272.89,
+    "n": 11
+   },
+   "ocr.det": {
+    "median": 4827.159,
+    "p90": 13444.377,
+    "n": 11
+   },
+   "ocr.rec": {
+    "median": 610.174,
+    "p90": 1414.428,
+    "n": 11
+   },
+   "postprocess": {
+    "median": 0.05,
+    "p90": 0.067,
+    "n": 11
+   },
+   "preprocess": {
+    "median": 5.788,
+    "p90": 8.914,
+    "n": 11
+   },
+   "total": {
+    "median": 8889.183,
+    "p90": 17694.928,
+    "n": 11
+   }
+  },
+  "by_complexity": {
+   "busy": {
+    "annotate": {
+     "median": 166.798,
+     "p90": 303.0772,
+     "n": 3
+    },
+    "caption": {
+     "median": 2704.579,
+     "p90": 3070.2614,
+     "n": 3
+    },
+    "caption.crop": {
+     "median": 2.199,
+     "p90": 2.4398,
+     "n": 3
+    },
+    "caption.generate": {
+     "median": 2693.641,
+     "p90": 3057.341,
+     "n": 3
+    },
+    "caption.preprocess": {
+     "median": 8.678,
+     "p90": 10.454799999999999,
+     "n": 3
+    },
+    "detector": {
+     "median": 320.974,
+     "p90": 346.6028,
+     "n": 3
+    },
+    "detector.inference": {
+     "median": 289.468,
+     "p90": 302.06080000000003,
+     "n": 3
+    },
+    "detector.postprocess": {
+     "median": 1.366,
+     "p90": 1.5668,
+     "n": 3
+    },
+    "detector.preprocess": {
+     "median": 4.431,
+     "p90": 4.7822000000000005,
+     "n": 3
+    },
+    "merge": {
+     "median": 32.516,
+     "p90": 56.448800000000006,
+     "n": 3
+    },
+    "ocr": {
+     "median": 15272.89,
+     "p90": 15887.0884,
+     "n": 3
+    },
+    "ocr.det": {
+     "median": 13444.377,
+     "p90": 13676.9346,
+     "n": 3
+    },
+    "ocr.rec": {
+     "median": 1414.428,
+     "p90": 2228.0104,
+     "n": 3
+    },
+    "postprocess": {
+     "median": 0.067,
+     "p90": 0.0862,
+     "n": 3
+    },
+    "preprocess": {
+     "median": 5.788,
+     "p90": 6.6015999999999995,
+     "n": 3
+    },
+    "total": {
+     "median": 17694.928,
+     "p90": 19119.3848,
+     "n": 3
+    }
+   },
+   "simple": {
+    "annotate": {
+     "median": 69.67,
+     "p90": 168.76510000000002,
+     "n": 4
+    },
+    "caption": {
+     "median": 2234.9449999999997,
+     "p90": 2457.0713,
+     "n": 4
+    },
+    "caption.crop": {
+     "median": 0.4555,
+     "p90": 0.8687,
+     "n": 4
+    },
+    "caption.generate": {
+     "median": 2232.1275,
+     "p90": 2454.7850000000003,
+     "n": 4
+    },
+    "caption.preprocess": {
+     "median": 2.4735,
+     "p90": 3.5202000000000004,
+     "n": 4
+    },
+    "detector": {
+     "median": 353.539,
+     "p90": 509.13660000000004,
+     "n": 4
+    },
+    "detector.inference": {
+     "median": 320.491,
+     "p90": 427.684,
+     "n": 4
+    },
+    "detector.postprocess": {
+     "median": 1.139,
+     "p90": 3.1008000000000004,
+     "n": 4
+    },
+    "detector.preprocess": {
+     "median": 4.4015,
+     "p90": 6.7859,
+     "n": 4
+    },
+    "merge": {
+     "median": 0.9410000000000001,
+     "p90": 2.7292000000000005,
+     "n": 4
+    },
+    "ocr": {
+     "median": 8243.030999999999,
+     "p90": 12920.062699999999,
+     "n": 4
+    },
+    "ocr.det": {
+     "median": 7997.074,
+     "p90": 12772.2333,
+     "n": 4
+    },
+    "ocr.rec": {
+     "median": 235.75300000000001,
+     "p90": 288.3686,
+     "n": 4
+    },
+    "postprocess": {
+     "median": 0.018,
+     "p90": 0.024300000000000002,
+     "n": 4
+    },
+    "preprocess": {
+     "median": 7.2095,
+     "p90": 8.6062,
+     "n": 4
+    },
+    "total": {
+     "median": 10224.6975,
+     "p90": 15404.3515,
+     "n": 4
+    }
+   },
+   "medium": {
+    "annotate": {
+     "median": 82.14750000000001,
+     "p90": 111.3596,
+     "n": 4
+    },
+    "caption": {
+     "median": 2092.843,
+     "p90": 2365.9301,
+     "n": 4
+    },
+    "caption.crop": {
+     "median": 1.443,
+     "p90": 1.5034999999999998,
+     "n": 4
+    },
+    "caption.generate": {
+     "median": 2085.334,
+     "p90": 2357.3339,
+     "n": 4
+    },
+    "caption.preprocess": {
+     "median": 6.38,
+     "p90": 7.2794,
+     "n": 4
+    },
+    "detector": {
+     "median": 253.26850000000002,
+     "p90": 403.49520000000007,
+     "n": 4
+    },
+    "detector.inference": {
+     "median": 235.111,
+     "p90": 362.15960000000007,
+     "n": 4
+    },
+    "detector.postprocess": {
+     "median": 1.363,
+     "p90": 1.4128,
+     "n": 4
+    },
+    "detector.preprocess": {
+     "median": 4.046,
+     "p90": 5.5253000000000005,
+     "n": 4
+    },
+    "merge": {
+     "median": 17.366,
+     "p90": 18.8087,
+     "n": 4
+    },
+    "ocr": {
+     "median": 4872.9805,
+     "p90": 10442.102600000002,
+     "n": 4
+    },
+    "ocr.det": {
+     "median": 4333.387500000001,
+     "p90": 9722.519,
+     "n": 4
+    },
+    "ocr.rec": {
+     "median": 620.3215,
+     "p90": 717.6484,
+     "n": 4
+    },
+    "postprocess": {
+     "median": 0.051000000000000004,
+     "p90": 0.0555,
+     "n": 4
+    },
+    "preprocess": {
+     "median": 2.012,
+     "p90": 12.075400000000002,
+     "n": 4
+    },
+    "total": {
+     "median": 7246.8245,
+     "p90": 12886.9619,
+     "n": 4
+    }
+   }
+  },
+  "per_image": [
+   {
+    "id": "omni_demo_image",
+    "app": "Windows desktop",
+    "complexity": "busy",
+    "size": [
+     3240,
+     2160
+    ],
+    "n_elements": 152,
+    "ms": {
+     "annotate": 166.798,
+     "caption": 1846.432,
+     "caption.crop": 1.434,
+     "caption.generate": 1839.317,
+     "caption.preprocess": 5.673,
+     "detector": 353.01,
+     "detector.inference": 305.209,
+     "detector.postprocess": 1.292,
+     "detector.preprocess": 4.87,
+     "merge": 19.112,
+     "ocr": 15272.89,
+     "ocr.det": 13735.074,
+     "ocr.rec": 1414.428,
+     "postprocess": 0.065,
+     "preprocess": 6.805,
+     "total": 17694.928
+    }
+   },
+   {
+    "id": "omni_excel",
+    "app": "Excel",
+    "complexity": "busy",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_elements": 171,
+    "ms": {
+     "annotate": 141.364,
+     "caption": 3161.682,
+     "caption.crop": 2.5,
+     "caption.generate": 3148.266,
+     "caption.preprocess": 10.899,
+     "detector": 289.503,
+     "detector.inference": 272.446,
+     "detector.postprocess": 1.366,
+     "detector.preprocess": 3.565,
+     "merge": 32.516,
+     "ocr": 5508.08,
+     "ocr.det": 4827.159,
+     "ocr.rec": 670.99,
+     "postprocess": 0.067,
+     "preprocess": 2.059,
+     "total": 8889.183
+    }
+   },
+   {
+    "id": "omni_google_page",
+    "app": "Edge (Google)",
+    "complexity": "simple",
+    "size": [
+     3239,
+     2159
+    ],
+    "n_elements": 52,
+    "ms": {
+     "annotate": 69.727,
+     "caption": 1193.657,
+     "caption.crop": 1.013,
+     "caption.generate": 1187.712,
+     "caption.preprocess": 3.951,
+     "detector": 424.473,
+     "detector.inference": 371.726,
+     "detector.postprocess": 1.243,
+     "detector.preprocess": 5.332,
+     "merge": 3.487,
+     "ocr": 12242.987,
+     "ocr.det": 11947.193,
+     "ocr.rec": 295.619,
+     "postprocess": 0.027,
+     "preprocess": 6.531,
+     "total": 13787.915
+    }
+   },
+   {
+    "id": "omni_onenote",
+    "app": "OneNote",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_elements": 83,
+    "ms": {
+     "annotate": 45.935,
+     "caption": 1840.94,
+     "caption.crop": 1.08,
+     "caption.generate": 1834.766,
+     "caption.preprocess": 5.071,
+     "detector": 242.02,
+     "detector.inference": 226.624,
+     "detector.postprocess": 1.26,
+     "detector.preprocess": 3.525,
+     "merge": 9.514,
+     "ocr": 4833.591,
+     "ocr.det": 4363.613,
+     "ocr.rec": 469.487,
+     "postprocess": 0.039,
+     "preprocess": 1.939,
+     "total": 7097.142
+    }
+   },
+   {
+    "id": "omni_saved_image_demo",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_elements": 127,
+    "ms": {
+     "annotate": 82.061,
+     "caption": 2344.746,
+     "caption.crop": 1.5,
+     "caption.generate": 2335.902,
+     "caption.preprocess": 7.25,
+     "detector": 248.996,
+     "detector.inference": 231.842,
+     "detector.postprocess": 1.403,
+     "detector.preprocess": 4.567,
+     "merge": 18.787,
+     "ocr": 4912.37,
+     "ocr.det": 4303.162,
+     "ocr.rec": 610.174,
+     "postprocess": 0.057,
+     "preprocess": 2.085,
+     "total": 7396.507
+    }
+   },
+   {
+    "id": "omni_teams",
+    "app": "VS Code + Teams",
+    "complexity": "busy",
+    "size": [
+     2824,
+     1827
+    ],
+    "n_elements": 258,
+    "ms": {
+     "annotate": 337.147,
+     "caption": 2704.579,
+     "caption.crop": 2.199,
+     "caption.generate": 2693.641,
+     "caption.preprocess": 8.678,
+     "detector": 320.974,
+     "detector.inference": 289.468,
+     "detector.postprocess": 1.617,
+     "detector.preprocess": 4.431,
+     "merge": 62.432,
+     "ocr": 16040.638,
+     "ocr.det": 13444.377,
+     "ocr.rec": 2431.406,
+     "postprocess": 0.091,
+     "preprocess": 5.788,
+     "total": 19475.499
+    }
+   },
+   {
+    "id": "omni_windows",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     1280,
+     800
+    ],
+    "n_elements": 27,
+    "ms": {
+     "annotate": 42.061,
+     "caption": 2501.018,
+     "caption.crop": 0.328,
+     "caption.generate": 2498.951,
+     "caption.preprocess": 2.048,
+     "detector": 282.605,
+     "detector.inference": 269.256,
+     "detector.postprocess": 0.916,
+     "detector.preprocess": 2.362,
+     "merge": 0.961,
+     "ocr": 2220.315,
+     "ocr.det": 1948.741,
+     "ocr.rec": 271.451,
+     "postprocess": 0.018,
+     "preprocess": 0.709,
+     "total": 4717.745
+    }
+   },
+   {
+    "id": "omni_windows_home",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     3238,
+     2159
+    ],
+    "n_elements": 16,
+    "ms": {
+     "annotate": 211.21,
+     "caption": 2354.529,
+     "caption.crop": 0.532,
+     "caption.generate": 2351.731,
+     "caption.preprocess": 2.515,
+     "detector": 545.421,
+     "detector.inference": 451.666,
+     "detector.postprocess": 3.897,
+     "detector.preprocess": 7.409,
+     "merge": 0.3,
+     "ocr": 13210.238,
+     "ocr.det": 13125.822,
+     "ocr.rec": 84.272,
+     "postprocess": 0.015,
+     "preprocess": 8.914,
+     "total": 16097.11
+    }
+   },
+   {
+    "id": "omni_windows_multitab",
+    "app": "Edge (multi-tab)",
+    "complexity": "medium",
+    "size": [
+     3237,
+     2157
+    ],
+    "n_elements": 114,
+    "ms": {
+     "annotate": 123.842,
+     "caption": 1829.758,
+     "caption.crop": 1.386,
+     "caption.generate": 1822.873,
+     "caption.preprocess": 5.51,
+     "detector": 466.047,
+     "detector.inference": 415.208,
+     "detector.postprocess": 1.417,
+     "detector.preprocess": 5.936,
+     "merge": 15.945,
+     "ocr": 12811.988,
+     "ocr.det": 12019.193,
+     "ocr.rec": 755.011,
+     "postprocess": 0.05,
+     "preprocess": 16.357,
+     "total": 15240.014
+    }
+   },
+   {
+    "id": "omni_windows_vm",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     1659,
+     1031
+    ],
+    "n_elements": 30,
+    "ms": {
+     "annotate": 69.613,
+     "caption": 2115.361,
+     "caption.crop": 0.379,
+     "caption.generate": 2112.524,
+     "caption.preprocess": 2.432,
+     "detector": 277.172,
+     "detector.inference": 264.024,
+     "detector.postprocess": 1.035,
+     "detector.preprocess": 3.471,
+     "merge": 0.921,
+     "ocr": 4243.075,
+     "ocr.det": 4046.955,
+     "ocr.rec": 200.055,
+     "postprocess": 0.018,
+     "preprocess": 7.888,
+     "total": 6661.48
+    }
+   },
+   {
+    "id": "omni_word",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_elements": 127,
+    "ms": {
+     "annotate": 82.234,
+     "caption": 2375.009,
+     "caption.crop": 1.505,
+     "caption.generate": 2366.519,
+     "caption.preprocess": 7.292,
+     "detector": 257.541,
+     "detector.inference": 238.38,
+     "detector.postprocess": 1.323,
+     "detector.preprocess": 3.414,
+     "merge": 18.818,
+     "ocr": 3910.935,
+     "ocr.det": 3280.242,
+     "ocr.rec": 630.469,
+     "postprocess": 0.052,
+     "preprocess": 1.696,
+     "total": 6454.904
+    }
+   }
+  ]
+ }
+}

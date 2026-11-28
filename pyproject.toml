@@ -1,0 +1,15 @@
+[project]
+name = "fastparse"
+version = "0.1.0"
+description = "FastParse: a low-latency screen parser (MIT 6.5940 final project)"
+requires-python = ">=3.12,<3.13"
+
+[project.scripts]
+fastparse-eval = "fastparse.eval.run:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["fastparse*"]
