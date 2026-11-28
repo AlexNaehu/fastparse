@@ -3,9 +3,8 @@
 Trains a small YOLO11 student (n or s) to copy a large screen-element detector, then exports
 it to INT8 OpenVINO. Training runs in Colab. Nothing in this folder is imported by `fastparse`.
 
-- `tinymlfinal.py`: Colab notebook, exported as a script (cells with `!` are shell commands,
-  so open it in Colab rather than running it with `python`). Committing the `.ipynb` here too
-  is fine; clear its outputs first.
+- `landon distillation.ipynb`: the Colab notebook (open it in Colab; it mounts Google Drive and
+  needs a GPU).
 
 ## Teacher
 
