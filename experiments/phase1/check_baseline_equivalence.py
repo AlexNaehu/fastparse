@@ -5,7 +5,7 @@ from upstream util.utils.get_som_labeled_img against fastparse's Pipeline, with
 captioning off in both. Then checks captions on a few icon boxes against
 upstream get_parsed_content_icon.
 
-    python scripts/check_baseline_equivalence.py --config server third_party/OmniParser/imgs/{excel,word}.png
+    python experiments/phase1/check_baseline_equivalence.py --config server third_party/OmniParser/imgs/{excel,word}.png
 
 --config server: util/omniparser.py (EasyOCR, merge IoU 0.7) = fastparse "omniparser_v2"
 --config gradio: gradio_demo.py defaults (PaddleOCR, merge IoU 0.1) = fastparse "omniparser_v2_gradio"

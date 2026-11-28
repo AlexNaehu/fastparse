@@ -4,7 +4,7 @@ Upstream OmniParser sets rec_batch_num=1024, so every text crop on a screen goes
 into one batch, padded to the width of the widest line. PaddleOCR's own default
 is 6. Run once per batch size (fresh process each, so peak memory is per config):
 
-    for b in 6 32 1024; do python scripts/ocr_batch_sweep.py --rec-batch $b --out results/ocr_sweep_$b.json IMAGES...; done
+    for b in 6 32 1024; do python experiments/phase1/ocr_batch_sweep.py --rec-batch $b --out results/ocr_sweep_$b.json IMAGES...; done
 """
 import argparse
 import json

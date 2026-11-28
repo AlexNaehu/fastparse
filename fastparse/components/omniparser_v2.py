@@ -3,7 +3,7 @@
 This mirrors third_party/OmniParser/util/utils.py (pinned commit in paths.py)
 with the gradio-demo defaults: PaddleOCR (text threshold 0.9), YOLO box
 threshold 0.05, overlap IoU 0.1, Florence-2 captions in batches of 128.
-scripts/check_baseline_equivalence.py checks that the outputs match upstream.
+experiments/phase1/check_baseline_equivalence.py checks that the outputs match upstream.
 
 We re-implement instead of calling upstream because upstream's util.utils
 builds EasyOCR *and* PaddleOCR at import time and times nothing.

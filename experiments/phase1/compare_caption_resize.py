@@ -5,7 +5,7 @@ processor upsample crops to 768x768 on CPU. This captions the same icon boxes
 both ways and reports agreement and time per icon, to decide which behavior
 the CPU baseline should use.
 
-    python scripts/compare_caption_resize.py third_party/OmniParser/imgs/excel.png --n 24
+    python experiments/phase1/compare_caption_resize.py third_party/OmniParser/imgs/excel.png --n 24
 """
 import argparse
 import json

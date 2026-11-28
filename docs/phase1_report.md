@@ -64,7 +64,7 @@ box to that box. So text never comes from the detector.
 
 ## 3. Baseline and equivalence check
 
-`scripts/check_baseline_equivalence.py` runs upstream's own functions and ours on the same screenshots:
+`experiments/phase1/check_baseline_equivalence.py` runs upstream's own functions and ours on the same screenshots:
 
 | Config | Screens | Elements per screen | Result |
 |---|---|---|---|
@@ -119,7 +119,7 @@ GPU timings are not in yet (see "Still open").
 
 **Captioner, CPU only: 64→768 px upsampling.** Upstream passes `do_resize=False` to the Florence-2 processor on
 GPU but not on CPU, so on CPU each 64×64 icon crop is upsampled to 768×768. On 48 icons from 3 screens
-(`scripts/compare_caption_resize.py`, batch 8):
+(`experiments/phase1/compare_caption_resize.py`, batch 8):
 
 | | 64 px (GPU path) | 768 px (CPU path) |
 |---|---|---|
@@ -132,7 +132,7 @@ needs over 10 GB and swaps on a 16 GB laptop: one busy screen took 352 s. So the
 device; `omniparser_v2_upstream_cpu` keeps the original for reference. Without this fix, Alex's captioner
 speedup on CPU would be inflated by about 7× from a bug fix rather than from compression.
 
-**PaddleOCR text reader on Apple Silicon** (`scripts/ocr_batch_sweep.py`, paddle 3.3.1):
+**PaddleOCR text reader on Apple Silicon** (`experiments/phase1/ocr_batch_sweep.py`, paddle 3.3.1):
 
 Lines kept (confidence > 0.9) / text-reading seconds, median of 2 runs after warmup. Each batch size ran in a
 fresh process (`results/phase1/ocr_sweep_{6,32,1024}.json`):

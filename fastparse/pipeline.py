@@ -114,7 +114,7 @@ def _omniparser_v2(device: str = "cpu", **kw) -> Pipeline:
     CPU. The 768 path is ~7x slower per icon and its captions are worse (generic
     descriptions instead of the fine-tuned functional labels; 15% agreement), so
     we treat it as an upstream bug and use the GPU behavior everywhere. See
-    scripts/compare_caption_resize.py and docs/phase1_report.md.
+    experiments/phase1/compare_caption_resize.py and docs/phase1_report.md.
     """
     from fastparse.components.omniparser_v2 import EasyOCRFullScreen, Florence2Captioner, YoloDetector
 
@@ -142,3 +142,19 @@ def _omniparser_v2_upstream_cpu(device: str = "cpu", **kw) -> Pipeline:
 
     return Pipeline("omniparser_v2_upstream_cpu", YoloDetector(device=device), EasyOCRFullScreen(device=device),
                     Florence2Captioner(device=device), device=device, merge_iou=0.7, **kw)
+
+
+@register("distilled_yolo")
+def _distilled_yolo(device: str = "cpu", **kw) -> Pipeline:
+    """Distilled small YOLO detector (training notebook: experiments/distill/) with the baseline OCR and captioner.
+
+    Fetch the weights first: ``python scripts/fetch_weights.py distill``. To evaluate a newer run, change
+    DISTILL_WEIGHTS below. An INT8 OpenVINO export folder also works here (it runs on CPU).
+    """
+    from fastparse import paths
+    from fastparse.components.omniparser_v2 import EasyOCRFullScreen, Florence2Captioner, YoloDetector
+
+    DISTILL_WEIGHTS = paths.WEIGHTS / "distill" / "yolo11s_640" / "best.pt"
+    det = YoloDetector(DISTILL_WEIGHTS, device=device, imgsz=640, name="distilled_yolo11s_640")
+    return Pipeline("distilled_yolo", det, EasyOCRFullScreen(device=device),
+                    Florence2Captioner(device=device, resize_crops=False), device=device, merge_iou=0.7, **kw)

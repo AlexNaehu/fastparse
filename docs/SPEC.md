@@ -28,7 +28,7 @@ which matches our use case:
 | Merge | upstream `remove_overlap_new` | IoU 0.7 |
 | Captioner | Florence-2-base fine-tuned (271M params, 90M of them vision; FP32, 1.08 GB) | 64×64 crops, batch 128, greedy, ≤ 20 tokens |
 
-`scripts/check_baseline_equivalence.py` confirms our timed re-implementation
+`experiments/phase1/check_baseline_equivalence.py` confirms our timed re-implementation
 gives **identical** output to upstream (same boxes, types, text, captions).
 
 Facts that differ from what the proposal assumed:

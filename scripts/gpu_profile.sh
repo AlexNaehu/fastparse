@@ -13,5 +13,6 @@ export PATH="$HOME/.local/bin:$PATH"
 [ -x .venv/bin/python ] || uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r requirements.txt -e .
 .venv/bin/python scripts/setup_third_party.py
+.venv/bin/python scripts/fetch_weights.py || echo "no team weights fetched (TEAM_WEIGHTS_REPO unset or no access)"
 nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv
 .venv/bin/fastparse-eval --pipeline "$PIPELINE" --device cuda --split "$SPLIT" --tasks speed --out "$OUT"

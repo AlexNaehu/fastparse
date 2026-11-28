@@ -12,3 +12,9 @@ OMNIPARSER_WEIGHTS_REV = "f55d0750e5b94db2125ef0b45b0fa4a85ddc59b4"  # microsoft
 FLORENCE_PROCESSOR_REPO = "microsoft/Florence-2-base"
 FLORENCE_PROCESSOR_REV = "5ca5edf5bd017b9919c05d08aebef5e4c7ac3bac"
 FLORENCE_CODE_REV = "f6c1a25888ffc1d945ee8a1a77ac833c7303d46e"  # microsoft/Florence-2-base-ft (remote modeling code)
+
+# Team checkpoints (distilled detector, etc.) live in one private Hugging Face model repo,
+# one folder per model. Fill in the repo id once it exists, and bump the revision to the
+# commit you want everyone to evaluate (huggingface-cli upload prints it).
+TEAM_WEIGHTS_REPO = ""  # e.g. "<hf-user>/fastparse-weights"
+TEAM_WEIGHTS_REV = "main"
