@@ -84,7 +84,7 @@ def main() -> None:
              "argmax_agreement": float((preds["fp32"] == preds["int8"]).mean()),
              "int8_op_counts": {op: ops.count(op) for op in ("QuantizeLinear", "DequantizeLinear", "QLinearConv", "Conv")},
              "size_mb": {p: (args.run / f"model_{p}.onnx").stat().st_size / 1e6 for p in ("fp32", "int8")},
-             "latency_ms_batch128": latency, "threads": {"torch": threads, "ort": threads}}
+             "latency_ms_batch128": latency, "threads": threads}
     (args.run / "quant_check.json").write_text(json.dumps(check, indent=1))
     print(json.dumps(check, indent=1))
 

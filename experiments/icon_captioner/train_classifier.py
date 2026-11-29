@@ -40,7 +40,8 @@ def load_data(icons: Path, labels_dir: Path):
     labels = json.loads((labels_dir / "labels.json").read_text())
     label_map = json.loads((labels_dir / "label_map.json").read_text())
     meta = [json.loads(line) for line in (icons / "meta.jsonl").read_text().splitlines()]
-    y = np.array([labels.index(to_label(m["caption"], label_map)) for m in meta])
+    index = {label: i for i, label in enumerate(labels)}
+    y = np.array([index[to_label(m["caption"], label_map)] for m in meta])
     return np.load(icons / "crops.npy"), y, np.array([m["split"] for m in meta]), labels
 
 

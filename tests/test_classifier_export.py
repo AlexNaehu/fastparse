@@ -17,6 +17,11 @@ SPEC = importlib.util.spec_from_file_location(
 export_classifier = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(export_classifier)
 
+TRAIN_SPEC = importlib.util.spec_from_file_location(
+    "train_classifier", Path(__file__).parents[1] / "experiments" / "icon_captioner" / "train_classifier.py")
+train_classifier = importlib.util.module_from_spec(TRAIN_SPEC)
+TRAIN_SPEC.loader.exec_module(train_classifier)
+
 LABELS = ["red", "green", "blue"]
 
 
@@ -85,3 +90,14 @@ def test_int8_matches_fp32_argmax(exported):
 def test_icon_classifier_captioner_loads_int8(exported):
     crops = dominant_color_inputs(6, seed=3).transpose(0, 2, 3, 1)
     assert IconClassifierCaptioner(exported, precision="int8").caption_crops(crops) == LABELS * 2
+
+
+def test_net_normalization_is_inside_the_exported_graph(tmp_path):
+    torch.manual_seed(0)
+    net = train_classifier.Net("mobilenetv2_035", 3).eval()  # random init: no weights download
+    x = dominant_color_inputs(8, seed=4)
+    export_classifier.export(net, x, tmp_path)
+    with torch.no_grad():
+        expected = net(torch.from_numpy(x)).numpy()
+    got = ort.InferenceSession(str(tmp_path / "model_fp32.onnx"), providers=["CPUExecutionProvider"]).run(["logits"], {"crops": x})[0]
+    assert np.abs(got - expected).max() < 1e-3
