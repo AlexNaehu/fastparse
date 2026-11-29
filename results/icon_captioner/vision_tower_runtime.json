@@ -1,0 +1,81 @@
+{
+ "icons_timed": 128,
+ "fidelity_crops": 224,
+ "image_features_shape": [
+  224,
+  5,
+  768
+ ],
+ "image_path_ms": {
+  "torch_fp32": 2182.489584200084,
+  "torch_fp32_channels_last": 2196.0647921077907,
+  "ort_fp32": 1017.0467919670045,
+  "ort_int8_all": 1080.2392498590052,
+  "ort_int8_conv": 1033.7679577060044
+ },
+ "speedup_vs_torch_fp32": {
+  "torch_fp32": 1.0,
+  "torch_fp32_channels_last": 0.9938183937211266,
+  "ort_fp32": 2.145908724591788,
+  "ort_int8_all": 2.0203761199057957,
+  "ort_int8_conv": 2.1111987152737495
+ },
+ "fidelity": {
+  "torch_fp32": {
+   "cosine": 1.0,
+   "caption_exact_match": 1.0
+  },
+  "ort_fp32": {
+   "cosine": 1.0,
+   "max_abs_diff": 0.00011539459228515625,
+   "caption_exact_match": 1.0
+  },
+  "ort_int8_all": {
+   "cosine": 0.451301246881485,
+   "max_abs_diff": 4.535800457000732,
+   "caption_exact_match": 0.03125
+  },
+  "ort_int8_conv": {
+   "cosine": 0.6904116272926331,
+   "max_abs_diff": 3.7350521087646484,
+   "caption_exact_match": 0.22321428571428573
+  }
+ },
+ "onnx_mb": {
+  "ort_fp32": 349.5202417373657,
+  "ort_int8_all": 90.77422142028809,
+  "ort_int8_conv": 331.5424156188965
+ },
+ "language_model_128": {
+  "fp32_ms": 539.8054998368025,
+  "fp32_caption_exact_match": 1.0,
+  "engine": "qnnpack",
+  "dynamic_int8_linear_modules": 97,
+  "dynamic_int8_ms": 819.9985413812101,
+  "dynamic_int8_caption_exact_match": 0.8080357142857143
+ },
+ "threads": {
+  "torch": 6,
+  "ort_intra_op": 6,
+  "ort_inter_op": 1,
+  "ort_execution_mode": "sequential",
+  "ort_graph_optimization": "all"
+ },
+ "quantization": {
+  "format": "QDQ",
+  "activations": "QInt8",
+  "weights": "QInt8",
+  "per_channel": true,
+  "calibration": "MinMax, first 128 crops in batches of 16"
+ },
+ "export": {
+  "exporter": "torch.onnx.export (TorchScript)",
+  "opset": 17,
+  "dynamic_axes": "batch"
+ },
+ "versions": {
+  "torch": "2.15.0",
+  "onnxruntime": "1.32.0"
+ },
+ "platform": "macOS-26.5.1-arm64-arm-64bit"
+}
