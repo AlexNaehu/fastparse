@@ -26,21 +26,11 @@ from onnxruntime.quantization.shape_inference import quant_pre_process
 from PIL import Image
 
 from fastparse import paths
+from fastparse.components.florence2_compressed import ImagePath
 from fastparse.components.omniparser_v2 import Florence2Captioner
 
 OUT = paths.WEIGHTS / "icon_captioner" / "florence2"
 BATCH = 128
-
-
-class ImagePath(torch.nn.Module):
-    """pixel_values (N, 3, 64, 64) -> image features (N, 5, 768): Florence2ForConditionalGeneration._encode_image."""
-
-    def __init__(self, model):
-        super().__init__()
-        self.model = model
-
-    def forward(self, pixel_values):
-        return self.model._encode_image(pixel_values)
 
 
 def median_ms(fn) -> float:
