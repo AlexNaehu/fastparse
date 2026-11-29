@@ -1,0 +1,1701 @@
+{
+ "image": "screens/web/web_hugging_face_02.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Hugging Face",
+  "url": "https://huggingface.co/microsoft/OmniParser-v2.0",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "OmniParser-v2.0 model page; DOM labels align well and are near-complete. Removed two tree-connector line graphics labeled as icons, blanked the non-rendered More actions name and stripped emoji glyphs (pictures, not OCR text) from text strings.",
+   "deleted": 2,
+   "retexted": 9,
+   "added": 0
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.02,
+    0.16495,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Hugging Face",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.18162,
+    0.01556,
+    0.43187,
+    0.05556
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.44854,
+    0.02,
+    0.50819,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Models",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.51097,
+    0.02,
+    0.57712,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Datasets",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.57989,
+    0.02,
+    0.63883,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Spaces",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.64161,
+    0.02,
+    0.70465,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Buckets",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.70743,
+    0.02,
+    0.7564,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Docs",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.75918,
+    0.02,
+    0.80265,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Pricing",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.80543,
+    0.02444,
+    0.83043,
+    0.04667
+   ],
+   "interactable": true,
+   "text": "More",
+   "source": "dom:button"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.83737,
+    0.02,
+    0.8766,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Log In",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.87937,
+    0.01889,
+    0.93333,
+    0.05222
+   ],
+   "interactable": true,
+   "text": "Sign Up",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "icon",
+   "bbox": [
+    0.06667,
+    0.12,
+    0.07639,
+    0.13556
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.07917,
+    0.11333,
+    0.13424,
+    0.14111
+   ],
+   "interactable": true,
+   "text": "microsoft",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.14188,
+    0.11333,
+    0.26688,
+    0.14111
+   ],
+   "interactable": true,
+   "text": "OmniParser-v2.0",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "icon",
+   "bbox": [
+    0.27105,
+    0.12,
+    0.28077,
+    0.13556
+   ],
+   "interactable": true,
+   "caption": "Copy model name to clipboard",
+   "source": "dom:button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.29258,
+    0.11556,
+    0.32999,
+    0.14
+   ],
+   "interactable": true,
+   "text": "Like",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.32999,
+    0.11556,
+    0.36075,
+    0.14
+   ],
+   "interactable": true,
+   "text": "1.38k",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "button",
+   "bbox": [
+    0.3677,
+    0.11556,
+    0.45738,
+    0.14
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 18,
+   "type": "button",
+   "bbox": [
+    0.45738,
+    0.11556,
+    0.48814,
+    0.14
+   ],
+   "interactable": true,
+   "text": "23.4k",
+   "source": "dom:button"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.15667,
+    0.14832,
+    0.18778
+   ],
+   "interactable": true,
+   "text": "Transformers",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.15248,
+    0.15667,
+    0.22786,
+    0.18778
+   ],
+   "interactable": true,
+   "text": "Safetensors",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.23203,
+    0.15667,
+    0.3209,
+    0.18778
+   ],
+   "interactable": true,
+   "text": "endpoint-template",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.32507,
+    0.15667,
+    0.39223,
+    0.18778
+   ],
+   "interactable": true,
+   "text": "custom_code",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.3964,
+    0.15667,
+    0.49067,
+    0.18778
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.49484,
+    0.15667,
+    0.57195,
+    0.18778
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.21222,
+    0.15396,
+    0.26556
+   ],
+   "interactable": true,
+   "text": "Model card",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.15396,
+    0.21222,
+    0.30401,
+    0.26556
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.30401,
+    0.21222,
+    0.41134,
+    0.26556
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.63679,
+    0.22167,
+    0.65763,
+    0.255
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.66179,
+    0.22167,
+    0.73191,
+    0.255
+   ],
+   "interactable": true,
+   "text": "Deploy",
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.73608,
+    0.22167,
+    0.82741,
+    0.255
+   ],
+   "interactable": true,
+   "text": "Copy to bucket",
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.83158,
+    0.22167,
+    0.93333,
+    0.255
+   ],
+   "interactable": true,
+   "text": "Use this model",
+   "source": "dom:button"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.03333,
+    0.38644,
+    0.04583,
+    0.40644
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.08643,
+    0.38667,
+    0.14825,
+    0.41111
+   ],
+   "interactable": true,
+   "text": "GitHub Repo",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.15766,
+    0.38667,
+    0.27706,
+    0.41111
+   ],
+   "interactable": true,
+   "text": "OmniParser V2 Blog Post",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.28293,
+    0.38667,
+    0.37423,
+    0.41111
+   ],
+   "interactable": true,
+   "text": "Huggingface demo",
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.226,
+    0.81479,
+    0.35222,
+    0.83924
+   ],
+   "interactable": true,
+   "text": "MultimediaTechLab/YOLO",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.84745,
+    0.23762,
+    0.87189
+   ],
+   "interactable": true,
+   "text": "New: MIT licensed detector weights",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.21194,
+    0.8801,
+    0.24043,
+    0.90455
+   ],
+   "interactable": true,
+   "text": "paper",
+   "source": "dom:a"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.7189,
+    0.40778,
+    0.74054,
+    0.42554
+   ],
+   "interactable": true,
+   "text": "NEW",
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.79288,
+    0.45111,
+    0.93056,
+    0.48222
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "icon",
+   "bbox": [
+    0.82412,
+    0.55031,
+    0.83245,
+    0.56365
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.89809,
+    0.58476,
+    0.93333,
+    0.60983
+   ],
+   "interactable": true,
+   "text": "1 model",
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.88852,
+    0.61587,
+    0.93333,
+    0.64094
+   ],
+   "interactable": true,
+   "text": "16 models",
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "link",
+   "bbox": [
+    0.59931,
+    0.73681,
+    0.73589,
+    0.76431
+   ],
+   "interactable": true,
+   "text": "microsoft/OmniParser-v2",
+   "source": "dom:a"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.74284,
+    0.73681,
+    0.8613,
+    0.76431
+   ],
+   "interactable": true,
+   "text": "microsoft/Magma-UI",
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "link",
+   "bbox": [
+    0.59931,
+    0.77319,
+    0.75418,
+    0.80069
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 47,
+   "type": "link",
+   "bbox": [
+    0.59931,
+    0.80958,
+    0.77164,
+    0.83708
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 48,
+   "type": "link",
+   "bbox": [
+    0.77858,
+    0.80958,
+    0.91763,
+    0.83708
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 49,
+   "type": "link",
+   "bbox": [
+    0.59931,
+    0.84597,
+    0.76381,
+    0.87347
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 50,
+   "type": "link",
+   "bbox": [
+    0.77076,
+    0.84597,
+    0.93276,
+    0.87347
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 51,
+   "type": "link",
+   "bbox": [
+    0.59931,
+    0.88236,
+    0.7344,
+    0.90986
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 52,
+   "type": "button",
+   "bbox": [
+    0.74134,
+    0.88236,
+    0.79932,
+    0.90986
+   ],
+   "interactable": true,
+   "text": "+ 54 Spaces",
+   "source": "dom:button"
+  },
+  {
+   "id": 53,
+   "type": "icon",
+   "bbox": [
+    0.19065,
+    0.02667,
+    0.20176,
+    0.04444
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 54,
+   "type": "image",
+   "bbox": [
+    0.79444,
+    0.30111,
+    0.93333,
+    0.34556
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 55,
+   "type": "icon",
+   "bbox": [
+    0.59653,
+    0.40667,
+    0.60764,
+    0.42444
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 56,
+   "type": "icon",
+   "bbox": [
+    0.59931,
+    0.54752,
+    0.60974,
+    0.56422
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 57,
+   "type": "icon",
+   "bbox": [
+    0.59931,
+    0.6937,
+    0.60974,
+    0.7104
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 58,
+   "type": "icon",
+   "bbox": [
+    0.59931,
+    0.9596,
+    0.60974,
+    0.9763
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.38667,
+    0.37423,
+    0.41111
+   ],
+   "interactable": false,
+   "text": "[GitHub Repo] [OmniParser V2 Blog Post] Huggingface demo",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.4371,
+    0.16421,
+    0.46488
+   ],
+   "interactable": false,
+   "text": "Model Summary",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.49755,
+    0.47406,
+    0.522
+   ],
+   "interactable": false,
+   "text": "OmniParser is a general screen parsing tool, which interprets/converts UI screenshot",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.53021,
+    0.44882,
+    0.55465
+   ],
+   "interactable": false,
+   "text": "to structured format, to improve existing LLM based UI agent. Training Datasets",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.56286,
+    0.4649,
+    0.58731
+   ],
+   "interactable": false,
+   "text": "include: 1) an interactable icon detection dataset, which was curated from popular",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.59552,
+    0.48097,
+    0.61997
+   ],
+   "interactable": false,
+   "text": "web pages and automatically annotated to highlight clickable and actionable regions,",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.62818,
+    0.45952,
+    0.65262
+   ],
+   "interactable": false,
+   "text": "and 2) an icon description dataset, designed to associate each UI element with its",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.66083,
+    0.18354,
+    0.68528
+   ],
+   "interactable": false,
+   "text": "corresponding function.",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.71682,
+    0.46568,
+    0.74127
+   ],
+   "interactable": false,
+   "text": "This model hub includes a finetuned version of YOLOv8 and a finetuned Florence-2",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.74948,
+    0.40394,
+    0.77392
+   ],
+   "interactable": false,
+   "text": "base model on the above dataset respectively. It additionally includes",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.81479,
+    0.45538,
+    0.83924
+   ],
+   "interactable": false,
+   "text": "YOLOv9-E using the MIT licensed MultimediaTechLab/YOLO implementation (see",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.84745,
+    0.44091,
+    0.87189
+   ],
+   "interactable": false,
+   "text": "New: MIT licensed detector weights). For more details of the models used and",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.8801,
+    0.24334,
+    0.90455
+   ],
+   "interactable": false,
+   "text": "finetuning, please refer to the paper.",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.93054,
+    0.17271,
+    0.95832
+   ],
+   "interactable": false,
+   "text": "What's new in V2?",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.06806,
+    0.78214,
+    0.444,
+    0.80658
+   ],
+   "interactable": false,
+   "text": "icon_detect_v3, an MIT licensed interactable region detector finetuned from",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.07569,
+    0.33111,
+    0.39942,
+    0.35333
+   ],
+   "interactable": false,
+   "text": "Configuration Parsing Warning:Invalid JSON for config file config.json",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.07917,
+    0.11333,
+    0.26688,
+    0.14111
+   ],
+   "interactable": false,
+   "text": "microsoft/OmniParser-v2.0",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.08819,
+    0.16222,
+    0.14207,
+    0.18222
+   ],
+   "interactable": false,
+   "text": "Transformers",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.09,
+    0.99099,
+    0.37092,
+    1
+   ],
+   "interactable": false,
+   "text": "Larger and cleaner set of icon caption + grounding dataset",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.09167,
+    0.02222,
+    0.16495,
+    0.04778
+   ],
+   "interactable": false,
+   "text": "Hugging Face",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.09167,
+    0.22667,
+    0.14424,
+    0.24889
+   ],
+   "interactable": false,
+   "text": "Model card",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.17401,
+    0.16222,
+    0.22161,
+    0.18222
+   ],
+   "interactable": false,
+   "text": "Safetensors",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.17896,
+    0.22667,
+    0.26109,
+    0.24889
+   ],
+   "interactable": false,
+   "text": "Files and versions",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.20731,
+    0.02444,
+    0.35773,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Search models, datasets, users...",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.23828,
+    0.16222,
+    0.31465,
+    0.18222
+   ],
+   "interactable": false,
+   "text": "endpoint-template",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.27984,
+    0.23012,
+    0.29082,
+    0.24679
+   ],
+   "interactable": false,
+   "text": "xet",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.30924,
+    0.11778,
+    0.32582,
+    0.13778
+   ],
+   "interactable": false,
+   "text": "Like",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.32901,
+    0.22667,
+    0.3836,
+    0.24889
+   ],
+   "interactable": false,
+   "text": "Community",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.33132,
+    0.16222,
+    0.38598,
+    0.18222
+   ],
+   "interactable": false,
+   "text": "custom_code",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.33485,
+    0.11778,
+    0.35659,
+    0.13778
+   ],
+   "interactable": false,
+   "text": "1.38k",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.37186,
+    0.11778,
+    0.39898,
+    0.13778
+   ],
+   "interactable": false,
+   "text": "Follow",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.39055,
+    0.22889,
+    0.39884,
+    0.24556
+   ],
+   "interactable": false,
+   "text": "38",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.40865,
+    0.02667,
+    0.41867,
+    0.04333
+   ],
+   "interactable": false,
+   "text": "\u2318K",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.41515,
+    0.16222,
+    0.48303,
+    0.18222
+   ],
+   "interactable": false,
+   "text": "arxiv:2408.00203",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.41565,
+    0.11778,
+    0.45321,
+    0.13778
+   ],
+   "interactable": false,
+   "text": "Microsoft",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.46224,
+    0.11778,
+    0.48397,
+    0.13778
+   ],
+   "interactable": false,
+   "text": "23.4k",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.46937,
+    0.02444,
+    0.50264,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Models",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.51497,
+    0.16222,
+    0.56431,
+    0.18222
+   ],
+   "interactable": false,
+   "text": "License: mit",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.5318,
+    0.02444,
+    0.57156,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Datasets",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.59931,
+    0.30222,
+    0.69045,
+    0.32222
+   ],
+   "interactable": false,
+   "text": "Downloads last month",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.59931,
+    0.32111,
+    0.62516,
+    0.34333
+   ],
+   "interactable": false,
+   "text": "3,788",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.60073,
+    0.02444,
+    0.63328,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Spaces",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.60486,
+    0.44556,
+    0.7776,
+    0.46556
+   ],
+   "interactable": false,
+   "text": "This model isn't deployed by any Inference",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.60486,
+    0.46778,
+    0.64127,
+    0.48778
+   ],
+   "interactable": false,
+   "text": "Provider.",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.60556,
+    0.77653,
+    0.74793,
+    0.79653
+   ],
+   "interactable": false,
+   "text": "AI-DrivenTesting/OmniParser-v2",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.60556,
+    0.81292,
+    0.76539,
+    0.83292
+   ],
+   "interactable": false,
+   "text": "brickhousestudiosllc/OmniParser-v2",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.60556,
+    0.84931,
+    0.75756,
+    0.86931
+   ],
+   "interactable": false,
+   "text": "SamJoshua/agent-harness-checks",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.60556,
+    0.88569,
+    0.72815,
+    0.90569
+   ],
+   "interactable": false,
+   "text": "ginigen/OmniParser-v2-pro",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.61042,
+    0.40222,
+    0.71474,
+    0.42778
+   ],
+   "interactable": false,
+   "text": "Inference Providers",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.61252,
+    0.54444,
+    0.82134,
+    0.56556
+   ],
+   "interactable": false,
+   "text": "Model tree for microsoft/OmniParser-v2.0",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.61252,
+    0.69063,
+    0.81628,
+    0.71174
+   ],
+   "interactable": false,
+   "text": "Spaces using microsoft/OmniParser-v2.0",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.61252,
+    0.95653,
+    0.79972,
+    0.97764
+   ],
+   "interactable": false,
+   "text": "Paper for microsoft/OmniParser-v2.0",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.61806,
+    0.74014,
+    0.71992,
+    0.76014
+   ],
+   "interactable": false,
+   "text": "microsoft/OmniParser-v2",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.61944,
+    0.58587,
+    0.65945,
+    0.60698
+   ],
+   "interactable": false,
+   "text": "Adapters",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.61944,
+    0.61698,
+    0.66378,
+    0.63809
+   ],
+   "interactable": false,
+   "text": "Finetunes",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.66245,
+    0.02444,
+    0.6991,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Buckets",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.68471,
+    0.22833,
+    0.71316,
+    0.24833
+   ],
+   "interactable": false,
+   "text": "Deploy",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.72307,
+    0.41,
+    0.73637,
+    0.42333
+   ],
+   "interactable": false,
+   "text": "NEW",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.72827,
+    0.02444,
+    0.75085,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Docs",
+   "source": "dom:text"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.7469,
+    0.88569,
+    0.79376,
+    0.90569
+   ],
+   "interactable": false,
+   "text": "+ 54 Spaces",
+   "source": "dom:text"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.75761,
+    0.22833,
+    0.81838,
+    0.24833
+   ],
+   "interactable": false,
+   "text": "Copy to bucket",
+   "source": "dom:text"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.76159,
+    0.74014,
+    0.84532,
+    0.76014
+   ],
+   "interactable": false,
+   "text": "microsoft/Magma-UI",
+   "source": "dom:text"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.76474,
+    0.02444,
+    0.79709,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Pricing",
+   "source": "dom:text"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.77701,
+    0.84931,
+    0.92651,
+    0.86931
+   ],
+   "interactable": false,
+   "text": "humza7656/OmniParser-Cloud-v2",
+   "source": "dom:text"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.78483,
+    0.81292,
+    0.91138,
+    0.83292
+   ],
+   "interactable": false,
+   "text": "alexln/OmniParser-v2-demo",
+   "source": "dom:text"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.79913,
+    0.45667,
+    0.92569,
+    0.47667
+   ],
+   "interactable": false,
+   "text": "23 Ask for provider support",
+   "source": "dom:text"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.82461,
+    0.69063,
+    0.83499,
+    0.71174
+   ],
+   "interactable": false,
+   "text": "62",
+   "source": "dom:text"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.84293,
+    0.02444,
+    0.87104,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Log In",
+   "source": "dom:text"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.85449,
+    0.22833,
+    0.91458,
+    0.24833
+   ],
+   "interactable": false,
+   "text": "Use this model",
+   "source": "dom:text"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.8884,
+    0.02444,
+    0.92431,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Sign Up",
+   "source": "dom:text"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.88852,
+    0.61698,
+    0.93333,
+    0.63809
+   ],
+   "interactable": false,
+   "text": "16 models",
+   "source": "dom:text"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.89809,
+    0.58587,
+    0.93333,
+    0.60698
+   ],
+   "interactable": false,
+   "text": "1 model",
+   "source": "dom:text"
+  }
+ ]
+}

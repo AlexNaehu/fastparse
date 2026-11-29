@@ -1,0 +1,444 @@
+{
+ "image": "screens/web/web_wolfram_alpha_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Wolfram Alpha",
+  "url": "https://www.wolframalpha.com/input?i=integrate+x%5E2+sin+x",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Good coverage, but the whole promo banner is a huge container link, the logo image duplicates the logo link, and the close-banner and four input-tool icons have empty captions and loose boxes (re-added tight with captions).",
+   "deleted": 7,
+   "retexted": 0,
+   "added": 5
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.72534,
+    0.00556,
+    0.82843,
+    0.04444
+   ],
+   "interactable": true,
+   "text": "UPGRADE TO PRO",
+   "source": "dom:button"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.8326,
+    0.00556,
+    0.88073,
+    0.04444
+   ],
+   "interactable": true,
+   "text": "APPS",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.89323,
+    0.00889,
+    0.93542,
+    0.04111
+   ],
+   "interactable": true,
+   "text": "Sign in",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "icon",
+   "bbox": [
+    0.95625,
+    0.01056,
+    0.98819,
+    0.03944
+   ],
+   "interactable": true,
+   "caption": "Language and theme selector",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.57183,
+    0.17722,
+    0.65663,
+    0.22167
+   ],
+   "interactable": true,
+   "text": "Go Pro Now",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.39757,
+    0.33556,
+    0.60243,
+    0.38556
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "input",
+   "bbox": [
+    0.2375,
+    0.42,
+    0.73889,
+    0.46231
+   ],
+   "interactable": true,
+   "text": "integrate x^2 sin x",
+   "source": "dom:textarea"
+  },
+  {
+   "id": 7,
+   "type": "icon",
+   "bbox": [
+    0.74306,
+    0.42559,
+    0.7625,
+    0.4567
+   ],
+   "interactable": true,
+   "caption": "Compute input button",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.23194,
+    0.47786,
+    0.33671,
+    0.5112
+   ],
+   "interactable": true,
+   "text": "Natural Language",
+   "source": "dom:button"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.34435,
+    0.47786,
+    0.42075,
+    0.5112
+   ],
+   "interactable": true,
+   "text": "Math Input",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "icon",
+   "bbox": [
+    0.42839,
+    0.47675,
+    0.45061,
+    0.51231
+   ],
+   "interactable": true,
+   "caption": "photo input",
+   "source": "dom:button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.64375,
+    0.5512,
+    0.75519,
+    0.57453
+   ],
+   "interactable": true,
+   "text": "Step-by-step solution",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "image",
+   "bbox": [
+    0.22917,
+    0.10778,
+    0.45764,
+    0.24333
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 13,
+   "type": "image",
+   "bbox": [
+    0.37995,
+    0.31444,
+    0.62005,
+    0.32444
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 14,
+   "type": "image",
+   "bbox": [
+    0.24375,
+    0.58786,
+    0.48472,
+    0.62786
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 15,
+   "type": "image",
+   "bbox": [
+    0.24375,
+    0.68231,
+    0.46736,
+    0.84453
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 16,
+   "type": "image",
+   "bbox": [
+    0.24375,
+    0.86564,
+    0.47569,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 17,
+   "type": "text",
+   "bbox": [
+    0.24375,
+    0.55453,
+    0.31534,
+    0.5712
+   ],
+   "interactable": false,
+   "text": "Indefinite integral:",
+   "source": "dom:text"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.24375,
+    0.65064,
+    0.26658,
+    0.66731
+   ],
+   "interactable": false,
+   "text": "Plots:",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.25556,
+    0.48453,
+    0.32976,
+    0.50453
+   ],
+   "interactable": false,
+   "text": "Natural Language",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.36796,
+    0.48453,
+    0.4138,
+    0.50453
+   ],
+   "interactable": false,
+   "text": "Math Input",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.49338,
+    0.14167,
+    0.73508,
+    0.17278
+   ],
+   "interactable": false,
+   "text": "Get a step ahead with your homework",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.49795,
+    0.10611,
+    0.73051,
+    0.14167
+   ],
+   "interactable": false,
+   "text": "Step-by-Step Solutions with Pro",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.58641,
+    0.18944,
+    0.64205,
+    0.20944
+   ],
+   "interactable": false,
+   "text": "Go Pro Now",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.66458,
+    0.55415,
+    0.74894,
+    0.57082
+   ],
+   "interactable": false,
+   "text": "Step-by-step solution",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.73089,
+    0.01444,
+    0.80898,
+    0.03556
+   ],
+   "interactable": false,
+   "text": "UPGRADE TO PRO",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.83815,
+    0.01444,
+    0.86128,
+    0.03556
+   ],
+   "interactable": false,
+   "text": "APPS",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.90156,
+    0.01556,
+    0.92708,
+    0.03444
+   ],
+   "interactable": false,
+   "text": "Sign in",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "icon",
+   "bbox": [
+    0.9857638888888889,
+    0.0661111111111111,
+    0.990625,
+    0.07388888888888889
+   ],
+   "interactable": true,
+   "caption": "close banner",
+   "source": "review"
+  },
+  {
+   "id": 29,
+   "type": "icon",
+   "bbox": [
+    0.6954861111111111,
+    0.4938888888888889,
+    0.7045138888888889,
+    0.5038888888888889
+   ],
+   "interactable": true,
+   "caption": "extended keyboard",
+   "source": "review"
+  },
+  {
+   "id": 30,
+   "type": "icon",
+   "bbox": [
+    0.7152777777777778,
+    0.4922222222222222,
+    0.7236111111111111,
+    0.5055555555555555
+   ],
+   "interactable": true,
+   "caption": "examples",
+   "source": "review"
+  },
+  {
+   "id": 31,
+   "type": "icon",
+   "bbox": [
+    0.7350694444444444,
+    0.49166666666666664,
+    0.7427083333333333,
+    0.5061111111111111
+   ],
+   "interactable": true,
+   "caption": "upload",
+   "source": "review"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.7534722222222222,
+    0.49277777777777776,
+    0.7631944444444444,
+    0.505
+   ],
+   "interactable": true,
+   "caption": "random",
+   "source": "review"
+  }
+ ]
+}

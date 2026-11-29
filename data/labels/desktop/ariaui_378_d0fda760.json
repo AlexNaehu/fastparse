@@ -1,0 +1,726 @@
+{
+ "image": "screens/desktop/ariaui_378_d0fda760.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Firefox",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "Aria-UI/Aria-UI_Data",
+  "file": "378_d0fda760-e1b9-4d7a-83e8-40e4a02e7c66.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "Firefox about:processes. Browser chrome is labeled but includes the hidden-terminal leak (ids 0-8 incl. stray 'Home'); the whole process table (headers, settings gear, 10 rows of name/memory/CPU) is unlabeled, as are the tab, forward, Activities and clock.",
+   "deleted": 9,
+   "retexted": 0,
+   "added": 36
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.025,
+    0.020833333333333332,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Firefox View",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.140625,
+    0.025,
+    0.16145833333333334,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Open a new tab (Ctrl+T)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.9052083333333333,
+    0.025,
+    0.9260416666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "List all tabs",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.946875,
+    0.025,
+    0.9645833333333333,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Minimize",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.9645833333333333,
+    0.025,
+    0.9822916666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Restore Down",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.9822916666666667,
+    0.025,
+    1.0,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.06574074074074074,
+    0.021875,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Back",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.040625,
+    0.06574074074074074,
+    0.059375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Reload",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.12135416666666667,
+    0.0712962962962963,
+    0.165625,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "View site information",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 9,
+   "type": "text",
+   "bbox": [
+    0.13385416666666666,
+    0.07592592592592592,
+    0.16145833333333334,
+    0.09259259259259259
+   ],
+   "interactable": false,
+   "text": "Firefox",
+   "source": "atspi:label"
+  },
+  {
+   "id": 10,
+   "type": "input",
+   "bbox": [
+    0.16979166666666667,
+    0.0712962962962963,
+    0.8453125,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "about:processes",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.8453125,
+    0.0712962962962963,
+    0.8598958333333333,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "Bookmark this page (Ctrl+D)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.921875,
+    0.06574074074074074,
+    0.940625,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Save to Pocket",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.940625,
+    0.06574074074074074,
+    0.959375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Account",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.959375,
+    0.06574074074074074,
+    0.978125,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Extensions",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.978125,
+    0.06574074074074074,
+    1.0,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Firefox",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 16,
+   "type": "menu",
+   "bbox": [
+    0.0515625,
+    0.0,
+    0.15364583333333334,
+    0.025
+   ],
+   "interactable": true,
+   "text": "Firefox Web Browser",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 17,
+   "type": "menu",
+   "bbox": [
+    0.9447916666666667,
+    0.0,
+    1.0,
+    0.025
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 18,
+   "type": "button",
+   "bbox": [
+    0.024479166666666666,
+    0.028703703703703703,
+    0.13958333333333334,
+    0.062037037037037036
+   ],
+   "interactable": true,
+   "text": "Process Manager",
+   "source": "review"
+  },
+  {
+   "id": 19,
+   "type": "icon",
+   "bbox": [
+    0.12916666666666668,
+    0.041666666666666664,
+    0.13333333333333333,
+    0.049074074074074076
+   ],
+   "interactable": true,
+   "caption": "close tab",
+   "source": "review"
+  },
+  {
+   "id": 20,
+   "type": "icon",
+   "bbox": [
+    0.027604166666666666,
+    0.0787037037037037,
+    0.034895833333333334,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "forward",
+   "source": "review"
+  },
+  {
+   "id": 21,
+   "type": "icon",
+   "bbox": [
+    0.9869791666666666,
+    0.11203703703703703,
+    0.9932291666666667,
+    0.12222222222222222
+   ],
+   "interactable": true,
+   "caption": "settings",
+   "source": "review"
+  },
+  {
+   "id": 22,
+   "type": "button",
+   "bbox": [
+    0.009375,
+    0.007407407407407408,
+    0.041666666666666664,
+    0.017592592592592594
+   ],
+   "interactable": true,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.47760416666666666,
+    0.004629629629629629,
+    0.5390625,
+    0.019444444444444445
+   ],
+   "interactable": true,
+   "text": "Nov 15 02:55",
+   "source": "review"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.04010416666666667,
+    0.041666666666666664,
+    0.09947916666666666,
+    0.053703703703703705
+   ],
+   "interactable": false,
+   "text": "Process Manager",
+   "source": "review"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.005729166666666666,
+    0.11203703703703703,
+    0.026041666666666668,
+    0.12129629629629629
+   ],
+   "interactable": false,
+   "text": "Name",
+   "source": "review"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.6869791666666667,
+    0.11203703703703703,
+    0.7166666666666667,
+    0.12407407407407407
+   ],
+   "interactable": false,
+   "text": "Memory",
+   "source": "review"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.8369791666666667,
+    0.11203703703703703,
+    0.8515625,
+    0.12129629629629629
+   ],
+   "interactable": false,
+   "text": "CPU",
+   "source": "review"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.019791666666666666,
+    0.13796296296296295,
+    0.07604166666666666,
+    0.15185185185185185
+   ],
+   "interactable": false,
+   "text": "Firefox (16735)",
+   "source": "review"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.8015625,
+    0.1398148148148148,
+    0.8260416666666667,
+    0.14907407407407408
+   ],
+   "interactable": false,
+   "text": "134MB",
+   "source": "review"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.9588541666666667,
+    0.1398148148148148,
+    0.9760416666666667,
+    0.14907407407407408
+   ],
+   "interactable": false,
+   "text": "2.2%",
+   "source": "review"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.019791666666666666,
+    0.16574074074074074,
+    0.09635416666666667,
+    0.17962962962962964
+   ],
+   "interactable": false,
+   "text": "About pages (16899)",
+   "source": "review"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.8052083333333333,
+    0.1675925925925926,
+    0.8260416666666667,
+    0.17685185185185184
+   ],
+   "interactable": false,
+   "text": "33MB",
+   "source": "review"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.9541666666666667,
+    0.1675925925925926,
+    0.9760416666666667,
+    0.17685185185185184
+   ],
+   "interactable": false,
+   "text": "0.15%",
+   "source": "review"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.0203125,
+    0.1935185185185185,
+    0.0890625,
+    0.20462962962962963
+   ],
+   "interactable": false,
+   "text": "Preloaded New Tab",
+   "source": "review"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.019791666666666666,
+    0.2212962962962963,
+    0.09010416666666667,
+    0.2351851851851852
+   ],
+   "interactable": false,
+   "text": "Extensions (16995)",
+   "source": "review"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.8057291666666667,
+    0.22314814814814815,
+    0.8260416666666667,
+    0.2324074074074074
+   ],
+   "interactable": false,
+   "text": "21MB",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.95,
+    0.22314814814814815,
+    0.9760416666666667,
+    0.2324074074074074
+   ],
+   "interactable": false,
+   "text": "0.016%",
+   "source": "review"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.019791666666666666,
+    0.2490740740740741,
+    0.07291666666666667,
+    0.26296296296296295
+   ],
+   "interactable": false,
+   "text": "Utility (17115)",
+   "source": "review"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.8098958333333334,
+    0.25092592592592594,
+    0.8260416666666667,
+    0.2601851851851852
+   ],
+   "interactable": false,
+   "text": "8MB",
+   "source": "review"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.9453125,
+    0.25092592592592594,
+    0.9760416666666667,
+    0.2601851851851852
+   ],
+   "interactable": false,
+   "text": "0.0066%",
+   "source": "review"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.019791666666666666,
+    0.27685185185185185,
+    0.08125,
+    0.29074074074074074
+   ],
+   "interactable": false,
+   "text": "JavaScript Oracle",
+   "source": "review"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.019791666666666666,
+    0.30462962962962964,
+    0.08177083333333333,
+    0.31851851851851853
+   ],
+   "interactable": false,
+   "text": "Network (16874)",
+   "source": "review"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.8098958333333334,
+    0.30648148148148147,
+    0.8260416666666667,
+    0.31574074074074077
+   ],
+   "interactable": false,
+   "text": "8MB",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.9453125,
+    0.30648148148148147,
+    0.9760416666666667,
+    0.31574074074074077
+   ],
+   "interactable": false,
+   "text": "0.0057%",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.019791666666666666,
+    0.33240740740740743,
+    0.096875,
+    0.34629629629629627
+   ],
+   "interactable": false,
+   "text": "Preallocated (17124)",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.8057291666666667,
+    0.33425925925925926,
+    0.8260416666666667,
+    0.3435185185185185
+   ],
+   "interactable": false,
+   "text": "12MB",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.95,
+    0.33425925925925926,
+    0.9760416666666667,
+    0.3435185185185185
+   ],
+   "interactable": false,
+   "text": "0.021%",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.019791666666666666,
+    0.36018518518518516,
+    0.096875,
+    0.37407407407407406
+   ],
+   "interactable": false,
+   "text": "Preallocated (17132)",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.8057291666666667,
+    0.36203703703703705,
+    0.8260416666666667,
+    0.3712962962962963
+   ],
+   "interactable": false,
+   "text": "12MB",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.9453125,
+    0.36203703703703705,
+    0.9760416666666667,
+    0.3712962962962963
+   ],
+   "interactable": false,
+   "text": "0.0066%",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.019791666666666666,
+    0.38796296296296295,
+    0.096875,
+    0.40185185185185185
+   ],
+   "interactable": false,
+   "text": "Preallocated (17125)",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.8057291666666667,
+    0.38981481481481484,
+    0.8260416666666667,
+    0.3990740740740741
+   ],
+   "interactable": false,
+   "text": "12MB",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.95,
+    0.38981481481481484,
+    0.9760416666666667,
+    0.3990740740740741
+   ],
+   "interactable": false,
+   "text": "0.022%",
+   "source": "review"
+  }
+ ]
+}

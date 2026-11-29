@@ -1,0 +1,577 @@
+{
+ "image": "screens/web/web_shields_io_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Shields.io",
+  "url": "https://shields.io/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Clean, accurate labels. Image 17 duplicates the GitHub Stars badge link 13; the search field's placeholder and its keyboard-shortcut keycaps have no text lines.",
+   "deleted": 1,
+   "retexted": 0,
+   "added": 3
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.01111,
+    0.01556,
+    0.09186,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Shields.io",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.10297,
+    0.01422,
+    0.15834,
+    0.05243
+   ],
+   "interactable": true,
+   "text": "Badges",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.15834,
+    0.01422,
+    0.25391,
+    0.05243
+   ],
+   "interactable": true,
+   "text": "Documentation",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.25391,
+    0.01422,
+    0.30763,
+    0.05243
+   ],
+   "interactable": true,
+   "text": "Donate",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.30763,
+    0.01422,
+    0.3835,
+    0.05243
+   ],
+   "interactable": true,
+   "text": "Community",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.3835,
+    0.01422,
+    0.42329,
+    0.05243
+   ],
+   "interactable": true,
+   "text": "Blog",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.7428,
+    0.01422,
+    0.80833,
+    0.05243
+   ],
+   "interactable": true,
+   "text": "GitHub",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "icon",
+   "bbox": [
+    0.80833,
+    0.01556,
+    0.83056,
+    0.05111
+   ],
+   "interactable": true,
+   "caption": "Switch between dark and light mode (currently light mode)",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "input",
+   "bbox": [
+    0.85,
+    0.01556,
+    0.98889,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Search",
+   "source": "dom:input"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.4414,
+    0.28844,
+    0.5586,
+    0.34016
+   ],
+   "interactable": true,
+   "text": "Get started",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.36512,
+    0.73102,
+    0.42394,
+    0.75102
+   ],
+   "interactable": true,
+   "text": "NPM library",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.82694,
+    0.73102,
+    0.89507,
+    0.75102
+   ],
+   "interactable": true,
+   "text": "docker image",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.2304,
+    0.92958,
+    0.27471,
+    0.94958
+   ],
+   "interactable": true,
+   "text": "donating",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.69861,
+    0.92514,
+    0.75972,
+    0.95069
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.81764,
+    0.96002,
+    0.90688,
+    0.98002
+   ],
+   "interactable": true,
+   "text": "GitHub repository",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "image",
+   "bbox": [
+    0.24028,
+    0.52793,
+    0.30139,
+    0.55016
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 16,
+   "type": "image",
+   "bbox": [
+    0.69167,
+    0.55726,
+    0.76667,
+    0.57948
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 17,
+   "type": "text",
+   "bbox": [
+    0.03889,
+    0.02311,
+    0.09186,
+    0.04311
+   ],
+   "interactable": false,
+   "text": "Shields.io",
+   "source": "dom:text"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.08406,
+    0.56281,
+    0.4576,
+    0.58281
+   ],
+   "interactable": false,
+   "text": "Show metrics for your project. We've got badges for hundreds of services.",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.11131,
+    0.02311,
+    0.15001,
+    0.04311
+   ],
+   "interactable": false,
+   "text": "Badges",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.11772,
+    0.73102,
+    0.42394,
+    0.75102
+   ],
+   "interactable": false,
+   "text": "Render badges in your own application using our NPM library",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.14788,
+    0.92958,
+    0.39377,
+    0.94958
+   ],
+   "interactable": false,
+   "text": "Please consider donating to sustain our activities",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.16668,
+    0.02311,
+    0.24557,
+    0.04311
+   ],
+   "interactable": false,
+   "text": "Documentation",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.18672,
+    0.68214,
+    0.35495,
+    0.70769
+   ],
+   "interactable": false,
+   "text": "Badge-Maker NPM library",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.19774,
+    0.76172,
+    0.34391,
+    0.78172
+   ],
+   "interactable": false,
+   "text": "npm install badge-maker",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.21634,
+    0.48349,
+    0.32533,
+    0.50905
+   ],
+   "interactable": false,
+   "text": "Dynamic badges",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.22626,
+    0.88069,
+    0.3154,
+    0.90625
+   ],
+   "interactable": false,
+   "text": "Love Shields?",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.26224,
+    0.02311,
+    0.29929,
+    0.04311
+   ],
+   "interactable": false,
+   "text": "Donate",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.31596,
+    0.02311,
+    0.37516,
+    0.04311
+   ],
+   "interactable": false,
+   "text": "Community",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.35905,
+    0.22778,
+    0.64095,
+    0.25889
+   ],
+   "interactable": false,
+   "text": "Concise, consistent, and legible badges",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.39183,
+    0.02311,
+    0.41495,
+    0.04311
+   ],
+   "interactable": false,
+   "text": "Blog",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.42513,
+    0.14,
+    0.57486,
+    0.20222
+   ],
+   "interactable": false,
+   "text": "Shields.io",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.46458,
+    0.30188,
+    0.53542,
+    0.32632
+   ],
+   "interactable": false,
+   "text": "Get started",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.55144,
+    0.96002,
+    0.90688,
+    0.98002
+   ],
+   "interactable": false,
+   "text": "Increase the project's visibility by adding a star to its GitHub repository",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.56325,
+    0.73102,
+    0.89507,
+    0.75102
+   ],
+   "interactable": false,
+   "text": "Host a shields instance behind your firewall with our docker image",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.65268,
+    0.68214,
+    0.80565,
+    0.70769
+   ],
+   "interactable": false,
+   "text": "Host your own instance",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.67543,
+    0.88069,
+    0.7829,
+    0.90625
+   ],
+   "interactable": false,
+   "text": "Spread the word",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.67866,
+    0.53238,
+    0.77967,
+    0.55238
+   ],
+   "interactable": false,
+   "text": "Create a badge with",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.68388,
+    0.48349,
+    0.77446,
+    0.50905
+   ],
+   "interactable": false,
+   "text": "Static Badges",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.75113,
+    0.02311,
+    0.78729,
+    0.04311
+   ],
+   "interactable": false,
+   "text": "GitHub",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.8756944444444444,
+    0.026111111111111113,
+    0.909375,
+    0.03888888888888889
+   ],
+   "interactable": false,
+   "text": "Search",
+   "source": "review"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.9565972222222222,
+    0.03,
+    0.9614583333333333,
+    0.03722222222222222
+   ],
+   "interactable": false,
+   "text": "\u2318",
+   "source": "review"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.9732638888888889,
+    0.028333333333333332,
+    0.9777777777777777,
+    0.03888888888888889
+   ],
+   "interactable": false,
+   "text": "K",
+   "source": "review"
+  }
+ ]
+}

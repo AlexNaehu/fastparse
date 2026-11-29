@@ -1,0 +1,1936 @@
+{
+ "image": "screens/web/web_draw_io_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "draw.io",
+  "url": "https://app.diagrams.net/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Well labeled overall. Shape-palette tiles 20,21,47-50,60,61 are typed button (some with invisible title text, some blank) instead of captioned icons; canvas image 114 is a huge non-control container; 115 duplicates the zoom input; 'Arrows' section row is clipped to an unreadable sliver; checkboxes carry DOM value 'on' as text; grid color swatch 72 and GitHub icon 88 have bad/missing captions.",
+   "deleted": 14,
+   "retexted": 6,
+   "added": 10
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.04306,
+    0.03833,
+    0.06974,
+    0.06611
+   ],
+   "interactable": true,
+   "text": "File",
+   "source": "dom:button"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.06974,
+    0.03833,
+    0.09813,
+    0.06611
+   ],
+   "interactable": true,
+   "text": "Edit",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.09813,
+    0.03833,
+    0.13087,
+    0.06611
+   ],
+   "interactable": true,
+   "text": "View",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.13087,
+    0.03833,
+    0.17782,
+    0.06611
+   ],
+   "interactable": true,
+   "text": "Arrange",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.17782,
+    0.03833,
+    0.21688,
+    0.06611
+   ],
+   "interactable": true,
+   "text": "Extras",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.21688,
+    0.03833,
+    0.24874,
+    0.06611
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.93269,
+    0.01111,
+    0.99167,
+    0.04667
+   ],
+   "interactable": true,
+   "text": "Share",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "icon",
+   "bbox": [
+    0.01111,
+    0.01556,
+    0.03333,
+    0.05556
+   ],
+   "interactable": true,
+   "caption": "draw.io",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "input",
+   "bbox": [
+    0.00556,
+    0.12222,
+    0.15486,
+    0.15333
+   ],
+   "interactable": true,
+   "text": "Type / to search",
+   "source": "dom:input"
+  },
+  {
+   "id": 9,
+   "type": "icon",
+   "bbox": [
+    0.13819,
+    0.12889,
+    0.14931,
+    0.14667
+   ],
+   "interactable": true,
+   "caption": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.02083,
+    0.17222,
+    0.07986,
+    0.19
+   ],
+   "interactable": true,
+   "text": "Scratchpad",
+   "source": "dom:button"
+  },
+  {
+   "id": 11,
+   "type": "icon",
+   "bbox": [
+    0.08056,
+    0.16778,
+    0.09722,
+    0.19444
+   ],
+   "interactable": true,
+   "caption": "Help (https://www.drawio.com/doc/faq/scratchpad)",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "icon",
+   "bbox": [
+    0.09861,
+    0.16778,
+    0.11528,
+    0.19444
+   ],
+   "interactable": true,
+   "caption": "Add",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "icon",
+   "bbox": [
+    0.11667,
+    0.16778,
+    0.13333,
+    0.19444
+   ],
+   "interactable": true,
+   "caption": "Edit",
+   "source": "dom:button"
+  },
+  {
+   "id": 14,
+   "type": "icon",
+   "bbox": [
+    0.13472,
+    0.16778,
+    0.15139,
+    0.19444
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "dom:button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.02083,
+    0.26889,
+    0.13403,
+    0.28667
+   ],
+   "interactable": true,
+   "text": "In This Diagram",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "icon",
+   "bbox": [
+    0.13472,
+    0.26444,
+    0.15139,
+    0.29111
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "button",
+   "bbox": [
+    0.02083,
+    0.35222,
+    0.15486,
+    0.37
+   ],
+   "interactable": true,
+   "text": "General",
+   "source": "dom:button"
+  },
+  {
+   "id": 18,
+   "type": "icon",
+   "bbox": [
+    0.0125,
+    0.38667,
+    0.03889,
+    0.42667
+   ],
+   "interactable": true,
+   "caption": "Rectangle",
+   "source": "dom:button"
+  },
+  {
+   "id": 19,
+   "type": "icon",
+   "bbox": [
+    0.03889,
+    0.38667,
+    0.06528,
+    0.42667
+   ],
+   "interactable": true,
+   "caption": "Rounded Rectangle",
+   "source": "dom:button"
+  },
+  {
+   "id": 20,
+   "type": "icon",
+   "bbox": [
+    0.11806,
+    0.38667,
+    0.14444,
+    0.42667
+   ],
+   "interactable": true,
+   "caption": "Ellipse",
+   "source": "dom:button"
+  },
+  {
+   "id": 21,
+   "type": "icon",
+   "bbox": [
+    0.0125,
+    0.43,
+    0.03889,
+    0.47
+   ],
+   "interactable": true,
+   "caption": "Square",
+   "source": "dom:button"
+  },
+  {
+   "id": 22,
+   "type": "icon",
+   "bbox": [
+    0.03889,
+    0.43,
+    0.06528,
+    0.47
+   ],
+   "interactable": true,
+   "caption": "Circle",
+   "source": "dom:button"
+  },
+  {
+   "id": 23,
+   "type": "icon",
+   "bbox": [
+    0.06528,
+    0.43,
+    0.09167,
+    0.47
+   ],
+   "interactable": true,
+   "caption": "Process",
+   "source": "dom:button"
+  },
+  {
+   "id": 24,
+   "type": "icon",
+   "bbox": [
+    0.09167,
+    0.43,
+    0.11806,
+    0.47
+   ],
+   "interactable": true,
+   "caption": "Diamond",
+   "source": "dom:button"
+  },
+  {
+   "id": 25,
+   "type": "icon",
+   "bbox": [
+    0.11806,
+    0.43,
+    0.14444,
+    0.47
+   ],
+   "interactable": true,
+   "caption": "Parallelogram",
+   "source": "dom:button"
+  },
+  {
+   "id": 26,
+   "type": "icon",
+   "bbox": [
+    0.0125,
+    0.47333,
+    0.03889,
+    0.51333
+   ],
+   "interactable": true,
+   "caption": "Hexagon",
+   "source": "dom:button"
+  },
+  {
+   "id": 27,
+   "type": "icon",
+   "bbox": [
+    0.03889,
+    0.47333,
+    0.06528,
+    0.51333
+   ],
+   "interactable": true,
+   "caption": "Triangle",
+   "source": "dom:button"
+  },
+  {
+   "id": 28,
+   "type": "icon",
+   "bbox": [
+    0.06528,
+    0.47333,
+    0.09167,
+    0.51333
+   ],
+   "interactable": true,
+   "caption": "Cylinder",
+   "source": "dom:button"
+  },
+  {
+   "id": 29,
+   "type": "icon",
+   "bbox": [
+    0.09167,
+    0.47333,
+    0.11806,
+    0.51333
+   ],
+   "interactable": true,
+   "caption": "Cloud",
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "icon",
+   "bbox": [
+    0.11806,
+    0.47333,
+    0.14444,
+    0.51333
+   ],
+   "interactable": true,
+   "caption": "Document",
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "icon",
+   "bbox": [
+    0.0125,
+    0.51667,
+    0.03889,
+    0.55667
+   ],
+   "interactable": true,
+   "caption": "Internal Storage",
+   "source": "dom:button"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.03889,
+    0.51667,
+    0.06528,
+    0.55667
+   ],
+   "interactable": true,
+   "caption": "Cube",
+   "source": "dom:button"
+  },
+  {
+   "id": 33,
+   "type": "icon",
+   "bbox": [
+    0.06528,
+    0.51667,
+    0.09167,
+    0.55667
+   ],
+   "interactable": true,
+   "caption": "Step",
+   "source": "dom:button"
+  },
+  {
+   "id": 34,
+   "type": "icon",
+   "bbox": [
+    0.09167,
+    0.51667,
+    0.11806,
+    0.55667
+   ],
+   "interactable": true,
+   "caption": "Trapezoid",
+   "source": "dom:button"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.11806,
+    0.51667,
+    0.14444,
+    0.55667
+   ],
+   "interactable": true,
+   "caption": "Tape",
+   "source": "dom:button"
+  },
+  {
+   "id": 36,
+   "type": "icon",
+   "bbox": [
+    0.0125,
+    0.56,
+    0.03889,
+    0.6
+   ],
+   "interactable": true,
+   "caption": "Note",
+   "source": "dom:button"
+  },
+  {
+   "id": 37,
+   "type": "icon",
+   "bbox": [
+    0.03889,
+    0.56,
+    0.06528,
+    0.6
+   ],
+   "interactable": true,
+   "caption": "Card",
+   "source": "dom:button"
+  },
+  {
+   "id": 38,
+   "type": "icon",
+   "bbox": [
+    0.06528,
+    0.56,
+    0.09167,
+    0.6
+   ],
+   "interactable": true,
+   "caption": "Callout",
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "icon",
+   "bbox": [
+    0.09167,
+    0.56,
+    0.11806,
+    0.6
+   ],
+   "interactable": true,
+   "caption": "Wedge Callout",
+   "source": "dom:button"
+  },
+  {
+   "id": 40,
+   "type": "icon",
+   "bbox": [
+    0.11806,
+    0.56,
+    0.14444,
+    0.6
+   ],
+   "interactable": true,
+   "caption": "Actor",
+   "source": "dom:button"
+  },
+  {
+   "id": 41,
+   "type": "icon",
+   "bbox": [
+    0.0125,
+    0.60333,
+    0.03889,
+    0.64333
+   ],
+   "interactable": true,
+   "caption": "Or",
+   "source": "dom:button"
+  },
+  {
+   "id": 42,
+   "type": "icon",
+   "bbox": [
+    0.03889,
+    0.60333,
+    0.06528,
+    0.64333
+   ],
+   "interactable": true,
+   "caption": "And",
+   "source": "dom:button"
+  },
+  {
+   "id": 43,
+   "type": "icon",
+   "bbox": [
+    0.06528,
+    0.60333,
+    0.09167,
+    0.64333
+   ],
+   "interactable": true,
+   "caption": "Data Storage",
+   "source": "dom:button"
+  },
+  {
+   "id": 44,
+   "type": "icon",
+   "bbox": [
+    0.09167,
+    0.60333,
+    0.11806,
+    0.64333
+   ],
+   "interactable": true,
+   "caption": "Container",
+   "source": "dom:button"
+  },
+  {
+   "id": 45,
+   "type": "icon",
+   "bbox": [
+    0.09167,
+    0.64667,
+    0.11806,
+    0.68667
+   ],
+   "interactable": true,
+   "caption": "Curve",
+   "source": "dom:button"
+  },
+  {
+   "id": 46,
+   "type": "icon",
+   "bbox": [
+    0.11806,
+    0.64667,
+    0.14444,
+    0.68667
+   ],
+   "interactable": true,
+   "caption": "Bidirectional Arrow",
+   "source": "dom:button"
+  },
+  {
+   "id": 47,
+   "type": "icon",
+   "bbox": [
+    0.0125,
+    0.69,
+    0.03889,
+    0.73
+   ],
+   "interactable": true,
+   "caption": "Arrow",
+   "source": "dom:button"
+  },
+  {
+   "id": 48,
+   "type": "icon",
+   "bbox": [
+    0.03889,
+    0.69,
+    0.06528,
+    0.73
+   ],
+   "interactable": true,
+   "caption": "Dashed Line",
+   "source": "dom:button"
+  },
+  {
+   "id": 49,
+   "type": "icon",
+   "bbox": [
+    0.06528,
+    0.69,
+    0.09167,
+    0.73
+   ],
+   "interactable": true,
+   "caption": "Dotted Line",
+   "source": "dom:button"
+  },
+  {
+   "id": 50,
+   "type": "icon",
+   "bbox": [
+    0.09167,
+    0.69,
+    0.11806,
+    0.73
+   ],
+   "interactable": true,
+   "caption": "Line",
+   "source": "dom:button"
+  },
+  {
+   "id": 51,
+   "type": "icon",
+   "bbox": [
+    0.11806,
+    0.69,
+    0.14444,
+    0.73
+   ],
+   "interactable": true,
+   "caption": "Bidirectional Connector",
+   "source": "dom:button"
+  },
+  {
+   "id": 52,
+   "type": "icon",
+   "bbox": [
+    0.0125,
+    0.73333,
+    0.03889,
+    0.77333
+   ],
+   "interactable": true,
+   "caption": "Directional Connector",
+   "source": "dom:button"
+  },
+  {
+   "id": 53,
+   "type": "icon",
+   "bbox": [
+    0.03889,
+    0.73333,
+    0.06528,
+    0.77333
+   ],
+   "interactable": true,
+   "caption": "Link",
+   "source": "dom:button"
+  },
+  {
+   "id": 54,
+   "type": "icon",
+   "bbox": [
+    0.11806,
+    0.73333,
+    0.14444,
+    0.77333
+   ],
+   "interactable": true,
+   "caption": "Connector with Symbol",
+   "source": "dom:button"
+  },
+  {
+   "id": 55,
+   "type": "button",
+   "bbox": [
+    0.02083,
+    0.79556,
+    0.15486,
+    0.81333
+   ],
+   "interactable": true,
+   "text": "Misc",
+   "source": "dom:button"
+  },
+  {
+   "id": 56,
+   "type": "button",
+   "bbox": [
+    0.02083,
+    0.83333,
+    0.15486,
+    0.85111
+   ],
+   "interactable": true,
+   "text": "Advanced",
+   "source": "dom:button"
+  },
+  {
+   "id": 57,
+   "type": "button",
+   "bbox": [
+    0.02083,
+    0.87111,
+    0.15486,
+    0.88889
+   ],
+   "interactable": true,
+   "text": "Basic",
+   "source": "dom:button"
+  },
+  {
+   "id": 58,
+   "type": "button",
+   "bbox": [
+    0.03901,
+    0.92333,
+    0.12696,
+    0.95667
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 59,
+   "type": "menu",
+   "bbox": [
+    0.83403,
+    0.11333,
+    0.91667,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "Diagram",
+   "source": "dom:tab"
+  },
+  {
+   "id": 60,
+   "type": "menu",
+   "bbox": [
+    0.91667,
+    0.11333,
+    1,
+    0.15167
+   ],
+   "interactable": true,
+   "text": "Style",
+   "source": "dom:tab"
+  },
+  {
+   "id": 61,
+   "type": "button",
+   "bbox": [
+    0.84236,
+    0.17111,
+    0.99444,
+    0.20111
+   ],
+   "interactable": true,
+   "text": "View",
+   "source": "dom:button"
+  },
+  {
+   "id": 62,
+   "type": "checkbox",
+   "bbox": [
+    0.84236,
+    0.21611,
+    0.85139,
+    0.23056
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 63,
+   "type": "input",
+   "bbox": [
+    0.91181,
+    0.21,
+    0.94653,
+    0.23667
+   ],
+   "interactable": true,
+   "text": "10 pt",
+   "source": "dom:input"
+  },
+  {
+   "id": 64,
+   "type": "checkbox",
+   "bbox": [
+    0.84236,
+    0.24722,
+    0.85139,
+    0.26167
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 65,
+   "type": "checkbox",
+   "bbox": [
+    0.84236,
+    0.27833,
+    0.85139,
+    0.29278
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 66,
+   "type": "button",
+   "bbox": [
+    0.91319,
+    0.27333,
+    0.98958,
+    0.29778
+   ],
+   "interactable": true,
+   "text": "Change...",
+   "source": "dom:button"
+  },
+  {
+   "id": 67,
+   "type": "button",
+   "bbox": [
+    0.84236,
+    0.31556,
+    0.99444,
+    0.34556
+   ],
+   "interactable": true,
+   "text": "Options",
+   "source": "dom:button"
+  },
+  {
+   "id": 68,
+   "type": "checkbox",
+   "bbox": [
+    0.84236,
+    0.36056,
+    0.85139,
+    0.375
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 69,
+   "type": "checkbox",
+   "bbox": [
+    0.84236,
+    0.39167,
+    0.85139,
+    0.40611
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 70,
+   "type": "checkbox",
+   "bbox": [
+    0.84236,
+    0.42278,
+    0.85139,
+    0.43722
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 71,
+   "type": "button",
+   "bbox": [
+    0.84236,
+    0.46,
+    0.99444,
+    0.49
+   ],
+   "interactable": true,
+   "text": "Paper Size",
+   "source": "dom:button"
+  },
+  {
+   "id": 72,
+   "type": "button",
+   "bbox": [
+    0.84236,
+    0.50444,
+    0.98958,
+    0.53111
+   ],
+   "interactable": true,
+   "text": "Edit Data...",
+   "source": "dom:button"
+  },
+  {
+   "id": 73,
+   "type": "button",
+   "bbox": [
+    0.84236,
+    0.53333,
+    0.98958,
+    0.56
+   ],
+   "interactable": true,
+   "text": "Clear Default Style",
+   "source": "dom:button"
+  },
+  {
+   "id": 74,
+   "type": "icon",
+   "bbox": [
+    0.01111,
+    0.96556,
+    0.03194,
+    1
+   ],
+   "interactable": true,
+   "caption": "Insert Page",
+   "source": "dom:button"
+  },
+  {
+   "id": 75,
+   "type": "icon",
+   "bbox": [
+    0.0375,
+    0.96556,
+    0.05833,
+    1
+   ],
+   "interactable": true,
+   "caption": "Pages",
+   "source": "dom:button"
+  },
+  {
+   "id": 76,
+   "type": "button",
+   "bbox": [
+    0.07778,
+    0.97389,
+    0.10711,
+    0.99167
+   ],
+   "interactable": true,
+   "text": "Page-1",
+   "source": "dom:button"
+  },
+  {
+   "id": 77,
+   "type": "icon",
+   "bbox": [
+    0.10711,
+    0.96722,
+    0.121,
+    0.99833
+   ],
+   "interactable": true,
+   "caption": "Options",
+   "source": "dom:button"
+  },
+  {
+   "id": 78,
+   "type": "icon",
+   "bbox": [
+    0.0125,
+    0.07667,
+    0.03194,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "View (Space+drag to pan)",
+   "source": "dom:button"
+  },
+  {
+   "id": 79,
+   "type": "input",
+   "bbox": [
+    0.04375,
+    0.07667,
+    0.08681,
+    0.10778
+   ],
+   "interactable": true,
+   "text": "100%",
+   "source": "dom:input"
+  },
+  {
+   "id": 80,
+   "type": "icon",
+   "bbox": [
+    0.09861,
+    0.07667,
+    0.11806,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Zoom In (\u2318 + / Ctrl+Mousewheel)",
+   "source": "dom:button"
+  },
+  {
+   "id": 81,
+   "type": "icon",
+   "bbox": [
+    0.12083,
+    0.07667,
+    0.14028,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Zoom Out (\u2318 - / Ctrl+Mousewheel)",
+   "source": "dom:button"
+  },
+  {
+   "id": 82,
+   "type": "icon",
+   "bbox": [
+    0.15208,
+    0.07667,
+    0.17153,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Undo (\u2318+Z)",
+   "source": "dom:button"
+  },
+  {
+   "id": 83,
+   "type": "icon",
+   "bbox": [
+    0.17431,
+    0.07667,
+    0.19375,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Redo (\u2318+\u21e7+Z)",
+   "source": "dom:button"
+  },
+  {
+   "id": 84,
+   "type": "icon",
+   "bbox": [
+    0.20556,
+    0.07667,
+    0.225,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Delete (Delete)",
+   "source": "dom:button"
+  },
+  {
+   "id": 85,
+   "type": "icon",
+   "bbox": [
+    0.23681,
+    0.07667,
+    0.25625,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "To Front (\u2318+\u21e7+F)",
+   "source": "dom:button"
+  },
+  {
+   "id": 86,
+   "type": "icon",
+   "bbox": [
+    0.25903,
+    0.07667,
+    0.27847,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "To Back (\u2318+\u21e7+B)",
+   "source": "dom:button"
+  },
+  {
+   "id": 87,
+   "type": "icon",
+   "bbox": [
+    0.29028,
+    0.07667,
+    0.30972,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Fill Color...",
+   "source": "dom:button"
+  },
+  {
+   "id": 88,
+   "type": "icon",
+   "bbox": [
+    0.3125,
+    0.07667,
+    0.33194,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Line Color...",
+   "source": "dom:button"
+  },
+  {
+   "id": 89,
+   "type": "icon",
+   "bbox": [
+    0.33472,
+    0.07667,
+    0.35417,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Shadow",
+   "source": "dom:button"
+  },
+  {
+   "id": 90,
+   "type": "icon",
+   "bbox": [
+    0.36597,
+    0.07667,
+    0.38542,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Connection",
+   "source": "dom:button"
+  },
+  {
+   "id": 91,
+   "type": "icon",
+   "bbox": [
+    0.38819,
+    0.07667,
+    0.40764,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Waypoints",
+   "source": "dom:button"
+  },
+  {
+   "id": 92,
+   "type": "icon",
+   "bbox": [
+    0.41944,
+    0.07667,
+    0.43889,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Insert (Double-click to insert text)",
+   "source": "dom:button"
+  },
+  {
+   "id": 93,
+   "type": "icon",
+   "bbox": [
+    0.44167,
+    0.07667,
+    0.46111,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Shapes",
+   "source": "dom:button"
+  },
+  {
+   "id": 94,
+   "type": "icon",
+   "bbox": [
+    0.46389,
+    0.07667,
+    0.48333,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Table",
+   "source": "dom:button"
+  },
+  {
+   "id": 95,
+   "type": "icon",
+   "bbox": [
+    0.49514,
+    0.07667,
+    0.51458,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Freehand (X)",
+   "source": "dom:button"
+  },
+  {
+   "id": 96,
+   "type": "icon",
+   "bbox": [
+    0.51736,
+    0.07667,
+    0.53681,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Generate",
+   "source": "dom:button"
+  },
+  {
+   "id": 97,
+   "type": "icon",
+   "bbox": [
+    0.53958,
+    0.07667,
+    0.55903,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Layout",
+   "source": "dom:button"
+  },
+  {
+   "id": 98,
+   "type": "icon",
+   "bbox": [
+    0.92917,
+    0.07667,
+    0.94861,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Fullscreen",
+   "source": "dom:button"
+  },
+  {
+   "id": 99,
+   "type": "icon",
+   "bbox": [
+    0.95139,
+    0.07667,
+    0.97083,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Format (\u2318+\u21e7+P)",
+   "source": "dom:button"
+  },
+  {
+   "id": 100,
+   "type": "icon",
+   "bbox": [
+    0.97361,
+    0.07667,
+    0.99306,
+    0.10778
+   ],
+   "interactable": true,
+   "caption": "Collapse/Expand",
+   "source": "dom:button"
+  },
+  {
+   "id": 101,
+   "type": "icon",
+   "bbox": [
+    0.94722,
+    0.21222,
+    0.95417,
+    0.22333
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 102,
+   "type": "icon",
+   "bbox": [
+    0.94722,
+    0.22333,
+    0.95417,
+    0.23444
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.30778,
+    0.05819,
+    0.32444
+   ],
+   "interactable": false,
+   "text": "No shapes",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.17222,
+    0.0703,
+    0.19
+   ],
+   "interactable": false,
+   "text": "Scratchpad",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.26889,
+    0.08778,
+    0.28667
+   ],
+   "interactable": false,
+   "text": "In This Diagram",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.35222,
+    0.05422,
+    0.37
+   ],
+   "interactable": false,
+   "text": "General",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.79556,
+    0.04095,
+    0.81333
+   ],
+   "interactable": false,
+   "text": "Misc",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.83333,
+    0.06344,
+    0.85111
+   ],
+   "interactable": false,
+   "text": "Advanced",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.87111,
+    0.04405,
+    0.88889
+   ],
+   "interactable": false,
+   "text": "Basic",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.04246,
+    0.22,
+    0.11935,
+    0.23667
+   ],
+   "interactable": false,
+   "text": "Drag elements here",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.04444,
+    0.00889,
+    0.13843,
+    0.03222
+   ],
+   "interactable": false,
+   "text": "Untitled Diagram",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.04734,
+    0.92833,
+    0.11863,
+    0.95056
+   ],
+   "interactable": false,
+   "text": "+ More Shapes",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.04861,
+    0.04278,
+    0.06418,
+    0.06167
+   ],
+   "interactable": false,
+   "text": "File",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.06898,
+    0.663,
+    0.08063,
+    0.66875
+   ],
+   "interactable": false,
+   "text": "List Item",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.07395,
+    0.40184,
+    0.0816,
+    0.40962
+   ],
+   "interactable": false,
+   "text": "Text",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.07529,
+    0.04278,
+    0.09258,
+    0.06167
+   ],
+   "interactable": false,
+   "text": "Edit",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.07778,
+    0.97389,
+    0.10711,
+    0.99167
+   ],
+   "interactable": false,
+   "text": "Page-1",
+   "source": "dom:text"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.09439,
+    0.39582,
+    0.10491,
+    0.4008
+   ],
+   "interactable": false,
+   "text": "Heading",
+   "source": "dom:text"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.10369,
+    0.04278,
+    0.12531,
+    0.06167
+   ],
+   "interactable": false,
+   "text": "View",
+   "source": "dom:text"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.13643,
+    0.04278,
+    0.17227,
+    0.06167
+   ],
+   "interactable": false,
+   "text": "Arrange",
+   "source": "dom:text"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.18338,
+    0.04278,
+    0.21133,
+    0.06167
+   ],
+   "interactable": false,
+   "text": "Extras",
+   "source": "dom:text"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.22244,
+    0.04278,
+    0.24319,
+    0.06167
+   ],
+   "interactable": false,
+   "text": "Help",
+   "source": "dom:text"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.85069,
+    0.17778,
+    0.87109,
+    0.19444
+   ],
+   "interactable": false,
+   "text": "View",
+   "source": "dom:text"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.85069,
+    0.32222,
+    0.88359,
+    0.33889
+   ],
+   "interactable": false,
+   "text": "Options",
+   "source": "dom:text"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.85069,
+    0.46667,
+    0.89489,
+    0.48333
+   ],
+   "interactable": false,
+   "text": "Paper Size",
+   "source": "dom:text"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.85694,
+    0.215,
+    0.87352,
+    0.23167
+   ],
+   "interactable": false,
+   "text": "Grid",
+   "source": "dom:text"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.85694,
+    0.24611,
+    0.89775,
+    0.26278
+   ],
+   "interactable": false,
+   "text": "Page View",
+   "source": "dom:text"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.85694,
+    0.27722,
+    0.90391,
+    0.29389
+   ],
+   "interactable": false,
+   "text": "Background",
+   "source": "dom:text"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.85694,
+    0.35944,
+    0.93166,
+    0.37611
+   ],
+   "interactable": false,
+   "text": "Connection Arrows",
+   "source": "dom:text"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.85694,
+    0.39056,
+    0.92861,
+    0.40722
+   ],
+   "interactable": false,
+   "text": "Connection Points",
+   "source": "dom:text"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.85694,
+    0.42167,
+    0.88433,
+    0.43833
+   ],
+   "interactable": false,
+   "text": "Guides",
+   "source": "dom:text"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.85734,
+    0.12333,
+    0.89336,
+    0.14111
+   ],
+   "interactable": false,
+   "text": "Diagram",
+   "source": "dom:text"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.87738,
+    0.53833,
+    0.95456,
+    0.555
+   ],
+   "interactable": false,
+   "text": "Clear Default Style",
+   "source": "dom:text"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.89307,
+    0.50944,
+    0.93887,
+    0.52611
+   ],
+   "interactable": false,
+   "text": "Edit Data...",
+   "source": "dom:text"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.93132,
+    0.27722,
+    0.97146,
+    0.29389
+   ],
+   "interactable": false,
+   "text": "Change...",
+   "source": "dom:text"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.9478,
+    0.12278,
+    0.96955,
+    0.14056
+   ],
+   "interactable": false,
+   "text": "Style",
+   "source": "dom:text"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.9563,
+    0.02,
+    0.98333,
+    0.03778
+   ],
+   "interactable": false,
+   "text": "Share",
+   "source": "dom:text"
+  },
+  {
+   "id": 138,
+   "type": "icon",
+   "bbox": [
+    0.07395833333333333,
+    0.4027777777777778,
+    0.08159722222222222,
+    0.4083333333333333
+   ],
+   "interactable": true,
+   "caption": "Text",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "icon",
+   "bbox": [
+    0.09444444444444444,
+    0.39666666666666667,
+    0.11319444444444444,
+    0.41388888888888886
+   ],
+   "interactable": true,
+   "caption": "Textbox",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "icon",
+   "bbox": [
+    0.12118055555555556,
+    0.6072222222222222,
+    0.140625,
+    0.6383333333333333
+   ],
+   "interactable": true,
+   "caption": "Vertical Container",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "icon",
+   "bbox": [
+    0.015625,
+    0.6505555555555556,
+    0.035069444444444445,
+    0.6816666666666666
+   ],
+   "interactable": true,
+   "caption": "Horizontal Container",
+   "source": "review"
+  },
+  {
+   "id": 142,
+   "type": "icon",
+   "bbox": [
+    0.04097222222222222,
+    0.6511111111111111,
+    0.0625,
+    0.6811111111111111
+   ],
+   "interactable": true,
+   "caption": "List",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "icon",
+   "bbox": [
+    0.06909722222222223,
+    0.6633333333333333,
+    0.08055555555555556,
+    0.6672222222222223
+   ],
+   "interactable": true,
+   "caption": "List Item",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "icon",
+   "bbox": [
+    0.06909722222222223,
+    0.75,
+    0.0875,
+    0.7555555555555555
+   ],
+   "interactable": true,
+   "caption": "Connector with Label",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "icon",
+   "bbox": [
+    0.09479166666666666,
+    0.7511111111111111,
+    0.11458333333333333,
+    0.7555555555555555
+   ],
+   "interactable": true,
+   "caption": "Connector with 2 Labels",
+   "source": "review"
+  },
+  {
+   "id": 146,
+   "type": "icon",
+   "bbox": [
+    0.9576388888888889,
+    0.21,
+    0.9895833333333334,
+    0.23666666666666666
+   ],
+   "interactable": true,
+   "caption": "grid color",
+   "source": "review"
+  },
+  {
+   "id": 147,
+   "type": "icon",
+   "bbox": [
+    0.96875,
+    0.9744444444444444,
+    0.9805555555555555,
+    0.9922222222222222
+   ],
+   "interactable": true,
+   "caption": "GitHub",
+   "source": "review"
+  }
+ ]
+}

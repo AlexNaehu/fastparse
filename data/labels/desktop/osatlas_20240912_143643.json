@@ -1,0 +1,2312 @@
+{
+ "image": "screens/desktop/osatlas_20240912_143643.png",
+ "width": 2560,
+ "height": 1440,
+ "meta": {
+  "app": "LibreOffice",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "OS-Copilot/OS-Atlas-data",
+  "file": "output_20240912_143643_original_screenshot.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "Writer with the Basic Shapes palette open and the Gallery (Diagrams theme) sidebar. Palette shapes and drawing toolbar are labeled, but Increase/Decrease spacing buttons (6, 13) are covered by the palette, and all 33 visible Diagrams gallery tiles, the Line/Basic Shapes toolbar buttons and the Sounds theme row are missing. Window/status chrome is also missing, left out because of the 40-add cap.",
+   "deleted": 2,
+   "retexted": 0,
+   "added": 40
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "input",
+   "bbox": [
+    0.11796875,
+    0.09027777777777778,
+    0.17421875,
+    0.11388888888888889
+   ],
+   "interactable": true,
+   "caption": "Font Name",
+   "source": "atspi:combo-box"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.218359375,
+    0.9597222222222223,
+    0.235546875,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Basic Shapes",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 2,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.044444444444444446,
+    0.101171875,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Insert",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.163671875,
+    0.9597222222222223,
+    0.1765625,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Ellipse",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.555859375,
+    0.1486111111111111,
+    0.56875,
+    0.17291666666666666
+   ],
+   "interactable": true,
+   "caption": "Octagon",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.3034722222222222,
+    0.028125,
+    0.3506944444444444
+   ],
+   "interactable": true,
+   "caption": "Help",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.213671875,
+    0.09027777777777778,
+    0.2265625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Bold",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.530078125,
+    0.12222222222222222,
+    0.54296875,
+    0.14652777777777778
+   ],
+   "interactable": true,
+   "caption": "Circle Segment",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.269921875,
+    0.9597222222222223,
+    0.287109375,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Star Shapes",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.270703125,
+    0.06319444444444444,
+    0.287890625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Table",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.9527777777777777,
+    0.028125,
+    1.0
+   ],
+   "interactable": true,
+   "caption": "Show Applications",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.49140625,
+    0.09583333333333334,
+    0.504296875,
+    0.12013888888888889
+   ],
+   "interactable": true,
+   "caption": "Rectangle",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.54296875,
+    0.1486111111111111,
+    0.555859375,
+    0.17291666666666666
+   ],
+   "interactable": true,
+   "caption": "Hexagon",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.380078125,
+    0.06319444444444444,
+    0.39296875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Hyperlink",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.129296875,
+    0.06319444444444444,
+    0.1421875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Cut",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 15,
+   "type": "checkbox",
+   "bbox": [
+    0.9859375,
+    0.24305555555555555,
+    0.9984375,
+    0.2652777777777778
+   ],
+   "interactable": true,
+   "text": "Navigator",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.252734375,
+    0.9597222222222223,
+    0.269921875,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Arrow Shapes",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 17,
+   "type": "button",
+   "bbox": [
+    0.268359375,
+    0.09027777777777778,
+    0.28125,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Superscript",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 18,
+   "type": "button",
+   "bbox": [
+    0.3375,
+    0.9597222222222223,
+    0.350390625,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Vertical Callouts",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 19,
+   "type": "button",
+   "bbox": [
+    0.28125,
+    0.09027777777777778,
+    0.294140625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Subscript",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 20,
+   "type": "button",
+   "bbox": [
+    0.555859375,
+    0.09583333333333334,
+    0.56875,
+    0.12013888888888889
+   ],
+   "interactable": true,
+   "caption": "Trapezoid",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 21,
+   "type": "button",
+   "bbox": [
+    0.3765625,
+    0.09027777777777778,
+    0.389453125,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Right",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 22,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.16180555555555556,
+    0.028125,
+    0.20902777777777778
+   ],
+   "interactable": true,
+   "caption": "Rhythmbox",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.504296875,
+    0.09583333333333334,
+    0.5171875,
+    0.12013888888888889
+   ],
+   "interactable": true,
+   "caption": "Rectangle, Rounded",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.35078125,
+    0.09027777777777778,
+    0.363671875,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Left",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 25,
+   "type": "menu",
+   "bbox": [
+    0.21015625,
+    0.044444444444444446,
+    0.2375,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Window",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 26,
+   "type": "button",
+   "bbox": [
+    0.506640625,
+    0.06319444444444444,
+    0.51953125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Draw Functions",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.189453125,
+    0.9597222222222223,
+    0.20234375,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Isosceles Triangle",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.5171875,
+    0.1486111111111111,
+    0.530078125,
+    0.17291666666666666
+   ],
+   "interactable": true,
+   "caption": "Diamond",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.1421875,
+    0.06319444444444444,
+    0.155078125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Copy",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.471875,
+    0.09027777777777778,
+    0.4890625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Line Spacing",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.39296875,
+    0.06319444444444444,
+    0.405859375,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Footnote",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 32,
+   "type": "menu",
+   "bbox": [
+    0.2375,
+    0.044444444444444446,
+    0.255859375,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 33,
+   "type": "checkbox",
+   "bbox": [
+    0.9859375,
+    0.19444444444444445,
+    0.9984375,
+    0.21666666666666667
+   ],
+   "interactable": true,
+   "text": "Styles",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 34,
+   "type": "button",
+   "bbox": [
+    0.504296875,
+    0.12222222222222222,
+    0.5171875,
+    0.14652777777777778
+   ],
+   "interactable": true,
+   "caption": "Circle",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 35,
+   "type": "button",
+   "bbox": [
+    0.97734375,
+    0.12430555555555556,
+    0.983984375,
+    0.1375
+   ],
+   "interactable": true,
+   "caption": "Close Sidebar Deck",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 36,
+   "type": "button",
+   "bbox": [
+    0.20234375,
+    0.9597222222222223,
+    0.215234375,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Right Triangle",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 37,
+   "type": "menu",
+   "bbox": [
+    0.101171875,
+    0.044444444444444446,
+    0.126953125,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Format",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 38,
+   "type": "button",
+   "bbox": [
+    0.2265625,
+    0.09027777777777778,
+    0.239453125,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Italic",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 39,
+   "type": "button",
+   "bbox": [
+    0.504296875,
+    0.175,
+    0.5171875,
+    0.19930555555555557
+   ],
+   "interactable": true,
+   "caption": "Cube",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 40,
+   "type": "button",
+   "bbox": [
+    0.15078125,
+    0.9597222222222223,
+    0.163671875,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Square",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 41,
+   "type": "button",
+   "bbox": [
+    0.359765625,
+    0.06319444444444444,
+    0.376953125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Symbol",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 42,
+   "type": "button",
+   "bbox": [
+    0.2546875,
+    0.06319444444444444,
+    0.267578125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Formatting Marks",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 43,
+   "type": "menu",
+   "bbox": [
+    0.148828125,
+    0.044444444444444446,
+    0.16953125,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Table",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 44,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.3506944444444444,
+    0.028125,
+    0.39791666666666664
+   ],
+   "interactable": true,
+   "caption": "Visual Studio Code",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 45,
+   "type": "button",
+   "bbox": [
+    0.19140625,
+    0.06319444444444444,
+    0.20859375,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Undo",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 46,
+   "type": "button",
+   "bbox": [
+    0.0890625,
+    0.09027777777777778,
+    0.101953125,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Update",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 47,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.06736111111111111,
+    0.028125,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Thunderbird Mail",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 48,
+   "type": "button",
+   "bbox": [
+    0.287890625,
+    0.06319444444444444,
+    0.30078125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Image",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 49,
+   "type": "menu",
+   "bbox": [
+    0.18984375,
+    0.044444444444444446,
+    0.21015625,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Tools",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 50,
+   "type": "button",
+   "bbox": [
+    0.31328125,
+    0.09027777777777778,
+    0.33046875,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Font Color",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 51,
+   "type": "checkbox",
+   "bbox": [
+    0.9859375,
+    0.1701388888888889,
+    0.9984375,
+    0.19236111111111112
+   ],
+   "interactable": true,
+   "text": "Page",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 52,
+   "type": "button",
+   "bbox": [
+    0.389453125,
+    0.09027777777777778,
+    0.40234375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Justified",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 53,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.20902777777777778,
+    0.028125,
+    0.25625
+   ],
+   "interactable": true,
+   "caption": "LibreOffice Writer",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 54,
+   "type": "button",
+   "bbox": [
+    0.1765625,
+    0.9597222222222223,
+    0.189453125,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Circle",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 55,
+   "type": "button",
+   "bbox": [
+    0.405859375,
+    0.06319444444444444,
+    0.41875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Endnote",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 56,
+   "type": "button",
+   "bbox": [
+    0.5171875,
+    0.175,
+    0.530078125,
+    0.19930555555555557
+   ],
+   "interactable": true,
+   "caption": "Folded Corner",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 57,
+   "type": "button",
+   "bbox": [
+    0.30078125,
+    0.06319444444444444,
+    0.313671875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Chart",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 58,
+   "type": "button",
+   "bbox": [
+    0.5171875,
+    0.09583333333333334,
+    0.530078125,
+    0.12013888888888889
+   ],
+   "interactable": true,
+   "caption": "Square",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 59,
+   "type": "button",
+   "bbox": [
+    0.324609375,
+    0.9597222222222223,
+    0.3375,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Callouts",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 60,
+   "type": "button",
+   "bbox": [
+    0.342578125,
+    0.06319444444444444,
+    0.359765625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Field",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 61,
+   "type": "button",
+   "bbox": [
+    0.304296875,
+    0.9597222222222223,
+    0.321484375,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Flowchart Shapes",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 62,
+   "type": "menu",
+   "bbox": [
+    0.862890625,
+    0.2048611111111111,
+    0.976171875,
+    0.21736111111111112
+   ],
+   "interactable": true,
+   "text": "People",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 63,
+   "type": "button",
+   "bbox": [
+    0.555859375,
+    0.175,
+    0.56875,
+    0.19930555555555557
+   ],
+   "interactable": true,
+   "caption": "Ring",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 64,
+   "type": "button",
+   "bbox": [
+    0.42265625,
+    0.09027777777777778,
+    0.43984375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Numbering",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 65,
+   "type": "button",
+   "bbox": [
+    0.0671875,
+    0.06319444444444444,
+    0.084375,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Save",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 66,
+   "type": "button",
+   "bbox": [
+    0.22890625,
+    0.06319444444444444,
+    0.241796875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Find & Replace",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 67,
+   "type": "button",
+   "bbox": [
+    0.530078125,
+    0.1486111111111111,
+    0.54296875,
+    0.17291666666666666
+   ],
+   "interactable": true,
+   "caption": "Regular Pentagon",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 68,
+   "type": "button",
+   "bbox": [
+    0.54296875,
+    0.09583333333333334,
+    0.555859375,
+    0.12013888888888889
+   ],
+   "interactable": true,
+   "caption": "Parallelogram",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 69,
+   "type": "button",
+   "bbox": [
+    0.408203125,
+    0.9597222222222223,
+    0.42109375,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Toggle Extrusion",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 70,
+   "type": "button",
+   "bbox": [
+    0.241796875,
+    0.06319444444444444,
+    0.2546875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Spelling",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 71,
+   "type": "button",
+   "bbox": [
+    0.8625,
+    0.14305555555555555,
+    0.98125,
+    0.1638888888888889
+   ],
+   "interactable": true,
+   "caption": "New Theme",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 72,
+   "type": "button",
+   "bbox": [
+    0.3296875,
+    0.06319444444444444,
+    0.342578125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Page Break",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 73,
+   "type": "button",
+   "bbox": [
+    0.530078125,
+    0.09583333333333334,
+    0.54296875,
+    0.12013888888888889
+   ],
+   "interactable": true,
+   "caption": "Square, Rounded",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 74,
+   "type": "button",
+   "bbox": [
+    0.8625,
+    0.24444444444444444,
+    0.875390625,
+    0.26875
+   ],
+   "interactable": true,
+   "caption": "Icon View",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 75,
+   "type": "button",
+   "bbox": [
+    0.49140625,
+    0.12222222222222222,
+    0.504296875,
+    0.14652777777777778
+   ],
+   "interactable": true,
+   "caption": "Ellipse",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 76,
+   "type": "button",
+   "bbox": [
+    0.5171875,
+    0.12222222222222222,
+    0.530078125,
+    0.14652777777777778
+   ],
+   "interactable": true,
+   "caption": "Circle Pie",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 77,
+   "type": "button",
+   "bbox": [
+    0.05,
+    0.06319444444444444,
+    0.0671875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Open",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 78,
+   "type": "button",
+   "bbox": [
+    0.108984375,
+    0.9597222222222223,
+    0.121875,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Polygon",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 79,
+   "type": "button",
+   "bbox": [
+    0.09609375,
+    0.9597222222222223,
+    0.108984375,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Curve",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 80,
+   "type": "menu",
+   "bbox": [
+    0.036328125,
+    0.0,
+    0.110546875,
+    0.01875
+   ],
+   "interactable": true,
+   "text": "LibreOffice Writer",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 81,
+   "type": "menu",
+   "bbox": [
+    0.9515625,
+    0.0,
+    1.0,
+    0.01875
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 82,
+   "type": "button",
+   "bbox": [
+    0.0875,
+    0.06319444444444444,
+    0.100390625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "PDF",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 83,
+   "type": "button",
+   "bbox": [
+    0.49140625,
+    0.175,
+    0.504296875,
+    0.19930555555555557
+   ],
+   "interactable": true,
+   "caption": "Cylinder",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 84,
+   "type": "button",
+   "bbox": [
+    0.175390625,
+    0.06319444444444444,
+    0.18828125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Clone",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 85,
+   "type": "button",
+   "bbox": [
+    0.125,
+    0.9597222222222223,
+    0.137890625,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Rectangle",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 86,
+   "type": "button",
+   "bbox": [
+    0.100390625,
+    0.06319444444444444,
+    0.11328125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Print",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 87,
+   "type": "button",
+   "bbox": [
+    0.3953125,
+    0.9597222222222223,
+    0.408203125,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Edit Points",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 88,
+   "type": "button",
+   "bbox": [
+    0.875390625,
+    0.24444444444444444,
+    0.88828125,
+    0.26875
+   ],
+   "interactable": true,
+   "caption": "Detailed View",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 89,
+   "type": "button",
+   "bbox": [
+    0.11328125,
+    0.06319444444444444,
+    0.126171875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Print Preview",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 90,
+   "type": "menu",
+   "bbox": [
+    0.04375,
+    0.044444444444444446,
+    0.060546875,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Edit",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 91,
+   "type": "button",
+   "bbox": [
+    0.44765625,
+    0.06319444444444444,
+    0.460546875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Comment",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 92,
+   "type": "button",
+   "bbox": [
+    0.33046875,
+    0.09027777777777778,
+    0.34765625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Highlight Color",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 93,
+   "type": "button",
+   "bbox": [
+    0.048828125,
+    0.9597222222222223,
+    0.06171875,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Line",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 94,
+   "type": "button",
+   "bbox": [
+    0.41875,
+    0.06319444444444444,
+    0.431640625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Bookmark",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 95,
+   "type": "button",
+   "bbox": [
+    0.137890625,
+    0.9597222222222223,
+    0.15078125,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Rectangle, Rounded",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 96,
+   "type": "menu",
+   "bbox": [
+    0.126953125,
+    0.044444444444444446,
+    0.148828125,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Styles",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 97,
+   "type": "button",
+   "bbox": [
+    0.06171875,
+    0.9597222222222223,
+    0.07890625,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Lines and Arrows",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 98,
+   "type": "button",
+   "bbox": [
+    0.460546875,
+    0.06319444444444444,
+    0.4734375,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Track Changes Functions",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 99,
+   "type": "checkbox",
+   "bbox": [
+    0.9859375,
+    0.21875,
+    0.9984375,
+    0.24097222222222223
+   ],
+   "interactable": true,
+   "text": "Gallery",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 100,
+   "type": "button",
+   "bbox": [
+    0.431640625,
+    0.06319444444444444,
+    0.44453125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Cross-reference",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 101,
+   "type": "button",
+   "bbox": [
+    0.54296875,
+    0.12222222222222222,
+    0.555859375,
+    0.14652777777777778
+   ],
+   "interactable": true,
+   "caption": "Arc",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 102,
+   "type": "button",
+   "bbox": [
+    0.0328125,
+    0.9597222222222223,
+    0.045703125,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Select",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 103,
+   "type": "button",
+   "bbox": [
+    0.36640625,
+    0.9597222222222223,
+    0.379296875,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Vertical Text",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 104,
+   "type": "menu",
+   "bbox": [
+    0.060546875,
+    0.044444444444444446,
+    0.0796875,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "View",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 105,
+   "type": "button",
+   "bbox": [
+    0.297265625,
+    0.09027777777777778,
+    0.31015625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Clear",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 106,
+   "type": "button",
+   "bbox": [
+    0.353515625,
+    0.9597222222222223,
+    0.36640625,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Text Box",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 107,
+   "type": "button",
+   "bbox": [
+    0.101953125,
+    0.09027777777777778,
+    0.11484375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "New",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 108,
+   "type": "input",
+   "bbox": [
+    0.17734375,
+    0.09027777777777778,
+    0.210546875,
+    0.11388888888888889
+   ],
+   "interactable": true,
+   "caption": "Font Size",
+   "source": "atspi:combo-box"
+  },
+  {
+   "id": 109,
+   "type": "button",
+   "bbox": [
+    0.40546875,
+    0.09027777777777778,
+    0.42265625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Bullets",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 110,
+   "type": "button",
+   "bbox": [
+    0.20859375,
+    0.06319444444444444,
+    0.22578125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Redo",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 111,
+   "type": "menu",
+   "bbox": [
+    0.862890625,
+    0.19236111111111112,
+    0.976171875,
+    0.2048611111111111
+   ],
+   "interactable": true,
+   "text": "Finance",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 112,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.25625,
+    0.028125,
+    0.30416666666666664
+   ],
+   "interactable": true,
+   "caption": "Ubuntu Software",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 113,
+   "type": "menu",
+   "bbox": [
+    0.028125,
+    0.044444444444444446,
+    0.04375,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "File",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 114,
+   "type": "button",
+   "bbox": [
+    0.235546875,
+    0.9597222222222223,
+    0.252734375,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Symbol Shapes",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 115,
+   "type": "button",
+   "bbox": [
+    0.155078125,
+    0.06319444444444444,
+    0.172265625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Paste",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 116,
+   "type": "menu",
+   "bbox": [
+    0.16953125,
+    0.044444444444444446,
+    0.18984375,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Form",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 117,
+   "type": "menu",
+   "bbox": [
+    0.862890625,
+    0.21736111111111112,
+    0.976171875,
+    0.2298611111111111
+   ],
+   "interactable": true,
+   "text": "School & University",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 118,
+   "type": "button",
+   "bbox": [
+    0.363671875,
+    0.09027777777777778,
+    0.3765625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Center",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 119,
+   "type": "button",
+   "bbox": [
+    0.530078125,
+    0.175,
+    0.54296875,
+    0.19930555555555557
+   ],
+   "interactable": true,
+   "caption": "Cross",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 120,
+   "type": "button",
+   "bbox": [
+    0.287109375,
+    0.9597222222222223,
+    0.304296875,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Callout Shapes",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 121,
+   "type": "button",
+   "bbox": [
+    0.49140625,
+    0.1486111111111111,
+    0.504296875,
+    0.17291666666666666
+   ],
+   "interactable": true,
+   "caption": "Isosceles Triangle",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 122,
+   "type": "button",
+   "bbox": [
+    0.504296875,
+    0.1486111111111111,
+    0.5171875,
+    0.17291666666666666
+   ],
+   "interactable": true,
+   "caption": "Right Triangle",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 123,
+   "type": "menu",
+   "bbox": [
+    0.9359375,
+    0.0,
+    0.9515625,
+    0.01875
+   ],
+   "interactable": true,
+   "text": ":1.21/StatusNotifierItem",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 124,
+   "type": "checkbox",
+   "bbox": [
+    0.9859375,
+    0.14583333333333334,
+    0.9984375,
+    0.16805555555555557
+   ],
+   "interactable": true,
+   "text": "Properties",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 125,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.11458333333333333,
+    0.028125,
+    0.1625
+   ],
+   "interactable": true,
+   "caption": "Files",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 126,
+   "type": "button",
+   "bbox": [
+    0.555859375,
+    0.12222222222222222,
+    0.56875,
+    0.14652777777777778
+   ],
+   "interactable": true,
+   "caption": "Block Arc",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 127,
+   "type": "button",
+   "bbox": [
+    0.239453125,
+    0.09027777777777778,
+    0.25234375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Underline",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 128,
+   "type": "button",
+   "bbox": [
+    0.07890625,
+    0.9597222222222223,
+    0.09609375,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Curves and Polygons",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 129,
+   "type": "button",
+   "bbox": [
+    0.54296875,
+    0.175,
+    0.555859375,
+    0.19930555555555557
+   ],
+   "interactable": true,
+   "caption": "Frame",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 130,
+   "type": "menu",
+   "bbox": [
+    0.862890625,
+    0.1673611111111111,
+    0.976171875,
+    0.1798611111111111
+   ],
+   "interactable": true,
+   "text": "Diagrams",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 131,
+   "type": "menu",
+   "bbox": [
+    0.9203125,
+    0.0,
+    0.9359375,
+    0.01875
+   ],
+   "interactable": true,
+   "text": ":1.72/StatusNotifierItem",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 132,
+   "type": "input",
+   "bbox": [
+    0.0328125,
+    0.09027777777777778,
+    0.0890625,
+    0.11388888888888889
+   ],
+   "interactable": true,
+   "caption": "Paragraph Style",
+   "source": "atspi:combo-box"
+  },
+  {
+   "id": 133,
+   "type": "button",
+   "bbox": [
+    0.25234375,
+    0.09027777777777778,
+    0.265234375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Strikethrough",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 134,
+   "type": "button",
+   "bbox": [
+    0.379296875,
+    0.9597222222222223,
+    0.3921875,
+    0.9840277777777777
+   ],
+   "interactable": true,
+   "caption": "Fontwork Style",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 135,
+   "type": "menu",
+   "bbox": [
+    0.862890625,
+    0.1798611111111111,
+    0.976171875,
+    0.19236111111111112
+   ],
+   "interactable": true,
+   "text": "Environment",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 136,
+   "type": "icon",
+   "bbox": [
+    0.480078125,
+    0.06875,
+    0.487109375,
+    0.08194444444444444
+   ],
+   "interactable": true,
+   "caption": "line",
+   "source": "review"
+  },
+  {
+   "id": 137,
+   "type": "icon",
+   "bbox": [
+    0.48984375,
+    0.06319444444444444,
+    0.506640625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "basic shapes",
+   "source": "review"
+  },
+  {
+   "id": 138,
+   "type": "menu",
+   "bbox": [
+    0.862890625,
+    0.23125,
+    0.976171875,
+    0.2423611111111111
+   ],
+   "interactable": true,
+   "text": "Sounds",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "icon",
+   "bbox": [
+    0.4453125,
+    0.09583333333333334,
+    0.45390625,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "increase indent",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "icon",
+   "bbox": [
+    0.4578125,
+    0.09583333333333334,
+    0.466796875,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "decrease indent",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "icon",
+   "bbox": [
+    0.005078125,
+    0.027083333333333334,
+    0.023046875,
+    0.059027777777777776
+   ],
+   "interactable": true,
+   "caption": "Firefox web browser",
+   "source": "review"
+  },
+  {
+   "id": 142,
+   "type": "icon",
+   "bbox": [
+    0.9890625,
+    0.024305555555555556,
+    0.996875,
+    0.03819444444444445
+   ],
+   "interactable": true,
+   "caption": "close window",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.27152777777777776,
+    0.894140625,
+    0.33125
+   ],
+   "interactable": true,
+   "caption": "orange pyramid diagram",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "image",
+   "bbox": [
+    0.899609375,
+    0.2847222222222222,
+    0.92890625,
+    0.3194444444444444
+   ],
+   "interactable": true,
+   "caption": "blue pyramid diagram",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "image",
+   "bbox": [
+    0.933203125,
+    0.2826388888888889,
+    0.9640625,
+    0.31875
+   ],
+   "interactable": true,
+   "caption": "red pyramid diagram",
+   "source": "review"
+  },
+  {
+   "id": 146,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.3326388888888889,
+    0.89453125,
+    0.3923611111111111
+   ],
+   "interactable": true,
+   "caption": "green circle with outward arrows",
+   "source": "review"
+  },
+  {
+   "id": 147,
+   "type": "image",
+   "bbox": [
+    0.89921875,
+    0.33958333333333335,
+    0.92890625,
+    0.3854166666666667
+   ],
+   "interactable": true,
+   "caption": "green circle with inward arrows",
+   "source": "review"
+  },
+  {
+   "id": 148,
+   "type": "image",
+   "bbox": [
+    0.93515625,
+    0.34930555555555554,
+    0.9625,
+    0.37569444444444444
+   ],
+   "interactable": true,
+   "caption": "connected spheres diagram",
+   "source": "review"
+  },
+  {
+   "id": 149,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.39375,
+    0.890234375,
+    0.4534722222222222
+   ],
+   "interactable": true,
+   "caption": "red spheres diagram",
+   "source": "review"
+  },
+  {
+   "id": 150,
+   "type": "image",
+   "bbox": [
+    0.901953125,
+    0.4111111111111111,
+    0.921875,
+    0.43680555555555556
+   ],
+   "interactable": true,
+   "caption": "blue spheres diagram",
+   "source": "review"
+  },
+  {
+   "id": 151,
+   "type": "image",
+   "bbox": [
+    0.935546875,
+    0.4,
+    0.962109375,
+    0.44722222222222224
+   ],
+   "interactable": true,
+   "caption": "arrows pointing to center",
+   "source": "review"
+  },
+  {
+   "id": 152,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.4548611111111111,
+    0.894140625,
+    0.5145833333333333
+   ],
+   "interactable": true,
+   "caption": "arrows pointing out from center",
+   "source": "review"
+  },
+  {
+   "id": 153,
+   "type": "image",
+   "bbox": [
+    0.9,
+    0.4597222222222222,
+    0.928515625,
+    0.5104166666666666
+   ],
+   "interactable": true,
+   "caption": "blue striped sphere",
+   "source": "review"
+  },
+  {
+   "id": 154,
+   "type": "image",
+   "bbox": [
+    0.9359375,
+    0.4638888888888889,
+    0.961328125,
+    0.5076388888888889
+   ],
+   "interactable": true,
+   "caption": "colored cube stack",
+   "source": "review"
+  },
+  {
+   "id": 155,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.5159722222222223,
+    0.8921875,
+    0.5756944444444444
+   ],
+   "interactable": true,
+   "caption": "blue cube",
+   "source": "review"
+  },
+  {
+   "id": 156,
+   "type": "image",
+   "bbox": [
+    0.90078125,
+    0.5236111111111111,
+    0.926171875,
+    0.5680555555555555
+   ],
+   "interactable": true,
+   "caption": "orange cube",
+   "source": "review"
+  },
+  {
+   "id": 157,
+   "type": "image",
+   "bbox": [
+    0.93515625,
+    0.5243055555555556,
+    0.960546875,
+    0.5680555555555555
+   ],
+   "interactable": true,
+   "caption": "blue and green cubes",
+   "source": "review"
+  },
+  {
+   "id": 158,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.5770833333333333,
+    0.8921875,
+    0.6368055555555555
+   ],
+   "interactable": true,
+   "caption": "blue cubes with orange cube",
+   "source": "review"
+  },
+  {
+   "id": 159,
+   "type": "image",
+   "bbox": [
+    0.90078125,
+    0.5895833333333333,
+    0.927734375,
+    0.6256944444444444
+   ],
+   "interactable": true,
+   "caption": "blue block stack",
+   "source": "review"
+  },
+  {
+   "id": 160,
+   "type": "image",
+   "bbox": [
+    0.933984375,
+    0.5930555555555556,
+    0.963671875,
+    0.6208333333333333
+   ],
+   "interactable": true,
+   "caption": "blue step blocks",
+   "source": "review"
+  },
+  {
+   "id": 161,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.6381944444444444,
+    0.894140625,
+    0.6979166666666666
+   ],
+   "interactable": true,
+   "caption": "colored block pairs",
+   "source": "review"
+  },
+  {
+   "id": 162,
+   "type": "image",
+   "bbox": [
+    0.89921875,
+    0.6576388888888889,
+    0.929296875,
+    0.6784722222222223
+   ],
+   "interactable": true,
+   "caption": "multicolor gears",
+   "source": "review"
+  },
+  {
+   "id": 163,
+   "type": "image",
+   "bbox": [
+    0.933984375,
+    0.6555555555555556,
+    0.96328125,
+    0.6805555555555556
+   ],
+   "interactable": true,
+   "caption": "blue gears",
+   "source": "review"
+  },
+  {
+   "id": 164,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.6993055555555555,
+    0.89453125,
+    0.7590277777777777
+   ],
+   "interactable": true,
+   "caption": "dark blue gears",
+   "source": "review"
+  },
+  {
+   "id": 165,
+   "type": "image",
+   "bbox": [
+    0.900390625,
+    0.7048611111111112,
+    0.928125,
+    0.7534722222222222
+   ],
+   "interactable": true,
+   "caption": "blue orange green hexagons",
+   "source": "review"
+  },
+  {
+   "id": 166,
+   "type": "image",
+   "bbox": [
+    0.933984375,
+    0.7111111111111111,
+    0.96328125,
+    0.7472222222222222
+   ],
+   "interactable": true,
+   "caption": "blue hexagons",
+   "source": "review"
+  },
+  {
+   "id": 167,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.7604166666666666,
+    0.894140625,
+    0.8201388888888889
+   ],
+   "interactable": true,
+   "caption": "blue hexagon cluster",
+   "source": "review"
+  },
+  {
+   "id": 168,
+   "type": "image",
+   "bbox": [
+    0.90234375,
+    0.76875,
+    0.926171875,
+    0.8125
+   ],
+   "interactable": true,
+   "caption": "orange hexagon ring",
+   "source": "review"
+  },
+  {
+   "id": 169,
+   "type": "image",
+   "bbox": [
+    0.933203125,
+    0.7645833333333333,
+    0.963671875,
+    0.8166666666666667
+   ],
+   "interactable": true,
+   "caption": "light blue petals",
+   "source": "review"
+  },
+  {
+   "id": 170,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.8215277777777777,
+    0.89296875,
+    0.88125
+   ],
+   "interactable": true,
+   "caption": "green four-leaf shape",
+   "source": "review"
+  },
+  {
+   "id": 171,
+   "type": "image",
+   "bbox": [
+    0.899609375,
+    0.8388888888888889,
+    0.92890625,
+    0.8638888888888889
+   ],
+   "interactable": true,
+   "caption": "colored tab headers",
+   "source": "review"
+  },
+  {
+   "id": 172,
+   "type": "image",
+   "bbox": [
+    0.9328125,
+    0.8388888888888889,
+    0.9640625,
+    0.8631944444444445
+   ],
+   "interactable": true,
+   "caption": "blue tab headers",
+   "source": "review"
+  },
+  {
+   "id": 173,
+   "type": "image",
+   "bbox": [
+    0.8625,
+    0.8826388888888889,
+    0.892578125,
+    0.9423611111111111
+   ],
+   "interactable": true,
+   "caption": "light blue puzzle pieces",
+   "source": "review"
+  },
+  {
+   "id": 174,
+   "type": "image",
+   "bbox": [
+    0.899609375,
+    0.8868055555555555,
+    0.928515625,
+    0.9388888888888889
+   ],
+   "interactable": true,
+   "caption": "multicolor puzzle pieces",
+   "source": "review"
+  },
+  {
+   "id": 175,
+   "type": "image",
+   "bbox": [
+    0.933984375,
+    0.9041666666666667,
+    0.963671875,
+    0.9208333333333333
+   ],
+   "interactable": true,
+   "caption": "blue puzzle row",
+   "source": "review"
+  }
+ ]
+}

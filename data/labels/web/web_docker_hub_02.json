@@ -1,0 +1,2769 @@
+{
+ "image": "screens/web/web_docker_hub_02.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Docker Hub",
+  "url": "https://hub.docker.com/search?q=postgres",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Labels are well aligned overall. Sidebar filter checkboxes are typed as icons (should be checkboxes), the announcement close X is labeled as text instead of an icon button, the HUB text box is too narrow, and the Canonical description wrap is split wrongly.",
+   "deleted": 16,
+   "retexted": 2,
+   "added": 16
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.55818,
+    0.01,
+    0.63092,
+    0.02556
+   ],
+   "interactable": true,
+   "text": "Claim credits",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.01736,
+    0.06278,
+    0.11021,
+    0.08167
+   ],
+   "interactable": true,
+   "text": "HUB",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.5,
+    0.04972,
+    0.75456,
+    0.09472
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "icon",
+   "bbox": [
+    0.76011,
+    0.05,
+    0.78789,
+    0.09444
+   ],
+   "interactable": true,
+   "caption": "Click to chat with Gordon",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "icon",
+   "bbox": [
+    0.79345,
+    0.05222,
+    0.81845,
+    0.09222
+   ],
+   "interactable": true,
+   "caption": "Help",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "icon",
+   "bbox": [
+    0.824,
+    0.05222,
+    0.849,
+    0.09222
+   ],
+   "interactable": true,
+   "caption": "System theme",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "icon",
+   "bbox": [
+    0.85456,
+    0.05222,
+    0.87956,
+    0.09222
+   ],
+   "interactable": true,
+   "caption": "Docker Suite",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.88511,
+    0.05194,
+    0.92956,
+    0.0925
+   ],
+   "interactable": true,
+   "text": "Sign in",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.93511,
+    0.05194,
+    0.98264,
+    0.0925
+   ],
+   "interactable": true,
+   "text": "Sign up",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "icon",
+   "bbox": [
+    0.16389,
+    0.2234,
+    0.18333,
+    0.25451
+   ],
+   "interactable": true,
+   "caption": "Collapse Products",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.27007,
+    0.18333,
+    0.29229
+   ],
+   "interactable": true,
+   "text": "Images",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.30396,
+    0.18333,
+    0.32618
+   ],
+   "interactable": true,
+   "text": "Helm Charts",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.33785,
+    0.18333,
+    0.36007
+   ],
+   "interactable": true,
+   "text": "Sandbox Kits",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.37174,
+    0.18333,
+    0.39396
+   ],
+   "interactable": true,
+   "text": "AI Models",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.40563,
+    0.18333,
+    0.42785
+   ],
+   "interactable": true,
+   "text": "Compose",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.02778,
+    0.43562,
+    0.09912,
+    0.46674
+   ],
+   "interactable": true,
+   "text": "Show more",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "icon",
+   "bbox": [
+    0.16389,
+    0.51451,
+    0.18333,
+    0.54563
+   ],
+   "interactable": true,
+   "caption": "Collapse Trusted content",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.56118,
+    0.16796,
+    0.5834
+   ],
+   "interactable": true,
+   "text": "Docker Hardened Image",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "icon",
+   "bbox": [
+    0.17039,
+    0.56118,
+    0.18011,
+    0.5834
+   ],
+   "interactable": true,
+   "caption": "More information",
+   "source": "dom:button"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.59507,
+    0.15701,
+    0.61729
+   ],
+   "interactable": true,
+   "text": "Docker Official Image",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "icon",
+   "bbox": [
+    0.15944,
+    0.59507,
+    0.16916,
+    0.61729
+   ],
+   "interactable": true,
+   "caption": "More information",
+   "source": "dom:button"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.62896,
+    0.13982,
+    0.65118
+   ],
+   "interactable": true,
+   "text": "Verified Publisher",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "icon",
+   "bbox": [
+    0.14225,
+    0.62896,
+    0.15197,
+    0.65118
+   ],
+   "interactable": true,
+   "caption": "More information",
+   "source": "dom:button"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.66285,
+    0.12929,
+    0.68507
+   ],
+   "interactable": true,
+   "text": "Sponsored OSS",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "icon",
+   "bbox": [
+    0.13172,
+    0.66285,
+    0.14144,
+    0.68507
+   ],
+   "interactable": true,
+   "caption": "More information",
+   "source": "dom:button"
+  },
+  {
+   "id": 25,
+   "type": "icon",
+   "bbox": [
+    0.16389,
+    0.73285,
+    0.18333,
+    0.76396
+   ],
+   "interactable": true,
+   "caption": "Collapse Categories",
+   "source": "dom:button"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.77951,
+    0.18333,
+    0.80174
+   ],
+   "interactable": true,
+   "text": "Networking",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.8134,
+    0.18333,
+    0.83562
+   ],
+   "interactable": true,
+   "text": "Security",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.84729,
+    0.18333,
+    0.86951
+   ],
+   "interactable": true,
+   "text": "Languages & frameworks",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.88118,
+    0.18333,
+    0.9034
+   ],
+   "interactable": true,
+   "text": "Integration & delivery",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.04236,
+    0.91507,
+    0.18333,
+    0.93729
+   ],
+   "interactable": true,
+   "text": "Message queues",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.86181,
+    0.17333,
+    0.98333,
+    0.20444
+   ],
+   "interactable": true,
+   "text": "Best match",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 32,
+   "type": "button",
+   "bbox": [
+    0.20278,
+    0.24333,
+    0.45323,
+    0.43885
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.24722,
+    0.29722,
+    0.28729,
+    0.315
+   ],
+   "interactable": true,
+   "text": "postgres",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.24722,
+    0.32222,
+    0.33781,
+    0.34444
+   ],
+   "interactable": true,
+   "text": "Docker Official Image",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "button",
+   "bbox": [
+    0.46782,
+    0.24333,
+    0.71828,
+    0.43885
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.51226,
+    0.29722,
+    0.56642,
+    0.315
+   ],
+   "interactable": true,
+   "text": "PostgreSQL",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.51226,
+    0.32222,
+    0.61122,
+    0.34444
+   ],
+   "interactable": true,
+   "text": "Docker Hardened Image",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "button",
+   "bbox": [
+    0.73287,
+    0.24333,
+    0.98332,
+    0.43885
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.77731,
+    0.29722,
+    0.84358,
+    0.315
+   ],
+   "interactable": true,
+   "text": "cimg/postgres",
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.77731,
+    0.32222,
+    0.82065,
+    0.34444
+   ],
+   "interactable": true,
+   "text": "CircleCI",
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "button",
+   "bbox": [
+    0.20278,
+    0.46219,
+    0.45323,
+    0.65771
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.24722,
+    0.51608,
+    0.32429,
+    0.53385
+   ],
+   "interactable": true,
+   "text": "circleci/postgres",
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.24722,
+    0.54108,
+    0.29056,
+    0.5633
+   ],
+   "interactable": true,
+   "text": "CircleCI",
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "button",
+   "bbox": [
+    0.46782,
+    0.46219,
+    0.71828,
+    0.65771
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.51226,
+    0.51608,
+    0.59916,
+    0.53385
+   ],
+   "interactable": true,
+   "text": "kasmweb/postgres",
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "link",
+   "bbox": [
+    0.51226,
+    0.54108,
+    0.59592,
+    0.5633
+   ],
+   "interactable": true,
+   "text": "Kasm Technologies",
+   "source": "dom:a"
+  },
+  {
+   "id": 47,
+   "type": "button",
+   "bbox": [
+    0.73287,
+    0.46219,
+    0.98332,
+    0.65771
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 48,
+   "type": "link",
+   "bbox": [
+    0.77731,
+    0.51608,
+    0.85197,
+    0.53385
+   ],
+   "interactable": true,
+   "text": "elestio/postgres",
+   "source": "dom:a"
+  },
+  {
+   "id": 49,
+   "type": "link",
+   "bbox": [
+    0.77731,
+    0.54108,
+    0.81721,
+    0.5633
+   ],
+   "interactable": true,
+   "text": "Elestio",
+   "source": "dom:a"
+  },
+  {
+   "id": 50,
+   "type": "button",
+   "bbox": [
+    0.20278,
+    0.68104,
+    0.45323,
+    0.87656
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 51,
+   "type": "link",
+   "bbox": [
+    0.24722,
+    0.73493,
+    0.32281,
+    0.75271
+   ],
+   "interactable": true,
+   "text": "ubuntu/postgres",
+   "source": "dom:a"
+  },
+  {
+   "id": 52,
+   "type": "link",
+   "bbox": [
+    0.24722,
+    0.75993,
+    0.29789,
+    0.78215
+   ],
+   "interactable": true,
+   "text": "Canonical",
+   "source": "dom:a"
+  },
+  {
+   "id": 53,
+   "type": "button",
+   "bbox": [
+    0.46782,
+    0.68104,
+    0.71828,
+    0.87656
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 54,
+   "type": "link",
+   "bbox": [
+    0.51226,
+    0.73493,
+    0.6022,
+    0.75271
+   ],
+   "interactable": true,
+   "text": "cleanstart/postgres",
+   "source": "dom:a"
+  },
+  {
+   "id": 55,
+   "type": "link",
+   "bbox": [
+    0.51226,
+    0.75993,
+    0.56497,
+    0.78215
+   ],
+   "interactable": true,
+   "text": "CleanStart",
+   "source": "dom:a"
+  },
+  {
+   "id": 56,
+   "type": "button",
+   "bbox": [
+    0.73287,
+    0.68104,
+    0.98332,
+    0.87656
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 57,
+   "type": "link",
+   "bbox": [
+    0.77731,
+    0.73493,
+    0.87159,
+    0.75271
+   ],
+   "interactable": true,
+   "text": "artifacthub/postgres",
+   "source": "dom:a"
+  },
+  {
+   "id": 58,
+   "type": "link",
+   "bbox": [
+    0.77731,
+    0.75993,
+    0.8337,
+    0.78215
+   ],
+   "interactable": true,
+   "text": "ArtifactHub",
+   "source": "dom:a"
+  },
+  {
+   "id": 59,
+   "type": "button",
+   "bbox": [
+    0.62012,
+    0.93798,
+    0.70692,
+    0.98421
+   ],
+   "interactable": true,
+   "text": "Cookies Settings",
+   "source": "dom:button"
+  },
+  {
+   "id": 60,
+   "type": "button",
+   "bbox": [
+    0.71871,
+    0.93798,
+    0.80551,
+    0.98421
+   ],
+   "interactable": true,
+   "text": "Reject All",
+   "source": "dom:button"
+  },
+  {
+   "id": 61,
+   "type": "button",
+   "bbox": [
+    0.8173,
+    0.93798,
+    0.91085,
+    0.98421
+   ],
+   "interactable": true,
+   "text": "Accept All Cookies",
+   "source": "dom:button"
+  },
+  {
+   "id": 62,
+   "type": "icon",
+   "bbox": [
+    0.9625,
+    0.93498,
+    0.99306,
+    0.98387
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "dom:button"
+  },
+  {
+   "id": 63,
+   "type": "button",
+   "bbox": [
+    0.97639,
+    0.44283,
+    1,
+    0.55556
+   ],
+   "interactable": true,
+   "text": "Give Feedback",
+   "source": "dom:button"
+  },
+  {
+   "id": 64,
+   "type": "image",
+   "bbox": [
+    0.01736,
+    0.06278,
+    0.11021,
+    0.08167
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 65,
+   "type": "icon",
+   "bbox": [
+    0.51181,
+    0.05889,
+    0.52847,
+    0.08556
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 66,
+   "type": "icon",
+   "bbox": [
+    0.21806,
+    0.295,
+    0.24236,
+    0.33389
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 67,
+   "type": "icon",
+   "bbox": [
+    0.21806,
+    0.40663,
+    0.22778,
+    0.42219
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 68,
+   "type": "icon",
+   "bbox": [
+    0.24844,
+    0.40663,
+    0.25816,
+    0.42219
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 69,
+   "type": "icon",
+   "bbox": [
+    0.28368,
+    0.40663,
+    0.2934,
+    0.42219
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 70,
+   "type": "icon",
+   "bbox": [
+    0.48309,
+    0.295,
+    0.5074,
+    0.33389
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 71,
+   "type": "icon",
+   "bbox": [
+    0.48309,
+    0.40663,
+    0.49282,
+    0.42219
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 72,
+   "type": "icon",
+   "bbox": [
+    0.51348,
+    0.40663,
+    0.5232,
+    0.42219
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 73,
+   "type": "icon",
+   "bbox": [
+    0.66711,
+    0.40663,
+    0.67683,
+    0.42219
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 74,
+   "type": "icon",
+   "bbox": [
+    0.69328,
+    0.40663,
+    0.70301,
+    0.42219
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 75,
+   "type": "icon",
+   "bbox": [
+    0.74814,
+    0.295,
+    0.77245,
+    0.33389
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 76,
+   "type": "icon",
+   "bbox": [
+    0.74814,
+    0.40663,
+    0.75787,
+    0.42219
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 77,
+   "type": "icon",
+   "bbox": [
+    0.77862,
+    0.40663,
+    0.78835,
+    0.42219
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 78,
+   "type": "icon",
+   "bbox": [
+    0.82427,
+    0.40663,
+    0.834,
+    0.42219
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 79,
+   "type": "icon",
+   "bbox": [
+    0.21806,
+    0.51385,
+    0.24236,
+    0.55274
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 80,
+   "type": "icon",
+   "bbox": [
+    0.21806,
+    0.62549,
+    0.22778,
+    0.64104
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 81,
+   "type": "icon",
+   "bbox": [
+    0.24787,
+    0.62549,
+    0.2576,
+    0.64104
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 82,
+   "type": "icon",
+   "bbox": [
+    0.29352,
+    0.62549,
+    0.30324,
+    0.64104
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 83,
+   "type": "icon",
+   "bbox": [
+    0.48309,
+    0.51385,
+    0.5074,
+    0.55274
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 84,
+   "type": "icon",
+   "bbox": [
+    0.48309,
+    0.62549,
+    0.49282,
+    0.64104
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 85,
+   "type": "icon",
+   "bbox": [
+    0.51777,
+    0.62549,
+    0.5275,
+    0.64104
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 86,
+   "type": "icon",
+   "bbox": [
+    0.55484,
+    0.62549,
+    0.56456,
+    0.64104
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 87,
+   "type": "icon",
+   "bbox": [
+    0.74814,
+    0.51385,
+    0.77245,
+    0.55274
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 88,
+   "type": "icon",
+   "bbox": [
+    0.74814,
+    0.62549,
+    0.75787,
+    0.64104
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 89,
+   "type": "icon",
+   "bbox": [
+    0.77862,
+    0.62549,
+    0.78835,
+    0.64104
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 90,
+   "type": "icon",
+   "bbox": [
+    0.82248,
+    0.62549,
+    0.8322,
+    0.64104
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 91,
+   "type": "icon",
+   "bbox": [
+    0.21806,
+    0.73271,
+    0.24236,
+    0.7716
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 92,
+   "type": "icon",
+   "bbox": [
+    0.21806,
+    0.84434,
+    0.22778,
+    0.8599
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 93,
+   "type": "icon",
+   "bbox": [
+    0.24854,
+    0.84434,
+    0.25826,
+    0.8599
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 94,
+   "type": "icon",
+   "bbox": [
+    0.29239,
+    0.84434,
+    0.30212,
+    0.8599
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 95,
+   "type": "icon",
+   "bbox": [
+    0.48309,
+    0.73271,
+    0.5074,
+    0.7716
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 96,
+   "type": "icon",
+   "bbox": [
+    0.48309,
+    0.84434,
+    0.49282,
+    0.8599
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 97,
+   "type": "icon",
+   "bbox": [
+    0.51348,
+    0.84434,
+    0.5232,
+    0.8599
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 98,
+   "type": "icon",
+   "bbox": [
+    0.74814,
+    0.73271,
+    0.77245,
+    0.7716
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 99,
+   "type": "icon",
+   "bbox": [
+    0.74814,
+    0.84434,
+    0.75787,
+    0.8599
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 100,
+   "type": "icon",
+   "bbox": [
+    0.77796,
+    0.84434,
+    0.78768,
+    0.8599
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.94774,
+    0.53827,
+    0.96441
+   ],
+   "interactable": false,
+   "text": "By clicking \u201cAccept All Cookies\u201d, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage,",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.96943,
+    0.16266,
+    0.98609
+   ],
+   "interactable": false,
+   "text": "and assist in our marketing efforts.",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.02778,
+    0.17556,
+    0.07301,
+    0.19778
+   ],
+   "interactable": false,
+   "text": "Filter by",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.02778,
+    0.22802,
+    0.07349,
+    0.24913
+   ],
+   "interactable": false,
+   "text": "Products",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.02778,
+    0.51913,
+    0.10819,
+    0.54024
+   ],
+   "interactable": false,
+   "text": "Trusted content",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.02778,
+    0.73747,
+    0.08281,
+    0.75858
+   ],
+   "interactable": false,
+   "text": "Categories",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.04236,
+    0.27229,
+    0.07573,
+    0.29007
+   ],
+   "interactable": false,
+   "text": "Images",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.04236,
+    0.30618,
+    0.09888,
+    0.32396
+   ],
+   "interactable": false,
+   "text": "Helm Charts",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.04236,
+    0.34007,
+    0.10177,
+    0.35785
+   ],
+   "interactable": false,
+   "text": "Sandbox Kits",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.04236,
+    0.37396,
+    0.08791,
+    0.39174
+   ],
+   "interactable": false,
+   "text": "AI Models",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.04236,
+    0.40785,
+    0.08525,
+    0.42562
+   ],
+   "interactable": false,
+   "text": "Compose",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.04236,
+    0.78174,
+    0.09429,
+    0.79951
+   ],
+   "interactable": false,
+   "text": "Networking",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.04236,
+    0.81563,
+    0.07942,
+    0.8334
+   ],
+   "interactable": false,
+   "text": "Security",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.04236,
+    0.84951,
+    0.15736,
+    0.86729
+   ],
+   "interactable": false,
+   "text": "Languages & frameworks",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.04236,
+    0.8834,
+    0.13888,
+    0.90118
+   ],
+   "interactable": false,
+   "text": "Integration & delivery",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.04722,
+    0.44257,
+    0.09183,
+    0.45813
+   ],
+   "interactable": false,
+   "text": "Show more",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.05903,
+    0.5634,
+    0.16796,
+    0.58118
+   ],
+   "interactable": false,
+   "text": "Docker Hardened Image",
+   "source": "dom:text"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.05903,
+    0.59729,
+    0.15701,
+    0.61507
+   ],
+   "interactable": false,
+   "text": "Docker Official Image",
+   "source": "dom:text"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.05903,
+    0.63118,
+    0.13982,
+    0.64896
+   ],
+   "interactable": false,
+   "text": "Verified Publisher",
+   "source": "dom:text"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.05903,
+    0.66507,
+    0.12929,
+    0.68285
+   ],
+   "interactable": false,
+   "text": "Sponsored OSS",
+   "source": "dom:text"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.20278,
+    0.18,
+    0.36669,
+    0.19778
+   ],
+   "interactable": false,
+   "text": "1 - 30 of 53,674 results for postgres.",
+   "source": "dom:text"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.21806,
+    0.26111,
+    0.28651,
+    0.27667
+   ],
+   "interactable": false,
+   "text": "IMAGE + 1 MORE",
+   "source": "dom:text"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.21806,
+    0.36,
+    0.42248,
+    0.37444
+   ],
+   "interactable": false,
+   "text": "The PostgreSQL object-relational database system provides",
+   "source": "dom:text"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.21806,
+    0.37554,
+    0.31285,
+    0.38998
+   ],
+   "interactable": false,
+   "text": "reliability and data integrity.",
+   "source": "dom:text"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.21806,
+    0.47997,
+    0.24523,
+    0.49552
+   ],
+   "interactable": false,
+   "text": "IMAGE",
+   "source": "dom:text"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.21806,
+    0.57885,
+    0.42248,
+    0.5933
+   ],
+   "interactable": false,
+   "text": "The PostgreSQL object-relational database system provides",
+   "source": "dom:text"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.21806,
+    0.59439,
+    0.31285,
+    0.60884
+   ],
+   "interactable": false,
+   "text": "reliability and data integrity.",
+   "source": "dom:text"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.21806,
+    0.69882,
+    0.24523,
+    0.71437
+   ],
+   "interactable": false,
+   "text": "IMAGE",
+   "source": "dom:text"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.21806,
+    0.79771,
+    0.43542,
+    0.81215
+   ],
+   "interactable": false,
+   "text": "PostgreSQL is an open source object-relational database. Long-",
+   "source": "dom:text"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.23021,
+    0.40663,
+    0.23872,
+    0.42108
+   ],
+   "interactable": false,
+   "text": "2h",
+   "source": "dom:text"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.23021,
+    0.62549,
+    0.23815,
+    0.63993
+   ],
+   "interactable": false,
+   "text": "5y",
+   "source": "dom:text"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.23021,
+    0.84434,
+    0.23881,
+    0.85878
+   ],
+   "interactable": false,
+   "text": "2d",
+   "source": "dom:text"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.24722,
+    0.29722,
+    0.28729,
+    0.315
+   ],
+   "interactable": false,
+   "text": "postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.24722,
+    0.51608,
+    0.32429,
+    0.53385
+   ],
+   "interactable": false,
+   "text": "circleci/postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.24722,
+    0.73493,
+    0.32281,
+    0.75271
+   ],
+   "interactable": false,
+   "text": "ubuntu/postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.26003,
+    0.62549,
+    0.2838,
+    0.63993
+   ],
+   "interactable": false,
+   "text": "500M+",
+   "source": "dom:text"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.26059,
+    0.40663,
+    0.27396,
+    0.42108
+   ],
+   "interactable": false,
+   "text": "1B+",
+   "source": "dom:text"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.26069,
+    0.84434,
+    0.28267,
+    0.85878
+   ],
+   "interactable": false,
+   "text": "500K+",
+   "source": "dom:text"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.26389,
+    0.32556,
+    0.33781,
+    0.34
+   ],
+   "interactable": false,
+   "text": "Docker Official Image",
+   "source": "dom:text"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.26389,
+    0.54441,
+    0.29056,
+    0.55885
+   ],
+   "interactable": false,
+   "text": "CircleCI",
+   "source": "dom:text"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.26389,
+    0.76326,
+    0.29789,
+    0.77771
+   ],
+   "interactable": false,
+   "text": "Canonical",
+   "source": "dom:text"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.29583,
+    0.40663,
+    0.31352,
+    0.42108
+   ],
+   "interactable": false,
+   "text": "10K+",
+   "source": "dom:text"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.30455,
+    0.84434,
+    0.31314,
+    0.85878
+   ],
+   "interactable": false,
+   "text": "46",
+   "source": "dom:text"
+  },
+  {
+   "id": 144,
+   "type": "text",
+   "bbox": [
+    0.30567,
+    0.62549,
+    0.31427,
+    0.63993
+   ],
+   "interactable": false,
+   "text": "35",
+   "source": "dom:text"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.35677,
+    0.00993,
+    0.37053,
+    0.02326
+   ],
+   "interactable": false,
+   "text": "NEW",
+   "source": "dom:text"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.38281,
+    0.008,
+    0.61463,
+    0.02556
+   ],
+   "interactable": false,
+   "text": "Get $250 in credits for Cloud Sandboxes. Claim credits",
+   "source": "dom:text"
+  },
+  {
+   "id": 147,
+   "type": "text",
+   "bbox": [
+    0.48309,
+    0.26111,
+    0.55815,
+    0.27667
+   ],
+   "interactable": false,
+   "text": "HARDENED IMAGE",
+   "source": "dom:text"
+  },
+  {
+   "id": 148,
+   "type": "text",
+   "bbox": [
+    0.48309,
+    0.36,
+    0.68752,
+    0.37444
+   ],
+   "interactable": false,
+   "text": "The PostgreSQL object-relational database system provides",
+   "source": "dom:text"
+  },
+  {
+   "id": 149,
+   "type": "text",
+   "bbox": [
+    0.48309,
+    0.37554,
+    0.57789,
+    0.38998
+   ],
+   "interactable": false,
+   "text": "reliability and data integrity.",
+   "source": "dom:text"
+  },
+  {
+   "id": 150,
+   "type": "text",
+   "bbox": [
+    0.48309,
+    0.47997,
+    0.51026,
+    0.49552
+   ],
+   "interactable": false,
+   "text": "IMAGE",
+   "source": "dom:text"
+  },
+  {
+   "id": 151,
+   "type": "text",
+   "bbox": [
+    0.48309,
+    0.57885,
+    0.70208,
+    0.5933
+   ],
+   "interactable": false,
+   "text": "Postgres image maintained by Kasm Technologies that includes",
+   "source": "dom:text"
+  },
+  {
+   "id": 152,
+   "type": "text",
+   "bbox": [
+    0.48309,
+    0.59439,
+    0.59824,
+    0.60884
+   ],
+   "interactable": false,
+   "text": "pg_audit and other modifications.",
+   "source": "dom:text"
+  },
+  {
+   "id": 153,
+   "type": "text",
+   "bbox": [
+    0.48309,
+    0.69882,
+    0.51026,
+    0.71437
+   ],
+   "interactable": false,
+   "text": "IMAGE",
+   "source": "dom:text"
+  },
+  {
+   "id": 154,
+   "type": "text",
+   "bbox": [
+    0.48309,
+    0.79771,
+    0.69519,
+    0.81215
+   ],
+   "interactable": false,
+   "text": "Secure by Design, Built for Speed, Hardened Container Images",
+   "source": "dom:text"
+  },
+  {
+   "id": 155,
+   "type": "text",
+   "bbox": [
+    0.48309,
+    0.81325,
+    0.59767,
+    0.82769
+   ],
+   "interactable": false,
+   "text": "on a minimal base CleanStart OS.",
+   "source": "dom:text"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.49525,
+    0.40663,
+    0.50375,
+    0.42108
+   ],
+   "interactable": false,
+   "text": "9h",
+   "source": "dom:text"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.49525,
+    0.62549,
+    0.50805,
+    0.63993
+   ],
+   "interactable": false,
+   "text": "17h",
+   "source": "dom:text"
+  },
+  {
+   "id": 158,
+   "type": "text",
+   "bbox": [
+    0.49525,
+    0.84434,
+    0.50375,
+    0.85878
+   ],
+   "interactable": false,
+   "text": "2h",
+   "source": "dom:text"
+  },
+  {
+   "id": 159,
+   "type": "text",
+   "bbox": [
+    0.51226,
+    0.29722,
+    0.56642,
+    0.315
+   ],
+   "interactable": false,
+   "text": "PostgreSQL",
+   "source": "dom:text"
+  },
+  {
+   "id": 160,
+   "type": "text",
+   "bbox": [
+    0.51226,
+    0.51608,
+    0.59916,
+    0.53385
+   ],
+   "interactable": false,
+   "text": "kasmweb/postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 161,
+   "type": "text",
+   "bbox": [
+    0.51226,
+    0.73493,
+    0.6022,
+    0.75271
+   ],
+   "interactable": false,
+   "text": "cleanstart/postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 162,
+   "type": "text",
+   "bbox": [
+    0.52563,
+    0.40663,
+    0.54511,
+    0.42108
+   ],
+   "interactable": false,
+   "text": "10M+",
+   "source": "dom:text"
+  },
+  {
+   "id": 163,
+   "type": "text",
+   "bbox": [
+    0.52563,
+    0.84434,
+    0.54761,
+    0.85878
+   ],
+   "interactable": false,
+   "text": "100K+",
+   "source": "dom:text"
+  },
+  {
+   "id": 164,
+   "type": "text",
+   "bbox": [
+    0.52893,
+    0.32556,
+    0.61122,
+    0.34
+   ],
+   "interactable": false,
+   "text": "Docker Hardened Image",
+   "source": "dom:text"
+  },
+  {
+   "id": 165,
+   "type": "text",
+   "bbox": [
+    0.52893,
+    0.54441,
+    0.59592,
+    0.55885
+   ],
+   "interactable": false,
+   "text": "Kasm Technologies",
+   "source": "dom:text"
+  },
+  {
+   "id": 166,
+   "type": "text",
+   "bbox": [
+    0.52893,
+    0.76326,
+    0.56497,
+    0.77771
+   ],
+   "interactable": false,
+   "text": "CleanStart",
+   "source": "dom:text"
+  },
+  {
+   "id": 167,
+   "type": "text",
+   "bbox": [
+    0.52993,
+    0.62549,
+    0.54512,
+    0.63993
+   ],
+   "interactable": false,
+   "text": "1M+",
+   "source": "dom:text"
+  },
+  {
+   "id": 168,
+   "type": "text",
+   "bbox": [
+    0.53958,
+    0.06333,
+    0.62563,
+    0.08111
+   ],
+   "interactable": false,
+   "text": "Search Docker Hub",
+   "source": "dom:text"
+  },
+  {
+   "id": 169,
+   "type": "text",
+   "bbox": [
+    0.56699,
+    0.62549,
+    0.57129,
+    0.63993
+   ],
+   "interactable": false,
+   "text": "6",
+   "source": "dom:text"
+  },
+  {
+   "id": 170,
+   "type": "text",
+   "bbox": [
+    0.62836,
+    0.95242,
+    0.69868,
+    0.96909
+   ],
+   "interactable": false,
+   "text": "Cookies Settings",
+   "source": "dom:text"
+  },
+  {
+   "id": 171,
+   "type": "text",
+   "bbox": [
+    0.64729,
+    0.26196,
+    0.69867,
+    0.27641
+   ],
+   "interactable": false,
+   "text": "Recommended",
+   "source": "dom:text"
+  },
+  {
+   "id": 172,
+   "type": "text",
+   "bbox": [
+    0.67926,
+    0.40663,
+    0.68356,
+    0.42108
+   ],
+   "interactable": false,
+   "text": "5",
+   "source": "dom:text"
+  },
+  {
+   "id": 173,
+   "type": "text",
+   "bbox": [
+    0.72107,
+    0.06306,
+    0.7365,
+    0.08083
+   ],
+   "interactable": false,
+   "text": "\u2318 K",
+   "source": "dom:text"
+  },
+  {
+   "id": 174,
+   "type": "text",
+   "bbox": [
+    0.74229,
+    0.95242,
+    0.78193,
+    0.96909
+   ],
+   "interactable": false,
+   "text": "Reject All",
+   "source": "dom:text"
+  },
+  {
+   "id": 175,
+   "type": "text",
+   "bbox": [
+    0.74814,
+    0.26111,
+    0.77531,
+    0.27667
+   ],
+   "interactable": false,
+   "text": "IMAGE",
+   "source": "dom:text"
+  },
+  {
+   "id": 176,
+   "type": "text",
+   "bbox": [
+    0.74814,
+    0.47997,
+    0.77531,
+    0.49552
+   ],
+   "interactable": false,
+   "text": "IMAGE",
+   "source": "dom:text"
+  },
+  {
+   "id": 177,
+   "type": "text",
+   "bbox": [
+    0.74814,
+    0.57885,
+    0.89275,
+    0.5933
+   ],
+   "interactable": false,
+   "text": "Postgres, verified and packaged by Elestio",
+   "source": "dom:text"
+  },
+  {
+   "id": 178,
+   "type": "text",
+   "bbox": [
+    0.74814,
+    0.69882,
+    0.77531,
+    0.71437
+   ],
+   "interactable": false,
+   "text": "IMAGE",
+   "source": "dom:text"
+  },
+  {
+   "id": 179,
+   "type": "text",
+   "bbox": [
+    0.7603,
+    0.40663,
+    0.7689,
+    0.42108
+   ],
+   "interactable": false,
+   "text": "8d",
+   "source": "dom:text"
+  },
+  {
+   "id": 180,
+   "type": "text",
+   "bbox": [
+    0.7603,
+    0.62549,
+    0.7689,
+    0.63993
+   ],
+   "interactable": false,
+   "text": "5d",
+   "source": "dom:text"
+  },
+  {
+   "id": 181,
+   "type": "text",
+   "bbox": [
+    0.7603,
+    0.84434,
+    0.76824,
+    0.85878
+   ],
+   "interactable": false,
+   "text": "1y",
+   "source": "dom:text"
+  },
+  {
+   "id": 182,
+   "type": "text",
+   "bbox": [
+    0.77731,
+    0.29722,
+    0.84358,
+    0.315
+   ],
+   "interactable": false,
+   "text": "cimg/postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 183,
+   "type": "text",
+   "bbox": [
+    0.77731,
+    0.51608,
+    0.85197,
+    0.53385
+   ],
+   "interactable": false,
+   "text": "elestio/postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 184,
+   "type": "text",
+   "bbox": [
+    0.77731,
+    0.73493,
+    0.87159,
+    0.75271
+   ],
+   "interactable": false,
+   "text": "artifacthub/postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 185,
+   "type": "text",
+   "bbox": [
+    0.79012,
+    0.84434,
+    0.80531,
+    0.85878
+   ],
+   "interactable": false,
+   "text": "1M+",
+   "source": "dom:text"
+  },
+  {
+   "id": 186,
+   "type": "text",
+   "bbox": [
+    0.79078,
+    0.40663,
+    0.81455,
+    0.42108
+   ],
+   "interactable": false,
+   "text": "500M+",
+   "source": "dom:text"
+  },
+  {
+   "id": 187,
+   "type": "text",
+   "bbox": [
+    0.79078,
+    0.62549,
+    0.81276,
+    0.63993
+   ],
+   "interactable": false,
+   "text": "100K+",
+   "source": "dom:text"
+  },
+  {
+   "id": 188,
+   "type": "text",
+   "bbox": [
+    0.79398,
+    0.32556,
+    0.82065,
+    0.34
+   ],
+   "interactable": false,
+   "text": "CircleCI",
+   "source": "dom:text"
+  },
+  {
+   "id": 189,
+   "type": "text",
+   "bbox": [
+    0.79398,
+    0.54441,
+    0.81721,
+    0.55885
+   ],
+   "interactable": false,
+   "text": "Elestio",
+   "source": "dom:text"
+  },
+  {
+   "id": 190,
+   "type": "text",
+   "bbox": [
+    0.79398,
+    0.76326,
+    0.8337,
+    0.77771
+   ],
+   "interactable": false,
+   "text": "ArtifactHub",
+   "source": "dom:text"
+  },
+  {
+   "id": 191,
+   "type": "text",
+   "bbox": [
+    0.82493,
+    0.95242,
+    0.90321,
+    0.96909
+   ],
+   "interactable": false,
+   "text": "Accept All Cookies",
+   "source": "dom:text"
+  },
+  {
+   "id": 192,
+   "type": "text",
+   "bbox": [
+    0.83464,
+    0.62549,
+    0.83893,
+    0.63993
+   ],
+   "interactable": false,
+   "text": "2",
+   "source": "dom:text"
+  },
+  {
+   "id": 193,
+   "type": "text",
+   "bbox": [
+    0.83643,
+    0.40663,
+    0.84072,
+    0.42108
+   ],
+   "interactable": false,
+   "text": "9",
+   "source": "dom:text"
+  },
+  {
+   "id": 194,
+   "type": "text",
+   "bbox": [
+    0.86858,
+    0.18028,
+    0.91363,
+    0.19583
+   ],
+   "interactable": false,
+   "text": "Best match",
+   "source": "dom:text"
+  },
+  {
+   "id": 195,
+   "type": "text",
+   "bbox": [
+    0.89185,
+    0.06306,
+    0.92281,
+    0.08083
+   ],
+   "interactable": false,
+   "text": "Sign in",
+   "source": "dom:text"
+  },
+  {
+   "id": 196,
+   "type": "text",
+   "bbox": [
+    0.94191,
+    0.06306,
+    0.97585,
+    0.08083
+   ],
+   "interactable": false,
+   "text": "Sign up",
+   "source": "dom:text"
+  },
+  {
+   "id": 197,
+   "type": "text",
+   "bbox": [
+    0.98333,
+    0.51743,
+    0.99306,
+    0.54444
+   ],
+   "interactable": false,
+   "text": "Give",
+   "source": "dom:text"
+  },
+  {
+   "id": 198,
+   "type": "text",
+   "bbox": [
+    0.98333,
+    0.45394,
+    0.99306,
+    0.51382
+   ],
+   "interactable": false,
+   "text": "Feedback",
+   "source": "dom:text"
+  },
+  {
+   "id": 199,
+   "type": "icon",
+   "bbox": [
+    0.9850694444444444,
+    0.014444444444444444,
+    0.9899305555555555,
+    0.022222222222222223
+   ],
+   "interactable": true,
+   "caption": "close banner",
+   "source": "review"
+  },
+  {
+   "id": 200,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.2733333333333333,
+    0.0375,
+    0.28888888888888886
+   ],
+   "interactable": true,
+   "text": "Images",
+   "source": "review"
+  },
+  {
+   "id": 201,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.30722222222222223,
+    0.0375,
+    0.3227777777777778
+   ],
+   "interactable": true,
+   "text": "Helm Charts",
+   "source": "review"
+  },
+  {
+   "id": 202,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.3411111111111111,
+    0.0375,
+    0.3566666666666667
+   ],
+   "interactable": true,
+   "text": "Sandbox Kits",
+   "source": "review"
+  },
+  {
+   "id": 203,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.375,
+    0.0375,
+    0.39055555555555554
+   ],
+   "interactable": true,
+   "text": "AI Models",
+   "source": "review"
+  },
+  {
+   "id": 204,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.4088888888888889,
+    0.0375,
+    0.42444444444444446
+   ],
+   "interactable": true,
+   "text": "Compose",
+   "source": "review"
+  },
+  {
+   "id": 205,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.5644444444444444,
+    0.0375,
+    0.58
+   ],
+   "interactable": true,
+   "text": "Docker Hardened Image",
+   "source": "review"
+  },
+  {
+   "id": 206,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.5983333333333334,
+    0.0375,
+    0.6138888888888889
+   ],
+   "interactable": true,
+   "text": "Docker Official Image",
+   "source": "review"
+  },
+  {
+   "id": 207,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.6322222222222222,
+    0.0375,
+    0.6477777777777778
+   ],
+   "interactable": true,
+   "text": "Verified Publisher",
+   "source": "review"
+  },
+  {
+   "id": 208,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.6661111111111111,
+    0.0375,
+    0.6816666666666666
+   ],
+   "interactable": true,
+   "text": "Sponsored OSS",
+   "source": "review"
+  },
+  {
+   "id": 209,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.7827777777777778,
+    0.0375,
+    0.7983333333333333
+   ],
+   "interactable": true,
+   "text": "Networking",
+   "source": "review"
+  },
+  {
+   "id": 210,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.8166666666666667,
+    0.0375,
+    0.8322222222222222
+   ],
+   "interactable": true,
+   "text": "Security",
+   "source": "review"
+  },
+  {
+   "id": 211,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.8505555555555555,
+    0.0375,
+    0.8661111111111112
+   ],
+   "interactable": true,
+   "text": "Languages & frameworks",
+   "source": "review"
+  },
+  {
+   "id": 212,
+   "type": "checkbox",
+   "bbox": [
+    0.027777777777777776,
+    0.8844444444444445,
+    0.0375,
+    0.9
+   ],
+   "interactable": true,
+   "text": "Integration & delivery",
+   "source": "review"
+  },
+  {
+   "id": 213,
+   "type": "text",
+   "bbox": [
+    0.21805555555555556,
+    0.8155555555555556,
+    0.3524305555555556,
+    0.8272222222222222
+   ],
+   "interactable": false,
+   "text": "term versions maintained by Canonical.",
+   "source": "review"
+  },
+  {
+   "id": 214,
+   "type": "text",
+   "bbox": [
+    0.09375,
+    0.06777777777777778,
+    0.10972222222222222,
+    0.0811111111111111
+   ],
+   "interactable": false,
+   "text": "HUB",
+   "source": "review"
+  }
+ ]
+}

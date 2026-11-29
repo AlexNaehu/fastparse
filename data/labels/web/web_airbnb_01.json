@@ -1,0 +1,1790 @@
+{
+ "image": "screens/web/web_airbnb_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Airbnb",
+  "url": "https://www.airbnb.com/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Text and links are accurate. Element 62 is a full-header container image, and the five category tab images (57-61) are boxed at about twice the size of the visible illustrations, so they are replaced with tight boxes.",
+   "deleted": 6,
+   "retexted": 0,
+   "added": 5
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.03333,
+    0.00889,
+    0.10417,
+    0.09778
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.28247,
+    0.03333,
+    0.32829,
+    0.07333
+   ],
+   "interactable": true,
+   "source": "dom:tab"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.35259,
+    0.03333,
+    0.4245,
+    0.07333
+   ],
+   "interactable": true,
+   "source": "dom:tab"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.44881,
+    0.03333,
+    0.51038,
+    0.07333
+   ],
+   "interactable": true,
+   "source": "dom:tab"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.53469,
+    0.03333,
+    0.62126,
+    0.07333
+   ],
+   "interactable": true,
+   "source": "dom:tab"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.64417,
+    0.03333,
+    0.71753,
+    0.07333
+   ],
+   "interactable": true,
+   "source": "dom:tab"
+  },
+  {
+   "id": 6,
+   "type": "input",
+   "bbox": [
+    0.22708,
+    0.15,
+    0.37592,
+    0.17
+   ],
+   "interactable": true,
+   "text": "Search destinations",
+   "source": "dom:input"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.40162,
+    0.11333,
+    0.59837,
+    0.18667
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.60184,
+    0.11333,
+    0.79514,
+    0.18667
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 9,
+   "type": "icon",
+   "bbox": [
+    0.75486,
+    0.12333,
+    0.78819,
+    0.17667
+   ],
+   "interactable": true,
+   "caption": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.81023,
+    0.03111,
+    0.89444,
+    0.07556
+   ],
+   "interactable": true,
+   "text": "Become a host",
+   "source": "dom:button"
+  },
+  {
+   "id": 11,
+   "type": "icon",
+   "bbox": [
+    0.90278,
+    0.03111,
+    0.93056,
+    0.07556
+   ],
+   "interactable": true,
+   "caption": "Log in or sign up",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "icon",
+   "bbox": [
+    0.93889,
+    0.03111,
+    0.96667,
+    0.07556
+   ],
+   "interactable": true,
+   "caption": "Main navigation menu",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.02222,
+    0.38111,
+    0.07928,
+    0.40111
+   ],
+   "interactable": true,
+   "text": "Popular",
+   "source": "dom:tab"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.07928,
+    0.38111,
+    0.1647,
+    0.40111
+   ],
+   "interactable": true,
+   "text": "Arts & culture",
+   "source": "dom:tab"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.1647,
+    0.38111,
+    0.21508,
+    0.40111
+   ],
+   "interactable": true,
+   "text": "Beach",
+   "source": "dom:tab"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.21508,
+    0.38111,
+    0.28478,
+    0.40111
+   ],
+   "interactable": true,
+   "text": "Mountains",
+   "source": "dom:tab"
+  },
+  {
+   "id": 17,
+   "type": "button",
+   "bbox": [
+    0.28478,
+    0.38111,
+    0.35112,
+    0.40111
+   ],
+   "interactable": true,
+   "text": "Outdoors",
+   "source": "dom:tab"
+  },
+  {
+   "id": 18,
+   "type": "button",
+   "bbox": [
+    0.35112,
+    0.38111,
+    0.43012,
+    0.40111
+   ],
+   "interactable": true,
+   "text": "Things to do",
+   "source": "dom:tab"
+  },
+  {
+   "id": 19,
+   "type": "button",
+   "bbox": [
+    0.43012,
+    0.38111,
+    0.55819,
+    0.40111
+   ],
+   "interactable": true,
+   "text": "Travel tips & inspiration",
+   "source": "dom:tab"
+  },
+  {
+   "id": 20,
+   "type": "button",
+   "bbox": [
+    0.55819,
+    0.38111,
+    0.70611,
+    0.40111
+   ],
+   "interactable": true,
+   "text": "Airbnb-friendly apartments",
+   "source": "dom:tab"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.03333,
+    0.45,
+    0.18426,
+    0.49
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.18981,
+    0.45,
+    0.34073,
+    0.49
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.34629,
+    0.45,
+    0.49721,
+    0.49
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.50277,
+    0.45,
+    0.6537,
+    0.49
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.65926,
+    0.45,
+    0.81018,
+    0.49
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.81573,
+    0.45,
+    0.96666,
+    0.49
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.03333,
+    0.51667,
+    0.18426,
+    0.55667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.18981,
+    0.51667,
+    0.34073,
+    0.55667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.34629,
+    0.51667,
+    0.49721,
+    0.55667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.50277,
+    0.51667,
+    0.6537,
+    0.55667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "link",
+   "bbox": [
+    0.65926,
+    0.51667,
+    0.81018,
+    0.55667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.81573,
+    0.51667,
+    0.96666,
+    0.55667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.03333,
+    0.58333,
+    0.18426,
+    0.62333
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.18981,
+    0.58333,
+    0.34073,
+    0.62333
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.34629,
+    0.58333,
+    0.49721,
+    0.62333
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.50277,
+    0.58333,
+    0.6537,
+    0.62333
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.65926,
+    0.58333,
+    0.81018,
+    0.62333
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "button",
+   "bbox": [
+    0.81573,
+    0.58333,
+    0.87802,
+    0.60333
+   ],
+   "interactable": true,
+   "text": "Show more",
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.03333,
+    0.76889,
+    0.0876,
+    0.78889
+   ],
+   "interactable": true,
+   "text": "Help Center",
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.03333,
+    0.80891,
+    0.15579,
+    0.82891
+   ],
+   "interactable": true,
+   "text": "Get help with a safety issue",
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.03333,
+    0.84892,
+    0.07322,
+    0.86892
+   ],
+   "interactable": true,
+   "text": "AirCover",
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.03333,
+    0.88894,
+    0.1055,
+    0.90894
+   ],
+   "interactable": true,
+   "text": "Travel insurance",
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.03333,
+    0.92896,
+    0.11891,
+    0.94896
+   ],
+   "interactable": true,
+   "text": "Anti-discrimination",
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "link",
+   "bbox": [
+    0.03333,
+    0.96898,
+    0.1125,
+    0.98898
+   ],
+   "interactable": true,
+   "text": "Disability support",
+   "source": "dom:a"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.34814,
+    0.76889,
+    0.42888,
+    0.78889
+   ],
+   "interactable": true,
+   "text": "Airbnb your home",
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "link",
+   "bbox": [
+    0.34814,
+    0.80891,
+    0.42606,
+    0.82891
+   ],
+   "interactable": true,
+   "text": "Airbnb your hotel",
+   "source": "dom:a"
+  },
+  {
+   "id": 47,
+   "type": "link",
+   "bbox": [
+    0.34814,
+    0.84892,
+    0.45331,
+    0.86892
+   ],
+   "interactable": true,
+   "text": "Airbnb your experience",
+   "source": "dom:a"
+  },
+  {
+   "id": 48,
+   "type": "link",
+   "bbox": [
+    0.34814,
+    0.88894,
+    0.4352,
+    0.90894
+   ],
+   "interactable": true,
+   "text": "Airbnb your service",
+   "source": "dom:a"
+  },
+  {
+   "id": 49,
+   "type": "link",
+   "bbox": [
+    0.34814,
+    0.92896,
+    0.43133,
+    0.94896
+   ],
+   "interactable": true,
+   "text": "AirCover for Hosts",
+   "source": "dom:a"
+  },
+  {
+   "id": 50,
+   "type": "link",
+   "bbox": [
+    0.34814,
+    0.96898,
+    0.43592,
+    0.98898
+   ],
+   "interactable": true,
+   "text": "Earnings Protection",
+   "source": "dom:a"
+  },
+  {
+   "id": 51,
+   "type": "link",
+   "bbox": [
+    0.66296,
+    0.76889,
+    0.76195,
+    0.78889
+   ],
+   "interactable": true,
+   "text": "2026 Summer Release",
+   "source": "dom:a"
+  },
+  {
+   "id": 52,
+   "type": "link",
+   "bbox": [
+    0.66296,
+    0.80891,
+    0.71192,
+    0.82891
+   ],
+   "interactable": true,
+   "text": "Newsroom",
+   "source": "dom:a"
+  },
+  {
+   "id": 53,
+   "type": "link",
+   "bbox": [
+    0.66296,
+    0.84892,
+    0.69824,
+    0.86892
+   ],
+   "interactable": true,
+   "text": "Careers",
+   "source": "dom:a"
+  },
+  {
+   "id": 54,
+   "type": "link",
+   "bbox": [
+    0.66296,
+    0.88894,
+    0.70393,
+    0.90894
+   ],
+   "interactable": true,
+   "text": "Investors",
+   "source": "dom:a"
+  },
+  {
+   "id": 55,
+   "type": "link",
+   "bbox": [
+    0.66296,
+    0.92896,
+    0.70744,
+    0.94896
+   ],
+   "interactable": true,
+   "text": "Gift cards",
+   "source": "dom:a"
+  },
+  {
+   "id": 56,
+   "type": "link",
+   "bbox": [
+    0.66296,
+    0.96898,
+    0.78953,
+    0.98898
+   ],
+   "interactable": true,
+   "text": "Airbnb.org emergency stays",
+   "source": "dom:a"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.32889,
+    0.24455,
+    0.36111
+   ],
+   "interactable": false,
+   "text": "Inspiration for future getaways",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.38111,
+    0.06816,
+    0.40111
+   ],
+   "interactable": false,
+   "text": "Popular",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.45,
+    0.07863,
+    0.47
+   ],
+   "interactable": false,
+   "text": "Cleveland",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.47,
+    0.09448,
+    0.49
+   ],
+   "interactable": false,
+   "text": "House rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.51667,
+    0.07133,
+    0.53667
+   ],
+   "interactable": false,
+   "text": "Chicago",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.53667,
+    0.09448,
+    0.55667
+   ],
+   "interactable": false,
+   "text": "House rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.58333,
+    0.10859,
+    0.60333
+   ],
+   "interactable": false,
+   "text": "Ho Chi Minh City",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.60333,
+    0.09641,
+    0.62333
+   ],
+   "interactable": false,
+   "text": "Condo rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.73,
+    0.07082,
+    0.75
+   ],
+   "interactable": false,
+   "text": "Support",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.76889,
+    0.0876,
+    0.78889
+   ],
+   "interactable": false,
+   "text": "Help Center",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.80891,
+    0.15579,
+    0.82891
+   ],
+   "interactable": false,
+   "text": "Get help with a safety issue",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.84892,
+    0.07322,
+    0.86892
+   ],
+   "interactable": false,
+   "text": "AirCover",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.88894,
+    0.1055,
+    0.90894
+   ],
+   "interactable": false,
+   "text": "Travel insurance",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.92896,
+    0.11891,
+    0.94896
+   ],
+   "interactable": false,
+   "text": "Anti-discrimination",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.96898,
+    0.1125,
+    0.98898
+   ],
+   "interactable": false,
+   "text": "Disability support",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.09039,
+    0.38111,
+    0.15359,
+    0.40111
+   ],
+   "interactable": false,
+   "text": "Arts & culture",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.17581,
+    0.38111,
+    0.20397,
+    0.40111
+   ],
+   "interactable": false,
+   "text": "Beach",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.18981,
+    0.45,
+    0.22435,
+    0.47
+   ],
+   "interactable": false,
+   "text": "London",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.18981,
+    0.47,
+    0.24086,
+    0.49
+   ],
+   "interactable": false,
+   "text": "Villa rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.18981,
+    0.51667,
+    0.22178,
+    0.53667
+   ],
+   "interactable": false,
+   "text": "Madrid",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.18981,
+    0.53667,
+    0.25289,
+    0.55667
+   ],
+   "interactable": false,
+   "text": "Condo rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.18981,
+    0.58333,
+    0.22293,
+    0.60333
+   ],
+   "interactable": false,
+   "text": "Detroit",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.18981,
+    0.60333,
+    0.26107,
+    0.62333
+   ],
+   "interactable": false,
+   "text": "Monthly Rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.22619,
+    0.38111,
+    0.27367,
+    0.40111
+   ],
+   "interactable": false,
+   "text": "Mountains",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.22708,
+    0.13,
+    0.25334,
+    0.14778
+   ],
+   "interactable": false,
+   "text": "Where",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.29589,
+    0.38111,
+    0.34001,
+    0.40111
+   ],
+   "interactable": false,
+   "text": "Outdoors",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.31302,
+    0.04333,
+    0.32482,
+    0.06333
+   ],
+   "interactable": false,
+   "text": "All",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.34629,
+    0.45,
+    0.39287,
+    0.47
+   ],
+   "interactable": false,
+   "text": "Galveston",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.34629,
+    0.47,
+    0.42887,
+    0.49
+   ],
+   "interactable": false,
+   "text": "Apartment rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.34629,
+    0.51667,
+    0.41555,
+    0.53667
+   ],
+   "interactable": false,
+   "text": "Daytona Beach",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.34629,
+    0.53667,
+    0.41755,
+    0.55667
+   ],
+   "interactable": false,
+   "text": "Monthly Rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.34629,
+    0.58333,
+    0.40604,
+    0.60333
+   ],
+   "interactable": false,
+   "text": "Albuquerque",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.34629,
+    0.60333,
+    0.41849,
+    0.62333
+   ],
+   "interactable": false,
+   "text": "Vacation rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.34814,
+    0.73,
+    0.38406,
+    0.75
+   ],
+   "interactable": false,
+   "text": "Hosting",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.34814,
+    0.76889,
+    0.42888,
+    0.78889
+   ],
+   "interactable": false,
+   "text": "Airbnb your home",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.34814,
+    0.80891,
+    0.42606,
+    0.82891
+   ],
+   "interactable": false,
+   "text": "Airbnb your hotel",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.34814,
+    0.84892,
+    0.45331,
+    0.86892
+   ],
+   "interactable": false,
+   "text": "Airbnb your experience",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.34814,
+    0.88894,
+    0.4352,
+    0.90894
+   ],
+   "interactable": false,
+   "text": "Airbnb your service",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.34814,
+    0.92896,
+    0.43133,
+    0.94896
+   ],
+   "interactable": false,
+   "text": "AirCover for Hosts",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.34814,
+    0.96898,
+    0.43592,
+    0.98898
+   ],
+   "interactable": false,
+   "text": "Earnings Protection",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.36223,
+    0.38111,
+    0.41901,
+    0.40111
+   ],
+   "interactable": false,
+   "text": "Things to do",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.39218,
+    0.04333,
+    0.4245,
+    0.06333
+   ],
+   "interactable": false,
+   "text": "Homes",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.41828,
+    0.13,
+    0.44146,
+    0.14778
+   ],
+   "interactable": false,
+   "text": "When",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.41828,
+    0.15,
+    0.46463,
+    0.17
+   ],
+   "interactable": false,
+   "text": "Add dates",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.44123,
+    0.38111,
+    0.54708,
+    0.40111
+   ],
+   "interactable": false,
+   "text": "Travel tips & inspiration",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.48075,
+    0.04333,
+    0.51038,
+    0.06333
+   ],
+   "interactable": false,
+   "text": "Hotels",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.50277,
+    0.45,
+    0.56784,
+    0.47
+   ],
+   "interactable": false,
+   "text": "St. Petersburg",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.50277,
+    0.47,
+    0.56584,
+    0.49
+   ],
+   "interactable": false,
+   "text": "Condo rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.50277,
+    0.51667,
+    0.52955,
+    0.53667
+   ],
+   "interactable": false,
+   "text": "Dubai",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.50277,
+    0.53667,
+    0.57497,
+    0.55667
+   ],
+   "interactable": false,
+   "text": "Vacation rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.50277,
+    0.58333,
+    0.57348,
+    0.60333
+   ],
+   "interactable": false,
+   "text": "Santo Domingo",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.50277,
+    0.60333,
+    0.57497,
+    0.62333
+   ],
+   "interactable": false,
+   "text": "Vacation rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.56525,
+    0.04333,
+    0.62126,
+    0.06333
+   ],
+   "interactable": false,
+   "text": "Experiences",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.5693,
+    0.38111,
+    0.695,
+    0.40111
+   ],
+   "interactable": false,
+   "text": "Airbnb-friendly apartments",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.61851,
+    0.13,
+    0.63708,
+    0.14778
+   ],
+   "interactable": false,
+   "text": "Who",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.61851,
+    0.15,
+    0.6698,
+    0.17
+   ],
+   "interactable": false,
+   "text": "Add guests",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.65926,
+    0.45,
+    0.69193,
+    0.47
+   ],
+   "interactable": false,
+   "text": "Athens",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.65926,
+    0.47,
+    0.7204,
+    0.49
+   ],
+   "interactable": false,
+   "text": "House rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.65926,
+    0.51667,
+    0.71196,
+    0.53667
+   ],
+   "interactable": false,
+   "text": "Gulf Shores",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.65926,
+    0.53667,
+    0.74184,
+    0.55667
+   ],
+   "interactable": false,
+   "text": "Apartment rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.65926,
+    0.58333,
+    0.68901,
+    0.60333
+   ],
+   "interactable": false,
+   "text": "Destin",
+   "source": "dom:text"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.65926,
+    0.60333,
+    0.71031,
+    0.62333
+   ],
+   "interactable": false,
+   "text": "Villa rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.66296,
+    0.73,
+    0.69418,
+    0.75
+   ],
+   "interactable": false,
+   "text": "Airbnb",
+   "source": "dom:text"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.66296,
+    0.76889,
+    0.76195,
+    0.78889
+   ],
+   "interactable": false,
+   "text": "2026 Summer Release",
+   "source": "dom:text"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.66296,
+    0.80891,
+    0.71192,
+    0.82891
+   ],
+   "interactable": false,
+   "text": "Newsroom",
+   "source": "dom:text"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.66296,
+    0.84892,
+    0.69824,
+    0.86892
+   ],
+   "interactable": false,
+   "text": "Careers",
+   "source": "dom:text"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.66296,
+    0.88894,
+    0.70393,
+    0.90894
+   ],
+   "interactable": false,
+   "text": "Investors",
+   "source": "dom:text"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.66296,
+    0.92896,
+    0.70744,
+    0.94896
+   ],
+   "interactable": false,
+   "text": "Gift cards",
+   "source": "dom:text"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.66296,
+    0.96898,
+    0.78953,
+    0.98898
+   ],
+   "interactable": false,
+   "text": "Airbnb.org emergency stays",
+   "source": "dom:text"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.6789,
+    0.04333,
+    0.71753,
+    0.06333
+   ],
+   "interactable": false,
+   "text": "Services",
+   "source": "dom:text"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.81573,
+    0.45,
+    0.85628,
+    0.47
+   ],
+   "interactable": false,
+   "text": "San Juan",
+   "source": "dom:text"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.81573,
+    0.47,
+    0.88793,
+    0.49
+   ],
+   "interactable": false,
+   "text": "Vacation rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.81573,
+    0.51667,
+    0.86178,
+    0.53667
+   ],
+   "interactable": false,
+   "text": "San Diego",
+   "source": "dom:text"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.81573,
+    0.53667,
+    0.87688,
+    0.55667
+   ],
+   "interactable": false,
+   "text": "House rentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.81573,
+    0.58333,
+    0.86691,
+    0.60333
+   ],
+   "interactable": false,
+   "text": "Show more",
+   "source": "dom:text"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.81857,
+    0.04333,
+    0.88611,
+    0.06333
+   ],
+   "interactable": false,
+   "text": "Become a host",
+   "source": "dom:text"
+  },
+  {
+   "id": 133,
+   "type": "image",
+   "bbox": [
+    0.2833333333333333,
+    0.03166666666666667,
+    0.30451388888888886,
+    0.07444444444444444
+   ],
+   "interactable": false,
+   "caption": "globe",
+   "source": "review"
+  },
+  {
+   "id": 134,
+   "type": "image",
+   "bbox": [
+    0.3545138888888889,
+    0.03388888888888889,
+    0.38506944444444446,
+    0.07166666666666667
+   ],
+   "interactable": false,
+   "caption": "house",
+   "source": "review"
+  },
+  {
+   "id": 135,
+   "type": "image",
+   "bbox": [
+    0.44895833333333335,
+    0.030555555555555555,
+    0.4736111111111111,
+    0.07388888888888889
+   ],
+   "interactable": false,
+   "caption": "luggage cart",
+   "source": "review"
+  },
+  {
+   "id": 136,
+   "type": "image",
+   "bbox": [
+    0.5381944444444444,
+    0.03388888888888889,
+    0.55625,
+    0.07388888888888889
+   ],
+   "interactable": false,
+   "caption": "hot air balloon",
+   "source": "review"
+  },
+  {
+   "id": 137,
+   "type": "image",
+   "bbox": [
+    0.6458333333333334,
+    0.03722222222222222,
+    0.6715277777777777,
+    0.07
+   ],
+   "interactable": false,
+   "caption": "service bell",
+   "source": "review"
+  }
+ ]
+}

@@ -1,0 +1,1019 @@
+{
+ "image": "screens/web/web_usps_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "USPS",
+  "url": "https://www.usps.com/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Mostly accurate. The three service icons (17,19,21) have boxes about half the icon height, the header search control is labeled as a link with invisible text, and the red floating scroll-down button is missing and covers the start of two text lines.",
+   "deleted": 4,
+   "retexted": 2,
+   "added": 5
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.5836,
+    0,
+    0.64906,
+    0.04056
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.65101,
+    0,
+    0.72318,
+    0.04056
+   ],
+   "interactable": true,
+   "text": "Locations",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.72513,
+    0,
+    0.79142,
+    0.04056
+   ],
+   "interactable": true,
+   "text": "Support",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.79337,
+    0,
+    0.89299,
+    0.04056
+   ],
+   "interactable": true,
+   "text": "Informed Delivery",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.89494,
+    0.00667,
+    0.97721,
+    0.04056
+   ],
+   "interactable": true,
+   "text": "Register / Sign In",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.05021,
+    0.19333,
+    0.08799
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.19528,
+    0.04056,
+    0.31028,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Quick Tools",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.31223,
+    0.04056,
+    0.39656,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Send",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.39851,
+    0.04056,
+    0.48285,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Receive",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.4848,
+    0.04056,
+    0.58446,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Shop",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.58641,
+    0.04056,
+    0.70141,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Business",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.70336,
+    0.04056,
+    0.82602,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "International",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.82797,
+    0.04056,
+    0.91997,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.10417,
+    0.35799,
+    0.19119,
+    0.40687
+   ],
+   "interactable": true,
+   "text": "Order Now",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "input",
+   "bbox": [
+    0.10417,
+    0.66521,
+    0.38194,
+    0.71188
+   ],
+   "interactable": true,
+   "text": "Search USPS.com or Enter Tracking Number(s)",
+   "source": "dom:input"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.38125,
+    0.66854,
+    0.41597,
+    0.71076
+   ],
+   "interactable": true,
+   "text": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.52549,
+    0.62687,
+    0.60922,
+    0.6491
+   ],
+   "interactable": true,
+   "text": "Click-N-Ship\u00ae",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.6469,
+    0.62687,
+    0.75935,
+    0.6491
+   ],
+   "interactable": true,
+   "text": "Stamps & Supplies",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.78194,
+    0.62687,
+    0.89583,
+    0.67132
+   ],
+   "interactable": true,
+   "text": "Informed Delivery\u00ae",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.15829,
+    0.89687,
+    0.29201,
+    0.94799
+   ],
+   "interactable": true,
+   "text": "See All Dates",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "button",
+   "bbox": [
+    0.97153,
+    0.35,
+    1,
+    0.65
+   ],
+   "interactable": true,
+   "text": "Feedback",
+   "source": "dom:button"
+  },
+  {
+   "id": 21,
+   "type": "image",
+   "bbox": [
+    0.02083,
+    0.05021,
+    0.17607,
+    0.08014
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.10417,
+    0.22799,
+    0.27511,
+    0.27132
+   ],
+   "interactable": false,
+   "text": "Holiday Supplies",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.10417,
+    0.29354,
+    0.42764,
+    0.31576
+   ],
+   "interactable": false,
+   "text": "Get boxes, bubble wrap, tape, and more to pack and ship your",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.10417,
+    0.31799,
+    0.31354,
+    0.34021
+   ],
+   "interactable": false,
+   "text": "holiday cheer off in no time. Order early!",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.10417,
+    0.61743,
+    0.37007,
+    0.66076
+   ],
+   "interactable": false,
+   "text": "Search or Track Packages",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.11875,
+    0.37132,
+    0.17661,
+    0.39354
+   ],
+   "interactable": false,
+   "text": "Order Now",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.15829,
+    0.82243,
+    0.27147,
+    0.84576
+   ],
+   "interactable": false,
+   "text": "Ship-By Dates* for",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.15829,
+    0.8491,
+    0.29201,
+    0.87243
+   ],
+   "interactable": false,
+   "text": "December 25 Delivery",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.18966,
+    0.91132,
+    0.26064,
+    0.93354
+   ],
+   "interactable": false,
+   "text": "See All Dates",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.22286,
+    0.05389,
+    0.27852,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Quick Tools",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.34222,
+    0.05389,
+    0.36656,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Send",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.42184,
+    0.05389,
+    0.45951,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Receive",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.46847,
+    0.91326,
+    0.58065,
+    0.93354
+   ],
+   "interactable": false,
+   "text": "Class Mail \u00ae & USPS",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.47893,
+    0.93326,
+    0.5702,
+    0.95354
+   ],
+   "interactable": false,
+   "text": "Ground Advantage \u00ae",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.48733,
+    0.89465,
+    0.56181,
+    0.91354
+   ],
+   "interactable": false,
+   "text": "st Day to Ship",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.50071,
+    0.82132,
+    0.54842,
+    0.84021
+   ],
+   "interactable": false,
+   "text": "December",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.51412,
+    0.84576,
+    0.535,
+    0.8891
+   ],
+   "interactable": false,
+   "text": "17",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.52237,
+    0.05389,
+    0.54689,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Shop",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.52431,
+    0.65799,
+    0.61042,
+    0.68021
+   ],
+   "interactable": false,
+   "text": "Pay for and print",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.52549,
+    0.62576,
+    0.60301,
+    0.6491
+   ],
+   "interactable": false,
+   "text": "Click-N-Ship",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.52686,
+    0.68243,
+    0.60787,
+    0.70465
+   ],
+   "interactable": false,
+   "text": "shipping labels.",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.60301,
+    0.62271,
+    0.60922,
+    0.64049
+   ],
+   "interactable": false,
+   "text": "\u00ae",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.61164,
+    0.01667,
+    0.63656,
+    0.03
+   ],
+   "interactable": false,
+   "text": "English",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.62225,
+    0.05389,
+    0.66557,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Business",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.62595,
+    0.89465,
+    0.70043,
+    0.91354
+   ],
+   "interactable": false,
+   "text": "Last Day to Ship",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.63337,
+    0.91326,
+    0.69301,
+    0.93354
+   ],
+   "interactable": false,
+   "text": "Priority Mail \u00ae",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.63933,
+    0.82132,
+    0.68704,
+    0.84021
+   ],
+   "interactable": false,
+   "text": "December",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.6469,
+    0.62576,
+    0.75935,
+    0.6491
+   ],
+   "interactable": false,
+   "text": "Stamps & Supplies",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.65203,
+    0.84576,
+    0.67435,
+    0.8891
+   ],
+   "interactable": false,
+   "text": "18",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.65735,
+    0.70688,
+    0.7489,
+    0.7291
+   ],
+   "interactable": false,
+   "text": "Postcard Stamps:",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.65796,
+    0.65799,
+    0.69733,
+    0.68021
+   ],
+   "interactable": false,
+   "text": "Forever",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.6774,
+    0.01667,
+    0.71068,
+    0.03
+   ],
+   "interactable": false,
+   "text": "Locations",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.68801,
+    0.68243,
+    0.71824,
+    0.70465
+   ],
+   "interactable": false,
+   "text": "$0.82",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.6881,
+    0.73132,
+    0.71815,
+    0.75354
+   ],
+   "interactable": false,
+   "text": "$0.65",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.69733,
+    0.65576,
+    0.70289,
+    0.67243
+   ],
+   "interactable": false,
+   "text": "\u00ae",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.70597,
+    0.65799,
+    0.74829,
+    0.68021
+   ],
+   "interactable": false,
+   "text": "Stamps:",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.72891,
+    0.91326,
+    0.82782,
+    0.93354
+   ],
+   "interactable": false,
+   "text": "Priority Mail \u00ae Express",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.73456,
+    0.05389,
+    0.79481,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "International",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.74112,
+    0.89465,
+    0.8156,
+    0.91354
+   ],
+   "interactable": false,
+   "text": "Last Day to Ship",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.75152,
+    0.01667,
+    0.77892,
+    0.03
+   ],
+   "interactable": false,
+   "text": "Support",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.7545,
+    0.82132,
+    0.80221,
+    0.84021
+   ],
+   "interactable": false,
+   "text": "December",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.76717,
+    0.84576,
+    0.78955,
+    0.8891
+   ],
+   "interactable": false,
+   "text": "19",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.78301,
+    0.68021,
+    0.89477,
+    0.70243
+   ],
+   "interactable": false,
+   "text": "Digitally preview your",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.80138,
+    0.70465,
+    0.8764,
+    0.72688
+   ],
+   "interactable": false,
+   "text": "incoming mail.",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.81076,
+    0.64799,
+    0.8608,
+    0.67132
+   ],
+   "interactable": false,
+   "text": "Delivery",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.81143,
+    0.62576,
+    0.86635,
+    0.6491
+   ],
+   "interactable": false,
+   "text": "Informed",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.81976,
+    0.01667,
+    0.88049,
+    0.03
+   ],
+   "interactable": false,
+   "text": "Informed Delivery",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.8608,
+    0.64493,
+    0.86701,
+    0.66271
+   ],
+   "interactable": false,
+   "text": "\u00ae",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.86305,
+    0.05389,
+    0.88487,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Help",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.90744,
+    0.01667,
+    0.96471,
+    0.03
+   ],
+   "interactable": false,
+   "text": "Register / Sign In",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.97986,
+    0.46292,
+    0.99167,
+    0.5371
+   ],
+   "interactable": false,
+   "text": "Feedback",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "icon",
+   "bbox": [
+    0.4583333333333333,
+    0.8666666666666667,
+    0.5,
+    0.9333333333333333
+   ],
+   "interactable": true,
+   "caption": "scroll down",
+   "source": "review"
+  },
+  {
+   "id": 73,
+   "type": "icon",
+   "bbox": [
+    0.9322916666666666,
+    0.05333333333333334,
+    0.9465277777777777,
+    0.07555555555555556
+   ],
+   "interactable": true,
+   "caption": "search",
+   "source": "review"
+  },
+  {
+   "id": 74,
+   "type": "icon",
+   "bbox": [
+    0.5534722222222223,
+    0.5655555555555556,
+    0.58125,
+    0.61
+   ],
+   "interactable": true,
+   "caption": "printer (Click-N-Ship)",
+   "source": "review"
+  },
+  {
+   "id": 75,
+   "type": "icon",
+   "bbox": [
+    0.6895833333333333,
+    0.5655555555555556,
+    0.7173611111111111,
+    0.61
+   ],
+   "interactable": true,
+   "caption": "stamp (Stamps & Supplies)",
+   "source": "review"
+  },
+  {
+   "id": 76,
+   "type": "icon",
+   "bbox": [
+    0.825,
+    0.5688888888888889,
+    0.8527777777777777,
+    0.6061111111111112
+   ],
+   "interactable": true,
+   "caption": "mail carrier (Informed Delivery)",
+   "source": "review"
+  }
+ ]
+}

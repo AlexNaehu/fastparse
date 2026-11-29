@@ -16,8 +16,10 @@ CRAFT text finder), the icon captioner about 20%, the detector about 3%.
 ```bash
 uv venv --python 3.12 .venv
 uv pip install --python .venv/bin/python -r requirements.txt -e .
+.venv/bin/python -m playwright install chromium   # only for tools/capture_web.py and its test
 .venv/bin/python scripts/setup_third_party.py     # pinned OmniParser + V2 weights (~1.1 GB)
 .venv/bin/python scripts/fetch_weights.py         # team checkpoints from Hugging Face (needs access)
+.venv/bin/python scripts/fetch_weights.py --screens # test-split screenshots into data/screens/ (needs access)
 .venv/bin/fastparse-eval --pipeline omniparser_v2 --split dev --limit 2 --repeats 1
 .venv/bin/python -m pytest -q tests
 ```
@@ -42,11 +44,17 @@ scripts/                   reusable tools
   gpu_profile.sh           full setup + GPU speed profile on a Linux CUDA machine
   check_detector.py        what a detector checkpoint really is (classes, arch, GFLOPs)
   import_omniparser_samples.py  adds OmniParser's sample screenshots as the dev split
+  import_desktop_datasets.py    adds Linux/Windows test screenshots from public datasets (OS-Atlas, Aria-UI, GUI-360)
+  set_complexity.py        fills in each screenshot's complexity bucket from the baseline's element count
   make_tables.py           results JSON -> LaTeX tables
 experiments/               training notebooks and one-off studies; not imported by fastparse
   phase1/                  the studies behind docs/phase1_report.md
   distill/                 distilled detector: Colab notebook, how to share its weights
-tools/                     data collection (macOS): screenshots + draft labels, interaction recordings
+tools/                     data collection: screenshots + draft labels, interaction recordings
+  capture.py               macOS window + accessibility-tree labels
+  capture_web.py           web page in headless Chromium + DOM labels (dom_labels.js); page lists in data/web_pages*.tsv
+  draw_labels.py           label boxes over a screenshot, for checking by eye
+  apply_label_fixes.py     applies review fixes (data/labels/review.json) to draft labels
 tests/                     pytest
 data/                      manifest.json, screens/, labels/, sequences/
 results/                   one JSON per eval run

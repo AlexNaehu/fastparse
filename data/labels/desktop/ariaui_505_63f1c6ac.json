@@ -1,0 +1,570 @@
+{
+ "image": "screens/desktop/ariaui_505_63f1c6ac.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "LibreOffice",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "Aria-UI/Aria-UI_Data",
+  "file": "505_63f1c6ac-cb15-4094-a5d2-509fe3106db3.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "LibreOffice Writer with the modal 'Select Your Preferred User Interface' dialog (background dimmed). Background toolbar buttons are ~26px above their icons and status texts ~25px high, so they are deleted with the duplicate menu bar (19-29), hidden-terminal leak (0-5) and the over-wide sidebar 'Styles' text; the dimmed Styles sidebar can stay unlabeled. Dialog is mostly right: the 2-line description needs splitting, and title, close and preview image are added.",
+   "deleted": 74,
+   "retexted": 0,
+   "added": 8
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "menu",
+   "bbox": [
+    0.0515625,
+    0.0,
+    0.1453125,
+    0.025
+   ],
+   "interactable": true,
+   "text": "LibreOffice Writer",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 1,
+   "type": "menu",
+   "bbox": [
+    0.9447916666666667,
+    0.0,
+    1.0,
+    0.025
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 2,
+   "type": "menu",
+   "bbox": [
+    0.0,
+    0.05925925925925926,
+    0.020833333333333332,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "File",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 3,
+   "type": "menu",
+   "bbox": [
+    0.020833333333333332,
+    0.05925925925925926,
+    0.043229166666666666,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Edit",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 4,
+   "type": "menu",
+   "bbox": [
+    0.043229166666666666,
+    0.05925925925925926,
+    0.06875,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "View",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 5,
+   "type": "menu",
+   "bbox": [
+    0.06875,
+    0.05925925925925926,
+    0.09739583333333333,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Insert",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 6,
+   "type": "menu",
+   "bbox": [
+    0.09739583333333333,
+    0.05925925925925926,
+    0.13177083333333334,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Format",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 7,
+   "type": "menu",
+   "bbox": [
+    0.13177083333333334,
+    0.05925925925925926,
+    0.1609375,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Styles",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 8,
+   "type": "menu",
+   "bbox": [
+    0.1609375,
+    0.05925925925925926,
+    0.18854166666666666,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Table",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 9,
+   "type": "menu",
+   "bbox": [
+    0.18854166666666666,
+    0.05925925925925926,
+    0.215625,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Form",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 10,
+   "type": "menu",
+   "bbox": [
+    0.215625,
+    0.05925925925925926,
+    0.24270833333333333,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Tools",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 11,
+   "type": "menu",
+   "bbox": [
+    0.24270833333333333,
+    0.05925925925925926,
+    0.2791666666666667,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Window",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 12,
+   "type": "menu",
+   "bbox": [
+    0.2791666666666667,
+    0.05925925925925926,
+    0.30364583333333334,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 13,
+   "type": "other",
+   "bbox": [
+    0.7807291666666667,
+    0.1685185185185185,
+    0.7869791666666667,
+    0.9574074074074074
+   ],
+   "interactable": true,
+   "caption": "Vertical scroll bar",
+   "source": "atspi:scroll-bar"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.9760416666666667,
+    0.15833333333333333,
+    0.9947916666666666,
+    0.18981481481481483
+   ],
+   "interactable": true,
+   "caption": "Menu",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.959375,
+    0.18796296296296297,
+    0.96875,
+    0.21944444444444444
+   ],
+   "interactable": true,
+   "caption": "Menu",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 16,
+   "type": "checkbox",
+   "bbox": [
+    0.7947916666666667,
+    0.9185185185185185,
+    0.9708333333333333,
+    0.9388888888888889
+   ],
+   "interactable": true,
+   "text": "Show previews",
+   "source": "atspi:check-box"
+  },
+  {
+   "id": 17,
+   "type": "input",
+   "bbox": [
+    0.021354166666666667,
+    0.1648148148148148,
+    0.7078125,
+    0.18888888888888888
+   ],
+   "interactable": true,
+   "caption": "Help us make LibreOffice even better!",
+   "source": "atspi:text"
+  },
+  {
+   "id": 18,
+   "type": "button",
+   "bbox": [
+    0.7109375,
+    0.1574074074074074,
+    0.771875,
+    0.18888888888888888
+   ],
+   "interactable": true,
+   "caption": "Get involved",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 19,
+   "type": "input",
+   "bbox": [
+    0.0020833333333333333,
+    0.12037037037037036,
+    0.08854166666666667,
+    0.15185185185185185
+   ],
+   "interactable": true,
+   "caption": "Default Paragraph Style",
+   "source": "atspi:text"
+  },
+  {
+   "id": 20,
+   "type": "input",
+   "bbox": [
+    0.14583333333333334,
+    0.12037037037037036,
+    0.2421875,
+    0.15185185185185185
+   ],
+   "interactable": true,
+   "caption": "Liberation Serif",
+   "source": "atspi:text"
+  },
+  {
+   "id": 21,
+   "type": "input",
+   "bbox": [
+    0.26510416666666664,
+    0.12037037037037036,
+    0.2989583333333333,
+    0.15185185185185185
+   ],
+   "interactable": true,
+   "caption": "12 pt",
+   "source": "atspi:text"
+  },
+  {
+   "id": 22,
+   "type": "checkbox",
+   "bbox": [
+    0.33489583333333334,
+    0.40925925925925927,
+    0.41041666666666665,
+    0.42962962962962964
+   ],
+   "interactable": true,
+   "text": "Standard Toolbar",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 23,
+   "type": "checkbox",
+   "bbox": [
+    0.33489583333333334,
+    0.4324074074074074,
+    0.37604166666666666,
+    0.4527777777777778
+   ],
+   "interactable": true,
+   "text": "Tabbed",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 24,
+   "type": "checkbox",
+   "bbox": [
+    0.33489583333333334,
+    0.45925925925925926,
+    0.39895833333333336,
+    0.47962962962962963
+   ],
+   "interactable": true,
+   "text": "Single Toolbar",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 25,
+   "type": "checkbox",
+   "bbox": [
+    0.33489583333333334,
+    0.4824074074074074,
+    0.3765625,
+    0.5027777777777778
+   ],
+   "interactable": true,
+   "text": "Sidebar",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 26,
+   "type": "checkbox",
+   "bbox": [
+    0.33489583333333334,
+    0.5055555555555555,
+    0.409375,
+    0.5259259259259259
+   ],
+   "interactable": true,
+   "text": "Tabbed Compact",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 27,
+   "type": "checkbox",
+   "bbox": [
+    0.33489583333333334,
+    0.5287037037037037,
+    0.42552083333333335,
+    0.549074074074074
+   ],
+   "interactable": true,
+   "text": "Groupedbar Compact",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 28,
+   "type": "checkbox",
+   "bbox": [
+    0.33489583333333334,
+    0.5518518518518518,
+    0.40989583333333335,
+    0.5722222222222222
+   ],
+   "interactable": true,
+   "text": "Contextual Single",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.32864583333333336,
+    0.38796296296296295,
+    0.36822916666666666,
+    0.40370370370370373
+   ],
+   "interactable": false,
+   "text": "UI variants",
+   "source": "atspi:label"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.43802083333333336,
+    0.38796296296296295,
+    0.4671875,
+    0.40370370370370373
+   ],
+   "interactable": false,
+   "text": "Preview",
+   "source": "atspi:label"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.44114583333333335,
+    0.6398148148148148,
+    0.51875,
+    0.6712962962962963
+   ],
+   "interactable": true,
+   "caption": "Apply to All",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 32,
+   "type": "button",
+   "bbox": [
+    0.5208333333333334,
+    0.6398148148148148,
+    0.5984375,
+    0.6712962962962963
+   ],
+   "interactable": true,
+   "caption": "Apply to Writer",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 33,
+   "type": "button",
+   "bbox": [
+    0.6005208333333333,
+    0.6398148148148148,
+    0.678125,
+    0.6712962962962963
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 34,
+   "type": "icon",
+   "bbox": [
+    0.6708333333333333,
+    0.3592592592592593,
+    0.675,
+    0.36666666666666664
+   ],
+   "interactable": true,
+   "caption": "close dialog",
+   "source": "review"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.4322916666666667,
+    0.3574074074074074,
+    0.5677083333333334,
+    0.3685185185185185
+   ],
+   "interactable": false,
+   "text": "Select Your Preferred User Interface",
+   "source": "review"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.44427083333333334,
+    0.537962962962963,
+    0.659375,
+    0.5518518518518518
+   ],
+   "interactable": false,
+   "text": "The Contextual Single interface shows functions in a single-line",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.44427083333333334,
+    0.5537037037037037,
+    0.5854166666666667,
+    0.5675925925925925
+   ],
+   "interactable": false,
+   "text": "toolbar with context-dependent content.",
+   "source": "review"
+  },
+  {
+   "id": 38,
+   "type": "image",
+   "bbox": [
+    0.4510416666666667,
+    0.4212962962962963,
+    0.6666666666666666,
+    0.5148148148148148
+   ],
+   "interactable": false,
+   "caption": "UI preview",
+   "source": "review"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.459375,
+    0.649074074074074,
+    0.5,
+    0.662962962962963
+   ],
+   "interactable": false,
+   "text": "Apply to All",
+   "source": "review"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.5375,
+    0.649074074074074,
+    0.5911458333333334,
+    0.662962962962963
+   ],
+   "interactable": false,
+   "text": "Apply to Writer",
+   "source": "review"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.6296875,
+    0.649074074074074,
+    0.6489583333333333,
+    0.6601851851851852
+   ],
+   "interactable": false,
+   "text": "Close",
+   "source": "review"
+  }
+ ]
+}

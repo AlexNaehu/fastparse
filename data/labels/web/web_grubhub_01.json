@@ -1,0 +1,211 @@
+{
+ "image": "screens/web/web_grubhub_01.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Grubhub",
+  "url": "https://www.grubhub.com/",
+  "scale": 1,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Sparse page with accurate labels. The location arrow next to the address field is a clickable 'use my location' button but is labeled as a non-interactable icon with no caption.",
+   "deleted": 1,
+   "retexted": 0,
+   "added": 1
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.01667,
+    0.02091,
+    0.09853,
+    0.05132
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.85,
+    0.01574,
+    0.91354,
+    0.05648
+   ],
+   "interactable": true,
+   "text": "Login",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.91979,
+    0.01574,
+    0.98333,
+    0.05648
+   ],
+   "interactable": true,
+   "text": "Sign up",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "input",
+   "bbox": [
+    0.0724,
+    0.34167,
+    0.30815,
+    0.38611
+   ],
+   "interactable": true,
+   "text": "Enter your address or zip code",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.34045,
+    0.34074,
+    0.43349,
+    0.38519
+   ],
+   "interactable": true,
+   "text": "See what's nearby",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "image",
+   "bbox": [
+    0.01667,
+    0.02091,
+    0.09853,
+    0.05132
+   ],
+   "interactable": false,
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "image",
+   "bbox": [
+    0.20885,
+    0.7,
+    0.48333,
+    0.98383
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 7,
+   "type": "image",
+   "bbox": [
+    0.51667,
+    0.7,
+    0.79115,
+    0.98383
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 8,
+   "type": "image",
+   "bbox": [
+    0.93151,
+    0.86944,
+    0.98359,
+    0.96204
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 9,
+   "type": "text",
+   "bbox": [
+    0.0724,
+    0.24907,
+    0.36104,
+    0.29815
+   ],
+   "interactable": false,
+   "text": "The food you love, delivered",
+   "source": "dom:text"
+  },
+  {
+   "id": 10,
+   "type": "text",
+   "bbox": [
+    0.35138,
+    0.35362,
+    0.42255,
+    0.37214
+   ],
+   "interactable": false,
+   "text": "See what's nearby",
+   "source": "dom:text"
+  },
+  {
+   "id": 11,
+   "type": "text",
+   "bbox": [
+    0.87263,
+    0.02778,
+    0.89091,
+    0.04444
+   ],
+   "interactable": false,
+   "text": "Login",
+   "source": "dom:text"
+  },
+  {
+   "id": 12,
+   "type": "text",
+   "bbox": [
+    0.93374,
+    0.85463,
+    0.98136,
+    0.86852
+   ],
+   "interactable": false,
+   "text": "Order in the App",
+   "source": "dom:text"
+  },
+  {
+   "id": 13,
+   "type": "text",
+   "bbox": [
+    0.93901,
+    0.02778,
+    0.96411,
+    0.04444
+   ],
+   "interactable": false,
+   "text": "Sign up",
+   "source": "dom:text"
+  },
+  {
+   "id": 14,
+   "type": "icon",
+   "bbox": [
+    0.3151041666666667,
+    0.3425925925925926,
+    0.33177083333333335,
+    0.3851851851851852
+   ],
+   "interactable": true,
+   "caption": "use current location",
+   "source": "review"
+  }
+ ]
+}

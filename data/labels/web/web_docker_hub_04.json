@@ -1,0 +1,1365 @@
+{
+ "image": "screens/web/web_docker_hub_04.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Docker Hub",
+  "url": "https://hub.docker.com/_/postgres",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Docker Hub postgres page with cookie banner; boxes are well aligned. Most link elements (Claim credits, README/feedback/roadmap URLs, help links, tag-row links) and the search button carry empty text; the 'HUB' text box is far too narrow; the banner close X is typed as text instead of an icon.",
+   "deleted": 2,
+   "retexted": 12,
+   "added": 2
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.55818,
+    0.01,
+    0.63092,
+    0.02556
+   ],
+   "interactable": true,
+   "text": "Claim credits",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.01736,
+    0.06278,
+    0.11021,
+    0.08167
+   ],
+   "interactable": true,
+   "text": "HUB",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.5,
+    0.04972,
+    0.75456,
+    0.09472
+   ],
+   "interactable": true,
+   "text": "Search Docker Hub",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "icon",
+   "bbox": [
+    0.76011,
+    0.05,
+    0.78789,
+    0.09444
+   ],
+   "interactable": true,
+   "caption": "Click to chat with Gordon",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "icon",
+   "bbox": [
+    0.79345,
+    0.05222,
+    0.81845,
+    0.09222
+   ],
+   "interactable": true,
+   "caption": "Help",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "icon",
+   "bbox": [
+    0.824,
+    0.05222,
+    0.849,
+    0.09222
+   ],
+   "interactable": true,
+   "caption": "System theme",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "icon",
+   "bbox": [
+    0.85456,
+    0.05222,
+    0.87956,
+    0.09222
+   ],
+   "interactable": true,
+   "caption": "Docker Suite",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.88511,
+    0.05194,
+    0.92956,
+    0.0925
+   ],
+   "interactable": true,
+   "text": "Sign in",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.93511,
+    0.05194,
+    0.98264,
+    0.0925
+   ],
+   "interactable": true,
+   "text": "Sign up",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.02778,
+    0.14667,
+    0.06122,
+    0.16444
+   ],
+   "interactable": true,
+   "text": "Explore",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.07654,
+    0.14667,
+    0.14488,
+    0.16444
+   ],
+   "interactable": true,
+   "text": "Official Images",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.13333,
+    0.29333,
+    0.22415,
+    0.32
+   ],
+   "interactable": true,
+   "text": "DATABASES & STORAGE",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.02778,
+    0.35333,
+    0.09147,
+    0.40667
+   ],
+   "interactable": true,
+   "text": "Overview",
+   "source": "dom:tab"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.09147,
+    0.35333,
+    0.15397,
+    0.40667
+   ],
+   "interactable": true,
+   "text": "Tags",
+   "source": "dom:tab"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.09087,
+    0.49556,
+    0.44108,
+    0.51333
+   ],
+   "interactable": true,
+   "text": "https://github.com/docker-library/docs/tree/master/postgres/README.md",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.48733,
+    0.49556,
+    0.61878,
+    0.51333
+   ],
+   "interactable": true,
+   "text": "docker/hub-feedback#238",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.05069,
+    0.51778,
+    0.16127,
+    0.53556
+   ],
+   "interactable": true,
+   "text": "docker/roadmap#475",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.07292,
+    0.63443,
+    0.2438,
+    0.6522
+   ],
+   "interactable": true,
+   "text": "the PostgreSQL Docker Community",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.07292,
+    0.70554,
+    0.21494,
+    0.72332
+   ],
+   "interactable": true,
+   "text": "the Docker Community Slack",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.21966,
+    0.70554,
+    0.28572,
+    0.72332
+   ],
+   "interactable": true,
+   "text": "Server Fault",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.29044,
+    0.70554,
+    0.35816,
+    0.72332
+   ],
+   "interactable": true,
+   "text": "Unix & Linux",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.37472,
+    0.70554,
+    0.45507,
+    0.72332
+   ],
+   "interactable": true,
+   "text": "Stack Overflow",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.07292,
+    0.83108,
+    0.40741,
+    0.8533
+   ],
+   "interactable": true,
+   "text": "19.0 , 19 , latest , 19.0-trixie , 19-trixie , trixie",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.07292,
+    0.88052,
+    0.32046,
+    0.90274
+   ],
+   "interactable": true,
+   "text": "19.0-bookworm , 19-bookworm , bookworm",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "input",
+   "bbox": [
+    0.68957,
+    0.53332,
+    0.82846,
+    0.57776
+   ],
+   "interactable": true,
+   "text": "latest",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 25,
+   "type": "icon",
+   "bbox": [
+    0.78776,
+    0.6953,
+    0.8072,
+    0.72641
+   ],
+   "interactable": true,
+   "caption": "Copy to clipboard",
+   "source": "dom:button"
+  },
+  {
+   "id": 26,
+   "type": "icon",
+   "bbox": [
+    0.81964,
+    0.8795,
+    0.8502,
+    0.92505
+   ],
+   "interactable": true,
+   "caption": "secondary actions menu",
+   "source": "dom:button"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.62012,
+    0.93798,
+    0.70692,
+    0.98421
+   ],
+   "interactable": true,
+   "text": "Cookies Settings",
+   "source": "dom:button"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.71871,
+    0.93798,
+    0.80551,
+    0.98421
+   ],
+   "interactable": true,
+   "text": "Reject All",
+   "source": "dom:button"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.8173,
+    0.93798,
+    0.91085,
+    0.98421
+   ],
+   "interactable": true,
+   "text": "Accept All Cookies",
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "icon",
+   "bbox": [
+    0.9625,
+    0.93498,
+    0.99306,
+    0.98387
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "icon",
+   "bbox": [
+    0.51181,
+    0.05889,
+    0.52847,
+    0.08556
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 32,
+   "type": "image",
+   "bbox": [
+    0.02778,
+    0.20222,
+    0.11111,
+    0.33556
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 33,
+   "type": "icon",
+   "bbox": [
+    0.22104,
+    0.22444,
+    0.23493,
+    0.24667
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 34,
+   "type": "icon",
+   "bbox": [
+    0.3495,
+    0.22444,
+    0.36339,
+    0.24667
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.39564,
+    0.22444,
+    0.40953,
+    0.24667
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 36,
+   "type": "icon",
+   "bbox": [
+    0.43136,
+    0.49811,
+    0.44108,
+    0.51366
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 37,
+   "type": "icon",
+   "bbox": [
+    0.39769,
+    0.83585,
+    0.40741,
+    0.85141
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 38,
+   "type": "icon",
+   "bbox": [
+    0.31074,
+    0.8853,
+    0.32046,
+    0.90085
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.94774,
+    0.53827,
+    0.96441
+   ],
+   "interactable": false,
+   "text": "By clicking \u201cAccept All Cookies\u201d, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage,",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.96943,
+    0.16266,
+    0.98609
+   ],
+   "interactable": false,
+   "text": "and assist in our marketing efforts.",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.02778,
+    0.14667,
+    0.06122,
+    0.16444
+   ],
+   "interactable": false,
+   "text": "Explore",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.03889,
+    0.37028,
+    0.08036,
+    0.38806
+   ],
+   "interactable": false,
+   "text": "Overview",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.05069,
+    0.47333,
+    0.63178,
+    0.49111
+   ],
+   "interactable": false,
+   "text": "Note: the description for this image is longer than the Hub length limit of 25000, so has been trimmed. The full description can be",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.05069,
+    0.49556,
+    0.42858,
+    0.51333
+   ],
+   "interactable": false,
+   "text": "found at https://github.com/docker-library/docs/tree/master/postgres/README.md",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.05069,
+    0.51778,
+    0.14877,
+    0.53556
+   ],
+   "interactable": false,
+   "text": "docker/roadmap#475",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.05069,
+    0.55667,
+    0.15342,
+    0.58333
+   ],
+   "interactable": false,
+   "text": "Quick reference",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.05069,
+    0.77554,
+    0.38834,
+    0.80554
+   ],
+   "interactable": false,
+   "text": "Supported tags and respective Dockerfile links",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.06678,
+    0.14667,
+    0.07099,
+    0.16444
+   ],
+   "interactable": false,
+   "text": "/",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.07292,
+    0.6122,
+    0.13928,
+    0.62998
+   ],
+   "interactable": false,
+   "text": "Maintained by:",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.07292,
+    0.63443,
+    0.2313,
+    0.6522
+   ],
+   "interactable": false,
+   "text": "the PostgreSQL Docker Community",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.07292,
+    0.68332,
+    0.1549,
+    0.70109
+   ],
+   "interactable": false,
+   "text": "Where to get help:",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.07292,
+    0.70554,
+    0.20244,
+    0.72332
+   ],
+   "interactable": false,
+   "text": "the Docker Community Slack",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.07654,
+    0.14667,
+    0.14488,
+    0.16444
+   ],
+   "interactable": false,
+   "text": "Official Images",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.07917,
+    0.83219,
+    0.11105,
+    0.85219
+   ],
+   "interactable": false,
+   "text": "19.0 ,",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.07917,
+    0.88163,
+    0.16395,
+    0.90163
+   ],
+   "interactable": false,
+   "text": "19.0-bookworm ,",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.11181,
+    0.37028,
+    0.13364,
+    0.38806
+   ],
+   "interactable": false,
+   "text": "Tags",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.1199,
+    0.83219,
+    0.14003,
+    0.85219
+   ],
+   "interactable": false,
+   "text": "19 ,",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.13333,
+    0.21667,
+    0.20993,
+    0.25333
+   ],
+   "interactable": false,
+   "text": "postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.13333,
+    0.25556,
+    0.52919,
+    0.27333
+   ],
+   "interactable": false,
+   "text": "The PostgreSQL object-relational database system provides reliability and data integrity.",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.13889,
+    0.29977,
+    0.2186,
+    0.312
+   ],
+   "interactable": false,
+   "text": "DATABASES & STORAGE",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.14888,
+    0.83219,
+    0.19252,
+    0.85219
+   ],
+   "interactable": false,
+   "text": "latest ,",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.15043,
+    0.14667,
+    0.15464,
+    0.16444
+   ],
+   "interactable": false,
+   "text": "/",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.1602,
+    0.14667,
+    0.1998,
+    0.16444
+   ],
+   "interactable": false,
+   "text": "postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.16127,
+    0.51778,
+    0.16404,
+    0.53556
+   ],
+   "interactable": false,
+   "text": ".",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.17281,
+    0.88163,
+    0.24583,
+    0.90163
+   ],
+   "interactable": false,
+   "text": "19-bookworm ,",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.20138,
+    0.83219,
+    0.2744,
+    0.85219
+   ],
+   "interactable": false,
+   "text": "19.0-trixie ,",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.21494,
+    0.70554,
+    0.27322,
+    0.72332
+   ],
+   "interactable": false,
+   "text": ", Server Fault",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.23771,
+    0.22667,
+    0.33491,
+    0.24444
+   ],
+   "interactable": false,
+   "text": "Docker Official Image",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.25469,
+    0.88163,
+    0.30171,
+    0.90163
+   ],
+   "interactable": false,
+   "text": "bookworm",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.28326,
+    0.83219,
+    0.34453,
+    0.85219
+   ],
+   "interactable": false,
+   "text": "19-trixie ,",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.28572,
+    0.70554,
+    0.34566,
+    0.72332
+   ],
+   "interactable": false,
+   "text": ", Unix & Linux",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.34046,
+    0.22667,
+    0.34395,
+    0.24444
+   ],
+   "interactable": false,
+   "text": "\u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.35339,
+    0.83219,
+    0.38866,
+    0.85219
+   ],
+   "interactable": false,
+   "text": "trixie",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.35677,
+    0.00993,
+    0.37053,
+    0.02326
+   ],
+   "interactable": false,
+   "text": "NEW",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.35816,
+    0.70554,
+    0.44257,
+    0.72332
+   ],
+   "interactable": false,
+   "text": ", or Stack Overflow",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.36339,
+    0.22667,
+    0.38104,
+    0.24444
+   ],
+   "interactable": false,
+   "text": "1B+",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.38281,
+    0.00889,
+    0.55263,
+    0.02556
+   ],
+   "interactable": false,
+   "text": "Get $250 in credits for Cloud Sandboxes.",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.3866,
+    0.22667,
+    0.39008,
+    0.24444
+   ],
+   "interactable": false,
+   "text": "\u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.40953,
+    0.22667,
+    0.43291,
+    0.24444
+   ],
+   "interactable": false,
+   "text": "10K+",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.44108,
+    0.49556,
+    0.60628,
+    0.51333
+   ],
+   "interactable": false,
+   "text": ". See also docker/hub-feedback#238",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.53958,
+    0.06333,
+    0.62563,
+    0.08111
+   ],
+   "interactable": false,
+   "text": "Search Docker Hub",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.55818,
+    0.008,
+    0.61463,
+    0.02467
+   ],
+   "interactable": false,
+   "text": "Claim credits",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.62139,
+    0.49556,
+    0.63812,
+    0.51333
+   ],
+   "interactable": false,
+   "text": "and",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.62836,
+    0.95242,
+    0.69868,
+    0.96909
+   ],
+   "interactable": false,
+   "text": "Cookies Settings",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.68957,
+    0.47222,
+    0.76586,
+    0.49556
+   ],
+   "interactable": false,
+   "text": "Tag summary",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.68957,
+    0.6022,
+    0.74737,
+    0.61998
+   ],
+   "interactable": false,
+   "text": "Content type",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.68957,
+    0.62986,
+    0.71762,
+    0.64764
+   ],
+   "interactable": false,
+   "text": "Image",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.68957,
+    0.66986,
+    0.71853,
+    0.68764
+   ],
+   "interactable": false,
+   "text": "Digest",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.68957,
+    0.70196,
+    0.7822,
+    0.71974
+   ],
+   "interactable": false,
+   "text": "sha256:4ea94de57\u2026",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.68957,
+    0.74641,
+    0.70875,
+    0.76418
+   ],
+   "interactable": false,
+   "text": "Size",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.68957,
+    0.77406,
+    0.72409,
+    0.79184
+   ],
+   "interactable": false,
+   "text": "162 MB",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.68957,
+    0.81406,
+    0.74858,
+    0.83184
+   ],
+   "interactable": false,
+   "text": "Last updated",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.68957,
+    0.84172,
+    0.73842,
+    0.8595
+   ],
+   "interactable": false,
+   "text": "3 days ago",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.69582,
+    0.89061,
+    0.81339,
+    0.91061
+   ],
+   "interactable": false,
+   "text": "docker pull postgres",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.69929,
+    0.52498,
+    0.73937,
+    0.53832
+   ],
+   "interactable": false,
+   "text": "Recent tags",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.69929,
+    0.54609,
+    0.72465,
+    0.56387
+   ],
+   "interactable": false,
+   "text": "latest",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.72107,
+    0.06306,
+    0.7365,
+    0.08083
+   ],
+   "interactable": false,
+   "text": "\u2318K",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.74229,
+    0.95242,
+    0.78193,
+    0.96909
+   ],
+   "interactable": false,
+   "text": "Reject All",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.82493,
+    0.95242,
+    0.90321,
+    0.96909
+   ],
+   "interactable": false,
+   "text": "Accept All Cookies",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.89185,
+    0.06306,
+    0.92281,
+    0.08083
+   ],
+   "interactable": false,
+   "text": "Sign in",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.94191,
+    0.06306,
+    0.97585,
+    0.08083
+   ],
+   "interactable": false,
+   "text": "Sign up",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "icon",
+   "bbox": [
+    0.9850694444444444,
+    0.014444444444444444,
+    0.9899305555555555,
+    0.022222222222222223
+   ],
+   "interactable": true,
+   "caption": "close banner",
+   "source": "review"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.09375,
+    0.06833333333333333,
+    0.11041666666666666,
+    0.08166666666666667
+   ],
+   "interactable": false,
+   "text": "HUB",
+   "source": "review"
+  }
+ ]
+}

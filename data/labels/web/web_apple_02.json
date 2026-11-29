@@ -1,0 +1,819 @@
+{
+ "image": "screens/web/web_apple_02.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Apple",
+  "url": "https://www.apple.com/shop/buy-iphone",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "The per-item nav dropdown chevron icons (ids 2-22 even) are hidden in the render and sit on top of the link text; images 37/38 are hidden flyout art, 39 duplicates the chat icon 25. Nav links had no text lines; the banner line misses its visible superscript diamond.",
+   "deleted": 15,
+   "retexted": 1,
+   "added": 12
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.15417,
+    0,
+    0.175,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Apple",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.19001,
+    0,
+    0.22195,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Store",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.23697,
+    0,
+    0.26405,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Mac",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.27906,
+    0,
+    0.30684,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "iPad",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.32185,
+    0,
+    0.35935,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "iPhone",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.37436,
+    0,
+    0.40978,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Watch",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.42478,
+    0,
+    0.45951,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Vision",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.47452,
+    0,
+    0.51549,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "AirPods",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.5305,
+    0,
+    0.56453,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Home",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.57954,
+    0,
+    0.64412,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Entertainment",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.65914,
+    0,
+    0.71678,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Accessories",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.73178,
+    0,
+    0.77345,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Support",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "icon",
+   "bbox": [
+    0.78847,
+    0,
+    0.80999,
+    0.04889
+   ],
+   "interactable": true,
+   "caption": "Search apple.com",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.825,
+    0,
+    0.84583,
+    0.04889
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 14,
+   "type": "icon",
+   "bbox": [
+    0.94653,
+    0.91444,
+    0.98403,
+    0.97444
+   ],
+   "interactable": true,
+   "caption": "Connect with a Specialist(Opens in a new window)",
+   "source": "dom:link"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.70367,
+    0.04889,
+    0.73313,
+    0.06688
+   ],
+   "interactable": true,
+   "text": "Shop",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.78173,
+    0.27778,
+    0.90278,
+    0.3
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.80674,
+    0.30889,
+    0.90278,
+    0.32889
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.09931,
+    0.48111,
+    0.15442,
+    0.50333
+   ],
+   "interactable": true,
+   "text": "All Models",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.17803,
+    0.48111,
+    0.27374,
+    0.50333
+   ],
+   "interactable": true,
+   "text": "Limited-time offer",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.29735,
+    0.48111,
+    0.36491,
+    0.50333
+   ],
+   "interactable": true,
+   "text": "iPhone Picks",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.38852,
+    0.48111,
+    0.45949,
+    0.50333
+   ],
+   "interactable": true,
+   "text": "Ways to Save",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.48311,
+    0.48111,
+    0.55467,
+    0.50333
+   ],
+   "interactable": true,
+   "text": "Only at Apple",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.57828,
+    0.48111,
+    0.6785,
+    0.50333
+   ],
+   "interactable": true,
+   "text": "Setup and Support",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.70212,
+    0.48111,
+    0.82402,
+    0.50333
+   ],
+   "interactable": true,
+   "text": "The iPhone Experience",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.84763,
+    0.48111,
+    0.92376,
+    0.50333
+   ],
+   "interactable": true,
+   "text": "Special Stores",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "image",
+   "bbox": [
+    0.11761,
+    0.75778,
+    0.35461,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 27,
+   "type": "image",
+   "bbox": [
+    0.42359,
+    0.79333,
+    0.63197,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 28,
+   "type": "image",
+   "bbox": [
+    0.70094,
+    0.75778,
+    0.93794,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 29,
+   "type": "image",
+   "bbox": [
+    0.99261,
+    0.75778,
+    1,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.09722,
+    0.19556,
+    0.22278,
+    0.30111
+   ],
+   "interactable": false,
+   "text": "Shop",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.09722,
+    0.28889,
+    0.2619,
+    0.39444
+   ],
+   "interactable": false,
+   "text": "iPhone",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.09722,
+    0.57222,
+    0.32312,
+    0.61
+   ],
+   "interactable": false,
+   "text": "All models. Take your pick.",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.09931,
+    0.48111,
+    0.15442,
+    0.50333
+   ],
+   "interactable": false,
+   "text": "All Models",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.11667,
+    0.66889,
+    0.13613,
+    0.68444
+   ],
+   "interactable": false,
+   "text": "NEW",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.11667,
+    0.69333,
+    0.21647,
+    0.73111
+   ],
+   "interactable": false,
+   "text": "iPhone Duo",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.17803,
+    0.48111,
+    0.27374,
+    0.50333
+   ],
+   "interactable": false,
+   "text": "Limited-time offer",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.26686,
+    0.04889,
+    0.72665,
+    0.06466
+   ],
+   "interactable": false,
+   "text": "Now through Cyber Monday, get an Apple Gift Card up to $300\u25ca when you buy an eligible product. Shop",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.29735,
+    0.48111,
+    0.36491,
+    0.50333
+   ],
+   "interactable": false,
+   "text": "iPhone Picks",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.38852,
+    0.48111,
+    0.45949,
+    0.50333
+   ],
+   "interactable": false,
+   "text": "Ways to Save",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.40833,
+    0.66889,
+    0.4278,
+    0.68444
+   ],
+   "interactable": false,
+   "text": "NEW",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.40833,
+    0.69333,
+    0.54507,
+    0.73111
+   ],
+   "interactable": false,
+   "text": "iPhone 18 Pro &",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.40833,
+    0.72889,
+    0.56838,
+    0.76667
+   ],
+   "interactable": false,
+   "text": "iPhone 18 Pro Max",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.48311,
+    0.48111,
+    0.55467,
+    0.50333
+   ],
+   "interactable": false,
+   "text": "Only at Apple",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.57828,
+    0.48111,
+    0.6785,
+    0.50333
+   ],
+   "interactable": false,
+   "text": "Setup and Support",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.7,
+    0.69333,
+    0.78882,
+    0.73111
+   ],
+   "interactable": false,
+   "text": "iPhone Air",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.70212,
+    0.48111,
+    0.82402,
+    0.50333
+   ],
+   "interactable": false,
+   "text": "The iPhone Experience",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.78173,
+    0.28,
+    0.89359,
+    0.29778
+   ],
+   "interactable": false,
+   "text": "Connect with a Specialist",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.80674,
+    0.31111,
+    0.89359,
+    0.32889
+   ],
+   "interactable": false,
+   "text": "Find an Apple Store",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.84763,
+    0.48111,
+    0.92376,
+    0.50333
+   ],
+   "interactable": false,
+   "text": "Special Stores",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.19652777777777777,
+    0.01888888888888889,
+    0.21631944444444445,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Store",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.24270833333333333,
+    0.019444444444444445,
+    0.25833333333333336,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Mac",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.28506944444444443,
+    0.01888888888888889,
+    0.30104166666666665,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "iPad",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.32743055555555556,
+    0.01888888888888889,
+    0.353125,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "iPhone",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.3802083333333333,
+    0.01888888888888889,
+    0.40381944444444445,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Watch",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.4309027777777778,
+    0.01888888888888889,
+    0.4534722222222222,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Vision",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.4798611111111111,
+    0.01888888888888889,
+    0.509375,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "AirPods",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.5368055555555555,
+    0.019444444444444445,
+    0.5586805555555555,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Home",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.5854166666666667,
+    0.01888888888888889,
+    0.6385416666666667,
+    0.028888888888888888
+   ],
+   "interactable": false,
+   "text": "Entertainment",
+   "source": "review"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.6645833333333333,
+    0.01888888888888889,
+    0.7107638888888889,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Accessories",
+   "source": "review"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.7375,
+    0.01888888888888889,
+    0.7677083333333333,
+    0.03166666666666667
+   ],
+   "interactable": false,
+   "text": "Support",
+   "source": "review"
+  },
+  {
+   "id": 61,
+   "type": "image",
+   "bbox": [
+    0.46875,
+    0.21444444444444444,
+    0.53125,
+    0.3372222222222222
+   ],
+   "interactable": false,
+   "source": "review"
+  }
+ ]
+}

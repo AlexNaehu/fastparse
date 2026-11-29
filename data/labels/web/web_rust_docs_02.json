@@ -1,0 +1,1177 @@
+{
+ "image": "screens/web/web_rust_docs_02.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Rust Docs",
+  "url": "https://doc.rust-lang.org/book/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Text and sidebar links are accurate; the next-chapter link is a huge invisible column box, its chevron and the sidebar toggle are marked non-interactive, and the rust-book.cs.brown.edu link is unlabeled.",
+   "deleted": 3,
+   "retexted": 1,
+   "added": 4
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.00694,
+    0.02667,
+    0.15751,
+    0.05
+   ],
+   "interactable": true,
+   "text": "The Rust Programming Language",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.00694,
+    0.05932,
+    0.05062,
+    0.08266
+   ],
+   "interactable": true,
+   "text": "Foreword",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.00694,
+    0.09198,
+    0.06318,
+    0.11531
+   ],
+   "interactable": true,
+   "text": "Introduction",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.00694,
+    0.12464,
+    0.08646,
+    0.14797
+   ],
+   "interactable": true,
+   "text": "1. Getting Started",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.15729,
+    0.09022,
+    0.18063
+   ],
+   "interactable": true,
+   "text": "1.1. Installation",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.18995,
+    0.09819,
+    0.21328
+   ],
+   "interactable": true,
+   "text": "1.2. Hello, World!",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.2226,
+    0.09763,
+    0.24594
+   ],
+   "interactable": true,
+   "text": "1.3. Hello, Cargo!",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.00694,
+    0.25526,
+    0.16152,
+    0.27859
+   ],
+   "interactable": true,
+   "text": "2. Programming a Guessing Game",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.00694,
+    0.28792,
+    0.1691,
+    0.31125
+   ],
+   "interactable": true,
+   "text": "3. Common Programming Concepts",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.32057,
+    0.14918,
+    0.34391
+   ],
+   "interactable": true,
+   "text": "3.1. Variables and Mutability",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.35323,
+    0.09019,
+    0.37656
+   ],
+   "interactable": true,
+   "text": "3.2. Data Types",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.38589,
+    0.08396,
+    0.40922
+   ],
+   "interactable": true,
+   "text": "3.3. Functions",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.41854,
+    0.08959,
+    0.44188
+   ],
+   "interactable": true,
+   "text": "3.4. Comments",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.4512,
+    0.09715,
+    0.47453
+   ],
+   "interactable": true,
+   "text": "3.5. Control Flow",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.00694,
+    0.48385,
+    0.13745,
+    0.50719
+   ],
+   "interactable": true,
+   "text": "4. Understanding Ownership",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.51651,
+    0.12969,
+    0.53984
+   ],
+   "interactable": true,
+   "text": "4.1. What is Ownership?",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.54917,
+    0.16002,
+    0.5725
+   ],
+   "interactable": true,
+   "text": "4.2. References and Borrowing",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.58182,
+    0.10388,
+    0.60516
+   ],
+   "interactable": true,
+   "text": "4.3. The Slice Type",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.00694,
+    0.61448,
+    0.19426,
+    0.63781
+   ],
+   "interactable": true,
+   "text": "5. Using Structs to Structure Related Data",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.64714,
+    0.19094,
+    0.67047
+   ],
+   "interactable": true,
+   "text": "5.1. Defining and Instantiating Structs",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.67979,
+    0.19736,
+    0.70313
+   ],
+   "interactable": true,
+   "text": "5.2. An Example Program Using Structs",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.71245,
+    0.08011,
+    0.73578
+   ],
+   "interactable": true,
+   "text": "5.3. Methods",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.00694,
+    0.7451,
+    0.14921,
+    0.76844
+   ],
+   "interactable": true,
+   "text": "6. Enums and Pattern Matching",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.77776,
+    0.12083,
+    0.80109
+   ],
+   "interactable": true,
+   "text": "6.1. Defining an Enum",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.81042,
+    0.19404,
+    0.83375
+   ],
+   "interactable": true,
+   "text": "6.2. The match Control Flow Construct",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.84307,
+    0.20139,
+    0.88974
+   ],
+   "interactable": true,
+   "text": "6.3. Concise Control Flow with if let and let...else",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.00694,
+    0.89906,
+    0.15745,
+    0.9224
+   ],
+   "interactable": true,
+   "text": "7. Packages, Crates, and Modules",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.93172,
+    0.13325,
+    0.95505
+   ],
+   "interactable": true,
+   "text": "7.1. Packages and Crates",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.96437,
+    0.20139,
+    1
+   ],
+   "interactable": true,
+   "text": "7.2. Control Scope and Privacy with Modules",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "icon",
+   "bbox": [
+    0.25069,
+    0,
+    0.28217,
+    0.05556
+   ],
+   "interactable": true,
+   "caption": "Change theme",
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "icon",
+   "bbox": [
+    0.28217,
+    0,
+    0.31365,
+    0.05556
+   ],
+   "interactable": true,
+   "caption": "Toggle Searchbar",
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "icon",
+   "bbox": [
+    0.94225,
+    0.01556,
+    0.96736,
+    0.04
+   ],
+   "interactable": true,
+   "caption": "Print this book",
+   "source": "dom:a"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.96736,
+    0.01556,
+    0.98958,
+    0.04
+   ],
+   "interactable": true,
+   "caption": "Git repository",
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.34653,
+    0.08049,
+    0.71272,
+    0.12826
+   ],
+   "interactable": true,
+   "text": "The Rust Programming Language",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.3664,
+    0.24943,
+    0.53853,
+    0.27387
+   ],
+   "interactable": true,
+   "text": "\u201cInstallation\u201d section of Chapter 1",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.34653,
+    0.27521,
+    0.40474,
+    0.29965
+   ],
+   "interactable": true,
+   "text": "Appendix E",
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.54753,
+    0.31877,
+    0.74309,
+    0.34321
+   ],
+   "interactable": true,
+   "text": "https://doc.rust-lang.org/stable/book/",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.4486,
+    0.38922,
+    0.50992,
+    0.41366
+   ],
+   "interactable": true,
+   "text": "translations",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.46526,
+    0.43278,
+    0.72904,
+    0.45722
+   ],
+   "interactable": true,
+   "text": "paperback and ebook format from No Starch Press",
+   "source": "dom:a"
+  },
+  {
+   "id": 39,
+   "type": "icon",
+   "bbox": [
+    0.21111,
+    0.49111,
+    0.21528,
+    0.50889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.00694,
+    0.02778,
+    0.15751,
+    0.04889
+   ],
+   "interactable": false,
+   "text": "The Rust Programming Language",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.00694,
+    0.06043,
+    0.05062,
+    0.08155
+   ],
+   "interactable": false,
+   "text": "Foreword",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.00694,
+    0.09309,
+    0.06318,
+    0.1142
+   ],
+   "interactable": false,
+   "text": "Introduction",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.00694,
+    0.12575,
+    0.08646,
+    0.14686
+   ],
+   "interactable": false,
+   "text": "1. Getting Started",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.00694,
+    0.25637,
+    0.16152,
+    0.27748
+   ],
+   "interactable": false,
+   "text": "2. Programming a Guessing Game",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.00694,
+    0.28903,
+    0.1691,
+    0.31014
+   ],
+   "interactable": false,
+   "text": "3. Common Programming Concepts",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.00694,
+    0.48497,
+    0.13745,
+    0.50608
+   ],
+   "interactable": false,
+   "text": "4. Understanding Ownership",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.00694,
+    0.61559,
+    0.19426,
+    0.6367
+   ],
+   "interactable": false,
+   "text": "5. Using Structs to Structure Related Data",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.00694,
+    0.74622,
+    0.14921,
+    0.76733
+   ],
+   "interactable": false,
+   "text": "6. Enums and Pattern Matching",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.00694,
+    0.90017,
+    0.15745,
+    0.92128
+   ],
+   "interactable": false,
+   "text": "7. Packages, Crates, and Modules",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.1584,
+    0.09022,
+    0.17951
+   ],
+   "interactable": false,
+   "text": "1.1. Installation",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.19106,
+    0.09819,
+    0.21217
+   ],
+   "interactable": false,
+   "text": "1.2. Hello, World!",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.22372,
+    0.09763,
+    0.24483
+   ],
+   "interactable": false,
+   "text": "1.3. Hello, Cargo!",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.32168,
+    0.14918,
+    0.3428
+   ],
+   "interactable": false,
+   "text": "3.1. Variables and Mutability",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.35434,
+    0.09019,
+    0.37545
+   ],
+   "interactable": false,
+   "text": "3.2. Data Types",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.387,
+    0.08396,
+    0.40811
+   ],
+   "interactable": false,
+   "text": "3.3. Functions",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.41965,
+    0.08959,
+    0.44076
+   ],
+   "interactable": false,
+   "text": "3.4. Comments",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.45231,
+    0.09715,
+    0.47342
+   ],
+   "interactable": false,
+   "text": "3.5. Control Flow",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.51762,
+    0.12969,
+    0.53873
+   ],
+   "interactable": false,
+   "text": "4.1. What is Ownership?",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.55028,
+    0.16002,
+    0.57139
+   ],
+   "interactable": false,
+   "text": "4.2. References and Borrowing",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.58293,
+    0.10388,
+    0.60405
+   ],
+   "interactable": false,
+   "text": "4.3. The Slice Type",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.64825,
+    0.19094,
+    0.66936
+   ],
+   "interactable": false,
+   "text": "5.1. Defining and Instantiating Structs",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.6809,
+    0.19736,
+    0.70201
+   ],
+   "interactable": false,
+   "text": "5.2. An Example Program Using Structs",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.71356,
+    0.08011,
+    0.73467
+   ],
+   "interactable": false,
+   "text": "5.3. Methods",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.77887,
+    0.12083,
+    0.79998
+   ],
+   "interactable": false,
+   "text": "6.1. Defining an Enum",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.81153,
+    0.19404,
+    0.83264
+   ],
+   "interactable": false,
+   "text": "6.2. The match Control Flow Construct",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.84418,
+    0.19878,
+    0.8653
+   ],
+   "interactable": false,
+   "text": "6.3. Concise Control Flow with if let and",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.86752,
+    0.05795,
+    0.88863
+   ],
+   "interactable": false,
+   "text": "let...else",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.93283,
+    0.13325,
+    0.95394
+   ],
+   "interactable": false,
+   "text": "7.1. Packages and Crates",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.96549,
+    0.1799,
+    0.9866
+   ],
+   "interactable": false,
+   "text": "7.2. Control Scope and Privacy with",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.02083,
+    0.98882,
+    0.05996,
+    1
+   ],
+   "interactable": false,
+   "text": "Modules",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.34653,
+    0.08049,
+    0.71272,
+    0.12826
+   ],
+   "interactable": false,
+   "text": "The Rust Programming Language",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.34653,
+    0.15208,
+    0.80749,
+    0.17653
+   ],
+   "interactable": false,
+   "text": "by Steve Klabnik, Carol Nichols, and Chris Krycho, with contributions from the Rust Community",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.34653,
+    0.19564,
+    0.86532,
+    0.22009
+   ],
+   "interactable": false,
+   "text": "This version of the text assumes you\u2019re using Rust 1.98.0 (released 2026-08-20) or later with edition",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.34653,
+    0.22253,
+    0.86211,
+    0.24698
+   ],
+   "interactable": false,
+   "text": "= \"2024\" in the Cargo.toml file of all projects to configure them to use Rust 2024 Edition idioms. See",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.34653,
+    0.24943,
+    0.8212,
+    0.27387
+   ],
+   "interactable": false,
+   "text": "the \u201cInstallation\u201d section of Chapter 1 for instructions on installing or updating Rust, and see",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.34653,
+    0.27521,
+    0.55063,
+    0.29965
+   ],
+   "interactable": false,
+   "text": "Appendix E for information on editions.",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.34653,
+    0.31877,
+    0.82668,
+    0.34321
+   ],
+   "interactable": false,
+   "text": "The HTML format is available online at https://doc.rust-lang.org/stable/book/ and offline with",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.34653,
+    0.34455,
+    0.72716,
+    0.36899
+   ],
+   "interactable": false,
+   "text": "installations of Rust made with rustup; run rustup doc --book to open.",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.34653,
+    0.38922,
+    0.60507,
+    0.41366
+   ],
+   "interactable": false,
+   "text": "Several community translations are also available.",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.34653,
+    0.43278,
+    0.732,
+    0.45722
+   ],
+   "interactable": false,
+   "text": "This text is available in paperback and ebook format from No Starch Press.",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.36042,
+    0.49967,
+    0.84223,
+    0.52411
+   ],
+   "interactable": false,
+   "text": "\ud83d\udea8 Want a more interactive learning experience? Try out a different version of the Rust",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.36042,
+    0.52545,
+    0.77513,
+    0.5499
+   ],
+   "interactable": false,
+   "text": "Book, featuring: quizzes, highlighting, visualizations, and more: https://rust-",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.36042,
+    0.55123,
+    0.45932,
+    0.57568
+   ],
+   "interactable": false,
+   "text": "book.cs.brown.edu",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.50047,
+    0.00889,
+    0.74848,
+    0.04556
+   ],
+   "interactable": false,
+   "text": "The Rust Programming Language",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "icon",
+   "bbox": [
+    0.953125,
+    0.48333333333333334,
+    0.9652777777777778,
+    0.5166666666666667
+   ],
+   "interactable": true,
+   "caption": "next chapter",
+   "source": "review"
+  },
+  {
+   "id": 86,
+   "type": "icon",
+   "bbox": [
+    0.22916666666666666,
+    0.021111111111111112,
+    0.2388888888888889,
+    0.034444444444444444
+   ],
+   "interactable": true,
+   "caption": "toggle table of contents",
+   "source": "review"
+  },
+  {
+   "id": 87,
+   "type": "link",
+   "bbox": [
+    0.7138888888888889,
+    0.5305555555555556,
+    0.775,
+    0.5488888888888889
+   ],
+   "interactable": true,
+   "text": "https://rust-",
+   "source": "review"
+  },
+  {
+   "id": 88,
+   "type": "link",
+   "bbox": [
+    0.3611111111111111,
+    0.5561111111111111,
+    0.45868055555555554,
+    0.5705555555555556
+   ],
+   "interactable": true,
+   "text": "book.cs.brown.edu",
+   "source": "review"
+  }
+ ]
+}

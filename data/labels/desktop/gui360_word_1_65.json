@@ -1,0 +1,1860 @@
+{
+ "image": "screens/desktop/gui360_word_1_65.png",
+ "width": 1040,
+ "height": 736,
+ "meta": {
+  "app": "Word",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "vyokky/GUI-360",
+  "file": "test/word/in_app/success/word_1_65",
+  "os": "Windows 11",
+  "license": "mit",
+  "review": {
+   "verdict": "fix",
+   "reason": "English Word with an AI-categories table; boxes line up after the offset fix. Removed duplicate search/font/size inputs and stray System box, blanked non-rendered menu names, added disabled Paste icon, cut/copy/app icons, Text Predictions button, ribbon/QAT/status text and table text up to the 60-add cap (about 30 table lines from the Deep Learning row down remain unlabeled).",
+   "deleted": 4,
+   "retexted": 11,
+   "added": 60
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "menu",
+   "bbox": [
+    0.04807692307692308,
+    0.010869565217391304,
+    0.34423076923076923,
+    0.07608695652173914
+   ],
+   "interactable": true,
+   "text": "qabench_1000016 General* \u2022 Saved to this PC",
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 1,
+   "type": "menu",
+   "bbox": [
+    0.375,
+    0.021739130434782608,
+    0.6403846153846153,
+    0.06521739130434782
+   ],
+   "interactable": true,
+   "text": "Search",
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 2,
+   "type": "menu",
+   "bbox": [
+    0.7730769230769231,
+    0.010869565217391304,
+    0.8538461538461538,
+    0.07608695652173914
+   ],
+   "interactable": true,
+   "text": "UFO",
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.8538461538461538,
+    0.010869565217391304,
+    0.9,
+    0.07608695652173914
+   ],
+   "interactable": true,
+   "caption": "Minimize",
+   "source": "uia:Button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.9,
+    0.010869565217391304,
+    0.9461538461538461,
+    0.07608695652173914
+   ],
+   "interactable": true,
+   "caption": "Restore Down",
+   "source": "uia:Button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.9461538461538461,
+    0.010869565217391304,
+    0.9923076923076923,
+    0.07608695652173914
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "uia:Button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.011538461538461539,
+    0.07608695652173914,
+    0.06346153846153846,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "caption": "File Tab",
+   "source": "uia:Button"
+  },
+  {
+   "id": 7,
+   "type": "menu",
+   "bbox": [
+    0.06346153846153846,
+    0.07608695652173914,
+    0.11634615384615385,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Home",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 8,
+   "type": "menu",
+   "bbox": [
+    0.11730769230769231,
+    0.07608695652173914,
+    0.16826923076923078,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Insert",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 9,
+   "type": "menu",
+   "bbox": [
+    0.16923076923076924,
+    0.07608695652173914,
+    0.21634615384615385,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Draw",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 10,
+   "type": "menu",
+   "bbox": [
+    0.2173076923076923,
+    0.07608695652173914,
+    0.27403846153846156,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Layout",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 11,
+   "type": "menu",
+   "bbox": [
+    0.275,
+    0.07608695652173914,
+    0.3548076923076923,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "References",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 12,
+   "type": "menu",
+   "bbox": [
+    0.3557692307692308,
+    0.07608695652173914,
+    0.42115384615384616,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Mailings",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 13,
+   "type": "menu",
+   "bbox": [
+    0.4221153846153846,
+    0.07608695652173914,
+    0.4798076923076923,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Review",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 14,
+   "type": "menu",
+   "bbox": [
+    0.4807692307692308,
+    0.07608695652173914,
+    0.525,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "View",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 15,
+   "type": "menu",
+   "bbox": [
+    0.5259615384615385,
+    0.07608695652173914,
+    0.6019230769230769,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Developer",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 16,
+   "type": "menu",
+   "bbox": [
+    0.6028846153846154,
+    0.07608695652173914,
+    0.6471153846153846,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 17,
+   "type": "menu",
+   "bbox": [
+    0.6480769230769231,
+    0.07608695652173914,
+    0.7384615384615385,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Table Design",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 18,
+   "type": "menu",
+   "bbox": [
+    0.739423076923077,
+    0.07608695652173914,
+    0.7961538461538461,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Layout",
+   "source": "uia:TabItem"
+  },
+  {
+   "id": 19,
+   "type": "button",
+   "bbox": [
+    0.8125,
+    0.08016304347826086,
+    0.8528846153846154,
+    0.11277173913043478
+   ],
+   "interactable": true,
+   "caption": "Comments",
+   "source": "uia:Button"
+  },
+  {
+   "id": 20,
+   "type": "input",
+   "bbox": [
+    0.8605769230769231,
+    0.08016304347826086,
+    0.9423076923076923,
+    0.11277173913043478
+   ],
+   "interactable": true,
+   "caption": "Mode",
+   "source": "uia:ComboBox"
+  },
+  {
+   "id": 21,
+   "type": "menu",
+   "bbox": [
+    0.95,
+    0.07608695652173914,
+    0.9807692307692307,
+    0.11684782608695653
+   ],
+   "interactable": true,
+   "text": "Share",
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 22,
+   "type": "menu",
+   "bbox": [
+    0.026923076923076925,
+    0.17391304347826086,
+    0.0673076923076923,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.06923076923076923,
+    0.19293478260869565,
+    0.09230769230769231,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "caption": "Format Painter",
+   "source": "uia:Button"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.08461538461538462,
+    0.22826086956521738,
+    0.1,
+    0.25
+   ],
+   "interactable": true,
+   "caption": "Office Clipboard...",
+   "source": "uia:Button"
+  },
+  {
+   "id": 25,
+   "type": "input",
+   "bbox": [
+    0.1076923076923077,
+    0.12228260869565218,
+    0.2778846153846154,
+    0.15489130434782608
+   ],
+   "interactable": true,
+   "caption": "Font",
+   "source": "uia:ComboBox"
+  },
+  {
+   "id": 26,
+   "type": "button",
+   "bbox": [
+    0.2644230769230769,
+    0.12364130434782608,
+    0.27692307692307694,
+    0.15353260869565216
+   ],
+   "interactable": true,
+   "caption": "Open",
+   "source": "uia:Button"
+  },
+  {
+   "id": 27,
+   "type": "input",
+   "bbox": [
+    0.2798076923076923,
+    0.12228260869565218,
+    0.3211538461538462,
+    0.15489130434782608
+   ],
+   "interactable": true,
+   "caption": "Font Size",
+   "source": "uia:ComboBox"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.3076923076923077,
+    0.12364130434782608,
+    0.32019230769230766,
+    0.15353260869565216
+   ],
+   "interactable": true,
+   "caption": "Open",
+   "source": "uia:Button"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.2701923076923077,
+    0.19293478260869565,
+    0.2932692307692308,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "caption": "Grow Font",
+   "source": "uia:Button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.2951923076923077,
+    0.19293478260869565,
+    0.31826923076923075,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "caption": "Shrink Font",
+   "source": "uia:Button"
+  },
+  {
+   "id": 31,
+   "type": "menu",
+   "bbox": [
+    0.22692307692307692,
+    0.19293478260869565,
+    0.2653846153846154,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 32,
+   "type": "button",
+   "bbox": [
+    0.275,
+    0.15760869565217392,
+    0.2980769230769231,
+    0.19021739130434784
+   ],
+   "interactable": true,
+   "caption": "Clear Formatting",
+   "source": "uia:Button"
+  },
+  {
+   "id": 33,
+   "type": "button",
+   "bbox": [
+    0.3230769230769231,
+    0.12228260869565218,
+    0.34615384615384615,
+    0.15489130434782608
+   ],
+   "interactable": true,
+   "caption": "Phonetic Guide...",
+   "source": "uia:Button"
+  },
+  {
+   "id": 34,
+   "type": "button",
+   "bbox": [
+    0.34807692307692306,
+    0.12228260869565218,
+    0.37115384615384617,
+    0.15489130434782608
+   ],
+   "interactable": true,
+   "caption": "Character Border",
+   "source": "uia:Button"
+  },
+  {
+   "id": 35,
+   "type": "button",
+   "bbox": [
+    0.1076923076923077,
+    0.15760869565217392,
+    0.13076923076923078,
+    0.19021739130434784
+   ],
+   "interactable": true,
+   "caption": "Bold",
+   "source": "uia:Button"
+  },
+  {
+   "id": 36,
+   "type": "button",
+   "bbox": [
+    0.1326923076923077,
+    0.15760869565217392,
+    0.15576923076923077,
+    0.19021739130434784
+   ],
+   "interactable": true,
+   "caption": "Italic",
+   "source": "uia:Button"
+  },
+  {
+   "id": 37,
+   "type": "button",
+   "bbox": [
+    0.1576923076923077,
+    0.15760869565217392,
+    0.18076923076923077,
+    0.19021739130434784
+   ],
+   "interactable": true,
+   "caption": "Underline",
+   "source": "uia:Button"
+  },
+  {
+   "id": 38,
+   "type": "menu",
+   "bbox": [
+    0.18076923076923077,
+    0.15760869565217392,
+    0.1951923076923077,
+    0.19021739130434784
+   ],
+   "interactable": true,
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 39,
+   "type": "button",
+   "bbox": [
+    0.1971153846153846,
+    0.15760869565217392,
+    0.2201923076923077,
+    0.19021739130434784
+   ],
+   "interactable": true,
+   "caption": "Strikethrough",
+   "source": "uia:Button"
+  },
+  {
+   "id": 40,
+   "type": "button",
+   "bbox": [
+    0.2221153846153846,
+    0.15760869565217392,
+    0.24519230769230768,
+    0.19021739130434784
+   ],
+   "interactable": true,
+   "caption": "Subscript",
+   "source": "uia:Button"
+  },
+  {
+   "id": 41,
+   "type": "button",
+   "bbox": [
+    0.24711538461538463,
+    0.15760869565217392,
+    0.2701923076923077,
+    0.19021739130434784
+   ],
+   "interactable": true,
+   "caption": "Superscript",
+   "source": "uia:Button"
+  },
+  {
+   "id": 42,
+   "type": "menu",
+   "bbox": [
+    0.1076923076923077,
+    0.19293478260869565,
+    0.14615384615384616,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 43,
+   "type": "button",
+   "bbox": [
+    0.14807692307692308,
+    0.19293478260869565,
+    0.17115384615384616,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "caption": "Text Highlight Color Yellow",
+   "source": "uia:Button"
+  },
+  {
+   "id": 44,
+   "type": "menu",
+   "bbox": [
+    0.17115384615384616,
+    0.19293478260869565,
+    0.18557692307692308,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 45,
+   "type": "button",
+   "bbox": [
+    0.1875,
+    0.19293478260869565,
+    0.21057692307692308,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "caption": "Font Color Red",
+   "source": "uia:Button"
+  },
+  {
+   "id": 46,
+   "type": "menu",
+   "bbox": [
+    0.21057692307692308,
+    0.19293478260869565,
+    0.225,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 47,
+   "type": "button",
+   "bbox": [
+    0.3230769230769231,
+    0.19293478260869565,
+    0.34615384615384615,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "caption": "Character Shading",
+   "source": "uia:Button"
+  },
+  {
+   "id": 48,
+   "type": "button",
+   "bbox": [
+    0.34807692307692306,
+    0.19293478260869565,
+    0.37115384615384617,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "caption": "Enclose Characters...",
+   "source": "uia:Button"
+  },
+  {
+   "id": 49,
+   "type": "button",
+   "bbox": [
+    0.36346153846153845,
+    0.22826086956521738,
+    0.37884615384615383,
+    0.25
+   ],
+   "interactable": true,
+   "caption": "Font...",
+   "source": "uia:Button"
+  },
+  {
+   "id": 50,
+   "type": "menu",
+   "bbox": [
+    0.37884615384615383,
+    0.11956521739130435,
+    0.4480769230769231,
+    0.25
+   ],
+   "interactable": true,
+   "text": "Paragraph",
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 51,
+   "type": "menu",
+   "bbox": [
+    0.45576923076923076,
+    0.12228260869565218,
+    0.49615384615384617,
+    0.21603260869565216
+   ],
+   "interactable": true,
+   "text": "Styles",
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 52,
+   "type": "button",
+   "bbox": [
+    0.48846153846153845,
+    0.22826086956521738,
+    0.5038461538461538,
+    0.25
+   ],
+   "interactable": true,
+   "caption": "Styles...",
+   "source": "uia:Button"
+  },
+  {
+   "id": 53,
+   "type": "menu",
+   "bbox": [
+    0.5038461538461538,
+    0.11956521739130435,
+    0.5567307692307693,
+    0.25
+   ],
+   "interactable": true,
+   "text": "Editing",
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 54,
+   "type": "button",
+   "bbox": [
+    0.5644230769230769,
+    0.12228260869565218,
+    0.6048076923076923,
+    0.17391304347826086
+   ],
+   "interactable": true,
+   "caption": "Dictate",
+   "source": "uia:Button"
+  },
+  {
+   "id": 55,
+   "type": "menu",
+   "bbox": [
+    0.5644230769230769,
+    0.17391304347826086,
+    0.6048076923076923,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 56,
+   "type": "menu",
+   "bbox": [
+    0.6201923076923077,
+    0.12228260869565218,
+    0.6759615384615385,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "text": "Sensitivity",
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 57,
+   "type": "button",
+   "bbox": [
+    0.6913461538461538,
+    0.12228260869565218,
+    0.7317307692307692,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "caption": "Editor",
+   "source": "uia:Button"
+  },
+  {
+   "id": 58,
+   "type": "button",
+   "bbox": [
+    0.7471153846153846,
+    0.12228260869565218,
+    0.7923076923076923,
+    0.22554347826086957
+   ],
+   "interactable": true,
+   "caption": "Add\u2011ins",
+   "source": "uia:Button"
+  },
+  {
+   "id": 59,
+   "type": "menu",
+   "bbox": [
+    0.9615384615384616,
+    0.22010869565217392,
+    0.9807692307692307,
+    0.24728260869565216
+   ],
+   "interactable": true,
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 60,
+   "type": "button",
+   "bbox": [
+    0.01730769230769231,
+    0.2554347826086957,
+    0.075,
+    0.297554347826087
+   ],
+   "interactable": true,
+   "caption": "Save",
+   "source": "uia:Button"
+  },
+  {
+   "id": 61,
+   "type": "button",
+   "bbox": [
+    0.07596153846153846,
+    0.2554347826086957,
+    0.18076923076923077,
+    0.297554347826087
+   ],
+   "interactable": true,
+   "caption": "Strikethrough",
+   "source": "uia:Button"
+  },
+  {
+   "id": 62,
+   "type": "button",
+   "bbox": [
+    0.18173076923076922,
+    0.2554347826086957,
+    0.3403846153846154,
+    0.297554347826087
+   ],
+   "interactable": true,
+   "caption": "Accept and Move to Next",
+   "source": "uia:Button"
+  },
+  {
+   "id": 63,
+   "type": "button",
+   "bbox": [
+    0.34134615384615385,
+    0.2554347826086957,
+    0.4307692307692308,
+    0.297554347826087
+   ],
+   "interactable": true,
+   "caption": "Quick Print",
+   "source": "uia:Button"
+  },
+  {
+   "id": 64,
+   "type": "button",
+   "bbox": [
+    0.4394230769230769,
+    0.2554347826086957,
+    0.5009615384615385,
+    0.297554347826087
+   ],
+   "interactable": true,
+   "caption": "Email",
+   "source": "uia:Button"
+  },
+  {
+   "id": 65,
+   "type": "menu",
+   "bbox": [
+    0.5009615384615385,
+    0.2554347826086957,
+    0.5980769230769231,
+    0.297554347826087
+   ],
+   "interactable": true,
+   "text": "Orientation",
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 66,
+   "type": "button",
+   "bbox": [
+    0.5990384615384615,
+    0.2554347826086957,
+    0.6923076923076923,
+    0.297554347826087
+   ],
+   "interactable": true,
+   "caption": "Read Aloud",
+   "source": "uia:Button"
+  },
+  {
+   "id": 67,
+   "type": "button",
+   "bbox": [
+    0.6932692307692307,
+    0.25679347826086957,
+    0.8009615384615385,
+    0.296195652173913
+   ],
+   "interactable": true,
+   "caption": "AutoSave",
+   "source": "uia:Button"
+  },
+  {
+   "id": 68,
+   "type": "button",
+   "bbox": [
+    0.801923076923077,
+    0.2554347826086957,
+    0.9490384615384615,
+    0.297554347826087
+   ],
+   "interactable": true,
+   "caption": "Print Preview and Print",
+   "source": "uia:Button"
+  },
+  {
+   "id": 69,
+   "type": "menu",
+   "bbox": [
+    0.95,
+    0.2554347826086957,
+    0.9769230769230769,
+    0.297554347826087
+   ],
+   "interactable": true,
+   "source": "uia:MenuItem"
+  },
+  {
+   "id": 70,
+   "type": "input",
+   "bbox": [
+    0.11538461538461539,
+    0.3220108695652174,
+    0.8673076923076923,
+    0.4470108695652174
+   ],
+   "interactable": true,
+   "caption": "Header -Section 1-",
+   "source": "uia:Edit"
+  },
+  {
+   "id": 71,
+   "type": "input",
+   "bbox": [
+    0.11538461538461539,
+    0.4470108695652174,
+    0.8673076923076923,
+    0.9592391304347826
+   ],
+   "interactable": true,
+   "caption": "Page 1 content",
+   "source": "uia:Edit"
+  },
+  {
+   "id": 72,
+   "type": "other",
+   "bbox": [
+    0.9759615384615384,
+    0.30027173913043476,
+    0.9923076923076923,
+    0.9592391304347826
+   ],
+   "interactable": true,
+   "source": "uia:ScrollBar"
+  },
+  {
+   "id": 73,
+   "type": "button",
+   "bbox": [
+    0.011538461538461539,
+    0.9605978260869565,
+    0.08173076923076923,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "Page Number Page 1 of 1",
+   "source": "uia:Button"
+  },
+  {
+   "id": 74,
+   "type": "button",
+   "bbox": [
+    0.17884615384615385,
+    0.9605978260869565,
+    0.2875,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "Track Changes Off",
+   "source": "uia:Button"
+  },
+  {
+   "id": 75,
+   "type": "button",
+   "bbox": [
+    0.40384615384615385,
+    0.9605978260869565,
+    0.4346153846153846,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "Macro Recording Not Recording",
+   "source": "uia:Button"
+  },
+  {
+   "id": 76,
+   "type": "button",
+   "bbox": [
+    0.4346153846153846,
+    0.9605978260869565,
+    0.5894230769230769,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "Accessibility Checker Accessibility: Good to go",
+   "source": "uia:Button"
+  },
+  {
+   "id": 77,
+   "type": "button",
+   "bbox": [
+    0.8201923076923077,
+    0.9605978260869565,
+    0.8375,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "Zoom Out",
+   "source": "uia:Button"
+  },
+  {
+   "id": 78,
+   "type": "button",
+   "bbox": [
+    0.8375,
+    0.9605978260869565,
+    0.8817307692307692,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "Zoom Out",
+   "source": "uia:Button"
+  },
+  {
+   "id": 79,
+   "type": "button",
+   "bbox": [
+    0.8865384615384615,
+    0.9605978260869565,
+    0.9336538461538462,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "Zoom In",
+   "source": "uia:Button"
+  },
+  {
+   "id": 80,
+   "type": "button",
+   "bbox": [
+    0.9336538461538462,
+    0.9605978260869565,
+    0.9509615384615384,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "Zoom In",
+   "source": "uia:Button"
+  },
+  {
+   "id": 81,
+   "type": "button",
+   "bbox": [
+    0.9509615384615384,
+    0.9605978260869565,
+    0.9923076923076923,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "Zoom 96%",
+   "source": "uia:Button"
+  },
+  {
+   "id": 82,
+   "type": "icon",
+   "bbox": [
+    0.023076923076923078,
+    0.03260869565217391,
+    0.038461538461538464,
+    0.05434782608695652
+   ],
+   "interactable": true,
+   "caption": "Word app menu",
+   "source": "review"
+  },
+  {
+   "id": 83,
+   "type": "icon",
+   "bbox": [
+    0.07596153846153846,
+    0.12771739130434784,
+    0.08557692307692308,
+    0.14945652173913043
+   ],
+   "interactable": true,
+   "caption": "cut",
+   "source": "review"
+  },
+  {
+   "id": 84,
+   "type": "icon",
+   "bbox": [
+    0.07307692307692308,
+    0.16304347826086957,
+    0.08846153846153847,
+    0.18478260869565216
+   ],
+   "interactable": true,
+   "caption": "copy",
+   "source": "review"
+  },
+  {
+   "id": 85,
+   "type": "icon",
+   "bbox": [
+    0.03653846153846154,
+    0.12907608695652173,
+    0.0625,
+    0.16983695652173914
+   ],
+   "interactable": false,
+   "caption": "paste (disabled)",
+   "source": "review"
+  },
+  {
+   "id": 86,
+   "type": "button",
+   "bbox": [
+    0.29423076923076924,
+    0.970108695652174,
+    0.3923076923076923,
+    0.9809782608695652
+   ],
+   "interactable": true,
+   "text": "Text Predictions: On",
+   "source": "review"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.11057692307692307,
+    0.13179347826086957,
+    0.17692307692307693,
+    0.1480978260869565
+   ],
+   "interactable": false,
+   "text": "Aptos (Body)",
+   "source": "review"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.2826923076923077,
+    0.13179347826086957,
+    0.2951923076923077,
+    0.14402173913043478
+   ],
+   "interactable": false,
+   "text": "14",
+   "source": "review"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.8846153846153846,
+    0.08967391304347826,
+    0.9221153846153847,
+    0.10733695652173914
+   ],
+   "interactable": false,
+   "text": "Editing",
+   "source": "review"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.03461538461538462,
+    0.1793478260869565,
+    0.06057692307692308,
+    0.19157608695652173
+   ],
+   "interactable": false,
+   "text": "Paste",
+   "source": "review"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.3875,
+    0.17527173913043478,
+    0.43846153846153846,
+    0.19157608695652173
+   ],
+   "interactable": false,
+   "text": "Paragraph",
+   "source": "review"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.46153846153846156,
+    0.17798913043478262,
+    0.49038461538461536,
+    0.19429347826086957
+   ],
+   "interactable": false,
+   "text": "Styles",
+   "source": "review"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.5125,
+    0.17527173913043478,
+    0.5471153846153847,
+    0.19157608695652173
+   ],
+   "interactable": false,
+   "text": "Editing",
+   "source": "review"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.5673076923076923,
+    0.1793478260869565,
+    0.6019230769230769,
+    0.19157608695652173
+   ],
+   "interactable": false,
+   "text": "Dictate",
+   "source": "review"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.6971153846153846,
+    0.17798913043478262,
+    0.7259615384615384,
+    0.19021739130434784
+   ],
+   "interactable": false,
+   "text": "Editor",
+   "source": "review"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.7490384615384615,
+    0.17798913043478262,
+    0.7894230769230769,
+    0.19021739130434784
+   ],
+   "interactable": false,
+   "text": "Add-ins",
+   "source": "review"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.026923076923076925,
+    0.23369565217391305,
+    0.07596153846153846,
+    0.24728260869565216
+   ],
+   "interactable": false,
+   "text": "Clipboard",
+   "source": "review"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.22115384615384615,
+    0.23369565217391305,
+    0.24326923076923077,
+    0.24456521739130435
+   ],
+   "interactable": false,
+   "text": "Font",
+   "source": "review"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.45384615384615384,
+    0.23369565217391305,
+    0.48173076923076924,
+    0.24728260869565216
+   ],
+   "interactable": false,
+   "text": "Styles",
+   "source": "review"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.5711538461538461,
+    0.23369565217391305,
+    0.5971153846153846,
+    0.24456521739130435
+   ],
+   "interactable": false,
+   "text": "Voice",
+   "source": "review"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.6230769230769231,
+    0.23369565217391305,
+    0.6721153846153847,
+    0.24728260869565216
+   ],
+   "interactable": false,
+   "text": "Sensitivity",
+   "source": "review"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.6971153846153846,
+    0.23369565217391305,
+    0.7259615384615384,
+    0.24456521739130435
+   ],
+   "interactable": false,
+   "text": "Editor",
+   "source": "review"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.75,
+    0.23369565217391305,
+    0.7884615384615384,
+    0.24456521739130435
+   ],
+   "interactable": false,
+   "text": "Add-ins",
+   "source": "review"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.04230769230769231,
+    0.2717391304347826,
+    0.06442307692307692,
+    0.2826086956521739
+   ],
+   "interactable": false,
+   "text": "Save",
+   "source": "review"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.10096153846153846,
+    0.2717391304347826,
+    0.1701923076923077,
+    0.28532608695652173
+   ],
+   "interactable": false,
+   "text": "Strikethrough",
+   "source": "review"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.20673076923076922,
+    0.2717391304347826,
+    0.3298076923076923,
+    0.28532608695652173
+   ],
+   "interactable": false,
+   "text": "Accept and Move to Next",
+   "source": "review"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.3663461538461538,
+    0.2717391304347826,
+    0.4201923076923077,
+    0.28396739130434784
+   ],
+   "interactable": false,
+   "text": "Quick Print",
+   "source": "review"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.4653846153846154,
+    0.2717391304347826,
+    0.49038461538461536,
+    0.2826086956521739
+   ],
+   "interactable": false,
+   "text": "Email",
+   "source": "review"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.5240384615384616,
+    0.2717391304347826,
+    0.5817307692307693,
+    0.2826086956521739
+   ],
+   "interactable": false,
+   "text": "Orientation",
+   "source": "review"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.625,
+    0.2717391304347826,
+    0.6817307692307693,
+    0.2826086956521739
+   ],
+   "interactable": false,
+   "text": "Read Aloud",
+   "source": "review"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.6990384615384615,
+    0.2717391304347826,
+    0.7451923076923077,
+    0.2826086956521739
+   ],
+   "interactable": false,
+   "text": "AutoSave",
+   "source": "review"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.7730769230769231,
+    0.2717391304347826,
+    0.7913461538461538,
+    0.28804347826086957
+   ],
+   "interactable": false,
+   "text": "Off",
+   "source": "review"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.8278846153846153,
+    0.2717391304347826,
+    0.9384615384615385,
+    0.2826086956521739
+   ],
+   "interactable": false,
+   "text": "Print Preview and Print",
+   "source": "review"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.02980769230769231,
+    0.08967391304347826,
+    0.047115384615384615,
+    0.10326086956521739
+   ],
+   "interactable": false,
+   "text": "File",
+   "source": "review"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.7894230769230769,
+    0.03804347826086957,
+    0.8105769230769231,
+    0.04891304347826087
+   ],
+   "interactable": false,
+   "text": "UFO",
+   "source": "review"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.019230769230769232,
+    0.970108695652174,
+    0.07115384615384615,
+    0.9836956521739131
+   ],
+   "interactable": false,
+   "text": "Page 1 of 1",
+   "source": "review"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.09326923076923077,
+    0.96875,
+    0.1673076923076923,
+    0.9796195652173914
+   ],
+   "interactable": false,
+   "text": "1414 characters",
+   "source": "review"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.18557692307692308,
+    0.970108695652174,
+    0.27884615384615385,
+    0.9836956521739131
+   ],
+   "interactable": false,
+   "text": "Track Changes: Off",
+   "source": "review"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.29423076923076924,
+    0.970108695652174,
+    0.3923076923076923,
+    0.9809782608695652
+   ],
+   "interactable": false,
+   "text": "Text Predictions: On",
+   "source": "review"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.45865384615384613,
+    0.970108695652174,
+    0.5807692307692308,
+    0.9836956521739131
+   ],
+   "interactable": false,
+   "text": "Accessibility: Good to go",
+   "source": "review"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.9586538461538462,
+    0.96875,
+    0.9788461538461538,
+    0.9796195652173914
+   ],
+   "interactable": false,
+   "text": "96%",
+   "source": "review"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.21153846153846154,
+    0.45516304347826086,
+    0.28173076923076923,
+    0.47554347826086957
+   ],
+   "interactable": false,
+   "text": "Category",
+   "source": "review"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.36153846153846153,
+    0.45516304347826086,
+    0.43173076923076925,
+    0.47554347826086957
+   ],
+   "interactable": false,
+   "text": "Category",
+   "source": "review"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.36153846153846153,
+    0.485054347826087,
+    0.41346153846153844,
+    0.5054347826086957
+   ],
+   "interactable": false,
+   "text": "Length",
+   "source": "review"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.453804347826087,
+    0.5653846153846154,
+    0.47554347826086957
+   ],
+   "interactable": false,
+   "text": "Description",
+   "source": "review"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.6288461538461538,
+    0.45516304347826086,
+    0.6951923076923077,
+    0.47554347826086957
+   ],
+   "interactable": false,
+   "text": "Example",
+   "source": "review"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.483695652173913,
+    0.7259615384615384,
+    0.5054347826086957
+   ],
+   "interactable": false,
+   "text": "Applications",
+   "source": "review"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.21153846153846154,
+    0.5285326086956522,
+    0.3096153846153846,
+    0.5448369565217391
+   ],
+   "interactable": false,
+   "text": "Machine Learning",
+   "source": "review"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.36153846153846153,
+    0.529891304347826,
+    0.39134615384615384,
+    0.5421195652173914
+   ],
+   "interactable": false,
+   "text": "16.00",
+   "source": "review"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.5285326086956522,
+    0.5942307692307692,
+    0.5448369565217391
+   ],
+   "interactable": false,
+   "text": "Developing algorithms",
+   "source": "review"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.5529891304347826,
+    0.6009615384615384,
+    0.5679347826086957
+   ],
+   "interactable": false,
+   "text": "that allow computers to",
+   "source": "review"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.5760869565217391,
+    0.5788461538461539,
+    0.5883152173913043
+   ],
+   "interactable": false,
+   "text": "learn from data and",
+   "source": "review"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.4740384615384615,
+    0.5991847826086957,
+    0.5865384615384616,
+    0.6182065217391305
+   ],
+   "interactable": false,
+   "text": "improve predictions.",
+   "source": "review"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.5285326086956522,
+    0.7153846153846154,
+    0.5448369565217391
+   ],
+   "interactable": false,
+   "text": "Spam detection,",
+   "source": "review"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.6288461538461538,
+    0.5516304347826086,
+    0.7701923076923077,
+    0.5679347826086957
+   ],
+   "interactable": false,
+   "text": "recommendation systems,",
+   "source": "review"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.6288461538461538,
+    0.5747282608695652,
+    0.7317307692307692,
+    0.5910326086956522
+   ],
+   "interactable": false,
+   "text": "predictive analytics",
+   "source": "review"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.21153846153846154,
+    0.6222826086956522,
+    0.2903846153846154,
+    0.6385869565217391
+   ],
+   "interactable": false,
+   "text": "Deep Learning",
+   "source": "review"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.36153846153846153,
+    0.623641304347826,
+    0.39134615384615384,
+    0.6358695652173914
+   ],
+   "interactable": false,
+   "text": "13.00",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.6222826086956522,
+    0.5711538461538461,
+    0.6385869565217391
+   ],
+   "interactable": false,
+   "text": "Using deep neural",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.6467391304347826,
+    0.5740384615384615,
+    0.6589673913043478
+   ],
+   "interactable": false,
+   "text": "networks to model",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.6684782608695652,
+    0.6105769230769231,
+    0.6847826086956522
+   ],
+   "interactable": false,
+   "text": "complex patterns in data.",
+   "source": "review"
+  }
+ ]
+}

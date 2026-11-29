@@ -1,0 +1,411 @@
+{
+ "image": "screens/web/web_rust_playground_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Rust Playground",
+  "url": "https://play.rust-lang.org/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Toolbar, notification and buttons are correct; code-line text has spaces inserted between DOM tokens, and the code editor itself (an editable text area) has no input box.",
+   "deleted": 0,
+   "retexted": 2,
+   "added": 1
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.0125,
+    0.01875,
+    0.07055,
+    0.06375
+   ],
+   "interactable": true,
+   "text": "RUN",
+   "source": "dom:button"
+  },
+  {
+   "id": 1,
+   "type": "icon",
+   "bbox": [
+    0.07055,
+    0.01875,
+    0.09868,
+    0.06375
+   ],
+   "interactable": true,
+   "caption": "Select what to build",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.10336,
+    0.01875,
+    0.17117,
+    0.06375
+   ],
+   "interactable": true,
+   "text": "DEBUG",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.17186,
+    0.01875,
+    0.24009,
+    0.06375
+   ],
+   "interactable": true,
+   "text": "STABLE",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "icon",
+   "bbox": [
+    0.24079,
+    0.01875,
+    0.26891,
+    0.06375
+   ],
+   "interactable": true,
+   "caption": "Advanced compilation flags",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.73723,
+    0.01875,
+    0.79167,
+    0.06375
+   ],
+   "interactable": true,
+   "text": "SHARE",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.79635,
+    0.01875,
+    0.86312,
+    0.06375
+   ],
+   "interactable": true,
+   "text": "TOOLS",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.86781,
+    0.01875,
+    0.95469,
+    0.06375
+   ],
+   "interactable": true,
+   "text": "CONFIG",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "icon",
+   "bbox": [
+    0.95937,
+    0.01875,
+    0.9875,
+    0.06375
+   ],
+   "interactable": true,
+   "caption": "View help",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "icon",
+   "bbox": [
+    0.0375,
+    0.08694,
+    0.04514,
+    0.1125
+   ],
+   "interactable": true,
+   "caption": "Toggle code folding, rows 1 through 3",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "icon",
+   "bbox": [
+    0.78269,
+    0.89215,
+    0.80561,
+    0.92882
+   ],
+   "interactable": true,
+   "caption": "dismiss notification",
+   "source": "dom:button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.33506,
+    0.95313,
+    0.47954,
+    0.98278
+   ],
+   "interactable": true,
+   "text": "Stay in single file mode",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.48579,
+    0.95313,
+    0.66494,
+    0.98278
+   ],
+   "interactable": true,
+   "text": "Change to multiple file mode",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "text",
+   "bbox": [
+    0.02491,
+    0.0304,
+    0.04581,
+    0.0504
+   ],
+   "interactable": false,
+   "text": "RUN",
+   "source": "dom:text"
+  },
+  {
+   "id": 14,
+   "type": "text",
+   "bbox": [
+    0.0293,
+    0.08694,
+    0.03681,
+    0.11139
+   ],
+   "interactable": false,
+   "text": "1",
+   "source": "dom:text"
+  },
+  {
+   "id": 15,
+   "type": "text",
+   "bbox": [
+    0.0293,
+    0.11139,
+    0.03681,
+    0.13694
+   ],
+   "interactable": false,
+   "text": "2",
+   "source": "dom:text"
+  },
+  {
+   "id": 16,
+   "type": "text",
+   "bbox": [
+    0.0293,
+    0.13694,
+    0.03681,
+    0.1625
+   ],
+   "interactable": false,
+   "text": "3",
+   "source": "dom:text"
+  },
+  {
+   "id": 17,
+   "type": "text",
+   "bbox": [
+    0.04847,
+    0.08694,
+    0.13102,
+    0.1125
+   ],
+   "interactable": false,
+   "text": "fn main() {",
+   "source": "dom:text"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.04847,
+    0.13806,
+    0.05598,
+    0.16361
+   ],
+   "interactable": false,
+   "text": "}",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.07847,
+    0.1125,
+    0.27351,
+    0.13806
+   ],
+   "interactable": false,
+   "text": "println!(\"Hello, world!\");",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.11578,
+    0.0304,
+    0.14782,
+    0.0504
+   ],
+   "interactable": false,
+   "text": "DEBUG",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.18358,
+    0.0304,
+    0.21674,
+    0.0504
+   ],
+   "interactable": false,
+   "text": "STABLE",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.19752,
+    0.89493,
+    0.76203,
+    0.9216
+   ],
+   "interactable": false,
+   "text": "The Playground now allows editing multiple files! Turn this feature on and off in the configuration",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.19752,
+    0.91792,
+    0.23472,
+    0.94458
+   ],
+   "interactable": false,
+   "text": "menu.",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.34061,
+    0.95424,
+    0.47398,
+    0.9809
+   ],
+   "interactable": false,
+   "text": "Stay in single file mode",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.49134,
+    0.95424,
+    0.65939,
+    0.9809
+   ],
+   "interactable": false,
+   "text": "Change to multiple file mode",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.74964,
+    0.0304,
+    0.77925,
+    0.0504
+   ],
+   "interactable": false,
+   "text": "SHARE",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.80877,
+    0.0304,
+    0.83907,
+    0.0504
+   ],
+   "interactable": false,
+   "text": "TOOLS",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.89532,
+    0.0304,
+    0.93064,
+    0.0504
+   ],
+   "interactable": false,
+   "text": "CONFIG",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "input",
+   "bbox": [
+    0.04583333333333333,
+    0.08444444444444445,
+    0.9847222222222223,
+    0.9755555555555555
+   ],
+   "interactable": true,
+   "text": "fn main() {",
+   "source": "review"
+  }
+ ]
+}

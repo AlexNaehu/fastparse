@@ -1,0 +1,1292 @@
+{
+ "image": "screens/web/web_desmos_02.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Desmos",
+  "url": "https://www.desmos.com/scientific",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Scientific calculator keypad and header are well labeled. The expression input field is unlabeled, button 29 carries an aria name instead of visible text, and the wrench/backspace/enter keys are empty-text buttons rather than captioned icons.",
+   "deleted": 3,
+   "retexted": 1,
+   "added": 4
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.01111,
+    0.02333,
+    0.0949,
+    0.04333
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.38582,
+    0.01377,
+    0.45735,
+    0.04177
+   ],
+   "interactable": true,
+   "text": "Math Tools",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.46082,
+    0.01377,
+    0.53125,
+    0.04177
+   ],
+   "interactable": true,
+   "text": "Resources",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.53472,
+    0.01377,
+    0.61419,
+    0.04177
+   ],
+   "interactable": true,
+   "text": "Partnerships",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.8277,
+    0.00667,
+    0.87561,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Log In",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.87977,
+    0.00667,
+    0.93611,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Sign Up",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "icon",
+   "bbox": [
+    0.94028,
+    0.01611,
+    0.96806,
+    0.03944
+   ],
+   "interactable": true,
+   "caption": "Language",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "icon",
+   "bbox": [
+    0.97527,
+    0.01611,
+    0.98861,
+    0.03722
+   ],
+   "interactable": true,
+   "caption": "Print",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.40884,
+    0.97,
+    0.47999,
+    0.98889
+   ],
+   "interactable": true,
+   "text": "Terms of Service",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.4961,
+    0.97,
+    0.55521,
+    0.98889
+   ],
+   "interactable": true,
+   "text": "Privacy Policy",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.57132,
+    0.97,
+    0.59115,
+    0.98889
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "menu",
+   "bbox": [
+    0.29653,
+    0.57556,
+    0.34574,
+    0.61778
+   ],
+   "interactable": true,
+   "text": "main",
+   "source": "dom:tab"
+  },
+  {
+   "id": 12,
+   "type": "menu",
+   "bbox": [
+    0.34574,
+    0.57556,
+    0.38955,
+    0.61778
+   ],
+   "interactable": true,
+   "text": "abc",
+   "source": "dom:tab"
+  },
+  {
+   "id": 13,
+   "type": "menu",
+   "bbox": [
+    0.38955,
+    0.57556,
+    0.43607,
+    0.61778
+   ],
+   "interactable": true,
+   "text": "func",
+   "source": "dom:tab"
+  },
+  {
+   "id": 14,
+   "type": "checkbox",
+   "bbox": [
+    0.43954,
+    0.585,
+    0.4701,
+    0.61278
+   ],
+   "interactable": true,
+   "text": "RAD",
+   "source": "dom:radio"
+  },
+  {
+   "id": 15,
+   "type": "checkbox",
+   "bbox": [
+    0.4694,
+    0.585,
+    0.49996,
+    0.61278
+   ],
+   "interactable": true,
+   "text": "DEG",
+   "source": "dom:radio"
+  },
+  {
+   "id": 16,
+   "type": "icon",
+   "bbox": [
+    0.5069,
+    0.58111,
+    0.54268,
+    0.61667
+   ],
+   "interactable": true,
+   "caption": "Undo",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "icon",
+   "bbox": [
+    0.54962,
+    0.58111,
+    0.58539,
+    0.61667
+   ],
+   "interactable": true,
+   "caption": "Redo",
+   "source": "dom:button"
+  },
+  {
+   "id": 18,
+   "type": "button",
+   "bbox": [
+    0.59234,
+    0.58111,
+    0.64825,
+    0.61667
+   ],
+   "interactable": true,
+   "text": "clear all",
+   "source": "dom:button"
+  },
+  {
+   "id": 19,
+   "type": "button",
+   "bbox": [
+    0.29583,
+    0.62444,
+    0.33508,
+    0.66444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 20,
+   "type": "button",
+   "bbox": [
+    0.33786,
+    0.62444,
+    0.37712,
+    0.66444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 21,
+   "type": "button",
+   "bbox": [
+    0.37989,
+    0.62444,
+    0.41914,
+    0.66444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 22,
+   "type": "button",
+   "bbox": [
+    0.43836,
+    0.62444,
+    0.4776,
+    0.66444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.48038,
+    0.62444,
+    0.51963,
+    0.66444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.52241,
+    0.62444,
+    0.56165,
+    0.66444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 25,
+   "type": "button",
+   "bbox": [
+    0.56443,
+    0.62444,
+    0.60368,
+    0.66444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 26,
+   "type": "button",
+   "bbox": [
+    0.62289,
+    0.62444,
+    0.66214,
+    0.66444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.66492,
+    0.62444,
+    0.70417,
+    0.66444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.29583,
+    0.66889,
+    0.33508,
+    0.70889
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.33786,
+    0.66889,
+    0.37712,
+    0.70889
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.37989,
+    0.66889,
+    0.41914,
+    0.70889
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.43836,
+    0.66889,
+    0.4776,
+    0.70889
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 32,
+   "type": "button",
+   "bbox": [
+    0.48038,
+    0.66889,
+    0.51963,
+    0.70889
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 33,
+   "type": "button",
+   "bbox": [
+    0.52241,
+    0.66889,
+    0.56165,
+    0.70889
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 34,
+   "type": "button",
+   "bbox": [
+    0.56443,
+    0.66889,
+    0.60368,
+    0.70889
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.62289,
+    0.66889,
+    0.66214,
+    0.70889
+   ],
+   "interactable": true,
+   "caption": "Left Arrow",
+   "source": "dom:button"
+  },
+  {
+   "id": 36,
+   "type": "icon",
+   "bbox": [
+    0.66492,
+    0.66889,
+    0.70417,
+    0.70889
+   ],
+   "interactable": true,
+   "caption": "Right Arrow",
+   "source": "dom:button"
+  },
+  {
+   "id": 37,
+   "type": "button",
+   "bbox": [
+    0.29583,
+    0.71333,
+    0.33508,
+    0.75333
+   ],
+   "interactable": true,
+   "text": "sin",
+   "source": "dom:button"
+  },
+  {
+   "id": 38,
+   "type": "button",
+   "bbox": [
+    0.33786,
+    0.71333,
+    0.37711,
+    0.75333
+   ],
+   "interactable": true,
+   "text": "cos",
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "button",
+   "bbox": [
+    0.37988,
+    0.71333,
+    0.41913,
+    0.75333
+   ],
+   "interactable": true,
+   "text": "tan",
+   "source": "dom:button"
+  },
+  {
+   "id": 40,
+   "type": "button",
+   "bbox": [
+    0.43835,
+    0.71333,
+    0.47759,
+    0.75333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 41,
+   "type": "button",
+   "bbox": [
+    0.48037,
+    0.71333,
+    0.51962,
+    0.75333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 42,
+   "type": "button",
+   "bbox": [
+    0.5224,
+    0.71333,
+    0.56164,
+    0.75333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 43,
+   "type": "button",
+   "bbox": [
+    0.56442,
+    0.71333,
+    0.60367,
+    0.75333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 44,
+   "type": "button",
+   "bbox": [
+    0.29583,
+    0.75778,
+    0.33508,
+    0.79778
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 45,
+   "type": "button",
+   "bbox": [
+    0.33786,
+    0.75778,
+    0.37712,
+    0.79778
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 46,
+   "type": "button",
+   "bbox": [
+    0.37989,
+    0.75778,
+    0.41914,
+    0.79778
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 47,
+   "type": "button",
+   "bbox": [
+    0.43836,
+    0.75778,
+    0.4776,
+    0.79778
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 48,
+   "type": "button",
+   "bbox": [
+    0.48038,
+    0.75778,
+    0.51963,
+    0.79778
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 49,
+   "type": "button",
+   "bbox": [
+    0.52241,
+    0.75778,
+    0.56165,
+    0.79778
+   ],
+   "interactable": true,
+   "text": "ans",
+   "source": "dom:button"
+  },
+  {
+   "id": 50,
+   "type": "button",
+   "bbox": [
+    0.56443,
+    0.75778,
+    0.60368,
+    0.79778
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 51,
+   "type": "image",
+   "bbox": [
+    0.01111,
+    0.01222,
+    0.0949,
+    0.04001
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.30875,
+    0.72302,
+    0.32217,
+    0.74191
+   ],
+   "interactable": false,
+   "text": "sin",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.31016,
+    0.6346,
+    0.31591,
+    0.65571
+   ],
+   "interactable": false,
+   "text": "a",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.31059,
+    0.58889,
+    0.33167,
+    0.60667
+   ],
+   "interactable": false,
+   "text": "main",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.31354,
+    0.76747,
+    0.31737,
+    0.78635
+   ],
+   "interactable": false,
+   "text": "(",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.31598,
+    0.63253,
+    0.32067,
+    0.64698
+   ],
+   "interactable": false,
+   "text": "2",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.34982,
+    0.72302,
+    0.36515,
+    0.74191
+   ],
+   "interactable": false,
+   "text": "cos",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.35173,
+    0.67269,
+    0.35633,
+    0.68936
+   ],
+   "interactable": false,
+   "text": "n",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.35231,
+    0.6346,
+    0.35806,
+    0.65571
+   ],
+   "interactable": false,
+   "text": "a",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.35557,
+    0.76747,
+    0.3594,
+    0.78635
+   ],
+   "interactable": false,
+   "text": ")",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.35806,
+    0.63031,
+    0.36266,
+    0.64698
+   ],
+   "interactable": false,
+   "text": "b",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.3598,
+    0.58889,
+    0.37548,
+    0.60667
+   ],
+   "interactable": false,
+   "text": "abc",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.38825,
+    0.01599,
+    0.44019,
+    0.03599
+   ],
+   "interactable": false,
+   "text": "Math Tools",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.39248,
+    0.72302,
+    0.40653,
+    0.74191
+   ],
+   "interactable": false,
+   "text": "tan",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.39433,
+    0.63302,
+    0.4047,
+    0.65302
+   ],
+   "interactable": false,
+   "text": "|a|",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.3966,
+    0.67747,
+    0.40242,
+    0.69747
+   ],
+   "interactable": false,
+   "text": "\u03c0",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.39808,
+    0.76747,
+    0.40095,
+    0.78635
+   ],
+   "interactable": false,
+   "text": ",",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.40361,
+    0.58889,
+    0.42199,
+    0.60667
+   ],
+   "interactable": false,
+   "text": "func",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.40884,
+    0.97,
+    0.59115,
+    0.98889
+   ],
+   "interactable": false,
+   "text": "Terms of Service | Privacy Policy | Help",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.44543,
+    0.59056,
+    0.4642,
+    0.60722
+   ],
+   "interactable": false,
+   "text": "RAD",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.45503,
+    0.72302,
+    0.46089,
+    0.74191
+   ],
+   "interactable": false,
+   "text": "1",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.45505,
+    0.63413,
+    0.4609,
+    0.65302
+   ],
+   "interactable": false,
+   "text": "7",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.45505,
+    0.67858,
+    0.4609,
+    0.69747
+   ],
+   "interactable": false,
+   "text": "4",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.45505,
+    0.76747,
+    0.4609,
+    0.78635
+   ],
+   "interactable": false,
+   "text": "0",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.46325,
+    0.01599,
+    0.5141,
+    0.03599
+   ],
+   "interactable": false,
+   "text": "Resources",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.47504,
+    0.59056,
+    0.49431,
+    0.60722
+   ],
+   "interactable": false,
+   "text": "DEG",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.49706,
+    0.72302,
+    0.50292,
+    0.74191
+   ],
+   "interactable": false,
+   "text": "2",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.49707,
+    0.63413,
+    0.50293,
+    0.65302
+   ],
+   "interactable": false,
+   "text": "8",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.49707,
+    0.67858,
+    0.50293,
+    0.69747
+   ],
+   "interactable": false,
+   "text": "5",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.49857,
+    0.76747,
+    0.50144,
+    0.78635
+   ],
+   "interactable": false,
+   "text": ".",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.53396,
+    0.76889,
+    0.55009,
+    0.78667
+   ],
+   "interactable": false,
+   "text": "ans",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.53715,
+    0.01599,
+    0.59704,
+    0.03599
+   ],
+   "interactable": false,
+   "text": "Partnerships",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.53908,
+    0.72302,
+    0.54494,
+    0.74191
+   ],
+   "interactable": false,
+   "text": "3",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.5391,
+    0.63413,
+    0.54495,
+    0.65302
+   ],
+   "interactable": false,
+   "text": "9",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.5391,
+    0.67858,
+    0.54495,
+    0.69747
+   ],
+   "interactable": false,
+   "text": "6",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.57957,
+    0.72358,
+    0.58851,
+    0.74247
+   ],
+   "interactable": false,
+   "text": "\u2212",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.57958,
+    0.63469,
+    0.58852,
+    0.65358
+   ],
+   "interactable": false,
+   "text": "\u00f7",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.57958,
+    0.76747,
+    0.58852,
+    0.78635
+   ],
+   "interactable": false,
+   "text": "+",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.58081,
+    0.67969,
+    0.58729,
+    0.69858
+   ],
+   "interactable": false,
+   "text": "\u00d7",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.60354,
+    0.59,
+    0.63704,
+    0.60778
+   ],
+   "interactable": false,
+   "text": "clear all",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.63773,
+    0.63302,
+    0.64731,
+    0.65302
+   ],
+   "interactable": false,
+   "text": "%",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.68196,
+    0.62345,
+    0.68713,
+    0.64123
+   ],
+   "interactable": false,
+   "text": "a",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.68196,
+    0.64278,
+    0.68713,
+    0.66056
+   ],
+   "interactable": false,
+   "text": "b",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.83673,
+    0.01778,
+    0.86658,
+    0.03778
+   ],
+   "interactable": false,
+   "text": "Log In",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.8888,
+    0.01778,
+    0.92708,
+    0.03778
+   ],
+   "interactable": false,
+   "text": "Sign Up",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "input",
+   "bbox": [
+    0.29305555555555557,
+    0.5133333333333333,
+    0.7069444444444445,
+    0.5711111111111111
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 97,
+   "type": "icon",
+   "bbox": [
+    0.6739583333333333,
+    0.5877777777777777,
+    0.6854166666666667,
+    0.6066666666666667
+   ],
+   "interactable": true,
+   "caption": "keypad settings",
+   "source": "review"
+  },
+  {
+   "id": 98,
+   "type": "icon",
+   "bbox": [
+    0.66875,
+    0.7272222222222222,
+    0.6795138888888889,
+    0.7394444444444445
+   ],
+   "interactable": true,
+   "caption": "backspace",
+   "source": "review"
+  },
+  {
+   "id": 99,
+   "type": "icon",
+   "bbox": [
+    0.6565972222222223,
+    0.7733333333333333,
+    0.6704861111111111,
+    0.7844444444444445
+   ],
+   "interactable": true,
+   "caption": "enter",
+   "source": "review"
+  }
+ ]
+}

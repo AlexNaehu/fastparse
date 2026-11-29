@@ -1,0 +1,784 @@
+{
+ "image": "screens/web/web_apple_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Apple",
+  "url": "https://www.apple.com/macbook-pro/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Nav chevron 'menu' icons (2-22 even) and images 35/36 are hidden DOM elements with nothing visible; Apple logo and bag are unlabeled-as-icon links; nav links lack text-line boxes; carousel dots missing.",
+   "deleted": 15,
+   "retexted": 0,
+   "added": 17
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.19001,
+    0,
+    0.22195,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Store",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.23697,
+    0,
+    0.26405,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Mac",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.27906,
+    0,
+    0.30684,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "iPad",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.32185,
+    0,
+    0.35935,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "iPhone",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.37436,
+    0,
+    0.40978,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Watch",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.42478,
+    0,
+    0.45951,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Vision",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.47452,
+    0,
+    0.51549,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "AirPods",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.5305,
+    0,
+    0.56453,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Home",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.57954,
+    0,
+    0.64412,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Entertainment",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.65914,
+    0,
+    0.71678,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Accessories",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.73178,
+    0,
+    0.77345,
+    0.04889
+   ],
+   "interactable": true,
+   "text": "Support",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "icon",
+   "bbox": [
+    0.78847,
+    0,
+    0.80999,
+    0.04889
+   ],
+   "interactable": true,
+   "caption": "Search apple.com",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.23472,
+    0.28177,
+    0.49306,
+    0.49066
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.44667,
+    0.75177,
+    0.45111,
+    0.76955
+   ],
+   "interactable": true,
+   "text": "*",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.39562,
+    0.79955,
+    0.39893,
+    0.81733
+   ],
+   "interactable": true,
+   "text": "\u25ca",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.3185,
+    0.86288,
+    0.40928,
+    0.91177
+   ],
+   "interactable": true,
+   "text": "Learn more",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.34985,
+    0.93177,
+    0.37792,
+    0.95399
+   ],
+   "interactable": true,
+   "text": "Buy",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.50694,
+    0.28177,
+    0.76528,
+    0.49066
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.7184,
+    0.75177,
+    0.72284,
+    0.76955
+   ],
+   "interactable": true,
+   "text": "*",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.66784,
+    0.79955,
+    0.67115,
+    0.81733
+   ],
+   "interactable": true,
+   "text": "\u25ca",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.59072,
+    0.86288,
+    0.6815,
+    0.91177
+   ],
+   "interactable": true,
+   "text": "Learn more",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.62207,
+    0.93177,
+    0.65014,
+    0.95399
+   ],
+   "interactable": true,
+   "text": "Buy",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "image",
+   "bbox": [
+    0.24236,
+    0.28177,
+    0.48542,
+    0.49066
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 23,
+   "type": "image",
+   "bbox": [
+    0.51424,
+    0.28177,
+    0.75799,
+    0.49066
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.25789,
+    0.68177,
+    0.46988,
+    0.70399
+   ],
+   "interactable": false,
+   "text": "The most advanced MacBook Pro with",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.27666,
+    0.75177,
+    0.45111,
+    0.76955
+   ],
+   "interactable": false,
+   "text": "From $2899 or $241.58/mo. for 12 mo. *",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.27756,
+    0.77955,
+    0.45022,
+    0.79733
+   ],
+   "interactable": false,
+   "text": "Lease from $55.99/mo. for 36 mo. with",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.27777,
+    0.7051,
+    0.45,
+    0.72733
+   ],
+   "interactable": false,
+   "text": "the world\u2019s best laptop display.",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.30523,
+    0.64955,
+    0.42254,
+    0.67177
+   ],
+   "interactable": false,
+   "text": "PROLED XDR Display",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.30633,
+    0.60622,
+    0.42145,
+    0.64399
+   ],
+   "interactable": false,
+   "text": "MacBook Pro",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.32884,
+    0.79955,
+    0.39893,
+    0.81733
+   ],
+   "interactable": false,
+   "text": "Apple Upgrade \u25ca",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.33378,
+    0.87622,
+    0.394,
+    0.89844
+   ],
+   "interactable": false,
+   "text": "Learn more",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.34985,
+    0.93177,
+    0.37013,
+    0.95399
+   ],
+   "interactable": false,
+   "text": "Buy",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.35499,
+    0.58177,
+    0.37278,
+    0.59733
+   ],
+   "interactable": false,
+   "text": "New",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.52794,
+    0.68177,
+    0.74428,
+    0.70399
+   ],
+   "interactable": false,
+   "text": "A powerful laptop for every kind of pro.",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.54937,
+    0.75177,
+    0.72284,
+    0.76955
+   ],
+   "interactable": false,
+   "text": "From $1999 or $166.58/mo. for 12 mo. *",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.54964,
+    0.77955,
+    0.72258,
+    0.79733
+   ],
+   "interactable": false,
+   "text": "Lease from $38.99/mo. for 36 mo. with",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.57855,
+    0.60622,
+    0.69367,
+    0.64399
+   ],
+   "interactable": false,
+   "text": "MacBook Pro",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.60106,
+    0.79955,
+    0.67115,
+    0.81733
+   ],
+   "interactable": false,
+   "text": "Apple Upgrade \u25ca",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.60213,
+    0.58177,
+    0.6701,
+    0.59733
+   ],
+   "interactable": false,
+   "text": "New 14 \u201d with M6",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.606,
+    0.87622,
+    0.66622,
+    0.89844
+   ],
+   "interactable": false,
+   "text": "Learn more",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.62207,
+    0.93177,
+    0.64235,
+    0.95399
+   ],
+   "interactable": false,
+   "text": "Buy",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "icon",
+   "bbox": [
+    0.16006944444444443,
+    0.013333333333333334,
+    0.16909722222222223,
+    0.03166666666666667
+   ],
+   "interactable": true,
+   "caption": "Apple home",
+   "source": "review"
+  },
+  {
+   "id": 43,
+   "type": "icon",
+   "bbox": [
+    0.8309027777777778,
+    0.014444444444444444,
+    0.8399305555555555,
+    0.03111111111111111
+   ],
+   "interactable": true,
+   "caption": "shopping bag",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "icon",
+   "bbox": [
+    0.35347222222222224,
+    0.535,
+    0.36180555555555555,
+    0.5477777777777778
+   ],
+   "interactable": true,
+   "caption": "carousel slide 1",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "icon",
+   "bbox": [
+    0.3659722222222222,
+    0.535,
+    0.37430555555555556,
+    0.5477777777777778
+   ],
+   "interactable": true,
+   "caption": "carousel slide 2",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "icon",
+   "bbox": [
+    0.6256944444444444,
+    0.535,
+    0.6340277777777777,
+    0.5477777777777778
+   ],
+   "interactable": true,
+   "caption": "carousel slide 1",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "icon",
+   "bbox": [
+    0.6381944444444444,
+    0.535,
+    0.6465277777777778,
+    0.5477777777777778
+   ],
+   "interactable": true,
+   "caption": "carousel slide 2",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.19652777777777777,
+    0.01888888888888889,
+    0.21631944444444445,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Store",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.24270833333333333,
+    0.019444444444444445,
+    0.25833333333333336,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Mac",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.28506944444444443,
+    0.01888888888888889,
+    0.30104166666666665,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "iPad",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.32743055555555556,
+    0.01888888888888889,
+    0.353125,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "iPhone",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.3802083333333333,
+    0.01888888888888889,
+    0.40381944444444445,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Watch",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.4309027777777778,
+    0.01888888888888889,
+    0.4534722222222222,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Vision",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.4798611111111111,
+    0.01888888888888889,
+    0.509375,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "AirPods",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.5368055555555555,
+    0.019444444444444445,
+    0.5586805555555555,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Home",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.5854166666666667,
+    0.01888888888888889,
+    0.6385416666666667,
+    0.028888888888888888
+   ],
+   "interactable": false,
+   "text": "Entertainment",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.6645833333333333,
+    0.01888888888888889,
+    0.7107638888888889,
+    0.029444444444444443
+   ],
+   "interactable": false,
+   "text": "Accessories",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.7375,
+    0.01888888888888889,
+    0.7677083333333333,
+    0.03166666666666667
+   ],
+   "interactable": false,
+   "text": "Support",
+   "source": "review"
+  }
+ ]
+}

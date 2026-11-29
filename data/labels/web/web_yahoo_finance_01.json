@@ -1,0 +1,2320 @@
+{
+ "image": "screens/web/web_yahoo_finance_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Yahoo Finance",
+  "url": "https://finance.yahoo.com/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Header, ticker strip and news labels are accurate, but the whole Bankrate advertisement block (Next button, disclosure links, sort dropdown, offer figures) is unlabeled, as are the search placeholder and the video thumbnail; image 56 duplicates logo link 0.",
+   "deleted": 1,
+   "retexted": 0,
+   "added": 40
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.01667,
+    0.02444,
+    0.11528,
+    0.04667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "input",
+   "bbox": [
+    0.12917,
+    0.01333,
+    0.45968,
+    0.05778
+   ],
+   "interactable": true,
+   "text": "Search for news, tickers or companies",
+   "source": "dom:input"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.40968,
+    0.01333,
+    0.45968,
+    0.05778
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.51593,
+    0.02111,
+    0.548,
+    0.05
+   ],
+   "interactable": true,
+   "text": "Home",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.57856,
+    0.02111,
+    0.60885,
+    0.05
+   ],
+   "interactable": true,
+   "text": "News",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.63941,
+    0.02111,
+    0.6819,
+    0.05
+   ],
+   "interactable": true,
+   "text": "Finance",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.71246,
+    0.02111,
+    0.74792,
+    0.05
+   ],
+   "interactable": true,
+   "text": "Sports",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.77847,
+    0.02111,
+    0.81667,
+    0.05
+   ],
+   "interactable": true,
+   "text": "More",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "icon",
+   "bbox": [
+    0.85833,
+    0.01333,
+    0.88333,
+    0.05778
+   ],
+   "interactable": true,
+   "caption": "Notifications",
+   "source": "dom:button"
+  },
+  {
+   "id": 9,
+   "type": "icon",
+   "bbox": [
+    0.89167,
+    0.01333,
+    0.92917,
+    0.05778
+   ],
+   "interactable": true,
+   "caption": "Check your mail, link",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.9375,
+    0.01333,
+    0.99167,
+    0.05778
+   ],
+   "interactable": true,
+   "text": "Sign in",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.01667,
+    0.08333,
+    0.0858,
+    0.11667
+   ],
+   "interactable": true,
+   "text": "My Portfolio",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.09413,
+    0.08333,
+    0.14495,
+    0.11667
+   ],
+   "interactable": true,
+   "text": "Markets",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.15329,
+    0.08333,
+    0.19192,
+    0.11667
+   ],
+   "interactable": true,
+   "text": "News",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.20025,
+    0.08333,
+    0.29119,
+    0.11667
+   ],
+   "interactable": true,
+   "text": "Research & Tools",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.29952,
+    0.08333,
+    0.39128,
+    0.11667
+   ],
+   "interactable": true,
+   "text": "Personal Finance",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.39961,
+    0.08333,
+    0.44232,
+    0.11667
+   ],
+   "interactable": true,
+   "text": "Watch",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.47357,
+    0.08333,
+    0.53471,
+    0.11667
+   ],
+   "interactable": true,
+   "text": "Crypto",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.54304,
+    0.08333,
+    0.58332,
+    0.11667
+   ],
+   "interactable": true,
+   "text": "AI",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "button",
+   "bbox": [
+    0.59791,
+    0.08889,
+    0.66265,
+    0.11111
+   ],
+   "interactable": true,
+   "text": "Network",
+   "source": "dom:button"
+  },
+  {
+   "id": 20,
+   "type": "icon",
+   "bbox": [
+    0.67724,
+    0.08333,
+    0.71057,
+    0.11667
+   ],
+   "interactable": true,
+   "caption": "More",
+   "source": "dom:button"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.76235,
+    0.08222,
+    0.85949,
+    0.11778
+   ],
+   "interactable": true,
+   "text": "AlphaSpace",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.86783,
+    0.08222,
+    0.99167,
+    0.11778
+   ],
+   "interactable": true,
+   "text": "Get Finance Plus",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "icon",
+   "bbox": [
+    0.01667,
+    0.15528,
+    0.03333,
+    0.18194
+   ],
+   "interactable": true,
+   "caption": "U.S. markets closed",
+   "source": "dom:button"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.0375,
+    0.16056,
+    0.10118,
+    0.18056
+   ],
+   "interactable": true,
+   "text": "US Markets",
+   "source": "dom:button"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.1234,
+    0.14167,
+    0.15739,
+    0.15833
+   ],
+   "interactable": true,
+   "text": "S&P 500",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.2466,
+    0.14167,
+    0.27602,
+    0.15833
+   ],
+   "interactable": true,
+   "text": "Dow 30",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.3698,
+    0.14167,
+    0.39945,
+    0.15833
+   ],
+   "interactable": true,
+   "text": "Nasdaq",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.493,
+    0.14167,
+    0.54405,
+    0.15833
+   ],
+   "interactable": true,
+   "text": "Russell 2000",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.61104,
+    0.14167,
+    0.65283,
+    0.15833
+   ],
+   "interactable": true,
+   "text": "10-Yr Bond",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.73423,
+    0.14167,
+    0.74784,
+    0.15833
+   ],
+   "interactable": true,
+   "text": "VIX",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "link",
+   "bbox": [
+    0.84861,
+    0.14167,
+    0.86682,
+    0.15833
+   ],
+   "interactable": true,
+   "text": "Gold",
+   "source": "dom:a"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.92778,
+    0.15333,
+    0.95,
+    0.18889
+   ],
+   "interactable": true,
+   "caption": "prev",
+   "source": "dom:button"
+  },
+  {
+   "id": 33,
+   "type": "icon",
+   "bbox": [
+    0.96111,
+    0.15333,
+    0.98333,
+    0.18889
+   ],
+   "interactable": true,
+   "caption": "next",
+   "source": "dom:button"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.01667,
+    0.55556,
+    0.27743,
+    0.79024
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.29132,
+    0.55556,
+    0.55208,
+    0.63774
+   ],
+   "interactable": true,
+   "text": "A $1,000 tax break is waiting in the 2027 IRS rules",
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.30243,
+    0.69108,
+    0.55208,
+    0.73552
+   ],
+   "interactable": true,
+   "text": "Income shifts toward wealthy Americans contribute to Social Security shortfall",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.30243,
+    0.74885,
+    0.55208,
+    0.7933
+   ],
+   "interactable": true,
+   "text": "Social Security recipients may have only a few years of this tax relief",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.01667,
+    0.85024,
+    0.08586,
+    0.87578
+   ],
+   "interactable": true,
+   "text": "Top Stories",
+   "source": "dom:a"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.01667,
+    0.89356,
+    0.18403,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.20069,
+    0.85024,
+    0.31374,
+    0.87578
+   ],
+   "interactable": true,
+   "text": "Markets & Economy",
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.20069,
+    0.89356,
+    0.36806,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.38472,
+    0.85024,
+    0.45638,
+    0.87578
+   ],
+   "interactable": true,
+   "text": "Your Money",
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.38472,
+    0.89356,
+    0.55208,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "link",
+   "bbox": [
+    0.56875,
+    0.55556,
+    0.62101,
+    0.58109
+   ],
+   "interactable": true,
+   "text": "Popular",
+   "source": "dom:a"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.56875,
+    0.59887,
+    0.71595,
+    0.64554
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "link",
+   "bbox": [
+    0.62931,
+    0.64998,
+    0.69276,
+    0.6722
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 47,
+   "type": "link",
+   "bbox": [
+    0.56875,
+    0.68998,
+    0.72711,
+    0.73665
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 48,
+   "type": "link",
+   "bbox": [
+    0.56875,
+    0.78109,
+    0.73167,
+    0.82776
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 49,
+   "type": "link",
+   "bbox": [
+    0.56875,
+    0.8722,
+    0.73464,
+    0.91887
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 50,
+   "type": "link",
+   "bbox": [
+    0.56875,
+    0.96332,
+    0.7124,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 51,
+   "type": "link",
+   "bbox": [
+    0.75347,
+    0.77042,
+    0.99097,
+    0.87705
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 52,
+   "type": "button",
+   "bbox": [
+    0.76597,
+    0.92149,
+    0.84792,
+    0.95705
+   ],
+   "interactable": true,
+   "text": "Dock",
+   "source": "dom:tab"
+  },
+  {
+   "id": 53,
+   "type": "button",
+   "bbox": [
+    0.84931,
+    0.92149,
+    0.93125,
+    0.95705
+   ],
+   "interactable": true,
+   "text": "Ask AI",
+   "source": "dom:tab"
+  },
+  {
+   "id": 54,
+   "type": "icon",
+   "bbox": [
+    0.96042,
+    0.9226,
+    0.97986,
+    0.95372
+   ],
+   "interactable": true,
+   "caption": "Edit your Dock",
+   "source": "dom:button"
+  },
+  {
+   "id": 55,
+   "type": "input",
+   "bbox": [
+    0.76458,
+    0.97705,
+    0.97986,
+    1
+   ],
+   "interactable": true,
+   "text": "Quote Lookup",
+   "source": "dom:input"
+  },
+  {
+   "id": 56,
+   "type": "image",
+   "bbox": [
+    0.19105,
+    0.16444,
+    0.22994,
+    0.19111
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 57,
+   "type": "image",
+   "bbox": [
+    0.31425,
+    0.16444,
+    0.35314,
+    0.19111
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 58,
+   "type": "image",
+   "bbox": [
+    0.43745,
+    0.16444,
+    0.47633,
+    0.19111
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 59,
+   "type": "image",
+   "bbox": [
+    0.55548,
+    0.16444,
+    0.59437,
+    0.19111
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 60,
+   "type": "image",
+   "bbox": [
+    0.67868,
+    0.16444,
+    0.71757,
+    0.19111
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 61,
+   "type": "image",
+   "bbox": [
+    0.79306,
+    0.16444,
+    0.83194,
+    0.19111
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 62,
+   "type": "icon",
+   "bbox": [
+    0.91625,
+    0.16444,
+    0.92083,
+    0.19111
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 63,
+   "type": "image",
+   "bbox": [
+    0.01667,
+    0.55556,
+    0.27743,
+    0.79024
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 64,
+   "type": "image",
+   "bbox": [
+    0.01667,
+    0.89356,
+    0.18403,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 65,
+   "type": "image",
+   "bbox": [
+    0.20069,
+    0.89356,
+    0.36806,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 66,
+   "type": "image",
+   "bbox": [
+    0.38472,
+    0.89356,
+    0.55208,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 67,
+   "type": "icon",
+   "bbox": [
+    0.96458,
+    0.80929,
+    0.97986,
+    0.83373
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 68,
+   "type": "icon",
+   "bbox": [
+    0.77292,
+    0.98816,
+    0.78681,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.85024,
+    0.07336,
+    0.8758
+   ],
+   "interactable": false,
+   "text": "Top Stories",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.02361,
+    0.08944,
+    0.07885,
+    0.10944
+   ],
+   "interactable": false,
+   "text": "My Portfolio",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.0375,
+    0.16056,
+    0.09007,
+    0.18056
+   ],
+   "interactable": false,
+   "text": "US Markets",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.10107,
+    0.08944,
+    0.13801,
+    0.10944
+   ],
+   "interactable": false,
+   "text": "Markets",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.1234,
+    0.14167,
+    0.15739,
+    0.15833
+   ],
+   "interactable": false,
+   "text": "S&P 500",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.1234,
+    0.16167,
+    0.15891,
+    0.17833
+   ],
+   "interactable": false,
+   "text": "7,297.49",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.1234,
+    0.18167,
+    0.18688,
+    0.19833
+   ],
+   "interactable": false,
+   "text": "+114.71 +1.60%",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.16023,
+    0.08944,
+    0.18497,
+    0.10944
+   ],
+   "interactable": false,
+   "text": "News",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.20069,
+    0.85024,
+    0.30124,
+    0.8758
+   ],
+   "interactable": false,
+   "text": "Markets & Economy",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.20719,
+    0.08944,
+    0.28424,
+    0.10944
+   ],
+   "interactable": false,
+   "text": "Research & Tools",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.2466,
+    0.14167,
+    0.27602,
+    0.15833
+   ],
+   "interactable": false,
+   "text": "Dow 30",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.2466,
+    0.16167,
+    0.28727,
+    0.17833
+   ],
+   "interactable": false,
+   "text": "50,774.94",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.2466,
+    0.18167,
+    0.31008,
+    0.19833
+   ],
+   "interactable": false,
+   "text": "+591.99 +1.18%",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.29132,
+    0.55333,
+    0.48146,
+    0.59778
+   ],
+   "interactable": false,
+   "text": "A $1,000 tax break is",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.29132,
+    0.59443,
+    0.54685,
+    0.63887
+   ],
+   "interactable": false,
+   "text": "waiting in the 2027 IRS rules",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.29132,
+    0.64941,
+    0.37079,
+    0.66608
+   ],
+   "interactable": false,
+   "text": "Moneywise \u2022 16h ago",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.30243,
+    0.69108,
+    0.50737,
+    0.7133
+   ],
+   "interactable": false,
+   "text": "Income shifts toward wealthy Americans",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.30243,
+    0.7133,
+    0.49166,
+    0.73552
+   ],
+   "interactable": false,
+   "text": "contribute to Social Security shortfall",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.30243,
+    0.74885,
+    0.53497,
+    0.77108
+   ],
+   "interactable": false,
+   "text": "Social Security recipients may have only a few",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.30243,
+    0.77108,
+    0.4114,
+    0.7933
+   ],
+   "interactable": false,
+   "text": "years of this tax relief",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.30647,
+    0.08944,
+    0.38433,
+    0.10944
+   ],
+   "interactable": false,
+   "text": "Personal Finance",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.3698,
+    0.14167,
+    0.39945,
+    0.15833
+   ],
+   "interactable": false,
+   "text": "Nasdaq",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.3698,
+    0.16167,
+    0.41047,
+    0.17833
+   ],
+   "interactable": false,
+   "text": "24,129.50",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.3698,
+    0.18167,
+    0.43328,
+    0.19833
+   ],
+   "interactable": false,
+   "text": "+543.70 +2.31%",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.38472,
+    0.85024,
+    0.44388,
+    0.8758
+   ],
+   "interactable": false,
+   "text": "Your Money",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.40655,
+    0.08944,
+    0.43537,
+    0.10944
+   ],
+   "interactable": false,
+   "text": "Watch",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.493,
+    0.14167,
+    0.54405,
+    0.15833
+   ],
+   "interactable": false,
+   "text": "Russell 2000",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.493,
+    0.16167,
+    0.5285,
+    0.17833
+   ],
+   "interactable": false,
+   "text": "2,750.30",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.493,
+    0.18167,
+    0.55131,
+    0.19833
+   ],
+   "interactable": false,
+   "text": "+46.24 +1.71%",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.49718,
+    0.08944,
+    0.52777,
+    0.10944
+   ],
+   "interactable": false,
+   "text": "Crypto",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.51871,
+    0.02556,
+    0.54523,
+    0.04556
+   ],
+   "interactable": false,
+   "text": "Home",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.56666,
+    0.08944,
+    0.57638,
+    0.10944
+   ],
+   "interactable": false,
+   "text": "AI",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.55556,
+    0.60851,
+    0.58111
+   ],
+   "interactable": false,
+   "text": "Popular",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.59887,
+    0.71595,
+    0.62109
+   ],
+   "interactable": false,
+   "text": "Jim Cramer stays bullish on 5",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.62332,
+    0.71502,
+    0.64554
+   ],
+   "interactable": false,
+   "text": "tech stocks despite AI selloff",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.65276,
+    0.62653,
+    0.66943
+   ],
+   "interactable": false,
+   "text": "Insider Monkey",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.68998,
+    0.69416,
+    0.7122
+   ],
+   "interactable": false,
+   "text": "Steve Eisman tells young",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.71443,
+    0.72711,
+    0.73665
+   ],
+   "interactable": false,
+   "text": "Americans to skip home buying",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.74387,
+    0.59836,
+    0.76054
+   ],
+   "interactable": false,
+   "text": "Fortune",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.78109,
+    0.73167,
+    0.80332
+   ],
+   "interactable": false,
+   "text": "Army bases are being eyed as AI",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.80554,
+    0.66558,
+    0.82776
+   ],
+   "interactable": false,
+   "text": "infrastructure sites",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.83498,
+    0.63108,
+    0.85165
+   ],
+   "interactable": false,
+   "text": "Business Insider",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.8722,
+    0.7099,
+    0.89443
+   ],
+   "interactable": false,
+   "text": "Why Texas executives aren't",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.89665,
+    0.73464,
+    0.91887
+   ],
+   "interactable": false,
+   "text": "worried about a Democratic shift",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.92609,
+    0.59707,
+    0.94276
+   ],
+   "interactable": false,
+   "text": "Politico",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.96332,
+    0.7124,
+    0.98554
+   ],
+   "interactable": false,
+   "text": "JPMorgan, BofA, Citi warn of",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.98776,
+    0.70066,
+    1
+   ],
+   "interactable": false,
+   "text": "liability shift to customers",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.58134,
+    0.02556,
+    0.60608,
+    0.04556
+   ],
+   "interactable": false,
+   "text": "News",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.61104,
+    0.14167,
+    0.65283,
+    0.15833
+   ],
+   "interactable": false,
+   "text": "10-Yr Bond",
+   "source": "dom:text"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.61104,
+    0.16167,
+    0.63913,
+    0.17833
+   ],
+   "interactable": false,
+   "text": "4.9360",
+   "source": "dom:text"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.61104,
+    0.18167,
+    0.67451,
+    0.19833
+   ],
+   "interactable": false,
+   "text": "+0.0880 +1.82%",
+   "source": "dom:text"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.61249,
+    0.09,
+    0.65085,
+    0.11
+   ],
+   "interactable": false,
+   "text": "Network",
+   "source": "dom:text"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.63556,
+    0.65276,
+    0.68651,
+    0.66943
+   ],
+   "interactable": false,
+   "text": "^IXIC +2.31%",
+   "source": "dom:text"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.64219,
+    0.02556,
+    0.67912,
+    0.04444
+   ],
+   "interactable": false,
+   "text": "Finance",
+   "source": "dom:text"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.71523,
+    0.02556,
+    0.74514,
+    0.04556
+   ],
+   "interactable": false,
+   "text": "Sports",
+   "source": "dom:text"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.73423,
+    0.14167,
+    0.74784,
+    0.15833
+   ],
+   "interactable": false,
+   "text": "VIX",
+   "source": "dom:text"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.73423,
+    0.16167,
+    0.75715,
+    0.17833
+   ],
+   "interactable": false,
+   "text": "23.81",
+   "source": "dom:text"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.73423,
+    0.18167,
+    0.78889,
+    0.19833
+   ],
+   "interactable": false,
+   "text": "-2.99 -11.16%",
+   "source": "dom:text"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.76458,
+    0.78375,
+    0.95535,
+    0.80931
+   ],
+   "interactable": false,
+   "text": "Why the Strategic Bitcoin Reserve bill",
+   "source": "dom:text"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.76458,
+    0.80929,
+    0.91981,
+    0.83483
+   ],
+   "interactable": false,
+   "text": "might not pass the House floor",
+   "source": "dom:text"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.76458,
+    0.83927,
+    0.87345,
+    0.85927
+   ],
+   "interactable": false,
+   "text": "Watch on Yahoo Finance",
+   "source": "dom:text"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.78125,
+    0.02556,
+    0.80447,
+    0.04556
+   ],
+   "interactable": false,
+   "text": "More",
+   "source": "dom:text"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.79082,
+    0.08917,
+    0.84491,
+    0.10917
+   ],
+   "interactable": false,
+   "text": "AlphaSpace",
+   "source": "dom:text"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.8022,
+    0.92872,
+    0.82556,
+    0.94872
+   ],
+   "interactable": false,
+   "text": "Dock",
+   "source": "dom:text"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.84861,
+    0.14167,
+    0.86682,
+    0.15833
+   ],
+   "interactable": false,
+   "text": "Gold",
+   "source": "dom:text"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.84861,
+    0.16167,
+    0.88411,
+    0.17833
+   ],
+   "interactable": false,
+   "text": "3,668.50",
+   "source": "dom:text"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.84861,
+    0.18167,
+    0.91209,
+    0.19833
+   ],
+   "interactable": false,
+   "text": "+103.90 +2.91%",
+   "source": "dom:text"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.88254,
+    0.92872,
+    0.9119,
+    0.94872
+   ],
+   "interactable": false,
+   "text": "Ask AI",
+   "source": "dom:text"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.89838,
+    0.09,
+    0.975,
+    0.11
+   ],
+   "interactable": false,
+   "text": "Get Finance Plus",
+   "source": "dom:text"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.94911,
+    0.02556,
+    0.98005,
+    0.04556
+   ],
+   "interactable": false,
+   "text": "Sign in",
+   "source": "dom:text"
+  },
+  {
+   "id": 139,
+   "type": "button",
+   "bbox": [
+    0.6756944444444445,
+    0.3788888888888889,
+    0.8256944444444444,
+    0.43666666666666665
+   ],
+   "interactable": true,
+   "text": "Next",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "link",
+   "bbox": [
+    0.7208333333333333,
+    0.45055555555555554,
+    0.7809027777777777,
+    0.4627777777777778
+   ],
+   "interactable": true,
+   "text": "Offer Details",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "link",
+   "bbox": [
+    0.6288194444444445,
+    0.25722222222222224,
+    0.7201388888888889,
+    0.26944444444444443
+   ],
+   "interactable": true,
+   "text": "Advertiser Disclosure",
+   "source": "review"
+  },
+  {
+   "id": 142,
+   "type": "link",
+   "bbox": [
+    0.7395833333333334,
+    0.2577777777777778,
+    0.8253472222222222,
+    0.2722222222222222
+   ],
+   "interactable": true,
+   "text": "Investing Disclosure",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "link",
+   "bbox": [
+    0.6465277777777778,
+    0.2922222222222222,
+    0.70625,
+    0.30666666666666664
+   ],
+   "interactable": true,
+   "text": "Privacy Policy",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "button",
+   "bbox": [
+    0.7819444444444444,
+    0.3211111111111111,
+    0.8225694444444445,
+    0.33166666666666667
+   ],
+   "interactable": true,
+   "text": "Default",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "link",
+   "bbox": [
+    0.24444444444444444,
+    0.4988888888888889,
+    0.4444444444444444,
+    0.51
+   ],
+   "interactable": true,
+   "text": "Earn Up to 4.35% APY (inclusive of 0.35% APY Boost)",
+   "source": "review"
+  },
+  {
+   "id": 146,
+   "type": "icon",
+   "bbox": [
+    0.815625,
+    0.235,
+    0.8239583333333333,
+    0.24833333333333332
+   ],
+   "interactable": true,
+   "caption": "AdChoices",
+   "source": "review"
+  },
+  {
+   "id": 147,
+   "type": "icon",
+   "bbox": [
+    0.8298611111111112,
+    0.23555555555555555,
+    0.8319444444444445,
+    0.2477777777777778
+   ],
+   "interactable": true,
+   "caption": "ad options",
+   "source": "review"
+  },
+  {
+   "id": 148,
+   "type": "icon",
+   "bbox": [
+    0.30972222222222223,
+    0.32,
+    0.3177083333333333,
+    0.3327777777777778
+   ],
+   "interactable": true,
+   "caption": "info",
+   "source": "review"
+  },
+  {
+   "id": 149,
+   "type": "icon",
+   "bbox": [
+    0.21944444444444444,
+    0.43,
+    0.2263888888888889,
+    0.4411111111111111
+   ],
+   "interactable": true,
+   "caption": "info",
+   "source": "review"
+  },
+  {
+   "id": 150,
+   "type": "icon",
+   "bbox": [
+    0.3590277777777778,
+    0.3827777777777778,
+    0.3684027777777778,
+    0.3972222222222222
+   ],
+   "interactable": true,
+   "caption": "info",
+   "source": "review"
+  },
+  {
+   "id": 151,
+   "type": "icon",
+   "bbox": [
+    0.6149305555555555,
+    0.3827777777777778,
+    0.6243055555555556,
+    0.3972222222222222
+   ],
+   "interactable": true,
+   "caption": "info",
+   "source": "review"
+  },
+  {
+   "id": 152,
+   "type": "image",
+   "bbox": [
+    0.17465277777777777,
+    0.37555555555555553,
+    0.25763888888888886,
+    0.4161111111111111
+   ],
+   "interactable": false,
+   "source": "review"
+  },
+  {
+   "id": 153,
+   "type": "image",
+   "bbox": [
+    0.7534722222222222,
+    0.5566666666666666,
+    0.9909722222222223,
+    0.77
+   ],
+   "interactable": false,
+   "source": "review"
+  },
+  {
+   "id": 154,
+   "type": "text",
+   "bbox": [
+    0.14618055555555556,
+    0.028888888888888888,
+    0.33611111111111114,
+    0.045
+   ],
+   "interactable": false,
+   "text": "Search for news, tickers or companies",
+   "source": "review"
+  },
+  {
+   "id": 155,
+   "type": "text",
+   "bbox": [
+    0.17465277777777777,
+    0.2544444444444444,
+    0.23819444444444443,
+    0.26611111111111113
+   ],
+   "interactable": false,
+   "text": "Advertisement",
+   "source": "review"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.1753472222222222,
+    0.2822222222222222,
+    0.5989583333333334,
+    0.3055555555555556
+   ],
+   "interactable": false,
+   "text": "Best Offers From Our Partners for November 28, 2026",
+   "source": "review"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.17465277777777777,
+    0.31833333333333336,
+    0.3059027777777778,
+    0.3333333333333333
+   ],
+   "interactable": false,
+   "text": "Sponsored Savings Products",
+   "source": "review"
+  },
+  {
+   "id": 158,
+   "type": "text",
+   "bbox": [
+    0.17465277777777777,
+    0.34833333333333333,
+    0.2847222222222222,
+    0.3572222222222222
+   ],
+   "interactable": false,
+   "text": "6-MONTH APY BOOST OFFER",
+   "source": "review"
+  },
+  {
+   "id": 159,
+   "type": "text",
+   "bbox": [
+    0.7236111111111111,
+    0.2972222222222222,
+    0.7597222222222222,
+    0.30777777777777776
+   ],
+   "interactable": false,
+   "text": "Powered by",
+   "source": "review"
+  },
+  {
+   "id": 160,
+   "type": "text",
+   "bbox": [
+    0.7451388888888889,
+    0.3194444444444444,
+    0.7756944444444445,
+    0.33444444444444443
+   ],
+   "interactable": false,
+   "text": "Sort by",
+   "source": "review"
+  },
+  {
+   "id": 161,
+   "type": "text",
+   "bbox": [
+    0.7819444444444444,
+    0.3211111111111111,
+    0.8076388888888889,
+    0.33166666666666667
+   ],
+   "interactable": false,
+   "text": "Default",
+   "source": "review"
+  },
+  {
+   "id": 162,
+   "type": "text",
+   "bbox": [
+    0.6288194444444445,
+    0.25722222222222224,
+    0.7201388888888889,
+    0.26944444444444443
+   ],
+   "interactable": false,
+   "text": "Advertiser Disclosure",
+   "source": "review"
+  },
+  {
+   "id": 163,
+   "type": "text",
+   "bbox": [
+    0.7395833333333334,
+    0.2577777777777778,
+    0.8253472222222222,
+    0.2722222222222222
+   ],
+   "interactable": false,
+   "text": "Investing Disclosure",
+   "source": "review"
+  },
+  {
+   "id": 164,
+   "type": "text",
+   "bbox": [
+    0.6465277777777778,
+    0.2922222222222222,
+    0.70625,
+    0.30666666666666664
+   ],
+   "interactable": false,
+   "text": "Privacy Policy",
+   "source": "review"
+  },
+  {
+   "id": 165,
+   "type": "text",
+   "bbox": [
+    0.3385416666666667,
+    0.3844444444444444,
+    0.35520833333333335,
+    0.39444444444444443
+   ],
+   "interactable": false,
+   "text": "APY",
+   "source": "review"
+  },
+  {
+   "id": 166,
+   "type": "text",
+   "bbox": [
+    0.45034722222222223,
+    0.3844444444444444,
+    0.5111111111111111,
+    0.395
+   ],
+   "interactable": false,
+   "text": "Min to Earn APY",
+   "source": "review"
+  },
+  {
+   "id": 167,
+   "type": "text",
+   "bbox": [
+    0.5618055555555556,
+    0.3844444444444444,
+    0.6104166666666667,
+    0.39666666666666667
+   ],
+   "interactable": false,
+   "text": "Est. Earnings",
+   "source": "review"
+  },
+  {
+   "id": 168,
+   "type": "text",
+   "bbox": [
+    0.3388888888888889,
+    0.41555555555555557,
+    0.4041666666666667,
+    0.44333333333333336
+   ],
+   "interactable": false,
+   "text": "4.35%",
+   "source": "review"
+  },
+  {
+   "id": 169,
+   "type": "text",
+   "bbox": [
+    0.45034722222222223,
+    0.41388888888888886,
+    0.475,
+    0.4461111111111111
+   ],
+   "interactable": false,
+   "text": "$0",
+   "source": "review"
+  },
+  {
+   "id": 170,
+   "type": "text",
+   "bbox": [
+    0.5618055555555556,
+    0.41388888888888886,
+    0.6319444444444444,
+    0.4461111111111111
+   ],
+   "interactable": false,
+   "text": "$2,175",
+   "source": "review"
+  },
+  {
+   "id": 171,
+   "type": "text",
+   "bbox": [
+    0.7378472222222222,
+    0.4011111111111111,
+    0.7645833333333333,
+    0.4161111111111111
+   ],
+   "interactable": false,
+   "text": "Next",
+   "source": "review"
+  },
+  {
+   "id": 172,
+   "type": "text",
+   "bbox": [
+    0.7208333333333333,
+    0.45055555555555554,
+    0.7809027777777777,
+    0.4627777777777778
+   ],
+   "interactable": false,
+   "text": "Offer Details",
+   "source": "review"
+  },
+  {
+   "id": 173,
+   "type": "text",
+   "bbox": [
+    0.17465277777777777,
+    0.45,
+    0.20381944444444444,
+    0.4622222222222222
+   ],
+   "interactable": false,
+   "text": "Savings",
+   "source": "review"
+  },
+  {
+   "id": 174,
+   "type": "text",
+   "bbox": [
+    0.17465277777777777,
+    0.47,
+    0.2263888888888889,
+    0.48055555555555557
+   ],
+   "interactable": false,
+   "text": "Member FDIC",
+   "source": "review"
+  },
+  {
+   "id": 175,
+   "type": "text",
+   "bbox": [
+    0.3388888888888889,
+    0.4633333333333333,
+    0.3659722222222222,
+    0.4738888888888889
+   ],
+   "interactable": false,
+   "text": "Nov 28",
+   "source": "review"
+  },
+  {
+   "id": 176,
+   "type": "text",
+   "bbox": [
+    0.5614583333333333,
+    0.4633333333333333,
+    0.6079861111111111,
+    0.4738888888888889
+   ],
+   "interactable": false,
+   "text": "Over 1 Year",
+   "source": "review"
+  },
+  {
+   "id": 177,
+   "type": "text",
+   "bbox": [
+    0.175,
+    0.4988888888888889,
+    0.24027777777777778,
+    0.5094444444444445
+   ],
+   "interactable": false,
+   "text": "Promoted offer:",
+   "source": "review"
+  },
+  {
+   "id": 178,
+   "type": "text",
+   "bbox": [
+    0.24444444444444444,
+    0.4988888888888889,
+    0.4444444444444444,
+    0.51
+   ],
+   "interactable": false,
+   "text": "Earn Up to 4.35% APY (inclusive of 0.35% APY Boost)",
+   "source": "review"
+  }
+ ]
+}

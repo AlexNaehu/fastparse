@@ -1,0 +1,578 @@
+{
+ "image": "screens/web/web_mailchimp_01.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Mailchimp",
+  "url": "https://mailchimp.com/",
+  "scale": 1,
+  "label_source": "web",
+  "review": {
+   "verdict": "keep",
+   "reason": "Personalization modal and cookie bar are fully and accurately labeled (checkboxes, buttons, text lines, close icons, Feedback tab). The page header behind the modal is dimmed and intentionally unlabeled.",
+   "deleted": 0,
+   "retexted": 0,
+   "added": 0
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "icon",
+   "bbox": [
+    0.77135,
+    0.16134,
+    0.78698,
+    0.18912
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "dom:button"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.22135,
+    0.39097,
+    0.42969,
+    0.43171
+   ],
+   "interactable": true,
+   "text": "Select",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "checkbox",
+   "bbox": [
+    0.22135,
+    0.56505,
+    0.23385,
+    0.58727
+   ],
+   "interactable": true,
+   "text": "sales",
+   "source": "dom:input"
+  },
+  {
+   "id": 3,
+   "type": "checkbox",
+   "bbox": [
+    0.39427,
+    0.56505,
+    0.40677,
+    0.58727
+   ],
+   "interactable": true,
+   "text": "automation",
+   "source": "dom:input"
+  },
+  {
+   "id": 4,
+   "type": "checkbox",
+   "bbox": [
+    0.22135,
+    0.60208,
+    0.23385,
+    0.62431
+   ],
+   "interactable": true,
+   "text": "customers",
+   "source": "dom:input"
+  },
+  {
+   "id": 5,
+   "type": "checkbox",
+   "bbox": [
+    0.39427,
+    0.60208,
+    0.40677,
+    0.62431
+   ],
+   "interactable": true,
+   "text": "analytics",
+   "source": "dom:input"
+  },
+  {
+   "id": 6,
+   "type": "checkbox",
+   "bbox": [
+    0.22135,
+    0.63912,
+    0.23385,
+    0.66134
+   ],
+   "interactable": true,
+   "text": "sms",
+   "source": "dom:input"
+  },
+  {
+   "id": 7,
+   "type": "checkbox",
+   "bbox": [
+    0.39427,
+    0.63912,
+    0.40677,
+    0.66134
+   ],
+   "interactable": true,
+   "text": "relationships",
+   "source": "dom:input"
+  },
+  {
+   "id": 8,
+   "type": "checkbox",
+   "bbox": [
+    0.22135,
+    0.67616,
+    0.23385,
+    0.69838
+   ],
+   "interactable": true,
+   "text": "email",
+   "source": "dom:input"
+  },
+  {
+   "id": 9,
+   "type": "checkbox",
+   "bbox": [
+    0.39427,
+    0.67616,
+    0.40677,
+    0.69838
+   ],
+   "interactable": true,
+   "text": "integrations",
+   "source": "dom:input"
+  },
+  {
+   "id": 10,
+   "type": "checkbox",
+   "bbox": [
+    0.22135,
+    0.71319,
+    0.23385,
+    0.73542
+   ],
+   "interactable": true,
+   "text": "support",
+   "source": "dom:input"
+  },
+  {
+   "id": 11,
+   "type": "checkbox",
+   "bbox": [
+    0.39427,
+    0.71319,
+    0.40677,
+    0.73542
+   ],
+   "interactable": true,
+   "text": "switch.tool",
+   "source": "dom:input"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.58725,
+    0.78356,
+    0.65417,
+    0.82384
+   ],
+   "interactable": true,
+   "text": "No thank you",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.6625,
+    0.78206,
+    0.77031,
+    0.82234
+   ],
+   "interactable": true,
+   "text": "Customize my experience",
+   "source": "dom:button"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.13134,
+    0.96667,
+    0.1802,
+    0.97963
+   ],
+   "interactable": true,
+   "text": "Cookie Statement",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.88548,
+    0.95046,
+    0.96641,
+    0.97917
+   ],
+   "interactable": true,
+   "text": "Customize settings",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "icon",
+   "bbox": [
+    0.97813,
+    0.95185,
+    0.99062,
+    0.97407
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "button",
+   "bbox": [
+    0.98229,
+    0.46704,
+    1,
+    0.53241
+   ],
+   "interactable": true,
+   "text": "Feedback",
+   "source": "dom:button"
+  },
+  {
+   "id": 18,
+   "type": "icon",
+   "bbox": [
+    0.4125,
+    0.40856,
+    0.42083,
+    0.41597
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 19,
+   "type": "image",
+   "bbox": [
+    0.56198,
+    0.28727,
+    0.77865,
+    0.67245
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.01042,
+    0.95,
+    0.64855,
+    0.96296
+   ],
+   "interactable": false,
+   "text": "Mailchimp uses cookies for our website to function properly; some are optional and help deliver a personalized and enhanced experience. You can consent to all or allow any level of cookies via \u201cCustomize Settings\u201d and preferences can be",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.01042,
+    0.96667,
+    0.1802,
+    0.97963
+   ],
+   "interactable": false,
+   "text": "changed at anytime. To learn more, read our Cookie Statement",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.22135,
+    0.17616,
+    0.55991,
+    0.22801
+   ],
+   "interactable": false,
+   "text": "Make Mailchimp work for you",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.22135,
+    0.24468,
+    0.55229,
+    0.26227
+   ],
+   "interactable": false,
+   "text": "Got a second to answer a couple questions? We can personalize your visit with the info that",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.22135,
+    0.2669,
+    0.36298,
+    0.28449
+   ],
+   "interactable": false,
+   "text": "matters most to you and your business.",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.22135,
+    0.34005,
+    0.33809,
+    0.3669
+   ],
+   "interactable": false,
+   "text": "What's your industry?",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.22135,
+    0.48449,
+    0.47375,
+    0.51134
+   ],
+   "interactable": false,
+   "text": "What are the top 4 things you want to achieve?",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.22135,
+    0.52431,
+    0.27158,
+    0.5419
+   ],
+   "interactable": false,
+   "text": "Select up to 4",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.23021,
+    0.40208,
+    0.25311,
+    0.41968
+   ],
+   "interactable": false,
+   "text": "Select",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.24219,
+    0.5669,
+    0.29652,
+    0.58449
+   ],
+   "interactable": false,
+   "text": "Get more sales",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.24219,
+    0.60394,
+    0.32821,
+    0.62153
+   ],
+   "interactable": false,
+   "text": "Attract more customers",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.24219,
+    0.64097,
+    0.32053,
+    0.65856
+   ],
+   "interactable": false,
+   "text": "Send SMS campaigns",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.24219,
+    0.67801,
+    0.31687,
+    0.6956
+   ],
+   "interactable": false,
+   "text": "Design better emails",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.24219,
+    0.71505,
+    0.30422,
+    0.73264
+   ],
+   "interactable": false,
+   "text": "Get 24/7 support",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.4151,
+    0.5669,
+    0.51086,
+    0.58449
+   ],
+   "interactable": false,
+   "text": "Save time with automation",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.4151,
+    0.60394,
+    0.50327,
+    0.62153
+   ],
+   "interactable": false,
+   "text": "Optimize your marketing",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.4151,
+    0.64097,
+    0.52802,
+    0.65856
+   ],
+   "interactable": false,
+   "text": "Manage customer relationships",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.4151,
+    0.67801,
+    0.54058,
+    0.6956
+   ],
+   "interactable": false,
+   "text": "Connect your store and other apps",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.4151,
+    0.71505,
+    0.50409,
+    0.73264
+   ],
+   "interactable": false,
+   "text": "Switch from another tool",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.59975,
+    0.79653,
+    0.64167,
+    0.81042
+   ],
+   "interactable": false,
+   "text": "No thank you",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.67565,
+    0.79502,
+    0.75715,
+    0.80891
+   ],
+   "interactable": false,
+   "text": "Customize my experience",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.90163,
+    0.9588,
+    0.95026,
+    0.97083
+   ],
+   "interactable": false,
+   "text": "Customize settings",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.9875,
+    0.4763,
+    0.99479,
+    0.52315
+   ],
+   "interactable": false,
+   "text": "Feedback",
+   "source": "dom:text"
+  }
+ ]
+}

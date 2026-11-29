@@ -1,0 +1,1168 @@
+{
+ "image": "screens/desktop/ariaui_250_f68a365b.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Firefox",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "Aria-UI/Aria-UI_Data",
+  "file": "250_f68a365b-20d1-45b6-87f7-89218ab8fe3a.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "Firefox Settings > General; same stray boxes as other ariaui Firefox shots (phantom 'Home' text, terminal title, misplaced window-control duplicates, 'Menu'), duplicated section headers (Startup/Import/Tabs), a two-line paragraph as one box, and card-sized boxes for Automatic/Light/Dark text. Tabs, back/forward and checkbox/button text lines missing.",
+   "deleted": 16,
+   "retexted": 1,
+   "added": 30
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.025,
+    0.020833333333333332,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Firefox View",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.2578125,
+    0.025,
+    0.2786458333333333,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Open a new tab (Ctrl+T)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.9052083333333333,
+    0.025,
+    0.9260416666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "List all tabs",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.946875,
+    0.025,
+    0.9645833333333333,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Minimize",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.9645833333333333,
+    0.025,
+    0.9822916666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Restore Down",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.9822916666666667,
+    0.025,
+    1.0,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.040625,
+    0.06574074074074074,
+    0.059375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Reload",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.12135416666666667,
+    0.0712962962962963,
+    0.165625,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "View site information",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 8,
+   "type": "text",
+   "bbox": [
+    0.13385416666666666,
+    0.07592592592592592,
+    0.16145833333333334,
+    0.09259259259259259
+   ],
+   "interactable": false,
+   "text": "Firefox",
+   "source": "atspi:label"
+  },
+  {
+   "id": 9,
+   "type": "input",
+   "bbox": [
+    0.16979166666666667,
+    0.0712962962962963,
+    0.8453125,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "about:preferences",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.8453125,
+    0.0712962962962963,
+    0.8598958333333333,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "Bookmark this page (Ctrl+D)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.921875,
+    0.06574074074074074,
+    0.940625,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Save to Pocket",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.940625,
+    0.06574074074074074,
+    0.959375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Account",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.959375,
+    0.06574074074074074,
+    0.978125,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Extensions",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.978125,
+    0.06574074074074074,
+    1.0,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Firefox",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 15,
+   "type": "menu",
+   "bbox": [
+    0.018229166666666668,
+    0.16944444444444445,
+    0.1453125,
+    0.21388888888888888
+   ],
+   "interactable": true,
+   "text": "General",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 16,
+   "type": "text",
+   "bbox": [
+    0.036458333333333336,
+    0.1814814814814815,
+    0.13958333333333334,
+    0.20185185185185187
+   ],
+   "interactable": false,
+   "text": "General",
+   "source": "atspi:label"
+  },
+  {
+   "id": 17,
+   "type": "menu",
+   "bbox": [
+    0.018229166666666668,
+    0.21388888888888888,
+    0.1453125,
+    0.25833333333333336
+   ],
+   "interactable": true,
+   "text": "Home",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.036458333333333336,
+    0.22592592592592592,
+    0.13958333333333334,
+    0.2462962962962963
+   ],
+   "interactable": false,
+   "text": "Home",
+   "source": "atspi:label"
+  },
+  {
+   "id": 19,
+   "type": "menu",
+   "bbox": [
+    0.018229166666666668,
+    0.25833333333333336,
+    0.1453125,
+    0.30277777777777776
+   ],
+   "interactable": true,
+   "text": "Search",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.036458333333333336,
+    0.27037037037037037,
+    0.13958333333333334,
+    0.29074074074074074
+   ],
+   "interactable": false,
+   "text": "Search",
+   "source": "atspi:label"
+  },
+  {
+   "id": 21,
+   "type": "menu",
+   "bbox": [
+    0.018229166666666668,
+    0.30277777777777776,
+    0.1453125,
+    0.3472222222222222
+   ],
+   "interactable": true,
+   "text": "Privacy & Security",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.036458333333333336,
+    0.3148148148148148,
+    0.13958333333333334,
+    0.3351851851851852
+   ],
+   "interactable": false,
+   "text": "Privacy & Security",
+   "source": "atspi:label"
+  },
+  {
+   "id": 23,
+   "type": "menu",
+   "bbox": [
+    0.018229166666666668,
+    0.3472222222222222,
+    0.1453125,
+    0.39166666666666666
+   ],
+   "interactable": true,
+   "text": "Sync",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.036458333333333336,
+    0.3592592592592593,
+    0.13958333333333334,
+    0.37962962962962965
+   ],
+   "interactable": false,
+   "text": "Sync",
+   "source": "atspi:label"
+  },
+  {
+   "id": 25,
+   "type": "menu",
+   "bbox": [
+    0.018229166666666668,
+    0.39166666666666666,
+    0.1453125,
+    0.4361111111111111
+   ],
+   "interactable": true,
+   "text": "Firefox Labs",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.036458333333333336,
+    0.40370370370370373,
+    0.13958333333333334,
+    0.42407407407407405
+   ],
+   "interactable": false,
+   "text": "Firefox Labs",
+   "source": "atspi:label"
+  },
+  {
+   "id": 27,
+   "type": "menu",
+   "bbox": [
+    0.018229166666666668,
+    0.4361111111111111,
+    0.1453125,
+    0.48055555555555557
+   ],
+   "interactable": true,
+   "text": "More from Mozilla",
+   "source": "atspi:list-item"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.036458333333333336,
+    0.44814814814814813,
+    0.13958333333333334,
+    0.4685185185185185
+   ],
+   "interactable": false,
+   "text": "More from Mozilla",
+   "source": "atspi:label"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.017708333333333333,
+    0.8962962962962963,
+    0.14583333333333334,
+    0.9314814814814815
+   ],
+   "interactable": true,
+   "text": "Extensions & Themes",
+   "source": "atspi:link"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.040625,
+    0.9064814814814814,
+    0.14322916666666666,
+    0.9212962962962963
+   ],
+   "interactable": false,
+   "text": "Extensions & Themes",
+   "source": "atspi:label"
+  },
+  {
+   "id": 31,
+   "type": "link",
+   "bbox": [
+    0.017708333333333333,
+    0.9314814814814815,
+    0.14583333333333334,
+    0.9666666666666667
+   ],
+   "interactable": true,
+   "text": "Firefox Support",
+   "source": "atspi:link"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.040625,
+    0.9416666666666667,
+    0.14322916666666666,
+    0.9564814814814815
+   ],
+   "interactable": false,
+   "text": "Firefox Support",
+   "source": "atspi:label"
+  },
+  {
+   "id": 33,
+   "type": "input",
+   "bbox": [
+    0.4005208333333333,
+    0.125,
+    0.5015625,
+    0.14814814814814814
+   ],
+   "interactable": true,
+   "caption": "Find in Settings",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.17962962962962964,
+    0.203125,
+    0.2037037037037037
+   ],
+   "interactable": false,
+   "text": "General",
+   "source": "atspi:heading"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.22037037037037038,
+    0.50625,
+    0.2388888888888889
+   ],
+   "interactable": false,
+   "text": "Startup",
+   "source": "atspi:heading"
+  },
+  {
+   "id": 36,
+   "type": "checkbox",
+   "bbox": [
+    0.16041666666666668,
+    0.25,
+    0.50625,
+    0.26851851851851855
+   ],
+   "interactable": true,
+   "text": "Open previous windows and tabs",
+   "source": "atspi:check-box"
+  },
+  {
+   "id": 37,
+   "type": "checkbox",
+   "bbox": [
+    0.16041666666666668,
+    0.2833333333333333,
+    0.50625,
+    0.30185185185185187
+   ],
+   "interactable": true,
+   "text": "Always check if Firefox is your default browser",
+   "source": "atspi:check-box"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.17291666666666666,
+    0.3175925925925926,
+    0.428125,
+    0.3388888888888889
+   ],
+   "interactable": false,
+   "text": "Firefox is not your default browser",
+   "source": "atspi:label"
+  },
+  {
+   "id": 39,
+   "type": "button",
+   "bbox": [
+    0.428125,
+    0.31296296296296294,
+    0.50625,
+    0.3435185185185185
+   ],
+   "interactable": true,
+   "caption": "Make Default\u2026",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.3861111111111111,
+    0.50625,
+    0.4046296296296296
+   ],
+   "interactable": false,
+   "text": "Import Browser Data",
+   "source": "atspi:heading"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.4185185185185185,
+    0.428125,
+    0.43425925925925923
+   ],
+   "interactable": false,
+   "text": "Import bookmarks, passwords, history, and autofill data into Firefox.",
+   "source": "atspi:label"
+  },
+  {
+   "id": 42,
+   "type": "button",
+   "bbox": [
+    0.428125,
+    0.41203703703703703,
+    0.50625,
+    0.44166666666666665
+   ],
+   "interactable": true,
+   "caption": "Import Data",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.4842592592592593,
+    0.50625,
+    0.5027777777777778
+   ],
+   "interactable": false,
+   "text": "Tabs",
+   "source": "atspi:heading"
+  },
+  {
+   "id": 44,
+   "type": "checkbox",
+   "bbox": [
+    0.16041666666666668,
+    0.5138888888888888,
+    0.50625,
+    0.5324074074074074
+   ],
+   "interactable": true,
+   "text": "Ctrl+Tab cycles through tabs in recently used order",
+   "source": "atspi:check-box"
+  },
+  {
+   "id": 45,
+   "type": "checkbox",
+   "bbox": [
+    0.16041666666666668,
+    0.5472222222222223,
+    0.50625,
+    0.5657407407407408
+   ],
+   "interactable": true,
+   "text": "Open links in tabs instead of new windows",
+   "source": "atspi:check-box"
+  },
+  {
+   "id": 46,
+   "type": "checkbox",
+   "bbox": [
+    0.16041666666666668,
+    0.5805555555555556,
+    0.50625,
+    0.5990740740740741
+   ],
+   "interactable": true,
+   "text": "When you open a link, image or media in a new tab, switch to it immediately",
+   "source": "atspi:check-box"
+  },
+  {
+   "id": 47,
+   "type": "checkbox",
+   "bbox": [
+    0.16041666666666668,
+    0.6138888888888889,
+    0.50625,
+    0.6324074074074074
+   ],
+   "interactable": true,
+   "text": "Confirm before closing multiple tabs",
+   "source": "atspi:check-box"
+  },
+  {
+   "id": 48,
+   "type": "checkbox",
+   "bbox": [
+    0.16041666666666668,
+    0.6472222222222223,
+    0.50625,
+    0.6657407407407407
+   ],
+   "interactable": true,
+   "text": "Confirm before quitting with Ctrl+Q",
+   "source": "atspi:check-box"
+  },
+  {
+   "id": 49,
+   "type": "checkbox",
+   "bbox": [
+    0.16041666666666668,
+    0.6805555555555556,
+    0.50625,
+    0.6990740740740741
+   ],
+   "interactable": true,
+   "text": "Show an image preview when you hover on a tab",
+   "source": "atspi:check-box"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.7666666666666667,
+    0.30416666666666664,
+    0.7907407407407407
+   ],
+   "interactable": false,
+   "text": "Language and Appearance",
+   "source": "atspi:heading"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.8055555555555556,
+    0.50625,
+    0.8240740740740741
+   ],
+   "interactable": false,
+   "text": "Website appearance",
+   "source": "atspi:heading"
+  },
+  {
+   "id": 52,
+   "type": "checkbox",
+   "bbox": [
+    0.16510416666666666,
+    0.9425925925925925,
+    0.1734375,
+    0.9574074074074074
+   ],
+   "interactable": true,
+   "text": "Automatic",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 53,
+   "type": "checkbox",
+   "bbox": [
+    0.2833333333333333,
+    0.9425925925925925,
+    0.2916666666666667,
+    0.9574074074074074
+   ],
+   "interactable": true,
+   "text": "Light",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 54,
+   "type": "checkbox",
+   "bbox": [
+    0.4010416666666667,
+    0.9425925925925925,
+    0.409375,
+    0.9574074074074074
+   ],
+   "interactable": true,
+   "text": "Dark",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 55,
+   "type": "link",
+   "bbox": [
+    0.25416666666666665,
+    0.9768518518518519,
+    0.32916666666666666,
+    0.9925925925925926
+   ],
+   "interactable": true,
+   "text": "Extensions & Themes",
+   "source": "atspi:link"
+  },
+  {
+   "id": 56,
+   "type": "menu",
+   "bbox": [
+    0.0515625,
+    0.0,
+    0.15364583333333334,
+    0.025
+   ],
+   "interactable": true,
+   "text": "Firefox Web Browser",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 57,
+   "type": "menu",
+   "bbox": [
+    0.9447916666666667,
+    0.0,
+    1.0,
+    0.025
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 58,
+   "type": "button",
+   "bbox": [
+    0.0296875,
+    0.03796296296296296,
+    0.13333333333333333,
+    0.053703703703703705
+   ],
+   "interactable": true,
+   "text": "Add-ons Manager",
+   "source": "review"
+  },
+  {
+   "id": 59,
+   "type": "button",
+   "bbox": [
+    0.14166666666666666,
+    0.028703703703703703,
+    0.25677083333333334,
+    0.06388888888888888
+   ],
+   "interactable": true,
+   "text": "Settings",
+   "source": "review"
+  },
+  {
+   "id": 60,
+   "type": "icon",
+   "bbox": [
+    0.12916666666666668,
+    0.041666666666666664,
+    0.13333333333333333,
+    0.049074074074074076
+   ],
+   "interactable": true,
+   "caption": "close tab",
+   "source": "review"
+  },
+  {
+   "id": 61,
+   "type": "icon",
+   "bbox": [
+    0.24635416666666668,
+    0.041666666666666664,
+    0.25052083333333336,
+    0.049074074074074076
+   ],
+   "interactable": true,
+   "caption": "close tab",
+   "source": "review"
+  },
+  {
+   "id": 62,
+   "type": "icon",
+   "bbox": [
+    0.008854166666666666,
+    0.0787037037037037,
+    0.016145833333333335,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "back",
+   "source": "review"
+  },
+  {
+   "id": 63,
+   "type": "icon",
+   "bbox": [
+    0.027604166666666666,
+    0.0787037037037037,
+    0.034895833333333334,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "forward",
+   "source": "review"
+  },
+  {
+   "id": 64,
+   "type": "button",
+   "bbox": [
+    0.009375,
+    0.007407407407407408,
+    0.041666666666666664,
+    0.017592592592592594
+   ],
+   "interactable": true,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.04010416666666667,
+    0.03981481481481482,
+    0.10104166666666667,
+    0.053703703703703705
+   ],
+   "interactable": false,
+   "text": "Add-ons Manager",
+   "source": "review"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.15729166666666666,
+    0.040740740740740744,
+    0.1859375,
+    0.053703703703703705
+   ],
+   "interactable": false,
+   "text": "Settings",
+   "source": "review"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.8296296296296296,
+    0.5,
+    0.8435185185185186
+   ],
+   "interactable": false,
+   "text": "Some websites adapt their color scheme based on your preferences. Choose which color scheme",
+   "source": "review"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.8453703703703703,
+    0.271875,
+    0.8592592592592593
+   ],
+   "interactable": false,
+   "text": "you\u2019d like to use for those sites.",
+   "source": "review"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.17760416666666667,
+    0.9435185185185185,
+    0.2140625,
+    0.9537037037037037
+   ],
+   "interactable": false,
+   "text": "Automatic",
+   "source": "review"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.29635416666666664,
+    0.9425925925925925,
+    0.3140625,
+    0.9564814814814815
+   ],
+   "interactable": false,
+   "text": "Light",
+   "source": "review"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.4140625,
+    0.9425925925925925,
+    0.43020833333333336,
+    0.9537037037037037
+   ],
+   "interactable": false,
+   "text": "Dark",
+   "source": "review"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.1609375,
+    0.9787037037037037,
+    0.2520833333333333,
+    0.9925925925925926
+   ],
+   "interactable": false,
+   "text": "Manage Firefox themes in",
+   "source": "review"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.43854166666666666,
+    0.32222222222222224,
+    0.49583333333333335,
+    0.33611111111111114
+   ],
+   "interactable": false,
+   "text": "Make Default\u2026",
+   "source": "review"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.4453125,
+    0.4212962962962963,
+    0.4895833333333333,
+    0.43425925925925923
+   ],
+   "interactable": false,
+   "text": "Import Data",
+   "source": "review"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.1734375,
+    0.2537037037037037,
+    0.28958333333333336,
+    0.2675925925925926
+   ],
+   "interactable": false,
+   "text": "Open previous windows and tabs",
+   "source": "review"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.17291666666666666,
+    0.28703703703703703,
+    0.33697916666666666,
+    0.30092592592592593
+   ],
+   "interactable": false,
+   "text": "Always check if Firefox is your default browser",
+   "source": "review"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.1734375,
+    0.5175925925925926,
+    0.353125,
+    0.5314814814814814
+   ],
+   "interactable": false,
+   "text": "Ctrl+Tab cycles through tabs in recently used order",
+   "source": "review"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.1734375,
+    0.5509259259259259,
+    0.3229166666666667,
+    0.5648148148148148
+   ],
+   "interactable": false,
+   "text": "Open links in tabs instead of new windows",
+   "source": "review"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.17291666666666666,
+    0.5842592592592593,
+    0.4401041666666667,
+    0.5981481481481481
+   ],
+   "interactable": false,
+   "text": "When you open a link, image or media in a new tab, switch to it immediately",
+   "source": "review"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.1734375,
+    0.6175925925925926,
+    0.3020833333333333,
+    0.6314814814814815
+   ],
+   "interactable": false,
+   "text": "Confirm before closing multiple tabs",
+   "source": "review"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.1734375,
+    0.6509259259259259,
+    0.3,
+    0.6648148148148149
+   ],
+   "interactable": false,
+   "text": "Confirm before quitting with Ctrl+Q",
+   "source": "review"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.17291666666666666,
+    0.6842592592592592,
+    0.34427083333333336,
+    0.6981481481481482
+   ],
+   "interactable": false,
+   "text": "Show an image preview when you hover on a tab",
+   "source": "review"
+  },
+  {
+   "id": 83,
+   "type": "image",
+   "bbox": [
+    0.20052083333333334,
+    0.8842592592592593,
+    0.2296875,
+    0.925
+   ],
+   "interactable": false,
+   "caption": "automatic theme preview",
+   "source": "review"
+  },
+  {
+   "id": 84,
+   "type": "image",
+   "bbox": [
+    0.31875,
+    0.8842592592592593,
+    0.34791666666666665,
+    0.925
+   ],
+   "interactable": false,
+   "caption": "light theme preview",
+   "source": "review"
+  },
+  {
+   "id": 85,
+   "type": "image",
+   "bbox": [
+    0.43697916666666664,
+    0.8842592592592593,
+    0.4661458333333333,
+    0.925
+   ],
+   "interactable": false,
+   "caption": "dark theme preview",
+   "source": "review"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.0020833333333333333,
+    0.9842592592592593,
+    0.049479166666666664,
+    0.9953703703703703
+   ],
+   "interactable": false,
+   "text": "about:addons",
+   "source": "review"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.4796875,
+    0.007407407407407408,
+    0.5197916666666667,
+    0.016666666666666666
+   ],
+   "interactable": false,
+   "text": "Nov 4  04:39",
+   "source": "review"
+  }
+ ]
+}

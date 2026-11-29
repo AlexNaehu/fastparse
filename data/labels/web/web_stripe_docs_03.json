@@ -1,0 +1,1508 @@
+{
+ "image": "screens/web/web_stripe_docs_03.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Stripe Docs",
+  "url": "https://docs.stripe.com/billing",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Stripe Billing docs; nav, sidebar, buttons and body text are well labeled. Icon 44 next to the 'Invoicing' heading is an invisible hover-only anchor; the search button has empty text; the active 'Overview' sidebar item has no link box; the pricing illustration's visible text is unlabeled.",
+   "deleted": 1,
+   "retexted": 1,
+   "added": 7
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.00278,
+    0,
+    0.11458,
+    0.07278
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.40054,
+    0.01778,
+    0.53943,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.54499,
+    0.01778,
+    0.60225,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "Ask AI",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.85374,
+    0.02444,
+    0.92386,
+    0.04667
+   ],
+   "interactable": true,
+   "text": "Create account",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.94053,
+    0.02,
+    0.98333,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Sign in",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.08333,
+    0.0781,
+    0.12333
+   ],
+   "interactable": true,
+   "text": "Get started",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.0781,
+    0.08333,
+    0.14097,
+    0.12333
+   ],
+   "interactable": true,
+   "text": "Payments",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.14097,
+    0.08333,
+    0.19772,
+    0.12333
+   ],
+   "interactable": true,
+   "text": "Revenue",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.19772,
+    0.08333,
+    0.23429,
+    0.12333
+   ],
+   "interactable": true,
+   "text": "Risk",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.23429,
+    0.08333,
+    0.27278,
+    0.12333
+   ],
+   "interactable": true,
+   "text": "Data",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.27278,
+    0.08333,
+    0.38456,
+    0.12333
+   ],
+   "interactable": true,
+   "text": "Money management",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.38456,
+    0.08333,
+    0.45622,
+    0.12333
+   ],
+   "interactable": true,
+   "text": "Stablecoins",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.45622,
+    0.08333,
+    0.56034,
+    0.12333
+   ],
+   "interactable": true,
+   "text": "Embedded finance",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.56034,
+    0.08333,
+    0.67372,
+    0.12333
+   ],
+   "interactable": true,
+   "text": "Developer resources",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.86445,
+    0.09111,
+    0.93384,
+    0.11333
+   ],
+   "interactable": true,
+   "text": "APIs & SDKs",
+   "source": "dom:button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.95051,
+    0.09111,
+    0.98333,
+    0.11333
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.13778,
+    0.06125,
+    0.16
+   ],
+   "interactable": true,
+   "text": "Overview",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.27667,
+    0.13307,
+    0.29889
+   ],
+   "interactable": true,
+   "text": "How the Billing APIs work",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.31222,
+    0.0681,
+    0.33444
+   ],
+   "interactable": true,
+   "text": "Customers",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.34778,
+    0.05926,
+    0.37
+   ],
+   "interactable": true,
+   "text": "Invoicing",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.38333,
+    0.05184,
+    0.40556
+   ],
+   "interactable": true,
+   "text": "Quotes",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.41889,
+    0.08094,
+    0.44111
+   ],
+   "interactable": true,
+   "text": "Subscriptions",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.45444,
+    0.10913,
+    0.47667
+   ],
+   "interactable": true,
+   "text": "Usage-based billing",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.49,
+    0.14132,
+    0.51222
+   ],
+   "interactable": true,
+   "text": "Test your Billing integration",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.52556,
+    0.07576,
+    0.54778
+   ],
+   "interactable": true,
+   "text": "Automations",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.56111,
+    0.05092,
+    0.58333
+   ],
+   "interactable": true,
+   "text": "Scripts",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.66444,
+    0.09205,
+    0.68667
+   ],
+   "interactable": true,
+   "text": "Customer portal",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.7,
+    0.06232,
+    0.72222
+   ],
+   "interactable": true,
+   "text": "Retention",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.73556,
+    0.09949,
+    0.75778
+   ],
+   "interactable": true,
+   "text": "Revenue recovery",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.83889,
+    0.06125,
+    0.86111
+   ],
+   "interactable": true,
+   "text": "Overview",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.87444,
+    0.08421,
+    0.89667
+   ],
+   "interactable": true,
+   "text": "Use Stripe Tax",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.92889,
+    0.18333,
+    0.95111
+   ],
+   "interactable": true,
+   "text": "United States",
+   "source": "dom:button"
+  },
+  {
+   "id": 32,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.96,
+    0.18333,
+    0.98222
+   ],
+   "interactable": true,
+   "text": "English (United States)",
+   "source": "dom:button"
+  },
+  {
+   "id": 33,
+   "type": "icon",
+   "bbox": [
+    0.17222,
+    0.14222,
+    0.18333,
+    0.16333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.22778,
+    0.16,
+    0.25434,
+    0.18222
+   ],
+   "interactable": true,
+   "text": "Home",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.26832,
+    0.16,
+    0.30679,
+    0.18222
+   ],
+   "interactable": true,
+   "text": "Revenue",
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "button",
+   "bbox": [
+    0.22778,
+    0.31665,
+    0.31868,
+    0.33446
+   ],
+   "interactable": true,
+   "text": "Ask about this page",
+   "source": "dom:button"
+  },
+  {
+   "id": 37,
+   "type": "button",
+   "bbox": [
+    0.3416,
+    0.31665,
+    0.40578,
+    0.33446
+   ],
+   "interactable": true,
+   "text": "Copy for LLM",
+   "source": "dom:button"
+  },
+  {
+   "id": 38,
+   "type": "button",
+   "bbox": [
+    0.4287,
+    0.31667,
+    0.51887,
+    0.33444
+   ],
+   "interactable": true,
+   "text": "View as Markdown",
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "button",
+   "bbox": [
+    0.54179,
+    0.31556,
+    0.62294,
+    0.33556
+   ],
+   "interactable": true,
+   "text": "Set up agent",
+   "source": "dom:button"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.50457,
+    0.41444,
+    0.53576,
+    0.43444
+   ],
+   "interactable": true,
+   "text": "Billing",
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.57512,
+    0.41444,
+    0.61765,
+    0.43444
+   ],
+   "interactable": true,
+   "text": "features",
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.34436,
+    0.48556,
+    0.48256,
+    0.50556
+   ],
+   "interactable": true,
+   "text": "test your Billing integration",
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.22778,
+    0.66778,
+    0.60556,
+    0.69444
+   ],
+   "interactable": true,
+   "text": "Build a subscriptions integration, and set up pricing models",
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "link",
+   "bbox": [
+    0.24097,
+    0.94,
+    0.45162,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.49189,
+    0.94444,
+    0.70254,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "link",
+   "bbox": [
+    0.74282,
+    0.94444,
+    0.95347,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 47,
+   "type": "image",
+   "bbox": [
+    0.01667,
+    0.02056,
+    0.10069,
+    0.04833
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 48,
+   "type": "icon",
+   "bbox": [
+    0.53799,
+    0.67487,
+    0.54632,
+    0.6882
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 49,
+   "type": "image",
+   "bbox": [
+    0.61944,
+    0.60359,
+    0.96667,
+    0.82
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.00833,
+    0.20667,
+    0.04621,
+    0.22556
+   ],
+   "interactable": false,
+   "text": "BILLING",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.00833,
+    0.63,
+    0.13611,
+    0.64889
+   ],
+   "interactable": false,
+   "text": "CUSTOMER MANAGEMENT",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.00833,
+    0.80444,
+    0.02745,
+    0.82333
+   ],
+   "interactable": false,
+   "text": "TAX",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.09333,
+    0.06977,
+    0.11222
+   ],
+   "interactable": false,
+   "text": "Get started",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.13889,
+    0.06125,
+    0.15778
+   ],
+   "interactable": false,
+   "text": "Overview",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.24222,
+    0.06433,
+    0.26111
+   ],
+   "interactable": false,
+   "text": "Overview",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.27778,
+    0.13307,
+    0.29667
+   ],
+   "interactable": false,
+   "text": "How the Billing APIs work",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.31333,
+    0.0681,
+    0.33222
+   ],
+   "interactable": false,
+   "text": "Customers",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.34889,
+    0.05926,
+    0.36778
+   ],
+   "interactable": false,
+   "text": "Invoicing",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.38444,
+    0.05184,
+    0.40333
+   ],
+   "interactable": false,
+   "text": "Quotes",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.42,
+    0.08094,
+    0.43889
+   ],
+   "interactable": false,
+   "text": "Subscriptions",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.45556,
+    0.10913,
+    0.47444
+   ],
+   "interactable": false,
+   "text": "Usage-based billing",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.49111,
+    0.14132,
+    0.51
+   ],
+   "interactable": false,
+   "text": "Test your Billing integration",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.52667,
+    0.07576,
+    0.54556
+   ],
+   "interactable": false,
+   "text": "Automations",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.56222,
+    0.05092,
+    0.58111
+   ],
+   "interactable": false,
+   "text": "Scripts",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.66556,
+    0.09205,
+    0.68444
+   ],
+   "interactable": false,
+   "text": "Customer portal",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.70111,
+    0.06232,
+    0.72
+   ],
+   "interactable": false,
+   "text": "Retention",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.73667,
+    0.09949,
+    0.75556
+   ],
+   "interactable": false,
+   "text": "Revenue recovery",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.84,
+    0.06125,
+    0.85889
+   ],
+   "interactable": false,
+   "text": "Overview",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.87556,
+    0.08421,
+    0.89444
+   ],
+   "interactable": false,
+   "text": "Use Stripe Tax",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.93,
+    0.08581,
+    0.94889
+   ],
+   "interactable": false,
+   "text": "United States",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.96111,
+    0.12798,
+    0.98
+   ],
+   "interactable": false,
+   "text": "English (United States)",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.08644,
+    0.09333,
+    0.13264,
+    0.11222
+   ],
+   "interactable": false,
+   "text": "Payments",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.14931,
+    0.09333,
+    0.18939,
+    0.11222
+   ],
+   "interactable": false,
+   "text": "Revenue",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.20605,
+    0.09333,
+    0.22595,
+    0.11222
+   ],
+   "interactable": false,
+   "text": "Risk",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.22778,
+    0.16111,
+    0.25434,
+    0.18
+   ],
+   "interactable": false,
+   "text": "Home",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.22778,
+    0.20111,
+    0.29142,
+    0.24333
+   ],
+   "interactable": false,
+   "text": "Billing",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.22778,
+    0.25556,
+    0.69921,
+    0.28667
+   ],
+   "interactable": false,
+   "text": "Create and manage subscriptions, track usage, and issue invoices.",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.22778,
+    0.38556,
+    0.92901,
+    0.40556
+   ],
+   "interactable": false,
+   "text": "Use Stripe Billing to manage subscriptions and invoicing. It automates recurring payments, creates custom pricing plans, and handles billing",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.22778,
+    0.41444,
+    0.62074,
+    0.43444
+   ],
+   "interactable": false,
+   "text": "periods, such as trials and renewals. Learn more about Billing and its features.",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.22778,
+    0.45667,
+    0.94661,
+    0.47667
+   ],
+   "interactable": false,
+   "text": "For new integrations, use separate general sandboxes for local development and continuous integration (CI) instead of the account\u2019s test mode",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.22778,
+    0.48556,
+    0.48564,
+    0.50556
+   ],
+   "interactable": false,
+   "text": "sandbox. Learn how to test your Billing integration.",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.22778,
+    0.61444,
+    0.35463,
+    0.64556
+   ],
+   "interactable": false,
+   "text": "Automate billing",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.22778,
+    0.67111,
+    0.53243,
+    0.69111
+   ],
+   "interactable": false,
+   "text": "Build a subscriptions integration, and set up pricing models",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.22778,
+    0.87444,
+    0.28944,
+    0.90111
+   ],
+   "interactable": false,
+   "text": "Invoicing",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.2375,
+    0.31668,
+    0.31868,
+    0.33335
+   ],
+   "interactable": false,
+   "text": "Ask about this page",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.24097,
+    0.94778,
+    0.34602,
+    0.96778
+   ],
+   "interactable": false,
+   "text": "How invoicing works",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.24097,
+    0.98111,
+    0.40226,
+    1
+   ],
+   "interactable": false,
+   "text": "Learn how invoices work in Stripe.",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.24262,
+    0.09333,
+    0.26444,
+    0.11222
+   ],
+   "interactable": false,
+   "text": "Data",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.26832,
+    0.16111,
+    0.30679,
+    0.18
+   ],
+   "interactable": false,
+   "text": "Revenue",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.28111,
+    0.09333,
+    0.37623,
+    0.11222
+   ],
+   "interactable": false,
+   "text": "Money management",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.35132,
+    0.31668,
+    0.40578,
+    0.33335
+   ],
+   "interactable": false,
+   "text": "Copy for LLM",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.39289,
+    0.09333,
+    0.44788,
+    0.11222
+   ],
+   "interactable": false,
+   "text": "Stablecoins",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.42276,
+    0.02556,
+    0.45398,
+    0.04444
+   ],
+   "interactable": false,
+   "text": "Search",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.44259,
+    0.31667,
+    0.51887,
+    0.33333
+   ],
+   "interactable": false,
+   "text": "View as Markdown",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.46455,
+    0.09333,
+    0.55201,
+    0.11222
+   ],
+   "interactable": false,
+   "text": "Embedded finance",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.49189,
+    0.94778,
+    0.59059,
+    0.96778
+   ],
+   "interactable": false,
+   "text": "Use the Dashboard",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.49189,
+    0.98111,
+    0.69159,
+    1
+   ],
+   "interactable": false,
+   "text": "Create an invoice and bill a customer from",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.52454,
+    0.02667,
+    0.5304,
+    0.04444
+   ],
+   "interactable": false,
+   "text": "/",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.55332,
+    0.02556,
+    0.58141,
+    0.04444
+   ],
+   "interactable": false,
+   "text": "Ask AI",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.56867,
+    0.09333,
+    0.66539,
+    0.11222
+   ],
+   "interactable": false,
+   "text": "Developer resources",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.57095,
+    0.31556,
+    0.62294,
+    0.33222
+   ],
+   "interactable": false,
+   "text": "Set up agent",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.74282,
+    0.94778,
+    0.84219,
+    0.96778
+   ],
+   "interactable": false,
+   "text": "Customize invoices",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.74282,
+    0.98111,
+    0.92848,
+    1
+   ],
+   "interactable": false,
+   "text": "Customize the content and branding of",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.85374,
+    0.02556,
+    0.92386,
+    0.04444
+   ],
+   "interactable": false,
+   "text": "Create account",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.86445,
+    0.09222,
+    0.92273,
+    0.11111
+   ],
+   "interactable": false,
+   "text": "APIs & SDKs",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.94608,
+    0.02556,
+    0.97778,
+    0.04444
+   ],
+   "interactable": false,
+   "text": "Sign in",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.95051,
+    0.09222,
+    0.97222,
+    0.11111
+   ],
+   "interactable": false,
+   "text": "Help",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "link",
+   "bbox": [
+    0.019791666666666666,
+    0.24555555555555555,
+    0.0642361111111111,
+    0.25833333333333336
+   ],
+   "interactable": true,
+   "text": "Overview",
+   "source": "review"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.6739583333333333,
+    0.6711111111111111,
+    0.7715277777777778,
+    0.6911111111111111
+   ],
+   "interactable": false,
+   "text": "Pro membership",
+   "source": "review"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.6739583333333333,
+    0.7005555555555556,
+    0.7392361111111111,
+    0.7144444444444444
+   ],
+   "interactable": false,
+   "text": "PER MONTH",
+   "source": "review"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.8857638888888889,
+    0.6744444444444444,
+    0.9145833333333333,
+    0.7088888888888889
+   ],
+   "interactable": false,
+   "text": "$8",
+   "source": "review"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.6732638888888889,
+    0.7683333333333333,
+    0.7822916666666667,
+    0.7883333333333333
+   ],
+   "interactable": false,
+   "text": "Additional storage",
+   "source": "review"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.6739583333333333,
+    0.7972222222222223,
+    0.7458333333333333,
+    0.8127777777777778
+   ],
+   "interactable": false,
+   "text": "$0.10 PER GB",
+   "source": "review"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.8711805555555555,
+    0.7716666666666666,
+    0.9145833333333333,
+    0.8061111111111111
+   ],
+   "interactable": false,
+   "text": "$20",
+   "source": "review"
+  }
+ ]
+}

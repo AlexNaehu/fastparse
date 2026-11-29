@@ -1,0 +1,710 @@
+{
+ "image": "screens/web/web_bootstrap_examples_05.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Bootstrap Examples",
+  "url": "https://getbootstrap.com/docs/5.3/examples/pricing/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Labels accurate and complete. Only issue: the icon-only theme toggle (bottom right) is labeled as a button with invisible text 'Toggle theme'; replace with an interactable icon.",
+   "deleted": 1,
+   "retexted": 0,
+   "added": 1
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.175,
+    0.02,
+    0.32188,
+    0.06
+   ],
+   "interactable": true,
+   "text": "Pricing example",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.62103,
+    0.01778,
+    0.66489,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Features",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.676,
+    0.01778,
+    0.7275,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Enterprise",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.73861,
+    0.01778,
+    0.77916,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Support",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.79027,
+    0.01778,
+    0.825,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Pricing",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.18681,
+    0.64554,
+    0.36874,
+    0.69887
+   ],
+   "interactable": true,
+   "text": "Sign up for free",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.40902,
+    0.64554,
+    0.59095,
+    0.69887
+   ],
+   "interactable": true,
+   "text": "Get started",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.63123,
+    0.64554,
+    0.81316,
+    0.69887
+   ],
+   "interactable": true,
+   "text": "Contact us",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "icon",
+   "bbox": [
+    0.45917,
+    0.89665,
+    0.47584,
+    0.92332
+   ],
+   "interactable": false,
+   "caption": "Included",
+   "source": "dom:svg"
+  },
+  {
+   "id": 9,
+   "type": "icon",
+   "bbox": [
+    0.60216,
+    0.89665,
+    0.61883,
+    0.92332
+   ],
+   "interactable": false,
+   "caption": "Included",
+   "source": "dom:svg"
+  },
+  {
+   "id": 10,
+   "type": "icon",
+   "bbox": [
+    0.74516,
+    0.89665,
+    0.76183,
+    0.92332
+   ],
+   "interactable": false,
+   "caption": "Included",
+   "source": "dom:svg"
+  },
+  {
+   "id": 11,
+   "type": "icon",
+   "bbox": [
+    0.60216,
+    0.94665,
+    0.61883,
+    0.97332
+   ],
+   "interactable": false,
+   "caption": "Included",
+   "source": "dom:svg"
+  },
+  {
+   "id": 12,
+   "type": "icon",
+   "bbox": [
+    0.74516,
+    0.94665,
+    0.76183,
+    0.97332
+   ],
+   "interactable": false,
+   "caption": "Included",
+   "source": "dom:svg"
+  },
+  {
+   "id": 13,
+   "type": "icon",
+   "bbox": [
+    0.45917,
+    0.99665,
+    0.47584,
+    1
+   ],
+   "interactable": false,
+   "caption": "Included",
+   "source": "dom:svg"
+  },
+  {
+   "id": 14,
+   "type": "icon",
+   "bbox": [
+    0.60216,
+    0.99665,
+    0.61883,
+    1
+   ],
+   "interactable": false,
+   "caption": "Included",
+   "source": "dom:svg"
+  },
+  {
+   "id": 15,
+   "type": "icon",
+   "bbox": [
+    0.74516,
+    0.99665,
+    0.76183,
+    1
+   ],
+   "interactable": false,
+   "caption": "Included",
+   "source": "dom:svg"
+  },
+  {
+   "id": 16,
+   "type": "text",
+   "bbox": [
+    0.18056,
+    0.89998,
+    0.21394,
+    0.91998
+   ],
+   "interactable": false,
+   "text": "Public",
+   "source": "dom:text"
+  },
+  {
+   "id": 17,
+   "type": "text",
+   "bbox": [
+    0.18056,
+    0.94998,
+    0.21862,
+    0.96998
+   ],
+   "interactable": false,
+   "text": "Private",
+   "source": "dom:text"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.20833,
+    0.02444,
+    0.32188,
+    0.05556
+   ],
+   "interactable": false,
+   "text": "Pricing example",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.22949,
+    0.59554,
+    0.32604,
+    0.61554
+   ],
+   "interactable": false,
+   "text": "Help center access",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.23127,
+    0.65887,
+    0.32427,
+    0.68443
+   ],
+   "interactable": false,
+   "text": "Sign up for free",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.23375,
+    0.51554,
+    0.32179,
+    0.53554
+   ],
+   "interactable": false,
+   "text": "10 users included",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.23838,
+    0.5422,
+    0.31715,
+    0.5622
+   ],
+   "interactable": false,
+   "text": "2 GB of storage",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.24057,
+    0.44109,
+    0.31496,
+    0.49332
+   ],
+   "interactable": false,
+   "text": "$0/mo",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.24323,
+    0.56887,
+    0.31232,
+    0.58887
+   ],
+   "interactable": false,
+   "text": "Email support",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.262,
+    0.37243,
+    0.29354,
+    0.40354
+   ],
+   "interactable": false,
+   "text": "Free",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.27075,
+    0.21243,
+    0.72925,
+    0.23799
+   ],
+   "interactable": false,
+   "text": "Quickly build an effective pricing table for your potential customers with this",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.27176,
+    0.24576,
+    0.72824,
+    0.27132
+   ],
+   "interactable": false,
+   "text": "Bootstrap example. It\u2019s built with default Bootstrap components and utilities",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.41195,
+    0.7622,
+    0.58804,
+    0.81443
+   ],
+   "interactable": false,
+   "text": "Compare plans",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.42679,
+    0.2791,
+    0.57321,
+    0.30465
+   ],
+   "interactable": false,
+   "text": "with little customization.",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.44337,
+    0.12556,
+    0.55662,
+    0.19889
+   ],
+   "interactable": false,
+   "text": "Pricing",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.44617,
+    0.56887,
+    0.5538,
+    0.58887
+   ],
+   "interactable": false,
+   "text": "Priority email support",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.4517,
+    0.59554,
+    0.54825,
+    0.61554
+   ],
+   "interactable": false,
+   "text": "Help center access",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.45519,
+    0.51554,
+    0.54478,
+    0.53554
+   ],
+   "interactable": false,
+   "text": "20 users included",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.45559,
+    0.85443,
+    0.47942,
+    0.87443
+   ],
+   "interactable": false,
+   "text": "Free",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.45667,
+    0.44109,
+    0.54328,
+    0.49332
+   ],
+   "interactable": false,
+   "text": "$15/mo",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.45798,
+    0.5422,
+    0.54198,
+    0.5622
+   ],
+   "interactable": false,
+   "text": "10 GB of storage",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.46578,
+    0.65887,
+    0.53419,
+    0.68443
+   ],
+   "interactable": false,
+   "text": "Get started",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.48801,
+    0.37243,
+    0.51196,
+    0.40354
+   ],
+   "interactable": false,
+   "text": "Pro",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.60128,
+    0.85443,
+    0.6197,
+    0.87443
+   ],
+   "interactable": false,
+   "text": "Pro",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.62103,
+    0.03,
+    0.66489,
+    0.05
+   ],
+   "interactable": false,
+   "text": "Features",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.65953,
+    0.56887,
+    0.78485,
+    0.58887
+   ],
+   "interactable": false,
+   "text": "Phone and email support",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.67391,
+    0.59554,
+    0.77046,
+    0.61554
+   ],
+   "interactable": false,
+   "text": "Help center access",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.676,
+    0.03,
+    0.7275,
+    0.05
+   ],
+   "interactable": false,
+   "text": "Enterprise",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.67676,
+    0.44109,
+    0.76762,
+    0.49332
+   ],
+   "interactable": false,
+   "text": "$29/mo",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.67727,
+    0.51554,
+    0.76712,
+    0.53554
+   ],
+   "interactable": false,
+   "text": "30 users included",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.68025,
+    0.5422,
+    0.76413,
+    0.5622
+   ],
+   "interactable": false,
+   "text": "15 GB of storage",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.68581,
+    0.37243,
+    0.75858,
+    0.40354
+   ],
+   "interactable": false,
+   "text": "Enterprise",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.68912,
+    0.65887,
+    0.75527,
+    0.68443
+   ],
+   "interactable": false,
+   "text": "Contact us",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.72549,
+    0.85443,
+    0.7815,
+    0.87443
+   ],
+   "interactable": false,
+   "text": "Enterprise",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.73861,
+    0.03,
+    0.77916,
+    0.05
+   ],
+   "interactable": false,
+   "text": "Support",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.79027,
+    0.03,
+    0.825,
+    0.05
+   ],
+   "interactable": false,
+   "text": "Pricing",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "icon",
+   "bbox": [
+    0.9513888888888888,
+    0.9355555555555556,
+    0.9888888888888889,
+    0.9822222222222222
+   ],
+   "interactable": true,
+   "caption": "toggle theme",
+   "source": "review"
+  }
+ ]
+}

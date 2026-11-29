@@ -1,0 +1,2275 @@
+{
+ "image": "screens/web/web_amazon_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Amazon",
+  "url": "https://www.amazon.com/s?k=usb+c+hub",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Search results page is mostly well labeled. Images 64/66 are blank white regions; the search submit is a duplicated button+icon pair with invisible 'Go' text. Missing the All category dropdown, Join Prime links, Sort dropdown, Add to cart text, list prices and the filter checkboxes.",
+   "deleted": 4,
+   "retexted": 0,
+   "added": 25
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.00556,
+    0.08681,
+    0.06111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.0875,
+    0.00556,
+    0.22739,
+    0.06111
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "input",
+   "bbox": [
+    0.27391,
+    0.01222,
+    0.68822,
+    0.05444
+   ],
+   "interactable": true,
+   "text": "usb c hub",
+   "source": "dom:searchbox"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.73544,
+    0.00667,
+    0.7677,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "EN",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.76909,
+    0.04,
+    0.77464,
+    0.04444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.78159,
+    0.00556,
+    0.86463,
+    0.06111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.86532,
+    0.04056,
+    0.87088,
+    0.045
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.87852,
+    0.00556,
+    0.93263,
+    0.06111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.93402,
+    0.00556,
+    0.99236,
+    0.06111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.00764,
+    0.06667,
+    0.04784,
+    0.11
+   ],
+   "interactable": true,
+   "text": "All",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.05131,
+    0.07222,
+    0.12525,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Cyber Monday",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.13219,
+    0.07222,
+    0.16453,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Prime",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.16453,
+    0.08667,
+    0.17008,
+    0.09111
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.17703,
+    0.07222,
+    0.24125,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Whole Foods",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.2482,
+    0.07222,
+    0.29891,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Pharmacy",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.30586,
+    0.07222,
+    0.33819,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Music",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.34514,
+    0.07222,
+    0.38452,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Audible",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.39146,
+    0.07222,
+    0.44055,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Groceries",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "button",
+   "bbox": [
+    0.44055,
+    0.08667,
+    0.4461,
+    0.09111
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.45305,
+    0.07222,
+    0.49566,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Registry",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.5026,
+    0.07222,
+    0.61386,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Beauty & Personal Care",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.6208,
+    0.07222,
+    0.69043,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "New Releases",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.69737,
+    0.07222,
+    0.73891,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Fashion",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.74586,
+    0.07222,
+    0.81117,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Amazon Haul",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.81811,
+    0.07222,
+    0.8737,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Automotive",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.88064,
+    0.07222,
+    0.93946,
+    0.10333
+   ],
+   "interactable": true,
+   "text": "Best Sellers",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.21625,
+    0.32722,
+    0.39569,
+    0.56944
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.40958,
+    0.24889,
+    0.98402,
+    0.27556
+   ],
+   "interactable": true,
+   "text": "Anker USB C Hub, 7in1 Multi-Port USB Adapter, 4K@60Hz USBC to HDMI Splitter",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.42117,
+    0.30222,
+    0.47325,
+    0.32889
+   ],
+   "interactable": true,
+   "text": "4.6 out of 5 stars",
+   "source": "dom:button"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.47558,
+    0.30778,
+    0.49827,
+    0.32333
+   ],
+   "interactable": true,
+   "text": "(6.3K)",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.40958,
+    0.37,
+    0.49526,
+    0.38778
+   ],
+   "interactable": true,
+   "text": "Cyber Monday Deal",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.41028,
+    0.53,
+    0.59944,
+    0.56333
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.44306,
+    0.59333,
+    0.54096,
+    0.61111
+   ],
+   "interactable": true,
+   "text": "(3+ used & new offers)",
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.21625,
+    0.71667,
+    0.39569,
+    0.95889
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.40958,
+    0.64222,
+    0.98402,
+    0.66889
+   ],
+   "interactable": true,
+   "text": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.42117,
+    0.69556,
+    0.47325,
+    0.72222
+   ],
+   "interactable": true,
+   "text": "4.4 out of 5 stars",
+   "source": "dom:button"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.47558,
+    0.70111,
+    0.50291,
+    0.71667
+   ],
+   "interactable": true,
+   "text": "(19.3K)",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.40958,
+    0.76333,
+    0.49526,
+    0.78111
+   ],
+   "interactable": true,
+   "text": "Cyber Monday Deal",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.40958,
+    0.91778,
+    0.60013,
+    0.94
+   ],
+   "interactable": true,
+   "text": "Carbon impact",
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "button",
+   "bbox": [
+    0.41028,
+    0.95,
+    0.59944,
+    0.98333
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.21446,
+    0.10307,
+    0.23224
+   ],
+   "interactable": true,
+   "text": "Cyber Monday deals",
+   "source": "dom:link"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.28339,
+    0.19612,
+    0.35455
+   ],
+   "interactable": true,
+   "source": "dom:link"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.40345,
+    0.05597,
+    0.43012
+   ],
+   "interactable": true,
+   "text": "Anker",
+   "source": "dom:link"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.43014,
+    0.07217,
+    0.45681
+   ],
+   "interactable": true,
+   "text": "UGREEN",
+   "source": "dom:link"
+  },
+  {
+   "id": 44,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.45682,
+    0.063,
+    0.48349
+   ],
+   "interactable": true,
+   "text": "Satechi",
+   "source": "dom:link"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.48351,
+    0.07649,
+    0.51017
+   ],
+   "interactable": true,
+   "text": "SABRENT",
+   "source": "dom:link"
+  },
+  {
+   "id": 46,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.51019,
+    0.06841,
+    0.53686
+   ],
+   "interactable": true,
+   "text": "Plugable",
+   "source": "dom:link"
+  },
+  {
+   "id": 47,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.53687,
+    0.0619,
+    0.56354
+   ],
+   "interactable": true,
+   "text": "MOKiN",
+   "source": "dom:link"
+  },
+  {
+   "id": 48,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.56356,
+    0.04732,
+    0.59023
+   ],
+   "interactable": true,
+   "text": "Dell",
+   "source": "dom:link"
+  },
+  {
+   "id": 49,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.59024,
+    0.06673,
+    0.61691
+   ],
+   "interactable": true,
+   "text": "See more",
+   "source": "dom:button"
+  },
+  {
+   "id": 50,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.66582,
+    0.08389,
+    0.69248
+   ],
+   "interactable": true,
+   "text": "USB Type C",
+   "source": "dom:link"
+  },
+  {
+   "id": 51,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.6925,
+    0.06678,
+    0.71917
+   ],
+   "interactable": true,
+   "text": "USB 3.0",
+   "source": "dom:link"
+  },
+  {
+   "id": 52,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.71918,
+    0.06733,
+    0.74585
+   ],
+   "interactable": true,
+   "text": "Ethernet",
+   "source": "dom:link"
+  },
+  {
+   "id": 53,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.74587,
+    0.05541,
+    0.77253
+   ],
+   "interactable": true,
+   "text": "HDMI",
+   "source": "dom:link"
+  },
+  {
+   "id": 54,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.77255,
+    0.06784,
+    0.79922
+   ],
+   "interactable": true,
+   "text": "MicroSD",
+   "source": "dom:link"
+  },
+  {
+   "id": 55,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.79924,
+    0.08245,
+    0.8259
+   ],
+   "interactable": true,
+   "text": "Thunderbolt",
+   "source": "dom:link"
+  },
+  {
+   "id": 56,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.82592,
+    0.05056,
+    0.85259
+   ],
+   "interactable": true,
+   "text": "USB",
+   "source": "dom:link"
+  },
+  {
+   "id": 57,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.8526,
+    0.06673,
+    0.87927
+   ],
+   "interactable": true,
+   "text": "See more",
+   "source": "dom:button"
+  },
+  {
+   "id": 58,
+   "type": "link",
+   "bbox": [
+    0.0139,
+    0.92818,
+    0.1018,
+    0.95262
+   ],
+   "interactable": true,
+   "source": "dom:link"
+  },
+  {
+   "id": 59,
+   "type": "image",
+   "bbox": [
+    0.0125,
+    0.01889,
+    0.07986,
+    0.05556
+   ],
+   "interactable": false,
+   "source": "dom:span"
+  },
+  {
+   "id": 60,
+   "type": "icon",
+   "bbox": [
+    0.2621,
+    0.24667,
+    0.27321,
+    0.26444
+   ],
+   "interactable": false,
+   "source": "dom:span"
+  },
+  {
+   "id": 61,
+   "type": "image",
+   "bbox": [
+    0.23027,
+    0.32722,
+    0.38166,
+    0.56944
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 62,
+   "type": "image",
+   "bbox": [
+    0.21777,
+    0.71667,
+    0.39416,
+    0.95889
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.01111,
+    0.12444,
+    0.19865,
+    0.14222
+   ],
+   "interactable": false,
+   "text": "1-16 of over 10,000 results for \"usb c hub\"",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.0139,
+    0.18333,
+    0.09927,
+    0.20111
+   ],
+   "interactable": false,
+   "text": "Deals & Discounts",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.0139,
+    0.21446,
+    0.10307,
+    0.23224
+   ],
+   "interactable": false,
+   "text": "Cyber Monday deals",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.0139,
+    0.25448,
+    0.13166,
+    0.27226
+   ],
+   "interactable": false,
+   "text": "Eligible for Free Shipping",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.0139,
+    0.31229,
+    0.17549,
+    0.33007
+   ],
+   "interactable": false,
+   "text": "Get FREE Shipping on eligible orders",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.0139,
+    0.33453,
+    0.09876,
+    0.35231
+   ],
+   "interactable": false,
+   "text": "shipped by Amazon",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.0139,
+    0.37455,
+    0.0474,
+    0.39233
+   ],
+   "interactable": false,
+   "text": "Brands",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.0139,
+    0.63691,
+    0.10144,
+    0.65469
+   ],
+   "interactable": false,
+   "text": "Hardware Interface",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.0139,
+    0.89927,
+    0.09549,
+    0.91705
+   ],
+   "interactable": false,
+   "text": "Customer Review",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.0139,
+    0.97484,
+    0.05443,
+    0.99262
+   ],
+   "interactable": false,
+   "text": "Features",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.02458,
+    0.59467,
+    0.06673,
+    0.61245
+   ],
+   "interactable": false,
+   "text": "See more",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.02458,
+    0.85703,
+    0.06673,
+    0.87481
+   ],
+   "interactable": false,
+   "text": "See more",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.02917,
+    0.07944,
+    0.04159,
+    0.09722
+   ],
+   "interactable": false,
+   "text": "All",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.28561,
+    0.14191,
+    0.30339
+   ],
+   "interactable": false,
+   "text": "Free Shipping by Amazon",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.40568,
+    0.05597,
+    0.42345
+   ],
+   "interactable": false,
+   "text": "Anker",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.43236,
+    0.07217,
+    0.45014
+   ],
+   "interactable": false,
+   "text": "UGREEN",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.45905,
+    0.063,
+    0.47682
+   ],
+   "interactable": false,
+   "text": "Satechi",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.48573,
+    0.07649,
+    0.50351
+   ],
+   "interactable": false,
+   "text": "SABRENT",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.51241,
+    0.06841,
+    0.53019
+   ],
+   "interactable": false,
+   "text": "Plugable",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.5391,
+    0.0619,
+    0.55688
+   ],
+   "interactable": false,
+   "text": "MOKiN",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.56578,
+    0.04732,
+    0.58356
+   ],
+   "interactable": false,
+   "text": "Dell",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.66804,
+    0.08389,
+    0.68582
+   ],
+   "interactable": false,
+   "text": "USB Type C",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.69472,
+    0.06678,
+    0.7125
+   ],
+   "interactable": false,
+   "text": "USB 3.0",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.72141,
+    0.06733,
+    0.73918
+   ],
+   "interactable": false,
+   "text": "Ethernet",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.74809,
+    0.05541,
+    0.76587
+   ],
+   "interactable": false,
+   "text": "HDMI",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.77477,
+    0.06784,
+    0.79255
+   ],
+   "interactable": false,
+   "text": "MicroSD",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.80146,
+    0.08245,
+    0.81924
+   ],
+   "interactable": false,
+   "text": "Thunderbolt",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.03057,
+    0.82814,
+    0.05056,
+    0.84592
+   ],
+   "interactable": false,
+   "text": "USB",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.05479,
+    0.07889,
+    0.12178,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Cyber Monday",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.08327,
+    0.93262,
+    0.1018,
+    0.94818
+   ],
+   "interactable": false,
+   "text": "& Up",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.10625,
+    0.01667,
+    0.22114,
+    0.03222
+   ],
+   "interactable": false,
+   "text": "Delivering to Cambridge 02139",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.10625,
+    0.03111,
+    0.17918,
+    0.04889
+   ],
+   "interactable": false,
+   "text": "Update location",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.13567,
+    0.07889,
+    0.16106,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Prime",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.1805,
+    0.07889,
+    0.23778,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Whole Foods",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.21,
+    0.18444,
+    0.26018,
+    0.20889
+   ],
+   "interactable": false,
+   "text": "Results",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.21,
+    0.21444,
+    0.42782,
+    0.23222
+   ],
+   "interactable": false,
+   "text": "Check each product page for other buying options.",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.21625,
+    0.2479,
+    0.26071,
+    0.26345
+   ],
+   "interactable": false,
+   "text": "Overall Pick",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.25167,
+    0.07889,
+    0.29544,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Pharmacy",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.30933,
+    0.07889,
+    0.33472,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Music",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.34861,
+    0.07889,
+    0.38104,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Audible",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.39493,
+    0.07889,
+    0.43708,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Groceries",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.25111,
+    0.86689,
+    0.27333
+   ],
+   "interactable": false,
+   "text": "Anker USB C Hub, 7in1 Multi-Port USB Adapter, 4K@60Hz USBC to HDMI Splitter",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.27778,
+    0.95407,
+    0.29556
+   ],
+   "interactable": false,
+   "text": "85W Max PD, 2 USB 3.0 & 1 USBC Data Ports, SD/TF Card Reader, for Laptops/Mac and Other Type C Devices (Charger Not",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.30778,
+    0.42117,
+    0.32333
+   ],
+   "interactable": false,
+   "text": "4.6",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.33111,
+    0.52606,
+    0.34889
+   ],
+   "interactable": false,
+   "text": "10K+ bought in past month",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.39361,
+    0.41461,
+    0.41028
+   ],
+   "interactable": false,
+   "text": "$",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.43333,
+    0.59383,
+    0.45111
+   ],
+   "interactable": false,
+   "text": "Join Prime to get FREE delivery Mon, Nov",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.45556,
+    0.4204,
+    0.47333
+   ],
+   "interactable": false,
+   "text": "30",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.47778,
+    0.58894,
+    0.49556
+   ],
+   "interactable": false,
+   "text": "Or Non-members get FREE delivery Thu,",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.5,
+    0.59226,
+    0.51778
+   ],
+   "interactable": false,
+   "text": "Dec 3 on $35 of items shipped by Amazon",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.57111,
+    0.50199,
+    0.58889
+   ],
+   "interactable": false,
+   "text": "More Buying Choices",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.59333,
+    0.54096,
+    0.61111
+   ],
+   "interactable": false,
+   "text": "$17.09 (3+ used & new offers)",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.64444,
+    0.76803,
+    0.66667
+   ],
+   "interactable": false,
+   "text": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.67111,
+    0.97263,
+    0.68889
+   ],
+   "interactable": false,
+   "text": "85W Max PD, 1 Powered USB-C 5Gbps & 2 Powered USB-A 3.0 5Gbps Data Ports, for MacBook Pro, MacBook Air, Dell and More",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.70111,
+    0.42117,
+    0.71667
+   ],
+   "interactable": false,
+   "text": "4.4",
+   "source": "dom:text"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.72444,
+    0.52606,
+    0.74222
+   ],
+   "interactable": false,
+   "text": "10K+ bought in past month",
+   "source": "dom:text"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.78694,
+    0.41461,
+    0.80361
+   ],
+   "interactable": false,
+   "text": "$",
+   "source": "dom:text"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.82667,
+    0.59383,
+    0.84444
+   ],
+   "interactable": false,
+   "text": "Join Prime to get FREE delivery Mon, Nov",
+   "source": "dom:text"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.84889,
+    0.4204,
+    0.86667
+   ],
+   "interactable": false,
+   "text": "30",
+   "source": "dom:text"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.87111,
+    0.58894,
+    0.88889
+   ],
+   "interactable": false,
+   "text": "Or Non-members get FREE delivery Thu,",
+   "source": "dom:text"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.89333,
+    0.59226,
+    0.91111
+   ],
+   "interactable": false,
+   "text": "Dec 3 on $35 of items shipped by Amazon",
+   "source": "dom:text"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.40958,
+    0.99111,
+    0.50199,
+    1
+   ],
+   "interactable": false,
+   "text": "More Buying Choices",
+   "source": "dom:text"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.41375,
+    0.36222,
+    0.49109,
+    0.37778
+   ],
+   "interactable": false,
+   "text": "Cyber Monday Deal",
+   "source": "dom:text"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.41375,
+    0.75556,
+    0.49109,
+    0.77111
+   ],
+   "interactable": false,
+   "text": "Cyber Monday Deal",
+   "source": "dom:text"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.41461,
+    0.39,
+    0.43624,
+    0.42444
+   ],
+   "interactable": false,
+   "text": "18",
+   "source": "dom:text"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.41461,
+    0.78333,
+    0.43624,
+    0.81778
+   ],
+   "interactable": false,
+   "text": "17",
+   "source": "dom:text"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.42756,
+    0.92,
+    0.49079,
+    0.93778
+   ],
+   "interactable": false,
+   "text": "Carbon impact",
+   "source": "dom:text"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.43624,
+    0.39361,
+    0.44629,
+    0.41028
+   ],
+   "interactable": false,
+   "text": "99",
+   "source": "dom:text"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.43624,
+    0.78694,
+    0.44629,
+    0.80361
+   ],
+   "interactable": false,
+   "text": "99",
+   "source": "dom:text"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.44899,
+    0.40333,
+    0.46683,
+    0.42111
+   ],
+   "interactable": false,
+   "text": "List:",
+   "source": "dom:text"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.44899,
+    0.79667,
+    0.46683,
+    0.81444
+   ],
+   "interactable": false,
+   "text": "List:",
+   "source": "dom:text"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.45652,
+    0.07889,
+    0.49219,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Registry",
+   "source": "dom:text"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.47558,
+    0.30778,
+    0.49827,
+    0.32333
+   ],
+   "interactable": false,
+   "text": "(6.3K)",
+   "source": "dom:text"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.47558,
+    0.70111,
+    0.50291,
+    0.71667
+   ],
+   "interactable": false,
+   "text": "(19.3K)",
+   "source": "dom:text"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.50608,
+    0.07889,
+    0.61038,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Beauty & Personal Care",
+   "source": "dom:text"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.62427,
+    0.07889,
+    0.68696,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "New Releases",
+   "source": "dom:text"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.70085,
+    0.07889,
+    0.73544,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Fashion",
+   "source": "dom:text"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.74933,
+    0.07889,
+    0.80769,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Amazon Haul",
+   "source": "dom:text"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.75419,
+    0.03,
+    0.7677,
+    0.04778
+   ],
+   "interactable": false,
+   "text": "EN",
+   "source": "dom:text"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.78784,
+    0.01778,
+    0.83555,
+    0.03333
+   ],
+   "interactable": false,
+   "text": "Hello, sign in",
+   "source": "dom:text"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.78784,
+    0.03222,
+    0.86185,
+    0.05
+   ],
+   "interactable": false,
+   "text": "Account & Lists",
+   "source": "dom:text"
+  },
+  {
+   "id": 144,
+   "type": "text",
+   "bbox": [
+    0.82158,
+    0.07889,
+    0.87023,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Automotive",
+   "source": "dom:text"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.88411,
+    0.07889,
+    0.93599,
+    0.09667
+   ],
+   "interactable": false,
+   "text": "Best Sellers",
+   "source": "dom:text"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.88477,
+    0.01667,
+    0.91395,
+    0.03222
+   ],
+   "interactable": false,
+   "text": "Returns",
+   "source": "dom:text"
+  },
+  {
+   "id": 147,
+   "type": "text",
+   "bbox": [
+    0.88477,
+    0.03111,
+    0.92638,
+    0.04889
+   ],
+   "interactable": false,
+   "text": "& Orders",
+   "source": "dom:text"
+  },
+  {
+   "id": 148,
+   "type": "text",
+   "bbox": [
+    0.90458,
+    0.12556,
+    0.97082,
+    0.14111
+   ],
+   "interactable": false,
+   "text": "Sort by: Featured",
+   "source": "dom:text"
+  },
+  {
+   "id": 149,
+   "type": "text",
+   "bbox": [
+    0.9528,
+    0.01333,
+    0.95898,
+    0.03222
+   ],
+   "interactable": false,
+   "text": "0",
+   "source": "dom:text"
+  },
+  {
+   "id": 150,
+   "type": "text",
+   "bbox": [
+    0.96666,
+    0.03111,
+    0.98611,
+    0.04889
+   ],
+   "interactable": false,
+   "text": "Cart",
+   "source": "dom:text"
+  },
+  {
+   "id": 151,
+   "type": "button",
+   "bbox": [
+    0.23680555555555555,
+    0.011111111111111112,
+    0.27361111111111114,
+    0.05444444444444444
+   ],
+   "interactable": true,
+   "text": "All",
+   "source": "review"
+  },
+  {
+   "id": 152,
+   "type": "icon",
+   "bbox": [
+    0.6965277777777777,
+    0.022222222222222223,
+    0.7111111111111111,
+    0.04555555555555556
+   ],
+   "interactable": true,
+   "caption": "search",
+   "source": "review"
+  },
+  {
+   "id": 153,
+   "type": "link",
+   "bbox": [
+    0.409375,
+    0.4361111111111111,
+    0.45555555555555555,
+    0.45
+   ],
+   "interactable": true,
+   "text": "Join Prime",
+   "source": "review"
+  },
+  {
+   "id": 154,
+   "type": "link",
+   "bbox": [
+    0.409375,
+    0.8294444444444444,
+    0.45555555555555555,
+    0.8433333333333334
+   ],
+   "interactable": true,
+   "text": "Join Prime",
+   "source": "review"
+  },
+  {
+   "id": 155,
+   "type": "button",
+   "bbox": [
+    0.8965277777777778,
+    0.12,
+    0.9861111111111112,
+    0.14666666666666667
+   ],
+   "interactable": true,
+   "text": "Sort by: Featured",
+   "source": "review"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.48125,
+    0.5405555555555556,
+    0.5284722222222222,
+    0.5527777777777778
+   ],
+   "interactable": false,
+   "text": "Add to cart",
+   "source": "review"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.48125,
+    0.9605555555555556,
+    0.5284722222222222,
+    0.9727777777777777
+   ],
+   "interactable": false,
+   "text": "Add to cart",
+   "source": "review"
+  },
+  {
+   "id": 158,
+   "type": "text",
+   "bbox": [
+    0.2454861111111111,
+    0.027777777777777776,
+    0.25416666666666665,
+    0.03777777777777778
+   ],
+   "interactable": false,
+   "text": "All",
+   "source": "review"
+  },
+  {
+   "id": 159,
+   "type": "text",
+   "bbox": [
+    0.46944444444444444,
+    0.4061111111111111,
+    0.49722222222222223,
+    0.41944444444444445
+   ],
+   "interactable": false,
+   "text": "$25.99",
+   "source": "review"
+  },
+  {
+   "id": 160,
+   "type": "text",
+   "bbox": [
+    0.46944444444444444,
+    0.7994444444444444,
+    0.49722222222222223,
+    0.8127777777777778
+   ],
+   "interactable": false,
+   "text": "$24.99",
+   "source": "review"
+  },
+  {
+   "id": 161,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.28444444444444444,
+    0.025,
+    0.3022222222222222
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 162,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.40444444444444444,
+    0.025,
+    0.4222222222222222
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 163,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.43222222222222223,
+    0.025,
+    0.45
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 164,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.4588888888888889,
+    0.025,
+    0.4766666666666667
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 165,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.4855555555555556,
+    0.025,
+    0.5033333333333333
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 166,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.5122222222222222,
+    0.025,
+    0.53
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 167,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.5388888888888889,
+    0.025,
+    0.5566666666666666
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 168,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.5655555555555556,
+    0.025,
+    0.5833333333333334
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 169,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.6677777777777778,
+    0.025,
+    0.6855555555555556
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 170,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.6944444444444444,
+    0.025,
+    0.7122222222222222
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 171,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.7211111111111111,
+    0.025,
+    0.7388888888888889
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 172,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.7477777777777778,
+    0.025,
+    0.7655555555555555
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 173,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.7744444444444445,
+    0.025,
+    0.7922222222222223
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 174,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.8011111111111111,
+    0.025,
+    0.8188888888888889
+   ],
+   "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 175,
+   "type": "checkbox",
+   "bbox": [
+    0.013888888888888888,
+    0.8277777777777777,
+    0.025,
+    0.8455555555555555
+   ],
+   "interactable": true,
+   "source": "review"
+  }
+ ]
+}

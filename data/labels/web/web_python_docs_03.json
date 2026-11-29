@@ -1,0 +1,2686 @@
+{
+ "image": "screens/web/web_python_docs_03.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Python Docs",
+  "url": "https://docs.python.org/3/library/functions.html",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Python docs built-in functions page; nav, links and index table are labeled accurately. A hyphenated line break is mis-split: line 103 ends 'liste' (visible 'list-') and line 105 starts 'd here' with a box missing the leading 'e'. The sidebar collapse '\u00ab' button is typed as plain text instead of an interactable icon.",
+   "deleted": 2,
+   "retexted": 1,
+   "added": 2
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.95737,
+    0.02264,
+    0.98194,
+    0.04153
+   ],
+   "interactable": true,
+   "text": "index",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.90956,
+    0.02264,
+    0.94874,
+    0.04153
+   ],
+   "interactable": true,
+   "text": "modules",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.88121,
+    0.02264,
+    0.90093,
+    0.04153
+   ],
+   "interactable": true,
+   "text": "next",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.83334,
+    0.02264,
+    0.87258,
+    0.04153
+   ],
+   "interactable": true,
+   "text": "previous",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.03186,
+    0.02264,
+    0.06433,
+    0.04153
+   ],
+   "interactable": true,
+   "text": "Python",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.0762,
+    0.02264,
+    0.2644,
+    0.04375
+   ],
+   "interactable": true,
+   "text": "English",
+   "source": "dom:select"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.26787,
+    0.02264,
+    0.32273,
+    0.04375
+   ],
+   "interactable": true,
+   "text": "3.15.2",
+   "source": "dom:select"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.3289,
+    0.02264,
+    0.42779,
+    0.04153
+   ],
+   "interactable": true,
+   "text": "3.15.2 documentation",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.43966,
+    0.02264,
+    0.5589,
+    0.04153
+   ],
+   "interactable": true,
+   "text": "Python built-ins reference",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.57077,
+    0.02264,
+    0.64923,
+    0.04153
+   ],
+   "interactable": true,
+   "text": "Built-in functions",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "input",
+   "bbox": [
+    0.69842,
+    0.02264,
+    0.79425,
+    0.04375
+   ],
+   "interactable": true,
+   "text": "Quick search",
+   "source": "dom:input"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.79694,
+    0.02264,
+    0.82472,
+    0.04375
+   ],
+   "interactable": true,
+   "text": "Go",
+   "source": "dom:input"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.94762,
+    0.05597,
+    0.98026,
+    0.07708
+   ],
+   "interactable": true,
+   "text": "Auto",
+   "source": "dom:select"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.33354,
+    0.39383,
+    0.35465
+   ],
+   "interactable": true,
+   "text": "abs()",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.35465,
+    0.40674,
+    0.37576
+   ],
+   "interactable": true,
+   "text": "aiter()",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.37576,
+    0.39383,
+    0.39687
+   ],
+   "interactable": true,
+   "text": "all()",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.39687,
+    0.40674,
+    0.41799
+   ],
+   "interactable": true,
+   "text": "anext()",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.41799,
+    0.39383,
+    0.4391
+   ],
+   "interactable": true,
+   "text": "any()",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.4391,
+    0.40674,
+    0.46021
+   ],
+   "interactable": true,
+   "text": "ascii()",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.50021,
+    0.39383,
+    0.52132
+   ],
+   "interactable": true,
+   "text": "bin()",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.52132,
+    0.40028,
+    0.54243
+   ],
+   "interactable": true,
+   "text": "bool()",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.54243,
+    0.43902,
+    0.56354
+   ],
+   "interactable": true,
+   "text": "breakpoint()",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.56354,
+    0.43256,
+    0.58465
+   ],
+   "interactable": true,
+   "text": "bytearray()",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.58465,
+    0.40674,
+    0.60576
+   ],
+   "interactable": true,
+   "text": "bytes()",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.64576,
+    0.42611,
+    0.66687
+   ],
+   "interactable": true,
+   "text": "callable()",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.66687,
+    0.39383,
+    0.68799
+   ],
+   "interactable": true,
+   "text": "chr()",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.68799,
+    0.44546,
+    0.7091
+   ],
+   "interactable": true,
+   "text": "classmethod()",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.7091,
+    0.41965,
+    0.73021
+   ],
+   "interactable": true,
+   "text": "compile()",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.73021,
+    0.41965,
+    0.75132
+   ],
+   "interactable": true,
+   "text": "complex()",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.79132,
+    0.41965,
+    0.81243
+   ],
+   "interactable": true,
+   "text": "delattr()",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.81243,
+    0.40028,
+    0.83354
+   ],
+   "interactable": true,
+   "text": "dict()",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.83354,
+    0.39383,
+    0.85465
+   ],
+   "interactable": true,
+   "text": "dir()",
+   "source": "dom:a"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.36016,
+    0.85465,
+    0.41319,
+    0.87576
+   ],
+   "interactable": true,
+   "text": "divmod()",
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.33354,
+    0.52968,
+    0.35465
+   ],
+   "interactable": true,
+   "text": "enumerate()",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.35465,
+    0.4974,
+    0.37576
+   ],
+   "interactable": true,
+   "text": "eval()",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.37576,
+    0.4974,
+    0.39687
+   ],
+   "interactable": true,
+   "text": "exec()",
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.43688,
+    0.51031,
+    0.45799
+   ],
+   "interactable": true,
+   "text": "filter()",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.45799,
+    0.50385,
+    0.4791
+   ],
+   "interactable": true,
+   "text": "float()",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.4791,
+    0.51031,
+    0.50021
+   ],
+   "interactable": true,
+   "text": "format()",
+   "source": "dom:a"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.50021,
+    0.53613,
+    0.52132
+   ],
+   "interactable": true,
+   "text": "frozendict()",
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.52132,
+    0.52968,
+    0.54243
+   ],
+   "interactable": true,
+   "text": "frozenset()",
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.58243,
+    0.51676,
+    0.60354
+   ],
+   "interactable": true,
+   "text": "getattr()",
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.60354,
+    0.51676,
+    0.62465
+   ],
+   "interactable": true,
+   "text": "globals()",
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.66465,
+    0.51676,
+    0.68576
+   ],
+   "interactable": true,
+   "text": "hasattr()",
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.68576,
+    0.4974,
+    0.70688
+   ],
+   "interactable": true,
+   "text": "hash()",
+   "source": "dom:a"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.70688,
+    0.4974,
+    0.72799
+   ],
+   "interactable": true,
+   "text": "help()",
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.72799,
+    0.49094,
+    0.7491
+   ],
+   "interactable": true,
+   "text": "hex()",
+   "source": "dom:a"
+  },
+  {
+   "id": 47,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.7891,
+    0.48448,
+    0.81021
+   ],
+   "interactable": true,
+   "text": "id()",
+   "source": "dom:a"
+  },
+  {
+   "id": 48,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.81021,
+    0.50385,
+    0.83132
+   ],
+   "interactable": true,
+   "text": "input()",
+   "source": "dom:a"
+  },
+  {
+   "id": 49,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.83132,
+    0.49094,
+    0.85243
+   ],
+   "interactable": true,
+   "text": "int()",
+   "source": "dom:a"
+  },
+  {
+   "id": 50,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.85243,
+    0.53613,
+    0.87354
+   ],
+   "interactable": true,
+   "text": "isinstance()",
+   "source": "dom:a"
+  },
+  {
+   "id": 51,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.87354,
+    0.53613,
+    0.89465
+   ],
+   "interactable": true,
+   "text": "issubclass()",
+   "source": "dom:a"
+  },
+  {
+   "id": 52,
+   "type": "link",
+   "bbox": [
+    0.45727,
+    0.89465,
+    0.4974,
+    0.91576
+   ],
+   "interactable": true,
+   "text": "iter()",
+   "source": "dom:a"
+  },
+  {
+   "id": 53,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.33632,
+    0.58161,
+    0.35743
+   ],
+   "interactable": true,
+   "text": "len()",
+   "source": "dom:a"
+  },
+  {
+   "id": 54,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.35743,
+    0.58806,
+    0.37854
+   ],
+   "interactable": true,
+   "text": "list()",
+   "source": "dom:a"
+  },
+  {
+   "id": 55,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.37854,
+    0.60098,
+    0.39965
+   ],
+   "interactable": true,
+   "text": "locals()",
+   "source": "dom:a"
+  },
+  {
+   "id": 56,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.43965,
+    0.58161,
+    0.46076
+   ],
+   "interactable": true,
+   "text": "map()",
+   "source": "dom:a"
+  },
+  {
+   "id": 57,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.46076,
+    0.58161,
+    0.48187
+   ],
+   "interactable": true,
+   "text": "max()",
+   "source": "dom:a"
+  },
+  {
+   "id": 58,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.48187,
+    0.6268,
+    0.50299
+   ],
+   "interactable": true,
+   "text": "memoryview()",
+   "source": "dom:a"
+  },
+  {
+   "id": 59,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.50299,
+    0.58161,
+    0.5241
+   ],
+   "interactable": true,
+   "text": "min()",
+   "source": "dom:a"
+  },
+  {
+   "id": 60,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.5641,
+    0.58806,
+    0.58521
+   ],
+   "interactable": true,
+   "text": "next()",
+   "source": "dom:a"
+  },
+  {
+   "id": 61,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.62521,
+    0.60098,
+    0.64632
+   ],
+   "interactable": true,
+   "text": "object()",
+   "source": "dom:a"
+  },
+  {
+   "id": 62,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.64632,
+    0.58161,
+    0.66743
+   ],
+   "interactable": true,
+   "text": "oct()",
+   "source": "dom:a"
+  },
+  {
+   "id": 63,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.66743,
+    0.58806,
+    0.68854
+   ],
+   "interactable": true,
+   "text": "open()",
+   "source": "dom:a"
+  },
+  {
+   "id": 64,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.68854,
+    0.58161,
+    0.70965
+   ],
+   "interactable": true,
+   "text": "ord()",
+   "source": "dom:a"
+  },
+  {
+   "id": 65,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.74965,
+    0.58161,
+    0.77076
+   ],
+   "interactable": true,
+   "text": "pow()",
+   "source": "dom:a"
+  },
+  {
+   "id": 66,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.77076,
+    0.59452,
+    0.79187
+   ],
+   "interactable": true,
+   "text": "print()",
+   "source": "dom:a"
+  },
+  {
+   "id": 67,
+   "type": "link",
+   "bbox": [
+    0.54794,
+    0.79187,
+    0.61389,
+    0.81299
+   ],
+   "interactable": true,
+   "text": "property()",
+   "source": "dom:a"
+  },
+  {
+   "id": 68,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.33465,
+    0.68519,
+    0.35576
+   ],
+   "interactable": true,
+   "text": "range()",
+   "source": "dom:a"
+  },
+  {
+   "id": 69,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.35576,
+    0.67873,
+    0.37688
+   ],
+   "interactable": true,
+   "text": "repr()",
+   "source": "dom:a"
+  },
+  {
+   "id": 70,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.37688,
+    0.70456,
+    0.39799
+   ],
+   "interactable": true,
+   "text": "reversed()",
+   "source": "dom:a"
+  },
+  {
+   "id": 71,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.39799,
+    0.68519,
+    0.4191
+   ],
+   "interactable": true,
+   "text": "round()",
+   "source": "dom:a"
+  },
+  {
+   "id": 72,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.4591,
+    0.67228,
+    0.48021
+   ],
+   "interactable": true,
+   "text": "set()",
+   "source": "dom:a"
+  },
+  {
+   "id": 73,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.48021,
+    0.6981,
+    0.50132
+   ],
+   "interactable": true,
+   "text": "setattr()",
+   "source": "dom:a"
+  },
+  {
+   "id": 74,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.50132,
+    0.70456,
+    0.52243
+   ],
+   "interactable": true,
+   "text": "sentinel()",
+   "source": "dom:a"
+  },
+  {
+   "id": 75,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.52243,
+    0.68519,
+    0.54354
+   ],
+   "interactable": true,
+   "text": "slice()",
+   "source": "dom:a"
+  },
+  {
+   "id": 76,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.54354,
+    0.69164,
+    0.56465
+   ],
+   "interactable": true,
+   "text": "sorted()",
+   "source": "dom:a"
+  },
+  {
+   "id": 77,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.56465,
+    0.73037,
+    0.58576
+   ],
+   "interactable": true,
+   "text": "staticmethod()",
+   "source": "dom:a"
+  },
+  {
+   "id": 78,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.58576,
+    0.67228,
+    0.60688
+   ],
+   "interactable": true,
+   "text": "str()",
+   "source": "dom:a"
+  },
+  {
+   "id": 79,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.60688,
+    0.67228,
+    0.62799
+   ],
+   "interactable": true,
+   "text": "sum()",
+   "source": "dom:a"
+  },
+  {
+   "id": 80,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.62799,
+    0.68519,
+    0.6491
+   ],
+   "interactable": true,
+   "text": "super()",
+   "source": "dom:a"
+  },
+  {
+   "id": 81,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.6891,
+    0.68519,
+    0.71021
+   ],
+   "interactable": true,
+   "text": "tuple()",
+   "source": "dom:a"
+  },
+  {
+   "id": 82,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.71021,
+    0.67873,
+    0.73132
+   ],
+   "interactable": true,
+   "text": "type()",
+   "source": "dom:a"
+  },
+  {
+   "id": 83,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.77132,
+    0.67873,
+    0.79243
+   ],
+   "interactable": true,
+   "text": "vars()",
+   "source": "dom:a"
+  },
+  {
+   "id": 84,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.83243,
+    0.67228,
+    0.85354
+   ],
+   "interactable": true,
+   "text": "zip()",
+   "source": "dom:a"
+  },
+  {
+   "id": 85,
+   "type": "link",
+   "bbox": [
+    0.63861,
+    0.89354,
+    0.71747,
+    0.91465
+   ],
+   "interactable": true,
+   "text": "__import__()",
+   "source": "dom:a"
+  },
+  {
+   "id": 86,
+   "type": "link",
+   "bbox": [
+    0.025,
+    0.17571,
+    0.102,
+    0.19349
+   ],
+   "interactable": true,
+   "text": "Built-in Constants",
+   "source": "dom:a"
+  },
+  {
+   "id": 87,
+   "type": "link",
+   "bbox": [
+    0.025,
+    0.24865,
+    0.10527,
+    0.26642
+   ],
+   "interactable": true,
+   "text": "Built-in Exceptions",
+   "source": "dom:a"
+  },
+  {
+   "id": 88,
+   "type": "link",
+   "bbox": [
+    0.025,
+    0.32937,
+    0.08051,
+    0.34715
+   ],
+   "interactable": true,
+   "text": "Report a bug",
+   "source": "dom:a"
+  },
+  {
+   "id": 89,
+   "type": "link",
+   "bbox": [
+    0.025,
+    0.34863,
+    0.10165,
+    0.36641
+   ],
+   "interactable": true,
+   "text": "Improve this page",
+   "source": "dom:a"
+  },
+  {
+   "id": 90,
+   "type": "link",
+   "bbox": [
+    0.025,
+    0.36788,
+    0.08022,
+    0.38566
+   ],
+   "interactable": true,
+   "text": "Show source",
+   "source": "dom:a"
+  },
+  {
+   "id": 91,
+   "type": "icon",
+   "bbox": [
+    0.01806,
+    0.02453,
+    0.02917,
+    0.04231
+   ],
+   "interactable": false,
+   "caption": "Python logo",
+   "source": "dom:img"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.01806,
+    0.14868,
+    0.09425,
+    0.17201
+   ],
+   "interactable": false,
+   "text": "Previous topic",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.01806,
+    0.22161,
+    0.07303,
+    0.24495
+   ],
+   "interactable": false,
+   "text": "Next topic",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.01806,
+    0.29568,
+    0.07462,
+    0.32012
+   ],
+   "interactable": false,
+   "text": "This page",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.17571,
+    0.102,
+    0.19349
+   ],
+   "interactable": false,
+   "text": "Built-in Constants",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.24865,
+    0.10527,
+    0.26642
+   ],
+   "interactable": false,
+   "text": "Built-in Exceptions",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.32937,
+    0.08051,
+    0.34715
+   ],
+   "interactable": false,
+   "text": "Report a bug",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.34863,
+    0.10165,
+    0.36641
+   ],
+   "interactable": false,
+   "text": "Improve this page",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.36788,
+    0.08022,
+    0.38566
+   ],
+   "interactable": false,
+   "text": "Show source",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.03186,
+    0.02264,
+    0.07351,
+    0.04153
+   ],
+   "interactable": false,
+   "text": "Python \u00bb",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.26749,
+    0.12158,
+    0.43031,
+    0.1638
+   ],
+   "interactable": false,
+   "text": "Built-in functions",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.26749,
+    0.19557,
+    0.81573,
+    0.21557
+   ],
+   "interactable": false,
+   "text": "The Python interpreter has a number of functions and types built into it that are always available. They are list-",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.26749,
+    0.93998,
+    0.36584,
+    0.96554
+   ],
+   "interactable": false,
+   "text": "abs(number, /)",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.28832,
+    0.9722,
+    0.80348,
+    0.9922
+   ],
+   "interactable": false,
+   "text": "Return the absolute value of a number. The argument may be an integer, a floating-point number, or an",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.3289,
+    0.02264,
+    0.64923,
+    0.04153
+   ],
+   "interactable": false,
+   "text": "3.15.2 documentation \u00bb Python built-ins reference \u00bb Built-in functions",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.36016,
+    0.27667,
+    0.45537,
+    0.29667
+   ],
+   "interactable": false,
+   "text": "Built-in Functions",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.36016,
+    0.31354,
+    0.36808,
+    0.33354
+   ],
+   "interactable": false,
+   "text": "A",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.36016,
+    0.48021,
+    0.36764,
+    0.50021
+   ],
+   "interactable": false,
+   "text": "B",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.36016,
+    0.62576,
+    0.36817,
+    0.64576
+   ],
+   "interactable": false,
+   "text": "C",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.36016,
+    0.77132,
+    0.36825,
+    0.79132
+   ],
+   "interactable": false,
+   "text": "D",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.33465,
+    0.39313,
+    0.35465
+   ],
+   "interactable": false,
+   "text": "abs()",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.35576,
+    0.40604,
+    0.37576
+   ],
+   "interactable": false,
+   "text": "aiter()",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.37688,
+    0.39313,
+    0.39687
+   ],
+   "interactable": false,
+   "text": "all()",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.39799,
+    0.40604,
+    0.41799
+   ],
+   "interactable": false,
+   "text": "anext()",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.4191,
+    0.39313,
+    0.4391
+   ],
+   "interactable": false,
+   "text": "any()",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.44021,
+    0.40604,
+    0.46021
+   ],
+   "interactable": false,
+   "text": "ascii()",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.50132,
+    0.39313,
+    0.52132
+   ],
+   "interactable": false,
+   "text": "bin()",
+   "source": "dom:text"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.52243,
+    0.39959,
+    0.54243
+   ],
+   "interactable": false,
+   "text": "bool()",
+   "source": "dom:text"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.54354,
+    0.43832,
+    0.56354
+   ],
+   "interactable": false,
+   "text": "breakpoint()",
+   "source": "dom:text"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.56465,
+    0.43187,
+    0.58465
+   ],
+   "interactable": false,
+   "text": "bytearray()",
+   "source": "dom:text"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.58576,
+    0.40604,
+    0.60576
+   ],
+   "interactable": false,
+   "text": "bytes()",
+   "source": "dom:text"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.64687,
+    0.42541,
+    0.66687
+   ],
+   "interactable": false,
+   "text": "callable()",
+   "source": "dom:text"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.66799,
+    0.39313,
+    0.68799
+   ],
+   "interactable": false,
+   "text": "chr()",
+   "source": "dom:text"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.6891,
+    0.44477,
+    0.7091
+   ],
+   "interactable": false,
+   "text": "classmethod()",
+   "source": "dom:text"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.71021,
+    0.41896,
+    0.73021
+   ],
+   "interactable": false,
+   "text": "compile()",
+   "source": "dom:text"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.73132,
+    0.41896,
+    0.75132
+   ],
+   "interactable": false,
+   "text": "complex()",
+   "source": "dom:text"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.79243,
+    0.41896,
+    0.81243
+   ],
+   "interactable": false,
+   "text": "delattr()",
+   "source": "dom:text"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.81354,
+    0.39959,
+    0.83354
+   ],
+   "interactable": false,
+   "text": "dict()",
+   "source": "dom:text"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.83465,
+    0.39313,
+    0.85465
+   ],
+   "interactable": false,
+   "text": "dir()",
+   "source": "dom:text"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.36085,
+    0.85576,
+    0.4125,
+    0.87576
+   ],
+   "interactable": false,
+   "text": "divmod()",
+   "source": "dom:text"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.45727,
+    0.31354,
+    0.46396,
+    0.33354
+   ],
+   "interactable": false,
+   "text": "E",
+   "source": "dom:text"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.45727,
+    0.41687,
+    0.46369,
+    0.43688
+   ],
+   "interactable": false,
+   "text": "F",
+   "source": "dom:text"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.45727,
+    0.56243,
+    0.46551,
+    0.58243
+   ],
+   "interactable": false,
+   "text": "G",
+   "source": "dom:text"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.45727,
+    0.64465,
+    0.46576,
+    0.66465
+   ],
+   "interactable": false,
+   "text": "H",
+   "source": "dom:text"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.45727,
+    0.7691,
+    0.46059,
+    0.7891
+   ],
+   "interactable": false,
+   "text": "I",
+   "source": "dom:text"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.33465,
+    0.52898,
+    0.35465
+   ],
+   "interactable": false,
+   "text": "enumerate()",
+   "source": "dom:text"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.35576,
+    0.4967,
+    0.37576
+   ],
+   "interactable": false,
+   "text": "eval()",
+   "source": "dom:text"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.37688,
+    0.4967,
+    0.39687
+   ],
+   "interactable": false,
+   "text": "exec()",
+   "source": "dom:text"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.43799,
+    0.50961,
+    0.45799
+   ],
+   "interactable": false,
+   "text": "filter()",
+   "source": "dom:text"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.4591,
+    0.50316,
+    0.4791
+   ],
+   "interactable": false,
+   "text": "float()",
+   "source": "dom:text"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.48021,
+    0.50961,
+    0.50021
+   ],
+   "interactable": false,
+   "text": "format()",
+   "source": "dom:text"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.50132,
+    0.53544,
+    0.52132
+   ],
+   "interactable": false,
+   "text": "frozendict()",
+   "source": "dom:text"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.52243,
+    0.52898,
+    0.54243
+   ],
+   "interactable": false,
+   "text": "frozenset()",
+   "source": "dom:text"
+  },
+  {
+   "id": 144,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.58354,
+    0.51607,
+    0.60354
+   ],
+   "interactable": false,
+   "text": "getattr()",
+   "source": "dom:text"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.60465,
+    0.51607,
+    0.62465
+   ],
+   "interactable": false,
+   "text": "globals()",
+   "source": "dom:text"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.66576,
+    0.51607,
+    0.68576
+   ],
+   "interactable": false,
+   "text": "hasattr()",
+   "source": "dom:text"
+  },
+  {
+   "id": 147,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.68688,
+    0.4967,
+    0.70688
+   ],
+   "interactable": false,
+   "text": "hash()",
+   "source": "dom:text"
+  },
+  {
+   "id": 148,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.70799,
+    0.4967,
+    0.72799
+   ],
+   "interactable": false,
+   "text": "help()",
+   "source": "dom:text"
+  },
+  {
+   "id": 149,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.7291,
+    0.49025,
+    0.7491
+   ],
+   "interactable": false,
+   "text": "hex()",
+   "source": "dom:text"
+  },
+  {
+   "id": 150,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.79021,
+    0.48379,
+    0.81021
+   ],
+   "interactable": false,
+   "text": "id()",
+   "source": "dom:text"
+  },
+  {
+   "id": 151,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.81132,
+    0.50316,
+    0.83132
+   ],
+   "interactable": false,
+   "text": "input()",
+   "source": "dom:text"
+  },
+  {
+   "id": 152,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.83243,
+    0.49025,
+    0.85243
+   ],
+   "interactable": false,
+   "text": "int()",
+   "source": "dom:text"
+  },
+  {
+   "id": 153,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.85354,
+    0.53544,
+    0.87354
+   ],
+   "interactable": false,
+   "text": "isinstance()",
+   "source": "dom:text"
+  },
+  {
+   "id": 154,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.87465,
+    0.53544,
+    0.89465
+   ],
+   "interactable": false,
+   "text": "issubclass()",
+   "source": "dom:text"
+  },
+  {
+   "id": 155,
+   "type": "text",
+   "bbox": [
+    0.45796,
+    0.89576,
+    0.4967,
+    0.91576
+   ],
+   "interactable": false,
+   "text": "iter()",
+   "source": "dom:text"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.54794,
+    0.31632,
+    0.55433,
+    0.33632
+   ],
+   "interactable": false,
+   "text": "L",
+   "source": "dom:text"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.54794,
+    0.41965,
+    0.5578,
+    0.43965
+   ],
+   "interactable": false,
+   "text": "M",
+   "source": "dom:text"
+  },
+  {
+   "id": 158,
+   "type": "text",
+   "bbox": [
+    0.54794,
+    0.5441,
+    0.55626,
+    0.5641
+   ],
+   "interactable": false,
+   "text": "N",
+   "source": "dom:text"
+  },
+  {
+   "id": 159,
+   "type": "text",
+   "bbox": [
+    0.54794,
+    0.60521,
+    0.55647,
+    0.62521
+   ],
+   "interactable": false,
+   "text": "O",
+   "source": "dom:text"
+  },
+  {
+   "id": 160,
+   "type": "text",
+   "bbox": [
+    0.54794,
+    0.72965,
+    0.55521,
+    0.74965
+   ],
+   "interactable": false,
+   "text": "P",
+   "source": "dom:text"
+  },
+  {
+   "id": 161,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.33743,
+    0.58091,
+    0.35743
+   ],
+   "interactable": false,
+   "text": "len()",
+   "source": "dom:text"
+  },
+  {
+   "id": 162,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.35854,
+    0.58737,
+    0.37854
+   ],
+   "interactable": false,
+   "text": "list()",
+   "source": "dom:text"
+  },
+  {
+   "id": 163,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.37965,
+    0.60028,
+    0.39965
+   ],
+   "interactable": false,
+   "text": "locals()",
+   "source": "dom:text"
+  },
+  {
+   "id": 164,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.44076,
+    0.58091,
+    0.46076
+   ],
+   "interactable": false,
+   "text": "map()",
+   "source": "dom:text"
+  },
+  {
+   "id": 165,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.46187,
+    0.58091,
+    0.48187
+   ],
+   "interactable": false,
+   "text": "max()",
+   "source": "dom:text"
+  },
+  {
+   "id": 166,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.48299,
+    0.62611,
+    0.50299
+   ],
+   "interactable": false,
+   "text": "memoryview()",
+   "source": "dom:text"
+  },
+  {
+   "id": 167,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.5041,
+    0.58091,
+    0.5241
+   ],
+   "interactable": false,
+   "text": "min()",
+   "source": "dom:text"
+  },
+  {
+   "id": 168,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.56521,
+    0.58737,
+    0.58521
+   ],
+   "interactable": false,
+   "text": "next()",
+   "source": "dom:text"
+  },
+  {
+   "id": 169,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.62632,
+    0.60028,
+    0.64632
+   ],
+   "interactable": false,
+   "text": "object()",
+   "source": "dom:text"
+  },
+  {
+   "id": 170,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.64743,
+    0.58091,
+    0.66743
+   ],
+   "interactable": false,
+   "text": "oct()",
+   "source": "dom:text"
+  },
+  {
+   "id": 171,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.66854,
+    0.58737,
+    0.68854
+   ],
+   "interactable": false,
+   "text": "open()",
+   "source": "dom:text"
+  },
+  {
+   "id": 172,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.68965,
+    0.58091,
+    0.70965
+   ],
+   "interactable": false,
+   "text": "ord()",
+   "source": "dom:text"
+  },
+  {
+   "id": 173,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.75076,
+    0.58091,
+    0.77076
+   ],
+   "interactable": false,
+   "text": "pow()",
+   "source": "dom:text"
+  },
+  {
+   "id": 174,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.77187,
+    0.59383,
+    0.79187
+   ],
+   "interactable": false,
+   "text": "print()",
+   "source": "dom:text"
+  },
+  {
+   "id": 175,
+   "type": "text",
+   "bbox": [
+    0.54863,
+    0.79299,
+    0.61319,
+    0.81299
+   ],
+   "interactable": false,
+   "text": "property()",
+   "source": "dom:text"
+  },
+  {
+   "id": 176,
+   "type": "text",
+   "bbox": [
+    0.63861,
+    0.31465,
+    0.6461,
+    0.33465
+   ],
+   "interactable": false,
+   "text": "R",
+   "source": "dom:text"
+  },
+  {
+   "id": 177,
+   "type": "text",
+   "bbox": [
+    0.63861,
+    0.4391,
+    0.6459,
+    0.4591
+   ],
+   "interactable": false,
+   "text": "S",
+   "source": "dom:text"
+  },
+  {
+   "id": 178,
+   "type": "text",
+   "bbox": [
+    0.63861,
+    0.6691,
+    0.64572,
+    0.6891
+   ],
+   "interactable": false,
+   "text": "T",
+   "source": "dom:text"
+  },
+  {
+   "id": 179,
+   "type": "text",
+   "bbox": [
+    0.63861,
+    0.75132,
+    0.64641,
+    0.77132
+   ],
+   "interactable": false,
+   "text": "V",
+   "source": "dom:text"
+  },
+  {
+   "id": 180,
+   "type": "text",
+   "bbox": [
+    0.63861,
+    0.81243,
+    0.6459,
+    0.83243
+   ],
+   "interactable": false,
+   "text": "Z",
+   "source": "dom:text"
+  },
+  {
+   "id": 181,
+   "type": "text",
+   "bbox": [
+    0.63861,
+    0.87354,
+    0.64537,
+    0.89354
+   ],
+   "interactable": false,
+   "text": "_",
+   "source": "dom:text"
+  },
+  {
+   "id": 182,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.33576,
+    0.68449,
+    0.35576
+   ],
+   "interactable": false,
+   "text": "range()",
+   "source": "dom:text"
+  },
+  {
+   "id": 183,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.35687,
+    0.67804,
+    0.37688
+   ],
+   "interactable": false,
+   "text": "repr()",
+   "source": "dom:text"
+  },
+  {
+   "id": 184,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.37799,
+    0.70386,
+    0.39799
+   ],
+   "interactable": false,
+   "text": "reversed()",
+   "source": "dom:text"
+  },
+  {
+   "id": 185,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.3991,
+    0.68449,
+    0.4191
+   ],
+   "interactable": false,
+   "text": "round()",
+   "source": "dom:text"
+  },
+  {
+   "id": 186,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.46021,
+    0.67158,
+    0.48021
+   ],
+   "interactable": false,
+   "text": "set()",
+   "source": "dom:text"
+  },
+  {
+   "id": 187,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.48132,
+    0.69741,
+    0.50132
+   ],
+   "interactable": false,
+   "text": "setattr()",
+   "source": "dom:text"
+  },
+  {
+   "id": 188,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.50243,
+    0.70386,
+    0.52243
+   ],
+   "interactable": false,
+   "text": "sentinel()",
+   "source": "dom:text"
+  },
+  {
+   "id": 189,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.52354,
+    0.68449,
+    0.54354
+   ],
+   "interactable": false,
+   "text": "slice()",
+   "source": "dom:text"
+  },
+  {
+   "id": 190,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.54465,
+    0.69095,
+    0.56465
+   ],
+   "interactable": false,
+   "text": "sorted()",
+   "source": "dom:text"
+  },
+  {
+   "id": 191,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.56576,
+    0.72968,
+    0.58576
+   ],
+   "interactable": false,
+   "text": "staticmethod()",
+   "source": "dom:text"
+  },
+  {
+   "id": 192,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.58688,
+    0.67158,
+    0.60688
+   ],
+   "interactable": false,
+   "text": "str()",
+   "source": "dom:text"
+  },
+  {
+   "id": 193,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.60799,
+    0.67158,
+    0.62799
+   ],
+   "interactable": false,
+   "text": "sum()",
+   "source": "dom:text"
+  },
+  {
+   "id": 194,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.6291,
+    0.68449,
+    0.6491
+   ],
+   "interactable": false,
+   "text": "super()",
+   "source": "dom:text"
+  },
+  {
+   "id": 195,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.69021,
+    0.68449,
+    0.71021
+   ],
+   "interactable": false,
+   "text": "tuple()",
+   "source": "dom:text"
+  },
+  {
+   "id": 196,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.71132,
+    0.67804,
+    0.73132
+   ],
+   "interactable": false,
+   "text": "type()",
+   "source": "dom:text"
+  },
+  {
+   "id": 197,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.77243,
+    0.67804,
+    0.79243
+   ],
+   "interactable": false,
+   "text": "vars()",
+   "source": "dom:text"
+  },
+  {
+   "id": 198,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.83354,
+    0.67158,
+    0.85354
+   ],
+   "interactable": false,
+   "text": "zip()",
+   "source": "dom:text"
+  },
+  {
+   "id": 199,
+   "type": "text",
+   "bbox": [
+    0.6393,
+    0.89465,
+    0.71678,
+    0.91465
+   ],
+   "interactable": false,
+   "text": "__import__()",
+   "source": "dom:text"
+  },
+  {
+   "id": 200,
+   "type": "text",
+   "bbox": [
+    0.82741,
+    0.02264,
+    0.98194,
+    0.04153
+   ],
+   "interactable": false,
+   "text": "| previous | next | modules | index",
+   "source": "dom:text"
+  },
+  {
+   "id": 201,
+   "type": "text",
+   "bbox": [
+    0.90859,
+    0.05597,
+    0.94031,
+    0.07486
+   ],
+   "interactable": false,
+   "text": "Theme",
+   "source": "dom:text"
+  },
+  {
+   "id": 202,
+   "type": "text",
+   "bbox": [
+    0.98295,
+    0.05597,
+    0.98542,
+    0.07486
+   ],
+   "interactable": false,
+   "text": "|",
+   "source": "dom:text"
+  },
+  {
+   "id": 203,
+   "type": "icon",
+   "bbox": [
+    0.24583333333333332,
+    0.6044444444444445,
+    0.25416666666666665,
+    0.62
+   ],
+   "interactable": true,
+   "caption": "collapse sidebar",
+   "source": "review"
+  },
+  {
+   "id": 204,
+   "type": "text",
+   "bbox": [
+    0.26805555555555555,
+    0.22722222222222221,
+    0.4128472222222222,
+    0.24444444444444444
+   ],
+   "interactable": false,
+   "text": "ed here in alphabetical order.",
+   "source": "review"
+  }
+ ]
+}

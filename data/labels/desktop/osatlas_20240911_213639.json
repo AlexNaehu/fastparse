@@ -1,0 +1,1623 @@
+{
+ "image": "screens/desktop/osatlas_20240911_213639.png",
+ "width": 2560,
+ "height": 1440,
+ "meta": {
+  "app": "LibreOffice",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "OS-Copilot/OS-Atlas-data",
+  "file": "output_20240911_213639_original_screenshot.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "Calc with Insert > Field submenu open; two stray text labels ('Trash', 'IsaHelpMain.desktop') are desktop icons hidden behind the window. Several Insert menu items (Text Box, Hyperlink..., Date), Styles/Help menubar items, Save button, input line, dock, window/tray controls and all status text are unlabeled.",
+   "deleted": 2,
+   "retexted": 0,
+   "added": 33
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.437109375,
+    0.09027777777777778,
+    0.454296875,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Borders (Shift to overwrite)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 1,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.30694444444444446,
+    0.21171875,
+    0.32430555555555557
+   ],
+   "interactable": true,
+   "text": "Formatting Mark",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.350390625,
+    0.09027777777777778,
+    0.36328125,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Number",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 3,
+   "type": "menu",
+   "bbox": [
+    0.04375,
+    0.044444444444444446,
+    0.060546875,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Edit",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 4,
+   "type": "menu",
+   "bbox": [
+    0.148828125,
+    0.044444444444444446,
+    0.169921875,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Sheet",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.362890625,
+    0.06319444444444444,
+    0.37578125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Image",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.421875,
+    0.06319444444444444,
+    0.434765625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Hyperlink",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.379296875,
+    0.09027777777777778,
+    0.3921875,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Add Decimal Place",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 8,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.25416666666666665,
+    0.21171875,
+    0.27152777777777776
+   ],
+   "interactable": true,
+   "text": "Fontwork...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 9,
+   "type": "menu",
+   "bbox": [
+    0.208984375,
+    0.044444444444444446,
+    0.236328125,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Window",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.408203125,
+    0.09027777777777778,
+    0.42109375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Increase",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.333984375,
+    0.06319444444444444,
+    0.346875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Sort Descending",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.471484375,
+    0.09027777777777778,
+    0.488671875,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Border Color",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 13,
+   "type": "menu",
+   "bbox": [
+    0.101171875,
+    0.044444444444444446,
+    0.126953125,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Format",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 14,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.09652777777777778,
+    0.21171875,
+    0.11388888888888889
+   ],
+   "interactable": true,
+   "text": "Pivot Table...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.4765625,
+    0.06319444444444444,
+    0.49375,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Freeze Rows and Columns",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.304296875,
+    0.09027777777777778,
+    0.3171875,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Align Bottom",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 17,
+   "type": "other",
+   "bbox": [
+    0.976953125,
+    0.14375,
+    0.981640625,
+    0.9597222222222223
+   ],
+   "interactable": true,
+   "caption": "Vertical scroll bar",
+   "source": "atspi:scroll-bar"
+  },
+  {
+   "id": 18,
+   "type": "button",
+   "bbox": [
+    0.3921875,
+    0.09027777777777778,
+    0.405078125,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Delete Decimal Place",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 19,
+   "type": "button",
+   "bbox": [
+    0.42109375,
+    0.09027777777777778,
+    0.433984375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Decrease",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 20,
+   "type": "button",
+   "bbox": [
+    0.23359375,
+    0.09027777777777778,
+    0.246484375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Align Right",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 21,
+   "type": "button",
+   "bbox": [
+    0.249609375,
+    0.09027777777777778,
+    0.2625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Wrap Text",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.0046875,
+    0.003472222222222222,
+    0.029296875,
+    0.015277777777777777
+   ],
+   "interactable": false,
+   "text": "Activities",
+   "source": "atspi:label"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.221484375,
+    0.06319444444444444,
+    0.238671875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Redo",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.270703125,
+    0.06319444444444444,
+    0.287890625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Row",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 25,
+   "type": "button",
+   "bbox": [
+    0.03046875,
+    0.9680555555555556,
+    0.040234375,
+    0.9854166666666667
+   ],
+   "interactable": true,
+   "caption": "Move To Home",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 26,
+   "type": "menu",
+   "bbox": [
+    0.2109375,
+    0.3770833333333333,
+    0.275,
+    0.39444444444444443
+   ],
+   "interactable": true,
+   "text": "Sheet Name",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 27,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.28958333333333336,
+    0.21171875,
+    0.30694444444444446
+   ],
+   "interactable": true,
+   "text": "Special Character...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.4046875,
+    0.06319444444444444,
+    0.421875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Symbol",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 29,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.11388888888888889,
+    0.21171875,
+    0.13125
+   ],
+   "interactable": true,
+   "text": "Media",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 30,
+   "type": "checkbox",
+   "bbox": [
+    0.9859375,
+    0.21875,
+    0.9984375,
+    0.24097222222222223
+   ],
+   "interactable": true,
+   "text": "Navigator",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.512109375,
+    0.09027777777777778,
+    0.525,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Text direction from left to right",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 32,
+   "type": "button",
+   "bbox": [
+    0.37578125,
+    0.06319444444444444,
+    0.388671875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Chart",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 33,
+   "type": "button",
+   "bbox": [
+    0.241796875,
+    0.06319444444444444,
+    0.2546875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Find & Replace",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 34,
+   "type": "other",
+   "bbox": [
+    0.028125,
+    0.9597222222222223,
+    0.975,
+    0.9680555555555556
+   ],
+   "interactable": true,
+   "caption": "Horizontal scroll bar",
+   "source": "atspi:scroll-bar"
+  },
+  {
+   "id": 35,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.044444444444444446,
+    0.101171875,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Insert",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 36,
+   "type": "button",
+   "bbox": [
+    0.49375,
+    0.06319444444444444,
+    0.506640625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Split Window",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 37,
+   "type": "button",
+   "bbox": [
+    0.97109375,
+    0.11944444444444445,
+    0.97890625,
+    0.1361111111111111
+   ],
+   "interactable": true,
+   "caption": "Expand Formula Bar",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 38,
+   "type": "button",
+   "bbox": [
+    0.434765625,
+    0.06319444444444444,
+    0.44765625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Comment",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 39,
+   "type": "button",
+   "bbox": [
+    0.278515625,
+    0.09027777777777778,
+    0.29140625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Align Top",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 40,
+   "type": "button",
+   "bbox": [
+    0.36328125,
+    0.09027777777777778,
+    0.376171875,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Date",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 41,
+   "type": "button",
+   "bbox": [
+    0.059765625,
+    0.9680555555555556,
+    0.06953125,
+    0.9854166666666667
+   ],
+   "interactable": true,
+   "caption": "Move To End",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 42,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.21944444444444444,
+    0.21171875,
+    0.23680555555555555
+   ],
+   "interactable": true,
+   "text": "Comment",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 43,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.13125,
+    0.21171875,
+    0.1486111111111111
+   ],
+   "interactable": true,
+   "text": "Object",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 44,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.3770833333333333,
+    0.21171875,
+    0.39444444444444443
+   ],
+   "interactable": true,
+   "text": "Headers and Footers...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 45,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.3423611111111111,
+    0.21171875,
+    0.3597222222222222
+   ],
+   "interactable": true,
+   "text": "Time",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 46,
+   "type": "button",
+   "bbox": [
+    0.287890625,
+    0.06319444444444444,
+    0.305078125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Column",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 47,
+   "type": "button",
+   "bbox": [
+    0.040234375,
+    0.9680555555555556,
+    0.05,
+    0.9854166666666667
+   ],
+   "interactable": true,
+   "caption": "Move Left",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 48,
+   "type": "button",
+   "bbox": [
+    0.29140625,
+    0.09027777777777778,
+    0.304296875,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Center Vertically",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 49,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.4125,
+    0.21171875,
+    0.42986111111111114
+   ],
+   "interactable": true,
+   "text": "Signature Line...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 50,
+   "type": "button",
+   "bbox": [
+    0.220703125,
+    0.09027777777777778,
+    0.23359375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Align Center",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 51,
+   "type": "button",
+   "bbox": [
+    0.32109375,
+    0.06319444444444444,
+    0.333984375,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Sort Ascending",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 52,
+   "type": "menu",
+   "bbox": [
+    0.060546875,
+    0.044444444444444446,
+    0.0796875,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "View",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 53,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.16666666666666666,
+    0.21171875,
+    0.1840277777777778
+   ],
+   "interactable": true,
+   "text": "Function...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 54,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.1486111111111111,
+    0.21171875,
+    0.16597222222222222
+   ],
+   "interactable": true,
+   "text": "Shape",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 55,
+   "type": "button",
+   "bbox": [
+    0.463671875,
+    0.06319444444444444,
+    0.4765625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Print Area",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 56,
+   "type": "button",
+   "bbox": [
+    0.388671875,
+    0.06319444444444444,
+    0.4015625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Pivot Table",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 57,
+   "type": "menu",
+   "bbox": [
+    0.2109375,
+    0.3597222222222222,
+    0.275,
+    0.3770833333333333
+   ],
+   "interactable": true,
+   "text": "Date",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 58,
+   "type": "button",
+   "bbox": [
+    0.2625,
+    0.09027777777777778,
+    0.275390625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Merge and Center Cells",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 59,
+   "type": "input",
+   "bbox": [
+    0.036328125,
+    0.09305555555555556,
+    0.072265625,
+    0.1111111111111111
+   ],
+   "interactable": true,
+   "caption": "Font Name",
+   "source": "atspi:text"
+  },
+  {
+   "id": 60,
+   "type": "button",
+   "bbox": [
+    0.05,
+    0.9680555555555556,
+    0.059765625,
+    0.9854166666666667
+   ],
+   "interactable": true,
+   "caption": "Move Right",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 61,
+   "type": "button",
+   "bbox": [
+    0.525,
+    0.09027777777777778,
+    0.537890625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Text direction from top to bottom",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 62,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.1840277777777778,
+    0.21171875,
+    0.2013888888888889
+   ],
+   "interactable": true,
+   "text": "Named Range or Expression...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 63,
+   "type": "button",
+   "bbox": [
+    0.454296875,
+    0.09027777777777778,
+    0.471484375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Border Style",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 64,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.23680555555555555,
+    0.21171875,
+    0.25416666666666665
+   ],
+   "interactable": true,
+   "text": "Floating Frame...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 65,
+   "type": "button",
+   "bbox": [
+    0.3203125,
+    0.09027777777777778,
+    0.3375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Currency",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 66,
+   "type": "menu",
+   "bbox": [
+    0.083984375,
+    0.9680555555555556,
+    0.109375,
+    0.9854166666666667
+   ],
+   "interactable": true,
+   "text": "Sheet1",
+   "source": "atspi:page-tab"
+  },
+  {
+   "id": 67,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.07916666666666666,
+    0.21171875,
+    0.09652777777777778
+   ],
+   "interactable": true,
+   "text": "Chart...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 68,
+   "type": "menu",
+   "bbox": [
+    0.036328125,
+    0.0,
+    0.105078125,
+    0.01875
+   ],
+   "interactable": true,
+   "text": "LibreOffice Calc",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 69,
+   "type": "button",
+   "bbox": [
+    0.509765625,
+    0.06319444444444444,
+    0.52265625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Draw Functions",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 70,
+   "type": "checkbox",
+   "bbox": [
+    0.9859375,
+    0.24305555555555555,
+    0.9984375,
+    0.2652777777777778
+   ],
+   "interactable": true,
+   "text": "Functions",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 71,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.06180555555555556,
+    0.21171875,
+    0.07916666666666666
+   ],
+   "interactable": true,
+   "text": "Image...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 72,
+   "type": "button",
+   "bbox": [
+    0.0328125,
+    0.06319444444444444,
+    0.05,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "New",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 73,
+   "type": "button",
+   "bbox": [
+    0.3375,
+    0.09027777777777778,
+    0.350390625,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Percent",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 74,
+   "type": "button",
+   "bbox": [
+    0.491796875,
+    0.09027777777777778,
+    0.508984375,
+    0.11458333333333333
+   ],
+   "interactable": true,
+   "caption": "Conditional",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 75,
+   "type": "menu",
+   "bbox": [
+    0.188671875,
+    0.044444444444444446,
+    0.208984375,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Tools",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 76,
+   "type": "checkbox",
+   "bbox": [
+    0.9859375,
+    0.19444444444444445,
+    0.9984375,
+    0.21666666666666667
+   ],
+   "interactable": true,
+   "text": "Gallery",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 77,
+   "type": "checkbox",
+   "bbox": [
+    0.9859375,
+    0.14583333333333334,
+    0.9984375,
+    0.16805555555555557
+   ],
+   "interactable": true,
+   "text": "Properties",
+   "source": "atspi:radio-button"
+  },
+  {
+   "id": 78,
+   "type": "button",
+   "bbox": [
+    0.44765625,
+    0.06319444444444444,
+    0.460546875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Headers and Footers",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 79,
+   "type": "button",
+   "bbox": [
+    0.05,
+    0.06319444444444444,
+    0.0671875,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Open",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 80,
+   "type": "button",
+   "bbox": [
+    0.2546875,
+    0.06319444444444444,
+    0.267578125,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Spelling",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 81,
+   "type": "menu",
+   "bbox": [
+    0.2109375,
+    0.39444444444444443,
+    0.275,
+    0.41180555555555554
+   ],
+   "interactable": true,
+   "text": "Document Title",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 82,
+   "type": "input",
+   "bbox": [
+    0.031640625,
+    0.11875,
+    0.07265625,
+    0.13680555555555557
+   ],
+   "interactable": true,
+   "caption": "Name Box",
+   "source": "atspi:text"
+  },
+  {
+   "id": 83,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.3597222222222222,
+    0.21171875,
+    0.3770833333333333
+   ],
+   "interactable": true,
+   "text": "Field",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 84,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.3951388888888889,
+    0.21171875,
+    0.4125
+   ],
+   "interactable": true,
+   "text": "Form Control",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 85,
+   "type": "button",
+   "bbox": [
+    0.308203125,
+    0.06319444444444444,
+    0.32109375,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "Sort",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 86,
+   "type": "button",
+   "bbox": [
+    0.346875,
+    0.06319444444444444,
+    0.359765625,
+    0.0875
+   ],
+   "interactable": true,
+   "caption": "AutoFilter",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 87,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.39791666666666664,
+    0.028125,
+    0.44513888888888886
+   ],
+   "interactable": true,
+   "caption": "LibreOffice Calc",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 88,
+   "type": "menu",
+   "bbox": [
+    0.169921875,
+    0.044444444444444446,
+    0.188671875,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Data",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 89,
+   "type": "menu",
+   "bbox": [
+    0.028125,
+    0.044444444444444446,
+    0.04375,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "File",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 90,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.2013888888888889,
+    0.21171875,
+    0.21666666666666667
+   ],
+   "interactable": true,
+   "text": "Text Box",
+   "source": "review"
+  },
+  {
+   "id": 91,
+   "type": "menu",
+   "bbox": [
+    0.091015625,
+    0.2763888888888889,
+    0.208203125,
+    0.28680555555555554
+   ],
+   "interactable": true,
+   "text": "Hyperlink...",
+   "source": "review"
+  },
+  {
+   "id": 92,
+   "type": "menu",
+   "bbox": [
+    0.0796875,
+    0.32430555555555557,
+    0.21171875,
+    0.33958333333333335
+   ],
+   "interactable": true,
+   "text": "Date",
+   "source": "review"
+  },
+  {
+   "id": 93,
+   "type": "menu",
+   "bbox": [
+    0.126953125,
+    0.04861111111111111,
+    0.148828125,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Styles",
+   "source": "review"
+  },
+  {
+   "id": 94,
+   "type": "menu",
+   "bbox": [
+    0.236328125,
+    0.04861111111111111,
+    0.2546875,
+    0.06180555555555556
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "review"
+  },
+  {
+   "id": 95,
+   "type": "icon",
+   "bbox": [
+    0.06953125,
+    0.06736111111111111,
+    0.0765625,
+    0.08263888888888889
+   ],
+   "interactable": true,
+   "caption": "save",
+   "source": "review"
+  },
+  {
+   "id": 96,
+   "type": "input",
+   "bbox": [
+    0.212109375,
+    0.12013888888888889,
+    0.97109375,
+    0.1361111111111111
+   ],
+   "interactable": true,
+   "caption": "Input line",
+   "source": "review"
+  },
+  {
+   "id": 97,
+   "type": "icon",
+   "bbox": [
+    0.987890625,
+    0.17291666666666666,
+    0.996875,
+    0.18888888888888888
+   ],
+   "interactable": true,
+   "caption": "Styles",
+   "source": "review"
+  },
+  {
+   "id": 98,
+   "type": "icon",
+   "bbox": [
+    0.987890625,
+    0.12222222222222222,
+    0.996484375,
+    0.1375
+   ],
+   "interactable": true,
+   "caption": "sidebar settings",
+   "source": "review"
+  },
+  {
+   "id": 99,
+   "type": "icon",
+   "bbox": [
+    0.0734375,
+    0.9708333333333333,
+    0.080078125,
+    0.9826388888888888
+   ],
+   "interactable": true,
+   "caption": "add sheet",
+   "source": "review"
+  },
+  {
+   "id": 100,
+   "type": "icon",
+   "bbox": [
+    0.005078125,
+    0.027083333333333334,
+    0.023046875,
+    0.059027777777777776
+   ],
+   "interactable": true,
+   "caption": "Firefox web browser",
+   "source": "review"
+  },
+  {
+   "id": 101,
+   "type": "icon",
+   "bbox": [
+    0.0046875,
+    0.07569444444444444,
+    0.0234375,
+    0.1076388888888889
+   ],
+   "interactable": true,
+   "caption": "Thunderbird Mail",
+   "source": "review"
+  },
+  {
+   "id": 102,
+   "type": "icon",
+   "bbox": [
+    0.005078125,
+    0.12222222222222222,
+    0.023046875,
+    0.15416666666666667
+   ],
+   "interactable": true,
+   "caption": "Files",
+   "source": "review"
+  },
+  {
+   "id": 103,
+   "type": "icon",
+   "bbox": [
+    0.006640625,
+    0.16944444444444445,
+    0.021484375,
+    0.2013888888888889
+   ],
+   "interactable": true,
+   "caption": "Rhythmbox",
+   "source": "review"
+  },
+  {
+   "id": 104,
+   "type": "icon",
+   "bbox": [
+    0.0015625,
+    0.21666666666666667,
+    0.021484375,
+    0.24861111111111112
+   ],
+   "interactable": true,
+   "caption": "LibreOffice Writer",
+   "source": "review"
+  },
+  {
+   "id": 105,
+   "type": "icon",
+   "bbox": [
+    0.005078125,
+    0.26319444444444445,
+    0.023046875,
+    0.29305555555555557
+   ],
+   "interactable": true,
+   "caption": "Ubuntu Software",
+   "source": "review"
+  },
+  {
+   "id": 106,
+   "type": "icon",
+   "bbox": [
+    0.005078125,
+    0.3111111111111111,
+    0.023046875,
+    0.34305555555555556
+   ],
+   "interactable": true,
+   "caption": "Help",
+   "source": "review"
+  },
+  {
+   "id": 107,
+   "type": "icon",
+   "bbox": [
+    0.0015625,
+    0.3597222222222222,
+    0.022265625,
+    0.3888888888888889
+   ],
+   "interactable": true,
+   "caption": "Visual Studio Code",
+   "source": "review"
+  },
+  {
+   "id": 108,
+   "type": "icon",
+   "bbox": [
+    0.008203125,
+    0.9659722222222222,
+    0.019921875,
+    0.9868055555555556
+   ],
+   "interactable": true,
+   "caption": "show applications",
+   "source": "review"
+  },
+  {
+   "id": 109,
+   "type": "icon",
+   "bbox": [
+    0.96484375,
+    0.03263888888888889,
+    0.96796875,
+    0.03333333333333333
+   ],
+   "interactable": true,
+   "caption": "minimize window",
+   "source": "review"
+  },
+  {
+   "id": 110,
+   "type": "icon",
+   "bbox": [
+    0.978125,
+    0.02847222222222222,
+    0.98125,
+    0.034027777777777775
+   ],
+   "interactable": true,
+   "caption": "restore window",
+   "source": "review"
+  },
+  {
+   "id": 111,
+   "type": "icon",
+   "bbox": [
+    0.9890625,
+    0.024305555555555556,
+    0.996875,
+    0.03819444444444445
+   ],
+   "interactable": true,
+   "caption": "close window",
+   "source": "review"
+  },
+  {
+   "id": 112,
+   "type": "icon",
+   "bbox": [
+    0.925,
+    0.003472222222222222,
+    0.93125,
+    0.014583333333333334
+   ],
+   "interactable": true,
+   "caption": "tray app indicator",
+   "source": "review"
+  },
+  {
+   "id": 113,
+   "type": "icon",
+   "bbox": [
+    0.940625,
+    0.004861111111111111,
+    0.946484375,
+    0.0125
+   ],
+   "interactable": true,
+   "caption": "keyboard input source",
+   "source": "review"
+  },
+  {
+   "id": 114,
+   "type": "button",
+   "bbox": [
+    0.958203125,
+    0.004166666666666667,
+    0.994140625,
+    0.013888888888888888
+   ],
+   "interactable": true,
+   "caption": "system menu",
+   "source": "review"
+  },
+  {
+   "id": 115,
+   "type": "other",
+   "bbox": [
+    0.92890625,
+    0.9902777777777778,
+    0.978125,
+    0.9972222222222222
+   ],
+   "interactable": true,
+   "caption": "zoom slider",
+   "source": "review"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.497265625,
+    0.005555555555555556,
+    0.53125,
+    0.014583333333333334
+   ],
+   "interactable": false,
+   "text": "Sep 11 21:36",
+   "source": "review"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.027083333333333334,
+    0.553125,
+    0.035416666666666666
+   ],
+   "interactable": false,
+   "text": "Untitled 2 - LibreOffice Calc",
+   "source": "review"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.03203125,
+    0.9895833333333334,
+    0.057421875,
+    0.9965277777777778
+   ],
+   "interactable": false,
+   "text": "Sheet 1 of 1",
+   "source": "review"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.361328125,
+    0.9888888888888889,
+    0.377734375,
+    0.9965277777777778
+   ],
+   "interactable": false,
+   "text": "Default",
+   "source": "review"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.5875,
+    0.9888888888888889,
+    0.615625,
+    0.9986111111111111
+   ],
+   "interactable": false,
+   "text": "English (USA)",
+   "source": "review"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.81796875,
+    0.9902777777777778,
+    0.8546875,
+    0.9979166666666667
+   ],
+   "interactable": false,
+   "text": "Average: ; Sum: 0",
+   "source": "review"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.984375,
+    0.9902777777777778,
+    0.99609375,
+    0.9965277777777778
+   ],
+   "interactable": false,
+   "text": "100%",
+   "source": "review"
+  }
+ ]
+}

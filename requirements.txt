@@ -38,6 +38,7 @@ tabulate
 
 # --- Data collection (macOS) ---
 mss                    # fast screenshots
+playwright             # web screenshots + DOM labels (tools/capture_web.py); then: playwright install chromium
 pynput                 # input-event logging for interaction sequences
 pyobjc-framework-ApplicationServices ; sys_platform == "darwin"   # accessibility tree auto-labels
 pyobjc-framework-Quartz ; sys_platform == "darwin"

@@ -1,0 +1,863 @@
+{
+ "image": "screens/web/web_mui_dashboard_02.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "MUI Dashboard",
+  "url": "https://mui.com/material-ui/getting-started/templates/checkout/",
+  "scale": 1,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Checkout form is accurately labeled (stepper, labels, inputs, order summary, cookie card). Only gap: the visible placeholder text inside the eight inputs has no text-line boxes.",
+   "deleted": 0,
+   "retexted": 0,
+   "added": 8
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.00625,
+    0.00799,
+    0.08377,
+    0.04016
+   ],
+   "interactable": true,
+   "text": "Back to templates",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "icon",
+   "bbox": [
+    0.82656,
+    0.00926,
+    0.84323,
+    0.03889
+   ],
+   "interactable": true,
+   "caption": "StackBlitz playground",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "icon",
+   "bbox": [
+    0.8474,
+    0.00926,
+    0.86406,
+    0.03889
+   ],
+   "interactable": true,
+   "caption": "CodeSandbox playground",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "input",
+   "bbox": [
+    0.88125,
+    0.0088,
+    0.97292,
+    0.03935
+   ],
+   "interactable": true,
+   "text": "Custom Theme",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 4,
+   "type": "icon",
+   "bbox": [
+    0.97708,
+    0.0088,
+    0.99375,
+    0.03843
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "input",
+   "bbox": [
+    0.38176,
+    0.29728,
+    0.51822,
+    0.31591
+   ],
+   "interactable": true,
+   "text": "John",
+   "source": "dom:input"
+  },
+  {
+   "id": 6,
+   "type": "input",
+   "bbox": [
+    0.54426,
+    0.29728,
+    0.68072,
+    0.31591
+   ],
+   "interactable": true,
+   "text": "Snow",
+   "source": "dom:input"
+  },
+  {
+   "id": 7,
+   "type": "input",
+   "bbox": [
+    0.38176,
+    0.37888,
+    0.68072,
+    0.39751
+   ],
+   "interactable": true,
+   "text": "Street name and number",
+   "source": "dom:input"
+  },
+  {
+   "id": 8,
+   "type": "input",
+   "bbox": [
+    0.38176,
+    0.46047,
+    0.68072,
+    0.47911
+   ],
+   "interactable": true,
+   "text": "Apartment, suite, unit, etc. (optional)",
+   "source": "dom:input"
+  },
+  {
+   "id": 9,
+   "type": "input",
+   "bbox": [
+    0.38176,
+    0.54207,
+    0.51822,
+    0.56071
+   ],
+   "interactable": true,
+   "text": "New York",
+   "source": "dom:input"
+  },
+  {
+   "id": 10,
+   "type": "input",
+   "bbox": [
+    0.54426,
+    0.54207,
+    0.68072,
+    0.56071
+   ],
+   "interactable": true,
+   "text": "NY",
+   "source": "dom:input"
+  },
+  {
+   "id": 11,
+   "type": "input",
+   "bbox": [
+    0.38176,
+    0.62367,
+    0.51822,
+    0.6423
+   ],
+   "interactable": true,
+   "text": "12345",
+   "source": "dom:input"
+  },
+  {
+   "id": 12,
+   "type": "input",
+   "bbox": [
+    0.54426,
+    0.62367,
+    0.68072,
+    0.6423
+   ],
+   "interactable": true,
+   "text": "United States",
+   "source": "dom:input"
+  },
+  {
+   "id": 13,
+   "type": "checkbox",
+   "bbox": [
+    0.37499,
+    0.68206,
+    0.38437,
+    0.69873
+   ],
+   "interactable": true,
+   "text": "yes",
+   "source": "dom:input"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.64097,
+    0.83796,
+    0.68749,
+    0.875
+   ],
+   "interactable": true,
+   "text": "Next",
+   "source": "dom:button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.82344,
+    0.93542,
+    0.88176,
+    0.96944
+   ],
+   "interactable": true,
+   "text": "Allow analytics",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.88593,
+    0.93542,
+    0.93931,
+    0.96944
+   ],
+   "interactable": true,
+   "text": "Essential only",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "image",
+   "bbox": [
+    0.04167,
+    0.16759,
+    0.09375,
+    0.20463
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 18,
+   "type": "icon",
+   "bbox": [
+    0.37499,
+    0.18054,
+    0.38124,
+    0.19165
+   ],
+   "interactable": false,
+   "caption": "1",
+   "source": "dom:svg"
+  },
+  {
+   "id": 19,
+   "type": "icon",
+   "bbox": [
+    0.49767,
+    0.18054,
+    0.50392,
+    0.19165
+   ],
+   "interactable": false,
+   "caption": "2",
+   "source": "dom:svg"
+  },
+  {
+   "id": 20,
+   "type": "icon",
+   "bbox": [
+    0.61449,
+    0.18054,
+    0.62074,
+    0.19165
+   ],
+   "interactable": false,
+   "caption": "3",
+   "source": "dom:svg"
+  },
+  {
+   "id": 21,
+   "type": "icon",
+   "bbox": [
+    0.8276,
+    0.79378,
+    0.8401,
+    0.816
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.0224,
+    0.01539,
+    0.07856,
+    0.03113
+   ],
+   "interactable": false,
+   "text": "Back to templates",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.04167,
+    0.23611,
+    0.05876,
+    0.25185
+   ],
+   "interactable": false,
+   "text": "Total",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.04167,
+    0.25738,
+    0.0908,
+    0.28423
+   ],
+   "interactable": false,
+   "text": "$134.98",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.04583,
+    0.317,
+    0.10573,
+    0.33274
+   ],
+   "interactable": false,
+   "text": "Professional plan",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.04583,
+    0.33646,
+    0.10895,
+    0.35035
+   ],
+   "interactable": false,
+   "text": "Monthly subscription",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.04583,
+    0.37989,
+    0.11045,
+    0.39563
+   ],
+   "interactable": false,
+   "text": "Dedicated support",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.04583,
+    0.39935,
+    0.14287,
+    0.41324
+   ],
+   "interactable": false,
+   "text": "Included in the Professional plan",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.04583,
+    0.44278,
+    0.07974,
+    0.45852
+   ],
+   "interactable": false,
+   "text": "Hardware",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.04583,
+    0.46224,
+    0.14448,
+    0.47613
+   ],
+   "interactable": false,
+   "text": "Devices needed for development",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.04583,
+    0.50567,
+    0.12548,
+    0.52141
+   ],
+   "interactable": false,
+   "text": "Landing page template",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.04583,
+    0.52513,
+    0.06902,
+    0.53902
+   ],
+   "interactable": false,
+   "text": "License",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.26174,
+    0.51535,
+    0.28697,
+    0.53109
+   ],
+   "interactable": false,
+   "text": "$49.99",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.26193,
+    0.45246,
+    0.28697,
+    0.4682
+   ],
+   "interactable": false,
+   "text": "$69.99",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.26359,
+    0.32668,
+    0.28697,
+    0.34242
+   ],
+   "interactable": false,
+   "text": "$15.00",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.27161,
+    0.38957,
+    0.28697,
+    0.40531
+   ],
+   "interactable": false,
+   "text": "Free",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.37499,
+    0.26481,
+    0.41612,
+    0.28056
+   ],
+   "interactable": false,
+   "text": "First name *",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.37499,
+    0.34641,
+    0.42767,
+    0.36215
+   ],
+   "interactable": false,
+   "text": "Address line 1 *",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.37499,
+    0.42801,
+    0.42417,
+    0.44375
+   ],
+   "interactable": false,
+   "text": "Address line 2",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.37499,
+    0.50961,
+    0.39369,
+    0.52535
+   ],
+   "interactable": false,
+   "text": "City *",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.37499,
+    0.5912,
+    0.43795,
+    0.60694
+   ],
+   "interactable": false,
+   "text": "Zip / Postal code *",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.38541,
+    0.17776,
+    0.44602,
+    0.1935
+   ],
+   "interactable": false,
+   "text": "Shipping address",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.3901,
+    0.68252,
+    0.51596,
+    0.69826
+   ],
+   "interactable": false,
+   "text": "Use this address for payment details",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.50809,
+    0.17776,
+    0.56283,
+    0.1935
+   ],
+   "interactable": false,
+   "text": "Payment details",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.53749,
+    0.26481,
+    0.57802,
+    0.28056
+   ],
+   "interactable": false,
+   "text": "Last name *",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.53749,
+    0.50961,
+    0.56024,
+    0.52535
+   ],
+   "interactable": false,
+   "text": "State *",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.53749,
+    0.5912,
+    0.57013,
+    0.60694
+   ],
+   "interactable": false,
+   "text": "Country *",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.6249,
+    0.17776,
+    0.68749,
+    0.1935
+   ],
+   "interactable": false,
+   "text": "Review your order",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.64982,
+    0.84792,
+    0.66614,
+    0.86366
+   ],
+   "interactable": false,
+   "text": "Next",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.82344,
+    0.83174,
+    0.88799,
+    0.84841
+   ],
+   "interactable": false,
+   "text": "Cookie preferences",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.82344,
+    0.85579,
+    0.97028,
+    0.87245
+   ],
+   "interactable": false,
+   "text": "We use cookies to understand site usage and",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.82344,
+    0.87523,
+    0.97318,
+    0.8919
+   ],
+   "interactable": false,
+   "text": "improve our content. This includes third-party",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.82344,
+    0.89468,
+    0.85447,
+    0.91134
+   ],
+   "interactable": false,
+   "text": "analytics.",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.82917,
+    0.94375,
+    0.87603,
+    0.95949
+   ],
+   "interactable": false,
+   "text": "Allow analytics",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.8875,
+    0.01435,
+    0.94414,
+    0.03287
+   ],
+   "interactable": false,
+   "text": "Custom Theme",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.89114,
+    0.94375,
+    0.93411,
+    0.95949
+   ],
+   "interactable": false,
+   "text": "Essential only",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.38177083333333334,
+    0.30277777777777776,
+    0.3984375,
+    0.31203703703703706
+   ],
+   "interactable": false,
+   "text": "John",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.5447916666666667,
+    0.30185185185185187,
+    0.5635416666666667,
+    0.31203703703703706
+   ],
+   "interactable": false,
+   "text": "Snow",
+   "source": "review"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.38229166666666664,
+    0.38333333333333336,
+    0.4666666666666667,
+    0.39351851851851855
+   ],
+   "interactable": false,
+   "text": "Street name and number",
+   "source": "review"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.38177083333333334,
+    0.4648148148148148,
+    0.5067708333333333,
+    0.4777777777777778
+   ],
+   "interactable": false,
+   "text": "Apartment, suite, unit, etc. (optional)",
+   "source": "review"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.38229166666666664,
+    0.5472222222222223,
+    0.41510416666666666,
+    0.5564814814814815
+   ],
+   "interactable": false,
+   "text": "New York",
+   "source": "review"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.5447916666666667,
+    0.5472222222222223,
+    0.5546875,
+    0.5564814814814815
+   ],
+   "interactable": false,
+   "text": "NY",
+   "source": "review"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.38177083333333334,
+    0.6277777777777778,
+    0.40260416666666665,
+    0.637962962962963
+   ],
+   "interactable": false,
+   "text": "12345",
+   "source": "review"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.5447916666666667,
+    0.6277777777777778,
+    0.5901041666666667,
+    0.637962962962963
+   ],
+   "interactable": false,
+   "text": "United States",
+   "source": "review"
+  }
+ ]
+}

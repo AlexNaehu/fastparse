@@ -1,0 +1,1459 @@
+{
+ "image": "screens/web/web_meetup_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Meetup",
+  "url": "https://www.meetup.com/find/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Cards, filters, categories and cookie banner are labeled accurately. Image 25 duplicates logo link 0, input 2 is a wrapper duplicating location input 3, and icon 4 marks an invisible clear button; the search placeholder and location value lack text lines.",
+   "deleted": 3,
+   "retexted": 0,
+   "added": 2
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.02778,
+    0.02778,
+    0.11458,
+    0.06556
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "input",
+   "bbox": [
+    0.16181,
+    0.03556,
+    0.30278,
+    0.05778
+   ],
+   "interactable": true,
+   "text": "Search for anything",
+   "source": "dom:input"
+  },
+  {
+   "id": 2,
+   "type": "input",
+   "bbox": [
+    0.31528,
+    0.03556,
+    0.43542,
+    0.05778
+   ],
+   "interactable": true,
+   "text": "Arlington, MA",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 3,
+   "type": "icon",
+   "bbox": [
+    0.46736,
+    0.02667,
+    0.49236,
+    0.06667
+   ],
+   "interactable": true,
+   "caption": "Search events...",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.81062,
+    0.03556,
+    0.85811,
+    0.05778
+   ],
+   "interactable": true,
+   "text": "English",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.87199,
+    0.03556,
+    0.90231,
+    0.05778
+   ],
+   "interactable": true,
+   "text": "Log in",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.9162,
+    0.02667,
+    0.97222,
+    0.06667
+   ],
+   "interactable": true,
+   "text": "Sign up",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.02778,
+    0.11556,
+    0.07788,
+    0.15556
+   ],
+   "interactable": true,
+   "text": "Events",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.08482,
+    0.11556,
+    0.13755,
+    0.15556
+   ],
+   "interactable": true,
+   "text": "Groups",
+   "source": "dom:button"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.54823,
+    0.17778,
+    0.63376,
+    0.22
+   ],
+   "interactable": true,
+   "text": "Any day",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.64487,
+    0.17778,
+    0.73179,
+    0.22
+   ],
+   "interactable": true,
+   "text": "Any size",
+   "source": "dom:button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.7429,
+    0.17778,
+    0.83298,
+    0.22
+   ],
+   "interactable": true,
+   "text": "Any type",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.84409,
+    0.17778,
+    0.96111,
+    0.22
+   ],
+   "interactable": true,
+   "text": "Within 18 miles",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "icon",
+   "bbox": [
+    0.95556,
+    0.26389,
+    0.98333,
+    0.30833
+   ],
+   "interactable": true,
+   "caption": "Scroll right",
+   "source": "dom:button"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.02778,
+    0.36111,
+    0.24931,
+    0.71311
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.26875,
+    0.36111,
+    0.49028,
+    0.71311
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.50972,
+    0.36111,
+    0.73125,
+    0.71311
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.75069,
+    0.36111,
+    0.97222,
+    0.71311
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.50972,
+    0.74422,
+    0.73125,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.75069,
+    0.74422,
+    0.97222,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.35301,
+    0.92774,
+    0.41319,
+    0.94552
+   ],
+   "interactable": true,
+   "text": "Privacy Policy",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.3037,
+    0.94943,
+    0.39282,
+    0.9672
+   ],
+   "interactable": true,
+   "text": "Your privacy choices",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "icon",
+   "bbox": [
+    0.45903,
+    0.76215,
+    0.48958,
+    0.81104
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "dom:button"
+  },
+  {
+   "id": 23,
+   "type": "icon",
+   "bbox": [
+    0.04569,
+    0.25444,
+    0.06514,
+    0.28556
+   ],
+   "interactable": false,
+   "caption": "sparkle icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 24,
+   "type": "icon",
+   "bbox": [
+    0.12511,
+    0.25444,
+    0.14455,
+    0.28556
+   ],
+   "interactable": false,
+   "caption": "people1 icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 25,
+   "type": "icon",
+   "bbox": [
+    0.21577,
+    0.25444,
+    0.23521,
+    0.28556
+   ],
+   "interactable": false,
+   "caption": "pizza icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 26,
+   "type": "icon",
+   "bbox": [
+    0.32015,
+    0.25444,
+    0.33959,
+    0.28556
+   ],
+   "interactable": false,
+   "caption": "toy icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 27,
+   "type": "icon",
+   "bbox": [
+    0.42579,
+    0.25444,
+    0.44524,
+    0.28556
+   ],
+   "interactable": false,
+   "caption": "ball icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 28,
+   "type": "icon",
+   "bbox": [
+    0.52669,
+    0.25444,
+    0.54614,
+    0.28556
+   ],
+   "interactable": false,
+   "caption": "tree icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 29,
+   "type": "icon",
+   "bbox": [
+    0.63101,
+    0.25444,
+    0.65046,
+    0.28556
+   ],
+   "interactable": false,
+   "caption": "suitcase icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 30,
+   "type": "icon",
+   "bbox": [
+    0.72429,
+    0.25444,
+    0.74374,
+    0.28556
+   ],
+   "interactable": false,
+   "caption": "computer icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 31,
+   "type": "icon",
+   "bbox": [
+    0.8334,
+    0.25444,
+    0.85284,
+    0.28556
+   ],
+   "interactable": false,
+   "caption": "building icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.95905,
+    0.25444,
+    0.97222,
+    0.28556
+   ],
+   "interactable": false,
+   "caption": "world icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 33,
+   "type": "image",
+   "bbox": [
+    0.02778,
+    0.36111,
+    0.24931,
+    0.55089
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 34,
+   "type": "icon",
+   "bbox": [
+    0.18479,
+    0.60533,
+    0.19173,
+    0.61644
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.02778,
+    0.65644,
+    0.04028,
+    0.67644
+   ],
+   "interactable": false,
+   "caption": "Photo of the user",
+   "source": "dom:img"
+  },
+  {
+   "id": 36,
+   "type": "image",
+   "bbox": [
+    0.26875,
+    0.36111,
+    0.49028,
+    0.55089
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 37,
+   "type": "icon",
+   "bbox": [
+    0.39007,
+    0.63477,
+    0.39215,
+    0.63811
+   ],
+   "interactable": false,
+   "caption": "icon",
+   "source": "dom:svg"
+  },
+  {
+   "id": 38,
+   "type": "icon",
+   "bbox": [
+    0.41229,
+    0.62755,
+    0.42202,
+    0.64311
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 39,
+   "type": "icon",
+   "bbox": [
+    0.26875,
+    0.65644,
+    0.28125,
+    0.67644
+   ],
+   "interactable": false,
+   "caption": "Photo of the user",
+   "source": "dom:img"
+  },
+  {
+   "id": 40,
+   "type": "icon",
+   "bbox": [
+    0.27708,
+    0.65644,
+    0.28958,
+    0.67644
+   ],
+   "interactable": false,
+   "caption": "Photo of the user",
+   "source": "dom:img"
+  },
+  {
+   "id": 41,
+   "type": "icon",
+   "bbox": [
+    0.28542,
+    0.65644,
+    0.29792,
+    0.67644
+   ],
+   "interactable": false,
+   "caption": "Photo of the user",
+   "source": "dom:img"
+  },
+  {
+   "id": 42,
+   "type": "image",
+   "bbox": [
+    0.50972,
+    0.36111,
+    0.73125,
+    0.55089
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 43,
+   "type": "icon",
+   "bbox": [
+    0.67883,
+    0.66144,
+    0.68091,
+    0.66477
+   ],
+   "interactable": false,
+   "caption": "icon",
+   "source": "dom:svg"
+  },
+  {
+   "id": 44,
+   "type": "icon",
+   "bbox": [
+    0.7009,
+    0.65422,
+    0.71062,
+    0.66977
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 45,
+   "type": "icon",
+   "bbox": [
+    0.50972,
+    0.68311,
+    0.52222,
+    0.70311
+   ],
+   "interactable": false,
+   "caption": "Photo of the user",
+   "source": "dom:img"
+  },
+  {
+   "id": 46,
+   "type": "icon",
+   "bbox": [
+    0.51806,
+    0.68311,
+    0.53056,
+    0.70311
+   ],
+   "interactable": false,
+   "caption": "Photo of the user",
+   "source": "dom:img"
+  },
+  {
+   "id": 47,
+   "type": "icon",
+   "bbox": [
+    0.52639,
+    0.68311,
+    0.53889,
+    0.70311
+   ],
+   "interactable": false,
+   "caption": "Photo of the user",
+   "source": "dom:img"
+  },
+  {
+   "id": 48,
+   "type": "image",
+   "bbox": [
+    0.75069,
+    0.36111,
+    0.97222,
+    0.55089
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 49,
+   "type": "icon",
+   "bbox": [
+    0.87202,
+    0.63477,
+    0.8741,
+    0.63811
+   ],
+   "interactable": false,
+   "caption": "icon",
+   "source": "dom:svg"
+  },
+  {
+   "id": 50,
+   "type": "icon",
+   "bbox": [
+    0.89424,
+    0.62755,
+    0.90396,
+    0.64311
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 51,
+   "type": "icon",
+   "bbox": [
+    0.75069,
+    0.65644,
+    0.76319,
+    0.67644
+   ],
+   "interactable": false,
+   "caption": "Photo of the user",
+   "source": "dom:img"
+  },
+  {
+   "id": 52,
+   "type": "icon",
+   "bbox": [
+    0.75903,
+    0.65644,
+    0.77153,
+    0.67644
+   ],
+   "interactable": false,
+   "caption": "Photo of the user",
+   "source": "dom:img"
+  },
+  {
+   "id": 53,
+   "type": "icon",
+   "bbox": [
+    0.76736,
+    0.65644,
+    0.77986,
+    0.67644
+   ],
+   "interactable": false,
+   "caption": "Photo of the user",
+   "source": "dom:img"
+  },
+  {
+   "id": 54,
+   "type": "image",
+   "bbox": [
+    0.50972,
+    0.74422,
+    0.73125,
+    0.93399
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 55,
+   "type": "image",
+   "bbox": [
+    0.75069,
+    0.74422,
+    0.97222,
+    0.93399
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 56,
+   "type": "image",
+   "bbox": [
+    0.03264,
+    0.77326,
+    0.07708,
+    0.84437
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.02778,
+    0.18333,
+    0.2629,
+    0.21444
+   ],
+   "interactable": false,
+   "text": "Events near Arlington, MA",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.02778,
+    0.572,
+    0.14623,
+    0.592
+   ],
+   "interactable": false,
+   "text": "52 Weeks to Wealth",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.02778,
+    0.60311,
+    0.17784,
+    0.61866
+   ],
+   "interactable": false,
+   "text": "Every Sat \u00b7 Dec 5 \u00b7 10:00 AM EST \u00b7",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.02778,
+    0.62755,
+    0.11517,
+    0.64311
+   ],
+   "interactable": false,
+   "text": "by Alchemist Nation",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.02778,
+    0.98177,
+    0.23918,
+    1
+   ],
+   "interactable": false,
+   "text": "Skills Are + How to Customize Them",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.03264,
+    0.84771,
+    0.11554,
+    0.86882
+   ],
+   "interactable": false,
+   "text": "We use cookies",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.03264,
+    0.88549,
+    0.4495,
+    0.90215
+   ],
+   "interactable": false,
+   "text": "We and our third-party partners use cookies and similar technologies to process information about your",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.03264,
+    0.90717,
+    0.46337,
+    0.92384
+   ],
+   "interactable": false,
+   "text": "interactions on our websites, including to perform analytics, improve your experience, provide social media",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.03264,
+    0.92774,
+    0.47357,
+    0.94552
+   ],
+   "interactable": false,
+   "text": "features, show advertising, and enable site functionality in accordance with our Privacy Policy. By continuing",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.03264,
+    0.94943,
+    0.47375,
+    0.9672
+   ],
+   "interactable": false,
+   "text": "to use our sites, you consent to the use of these technologies. See Your privacy choices for opt-out options.",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.29667,
+    0.07472,
+    0.31
+   ],
+   "interactable": false,
+   "text": "All events",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.0375,
+    0.12778,
+    0.06815,
+    0.14333
+   ],
+   "interactable": false,
+   "text": "Events",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.04583,
+    0.65866,
+    0.09348,
+    0.67422
+   ],
+   "interactable": false,
+   "text": "1 attendee",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.09454,
+    0.12778,
+    0.12783,
+    0.14333
+   ],
+   "interactable": false,
+   "text": "Groups",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.11083,
+    0.29667,
+    0.15883,
+    0.31
+   ],
+   "interactable": false,
+   "text": "New Groups",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.19451,
+    0.60422,
+    0.21761,
+    0.61644
+   ],
+   "interactable": false,
+   "text": "Online",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.19494,
+    0.29667,
+    0.25604,
+    0.31
+   ],
+   "interactable": false,
+   "text": "Social Activities",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.26875,
+    0.572,
+    0.42806,
+    0.592
+   ],
+   "interactable": false,
+   "text": "Boston Holiday Lights Walk",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.26875,
+    0.60311,
+    0.38468,
+    0.61866
+   ],
+   "interactable": false,
+   "text": "Wed, Dec 9 \u00b7 5:30 PM EST",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.26875,
+    0.62755,
+    0.38729,
+    0.64311
+   ],
+   "interactable": false,
+   "text": "by Sober & Curious Boston",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.26875,
+    0.98622,
+    0.38075,
+    1
+   ],
+   "interactable": false,
+   "text": "Thu, Dec 3 \u00b7 7:00 PM EST",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.29215,
+    0.29667,
+    0.36759,
+    0.31
+   ],
+   "interactable": false,
+   "text": "Hobbies & Passions",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.30347,
+    0.65866,
+    0.36772,
+    0.67422
+   ],
+   "interactable": false,
+   "text": "157 attendees",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.39493,
+    0.62866,
+    0.40952,
+    0.64422
+   ],
+   "interactable": false,
+   "text": "4.9",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.4037,
+    0.29667,
+    0.46734,
+    0.31
+   ],
+   "interactable": false,
+   "text": "Sports & Fitness",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.50345,
+    0.29667,
+    0.56939,
+    0.31
+   ],
+   "interactable": false,
+   "text": "Travel & Outdoor",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.50972,
+    0.572,
+    0.66138,
+    0.592
+   ],
+   "interactable": false,
+   "text": "Museum of Fine Arts First",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.50972,
+    0.59866,
+    0.67258,
+    0.61866
+   ],
+   "interactable": false,
+   "text": "Fridays With Boston Singles",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.50972,
+    0.62977,
+    0.61722,
+    0.64533
+   ],
+   "interactable": false,
+   "text": "Fri, Dec 4 \u00b7 6:00 PM EST",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.50972,
+    0.65422,
+    0.67605,
+    0.66977
+   ],
+   "interactable": false,
+   "text": "by Everra Matchmakers www.everra.ai",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.50972,
+    0.9551,
+    0.67113,
+    0.9751
+   ],
+   "interactable": false,
+   "text": "Boston Holiday Lights Stroll",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.50972,
+    0.98622,
+    0.61706,
+    1
+   ],
+   "interactable": false,
+   "text": "Fri, Dec 4 \u00b7 6:30 PM EST",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.54444,
+    0.68533,
+    0.60554,
+    0.70089
+   ],
+   "interactable": false,
+   "text": "90 attendees",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.57254,
+    0.19111,
+    0.60945,
+    0.20667
+   ],
+   "interactable": false,
+   "text": "Any day",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.6055,
+    0.29667,
+    0.67598,
+    0.31
+   ],
+   "interactable": false,
+   "text": "Career & Business",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.66917,
+    0.19111,
+    0.70749,
+    0.20667
+   ],
+   "interactable": false,
+   "text": "Any size",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.68369,
+    0.65533,
+    0.69812,
+    0.67089
+   ],
+   "interactable": false,
+   "text": "4.5",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.71209,
+    0.29667,
+    0.75596,
+    0.31
+   ],
+   "interactable": false,
+   "text": "Technology",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.75069,
+    0.572,
+    0.87605,
+    0.592
+   ],
+   "interactable": false,
+   "text": "SoWa Holiday Market",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.75069,
+    0.60311,
+    0.86449,
+    0.61866
+   ],
+   "interactable": false,
+   "text": "Sun, Dec 6 \u00b7 9:45 AM EST",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.75069,
+    0.62755,
+    0.86924,
+    0.64311
+   ],
+   "interactable": false,
+   "text": "by Sober & Curious Boston",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.75069,
+    0.9551,
+    0.9432,
+    0.9751
+   ],
+   "interactable": false,
+   "text": "Boston Generative AI Meetup: AI",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.75069,
+    0.98177,
+    0.96915,
+    1
+   ],
+   "interactable": false,
+   "text": "Agents, Data & the Power of Context",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.76597,
+    0.76422,
+    0.79425,
+    0.77755
+   ],
+   "interactable": false,
+   "text": "$22.00",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.76721,
+    0.19111,
+    0.80867,
+    0.20667
+   ],
+   "interactable": false,
+   "text": "Any type",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.78542,
+    0.65866,
+    0.84652,
+    0.67422
+   ],
+   "interactable": false,
+   "text": "66 attendees",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.79207,
+    0.29667,
+    0.89417,
+    0.31
+   ],
+   "interactable": false,
+   "text": "Community & Environment",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.82451,
+    0.03889,
+    0.85672,
+    0.05444
+   ],
+   "interactable": false,
+   "text": "English",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.86839,
+    0.19111,
+    0.93681,
+    0.20667
+   ],
+   "interactable": false,
+   "text": "Within 18 miles",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.87338,
+    0.03889,
+    0.90092,
+    0.05444
+   ],
+   "interactable": false,
+   "text": "Log in",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.87688,
+    0.62866,
+    0.89146,
+    0.64422
+   ],
+   "interactable": false,
+   "text": "4.9",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.92731,
+    0.03889,
+    0.96111,
+    0.05444
+   ],
+   "interactable": false,
+   "text": "Sign up",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.93028,
+    0.29667,
+    0.95956,
+    0.31
+   ],
+   "interactable": false,
+   "text": "Identity",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.1625,
+    0.03944444444444444,
+    0.24583333333333332,
+    0.05333333333333334
+   ],
+   "interactable": false,
+   "text": "Search for anything",
+   "source": "review"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.31527777777777777,
+    0.03944444444444444,
+    0.37430555555555556,
+    0.05444444444444444
+   ],
+   "interactable": false,
+   "text": "Arlington, MA",
+   "source": "review"
+  }
+ ]
+}

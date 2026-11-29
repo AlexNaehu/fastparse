@@ -1,0 +1,680 @@
+{
+ "image": "screens/web/web_bootstrap_examples_02.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Bootstrap Examples",
+  "url": "https://getbootstrap.com/docs/5.3/examples/checkout/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Form labels and cart text are accurate. The bottom-edge checkbox label is split into per-word boxes that are cut to ~8px and unreadable; the theme toggle is an icon-only button typed as button with invisible text; select 'Choose...' text and input placeholders lacked text lines.",
+   "deleted": 10,
+   "retexted": 0,
+   "added": 8
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "input",
+   "bbox": [
+    0.63681,
+    0.71304,
+    0.76006,
+    0.75526
+   ],
+   "interactable": true,
+   "text": "Promo code",
+   "source": "dom:input"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.75936,
+    0.71304,
+    0.81875,
+    0.75526
+   ],
+   "interactable": true,
+   "text": "Redeem",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "input",
+   "bbox": [
+    0.175,
+    0.41799,
+    0.38056,
+    0.46021
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 3,
+   "type": "input",
+   "bbox": [
+    0.39167,
+    0.41799,
+    0.59722,
+    0.46021
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 4,
+   "type": "input",
+   "bbox": [
+    0.20234,
+    0.51354,
+    0.59722,
+    0.55576
+   ],
+   "interactable": true,
+   "text": "Username",
+   "source": "dom:input"
+  },
+  {
+   "id": 5,
+   "type": "input",
+   "bbox": [
+    0.175,
+    0.6091,
+    0.59722,
+    0.65132
+   ],
+   "interactable": true,
+   "text": "you@example.com",
+   "source": "dom:input"
+  },
+  {
+   "id": 6,
+   "type": "input",
+   "bbox": [
+    0.175,
+    0.70465,
+    0.59722,
+    0.74687
+   ],
+   "interactable": true,
+   "text": "1234 Main St",
+   "source": "dom:input"
+  },
+  {
+   "id": 7,
+   "type": "input",
+   "bbox": [
+    0.175,
+    0.80021,
+    0.59722,
+    0.84243
+   ],
+   "interactable": true,
+   "text": "Apartment or suite",
+   "source": "dom:input"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.175,
+    0.89576,
+    0.34444,
+    0.93799
+   ],
+   "interactable": true,
+   "text": "Choose...",
+   "source": "dom:select"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.35556,
+    0.89576,
+    0.48889,
+    0.93799
+   ],
+   "interactable": true,
+   "text": "Choose...",
+   "source": "dom:select"
+  },
+  {
+   "id": 10,
+   "type": "input",
+   "bbox": [
+    0.5,
+    0.89576,
+    0.59722,
+    0.93799
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 11,
+   "type": "image",
+   "bbox": [
+    0.475,
+    0.05333,
+    0.525,
+    0.11667
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 12,
+   "type": "text",
+   "bbox": [
+    0.175,
+    0.33266,
+    0.28228,
+    0.36377
+   ],
+   "interactable": false,
+   "text": "Billing address",
+   "source": "dom:text"
+  },
+  {
+   "id": 13,
+   "type": "text",
+   "bbox": [
+    0.175,
+    0.38576,
+    0.22762,
+    0.40576
+   ],
+   "interactable": false,
+   "text": "First name",
+   "source": "dom:text"
+  },
+  {
+   "id": 14,
+   "type": "text",
+   "bbox": [
+    0.175,
+    0.48132,
+    0.2266,
+    0.50132
+   ],
+   "interactable": false,
+   "text": "Username",
+   "source": "dom:text"
+  },
+  {
+   "id": 15,
+   "type": "text",
+   "bbox": [
+    0.175,
+    0.57688,
+    0.25524,
+    0.59688
+   ],
+   "interactable": false,
+   "text": "Email (Optional)",
+   "source": "dom:text"
+  },
+  {
+   "id": 16,
+   "type": "text",
+   "bbox": [
+    0.175,
+    0.67243,
+    0.21623,
+    0.69243
+   ],
+   "interactable": false,
+   "text": "Address",
+   "source": "dom:text"
+  },
+  {
+   "id": 17,
+   "type": "text",
+   "bbox": [
+    0.175,
+    0.76799,
+    0.27898,
+    0.78799
+   ],
+   "interactable": false,
+   "text": "Address 2 (Optional)",
+   "source": "dom:text"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.175,
+    0.86354,
+    0.21532,
+    0.88354
+   ],
+   "interactable": false,
+   "text": "Country",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.18403,
+    0.52465,
+    0.19401,
+    0.54465
+   ],
+   "interactable": false,
+   "text": "@",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.19775,
+    0.19821,
+    0.80225,
+    0.22377
+   ],
+   "interactable": false,
+   "text": "Below is an example form built entirely with Bootstrap\u2019s form controls. Each required form group has a",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.22454,
+    0.23155,
+    0.77544,
+    0.2571
+   ],
+   "interactable": false,
+   "text": "validation state that can be triggered by attempting to submit the form without completing it.",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.35556,
+    0.86354,
+    0.38202,
+    0.88354
+   ],
+   "interactable": false,
+   "text": "State",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.39167,
+    0.38576,
+    0.44371,
+    0.40576
+   ],
+   "interactable": false,
+   "text": "Last name",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.42759,
+    0.14333,
+    0.57241,
+    0.18556
+   ],
+   "interactable": false,
+   "text": "Checkout form",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.5,
+    0.86354,
+    0.51623,
+    0.88354
+   ],
+   "interactable": false,
+   "text": "Zip",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.63056,
+    0.33365,
+    0.69678,
+    0.36476
+   ],
+   "interactable": false,
+   "text": "Your cart",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.64236,
+    0.39443,
+    0.71446,
+    0.41443
+   ],
+   "interactable": false,
+   "text": "Product name",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.64236,
+    0.41797,
+    0.71634,
+    0.43686
+   ],
+   "interactable": false,
+   "text": "Brief description",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.64236,
+    0.45686,
+    0.72475,
+    0.47686
+   ],
+   "interactable": false,
+   "text": "Second product",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.64236,
+    0.4804,
+    0.71634,
+    0.49929
+   ],
+   "interactable": false,
+   "text": "Brief description",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.64236,
+    0.51929,
+    0.69461,
+    0.53929
+   ],
+   "interactable": false,
+   "text": "Third item",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.64236,
+    0.54283,
+    0.71634,
+    0.56172
+   ],
+   "interactable": false,
+   "text": "Brief description",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.64236,
+    0.58172,
+    0.70436,
+    0.60172
+   ],
+   "interactable": false,
+   "text": "Promo code",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.64236,
+    0.60748,
+    0.71345,
+    0.62637
+   ],
+   "interactable": false,
+   "text": "EXAMPLECODE",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.64236,
+    0.65193,
+    0.70043,
+    0.67193
+   ],
+   "interactable": false,
+   "text": "Total (USD)",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.76839,
+    0.72415,
+    0.80972,
+    0.74415
+   ],
+   "interactable": false,
+   "text": "Redeem",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.79163,
+    0.65193,
+    0.81319,
+    0.67193
+   ],
+   "interactable": false,
+   "text": "$20",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.79298,
+    0.58505,
+    0.81319,
+    0.60505
+   ],
+   "interactable": false,
+   "text": "\u2212$5",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.79499,
+    0.39554,
+    0.81319,
+    0.41554
+   ],
+   "interactable": false,
+   "text": "$12",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.79953,
+    0.45797,
+    0.81319,
+    0.47797
+   ],
+   "interactable": false,
+   "text": "$8",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.79976,
+    0.5204,
+    0.81319,
+    0.5404
+   ],
+   "interactable": false,
+   "text": "$5",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.80884,
+    0.33743,
+    0.81688,
+    0.36076
+   ],
+   "interactable": false,
+   "text": "3",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "icon",
+   "bbox": [
+    0.9513888888888888,
+    0.9355555555555556,
+    0.9888888888888889,
+    0.9822222222222222
+   ],
+   "interactable": true,
+   "caption": "toggle theme",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.184375,
+    0.91,
+    0.23125,
+    0.9238888888888889
+   ],
+   "interactable": false,
+   "text": "Choose...",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.36493055555555554,
+    0.91,
+    0.41180555555555554,
+    0.9238888888888889
+   ],
+   "interactable": false,
+   "text": "Choose...",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.21215277777777777,
+    0.5283333333333333,
+    0.26284722222222223,
+    0.5416666666666666
+   ],
+   "interactable": false,
+   "text": "Username",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.184375,
+    0.6233333333333333,
+    0.27847222222222223,
+    0.64
+   ],
+   "interactable": false,
+   "text": "you@example.com",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.18472222222222223,
+    0.7188888888888889,
+    0.24965277777777778,
+    0.7327777777777778
+   ],
+   "interactable": false,
+   "text": "1234 Main St",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.184375,
+    0.8138888888888889,
+    0.2777777777777778,
+    0.8311111111111111
+   ],
+   "interactable": false,
+   "text": "Apartment or suite",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.6465277777777778,
+    0.7277777777777777,
+    0.7065972222222222,
+    0.7416666666666667
+   ],
+   "interactable": false,
+   "text": "Promo code",
+   "source": "review"
+  }
+ ]
+}

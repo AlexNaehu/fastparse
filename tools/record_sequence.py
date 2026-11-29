@@ -74,7 +74,8 @@ def main() -> None:
     ms = mouse.Listener(
         on_click=lambda x, y, b, pressed: pressed and log({"type": "click", "x": x, "y": y, "button": b.name}),
         on_scroll=lambda x, y, dx, dy: log({"type": "scroll", "x": x, "y": y, "dx": dx, "dy": dy}))
-    kb.start(); ms.start()
+    kb.start()
+    ms.start()
 
     # PNG encoding is slower than capture on Retina screens, so a writer thread does it.
     q: queue.Queue = queue.Queue()
@@ -104,7 +105,8 @@ def main() -> None:
     except KeyboardInterrupt:
         pass
     finally:
-        kb.stop(); ms.stop()
+        kb.stop()
+        ms.stop()
         for _ in writers:
             q.put(None)
         print(f"finishing {q.qsize()} frame writes...")

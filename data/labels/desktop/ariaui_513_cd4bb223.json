@@ -1,0 +1,401 @@
+{
+ "image": "screens/desktop/ariaui_513_cd4bb223.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "LibreOffice",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "Aria-UI/Aria-UI_Data",
+  "file": "513_cd4bb223-5cee-4b6e-b66a-de5a8ec30cb9.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "LibreOffice Writer with the modal Accessibility Check dialog (background dimmed). All background toolbar buttons are shifted ~26px above their icons and status texts ~25px too high, so they are deleted (background may stay unlabeled behind the modal); also removes the duplicate menu bar (19-29) and hidden-terminal leak (0-5). Dialog text box was 4x too wide; dialog title, close and button texts added.",
+   "deleted": 73,
+   "retexted": 0,
+   "added": 6
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "menu",
+   "bbox": [
+    0.0515625,
+    0.0,
+    0.1453125,
+    0.025
+   ],
+   "interactable": true,
+   "text": "LibreOffice Writer",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 1,
+   "type": "menu",
+   "bbox": [
+    0.9447916666666667,
+    0.0,
+    1.0,
+    0.025
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 2,
+   "type": "menu",
+   "bbox": [
+    0.0,
+    0.05925925925925926,
+    0.020833333333333332,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "File",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 3,
+   "type": "menu",
+   "bbox": [
+    0.020833333333333332,
+    0.05925925925925926,
+    0.043229166666666666,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Edit",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 4,
+   "type": "menu",
+   "bbox": [
+    0.043229166666666666,
+    0.05925925925925926,
+    0.06875,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "View",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 5,
+   "type": "menu",
+   "bbox": [
+    0.06875,
+    0.05925925925925926,
+    0.09739583333333333,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Insert",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 6,
+   "type": "menu",
+   "bbox": [
+    0.09739583333333333,
+    0.05925925925925926,
+    0.13177083333333334,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Format",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 7,
+   "type": "menu",
+   "bbox": [
+    0.13177083333333334,
+    0.05925925925925926,
+    0.1609375,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Styles",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 8,
+   "type": "menu",
+   "bbox": [
+    0.1609375,
+    0.05925925925925926,
+    0.18854166666666666,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Table",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 9,
+   "type": "menu",
+   "bbox": [
+    0.18854166666666666,
+    0.05925925925925926,
+    0.215625,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Form",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 10,
+   "type": "menu",
+   "bbox": [
+    0.215625,
+    0.05925925925925926,
+    0.24270833333333333,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Tools",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 11,
+   "type": "menu",
+   "bbox": [
+    0.24270833333333333,
+    0.05925925925925926,
+    0.2791666666666667,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Window",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 12,
+   "type": "menu",
+   "bbox": [
+    0.2791666666666667,
+    0.05925925925925926,
+    0.30364583333333334,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 13,
+   "type": "other",
+   "bbox": [
+    0.9697916666666667,
+    0.1685185185185185,
+    0.9760416666666667,
+    0.9574074074074074
+   ],
+   "interactable": true,
+   "caption": "Vertical scroll bar",
+   "source": "atspi:scroll-bar"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.9760416666666667,
+    0.15833333333333333,
+    0.9947916666666666,
+    0.18981481481481483
+   ],
+   "interactable": true,
+   "caption": "Menu",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 15,
+   "type": "input",
+   "bbox": [
+    0.021354166666666667,
+    0.1648148148148148,
+    0.896875,
+    0.18888888888888888
+   ],
+   "interactable": true,
+   "caption": "Help us make LibreOffice even better!",
+   "source": "atspi:text"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.9,
+    0.1574074074074074,
+    0.9609375,
+    0.18888888888888888
+   ],
+   "interactable": true,
+   "caption": "Get involved",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 17,
+   "type": "input",
+   "bbox": [
+    0.0020833333333333333,
+    0.12037037037037036,
+    0.08854166666666667,
+    0.15185185185185185
+   ],
+   "interactable": true,
+   "caption": "Default Paragraph Style",
+   "source": "atspi:text"
+  },
+  {
+   "id": 18,
+   "type": "input",
+   "bbox": [
+    0.14583333333333334,
+    0.12037037037037036,
+    0.2421875,
+    0.15185185185185185
+   ],
+   "interactable": true,
+   "caption": "Liberation Serif",
+   "source": "atspi:text"
+  },
+  {
+   "id": 19,
+   "type": "input",
+   "bbox": [
+    0.26510416666666664,
+    0.12037037037037036,
+    0.2989583333333333,
+    0.15185185185185185
+   ],
+   "interactable": true,
+   "caption": "12 pt",
+   "source": "atspi:text"
+  },
+  {
+   "id": 20,
+   "type": "button",
+   "bbox": [
+    0.3375,
+    0.7129629629629629,
+    0.38229166666666664,
+    0.7444444444444445
+   ],
+   "interactable": true,
+   "caption": "Help",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 21,
+   "type": "button",
+   "bbox": [
+    0.5708333333333333,
+    0.7129629629629629,
+    0.615625,
+    0.7444444444444445
+   ],
+   "interactable": true,
+   "caption": "Cancel",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 22,
+   "type": "button",
+   "bbox": [
+    0.6177083333333333,
+    0.7129629629629629,
+    0.6625,
+    0.7444444444444445
+   ],
+   "interactable": true,
+   "caption": "OK",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 23,
+   "type": "icon",
+   "bbox": [
+    0.6552083333333333,
+    0.2861111111111111,
+    0.659375,
+    0.2935185185185185
+   ],
+   "interactable": true,
+   "caption": "close dialog",
+   "source": "review"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.46458333333333335,
+    0.28425925925925927,
+    0.5354166666666667,
+    0.29814814814814816
+   ],
+   "interactable": false,
+   "text": "Accessibility Check",
+   "source": "review"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.34010416666666665,
+    0.32037037037037036,
+    0.425,
+    0.3314814814814815
+   ],
+   "interactable": false,
+   "text": "Document title is not set",
+   "source": "review"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.35208333333333336,
+    0.7222222222222222,
+    0.36770833333333336,
+    0.7361111111111112
+   ],
+   "interactable": false,
+   "text": "Help",
+   "source": "review"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.5817708333333333,
+    0.7222222222222222,
+    0.6046875,
+    0.7333333333333333
+   ],
+   "interactable": false,
+   "text": "Cancel",
+   "source": "review"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.6348958333333333,
+    0.7240740740740741,
+    0.6458333333333334,
+    0.7333333333333333
+   ],
+   "interactable": false,
+   "text": "OK",
+   "source": "review"
+  }
+ ]
+}

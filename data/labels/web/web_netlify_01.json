@@ -1,0 +1,1163 @@
+{
+ "image": "screens/web/web_netlify_01.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Netlify",
+  "url": "https://docs.netlify.com/",
+  "scale": 1,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Nav, banner, tabs, what's-new list well labeled. The three explore cards are missing their 'Let's ...' links, icons, title text lines and description lines; the bottom-edge date was split into three word boxes.",
+   "deleted": 3,
+   "retexted": 1,
+   "added": 16
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.0125,
+    0.02176,
+    0.08792,
+    0.04398
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.10042,
+    0.01324,
+    0.13135,
+    0.05249
+   ],
+   "interactable": true,
+   "text": "Start",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.13343,
+    0.01324,
+    0.17478,
+    0.05249
+   ],
+   "interactable": true,
+   "text": "Build",
+   "source": "dom:summary"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.17686,
+    0.01324,
+    0.21428,
+    0.05249
+   ],
+   "interactable": true,
+   "text": "Deploy",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.21637,
+    0.01324,
+    0.26872,
+    0.05249
+   ],
+   "interactable": true,
+   "text": "Manage",
+   "source": "dom:summary"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.2708,
+    0.01324,
+    0.31917,
+    0.05249
+   ],
+   "interactable": true,
+   "text": "Extend",
+   "source": "dom:summary"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.32126,
+    0.01324,
+    0.38143,
+    0.05249
+   ],
+   "interactable": true,
+   "text": "Reference",
+   "source": "dom:summary"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.38351,
+    0.01324,
+    0.44487,
+    0.05249
+   ],
+   "interactable": true,
+   "text": "Resources",
+   "source": "dom:summary"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.44696,
+    0.01324,
+    0.46922,
+    0.05249
+   ],
+   "interactable": true,
+   "text": "AI",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "icon",
+   "bbox": [
+    0.85738,
+    0.01806,
+    0.87405,
+    0.04769
+   ],
+   "interactable": true,
+   "caption": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "icon",
+   "bbox": [
+    0.87821,
+    0.01806,
+    0.89488,
+    0.04769
+   ],
+   "interactable": true,
+   "caption": "Select theme",
+   "source": "dom:button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.89905,
+    0.01481,
+    0.93726,
+    0.05093
+   ],
+   "interactable": true,
+   "text": "Login",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.94143,
+    0.01481,
+    0.9875,
+    0.05093
+   ],
+   "interactable": true,
+   "text": "Sign Up",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.50703,
+    0.08056,
+    0.54395,
+    0.09537
+   ],
+   "interactable": true,
+   "text": "Learn more",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.55351,
+    0.08056,
+    0.60342,
+    0.09537
+   ],
+   "interactable": true,
+   "text": "join the waitlist",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.25295,
+    0.37675,
+    0.3003,
+    0.40453
+   ],
+   "interactable": true,
+   "text": "Start path",
+   "source": "dom:tab"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.30134,
+    0.37675,
+    0.34188,
+    0.40453
+   ],
+   "interactable": true,
+   "text": "Product",
+   "source": "dom:tab"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.19844,
+    0.48601,
+    0.37934,
+    0.51045
+   ],
+   "interactable": true,
+   "text": "Create new app",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.40955,
+    0.48601,
+    0.59045,
+    0.51045
+   ],
+   "interactable": true,
+   "text": "Launch existing app",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.62065,
+    0.48601,
+    0.80156,
+    0.51045
+   ],
+   "interactable": true,
+   "text": "Set up your agent",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "button",
+   "bbox": [
+    0.1875,
+    0.64446,
+    0.35082,
+    0.6852
+   ],
+   "interactable": true,
+   "text": "Equip agent",
+   "source": "dom:tab"
+  },
+  {
+   "id": 21,
+   "type": "button",
+   "bbox": [
+    0.35291,
+    0.64353,
+    0.51623,
+    0.68427
+   ],
+   "interactable": true,
+   "text": "Learn",
+   "source": "dom:tab"
+  },
+  {
+   "id": 22,
+   "type": "button",
+   "bbox": [
+    0.4564,
+    0.78819,
+    0.48966,
+    0.81856
+   ],
+   "interactable": true,
+   "text": "Copy",
+   "source": "dom:button"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.46421,
+    0.96484,
+    0.49748,
+    0.99521
+   ],
+   "interactable": true,
+   "text": "Copy",
+   "source": "dom:button"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.72253,
+    0.67352,
+    0.75806,
+    0.69945
+   ],
+   "interactable": true,
+   "text": "RSS",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.7664,
+    0.6758,
+    0.79583,
+    0.69718
+   ],
+   "interactable": true,
+   "text": "See all \u2192",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.56102,
+    0.74427,
+    0.79583,
+    0.7663
+   ],
+   "interactable": true,
+   "text": "Improved formatting for pull requests from Agent Runners",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.56102,
+    0.81075,
+    0.79583,
+    0.83278
+   ],
+   "interactable": true,
+   "text": "Improved context for Agent Runners",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.56102,
+    0.87723,
+    0.79583,
+    0.89926
+   ],
+   "interactable": true,
+   "text": "Domain capture for Enterprise plans",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.56102,
+    0.94371,
+    0.79583,
+    0.96574
+   ],
+   "interactable": true,
+   "text": "Organization Webhooks for project creation and publishing",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.92098,
+    0.94907,
+    0.99167,
+    0.98519
+   ],
+   "interactable": true,
+   "text": "Ask Netlify",
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "image",
+   "bbox": [
+    0.0125,
+    0.02176,
+    0.06118,
+    0.04398
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.06326,
+    0.02083,
+    0.08792,
+    0.04398
+   ],
+   "interactable": false,
+   "text": "Docs",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.10667,
+    0.02342,
+    0.1251,
+    0.04102
+   ],
+   "interactable": false,
+   "text": "Start",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.13968,
+    0.02342,
+    0.15811,
+    0.04102
+   ],
+   "interactable": false,
+   "text": "Build",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.18311,
+    0.02342,
+    0.20803,
+    0.04102
+   ],
+   "interactable": false,
+   "text": "Deploy",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.1875,
+    0.17323,
+    0.36813,
+    0.23342
+   ],
+   "interactable": false,
+   "text": "Build your way",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.1875,
+    0.25082,
+    0.44386,
+    0.27305
+   ],
+   "interactable": false,
+   "text": "Everything you need to ship for one or millions whether you",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.1875,
+    0.2786,
+    0.36066,
+    0.30082
+   ],
+   "interactable": false,
+   "text": "prompt, code, work solo, or with a team.",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.1875,
+    0.3773,
+    0.24409,
+    0.4023
+   ],
+   "interactable": false,
+   "text": "Explore by",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.20156,
+    0.87782,
+    0.34504,
+    0.89171
+   ],
+   "interactable": false,
+   "text": "More commands to give your agent Netlify context",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.20156,
+    0.92522,
+    0.35306,
+    0.93818
+   ],
+   "interactable": false,
+   "text": "CONNECT TO NETLIFY\u2019S REMOTE MCP SERVER",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.20938,
+    0.72409,
+    0.25102,
+    0.73798
+   ],
+   "interactable": false,
+   "text": "FULL SETUP",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.20938,
+    0.74672,
+    0.3413,
+    0.75968
+   ],
+   "interactable": false,
+   "text": "One command installs MCP, CLI, and Netlify skills.",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.20938,
+    0.97192,
+    0.38,
+    0.98766
+   ],
+   "interactable": false,
+   "text": "npx -y add-mcp https://mcp.netlify.com/mcp",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.21719,
+    0.79388,
+    0.32969,
+    0.81147
+   ],
+   "interactable": false,
+   "text": "fetch https://netlify.ai",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.22262,
+    0.02342,
+    0.25205,
+    0.04102
+   ],
+   "interactable": false,
+   "text": "Manage",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.24825,
+    0.65696,
+    0.29006,
+    0.6727
+   ],
+   "interactable": false,
+   "text": "Equip agent",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.26024,
+    0.38286,
+    0.29301,
+    0.39767
+   ],
+   "interactable": false,
+   "text": "Start path",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.27705,
+    0.02342,
+    0.30251,
+    0.04102
+   ],
+   "interactable": false,
+   "text": "Extend",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.30863,
+    0.38286,
+    0.33459,
+    0.39767
+   ],
+   "interactable": false,
+   "text": "Product",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.32751,
+    0.02342,
+    0.36476,
+    0.04102
+   ],
+   "interactable": false,
+   "text": "Reference",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.38976,
+    0.02342,
+    0.42821,
+    0.04102
+   ],
+   "interactable": false,
+   "text": "Resources",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.39468,
+    0.08056,
+    0.60531,
+    0.09537
+   ],
+   "interactable": false,
+   "text": "The new Netlify experience is here. Learn more or join the waitlist.",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.42463,
+    0.65557,
+    0.44449,
+    0.67131
+   ],
+   "interactable": false,
+   "text": "Learn",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.45321,
+    0.02342,
+    0.46297,
+    0.04102
+   ],
+   "interactable": false,
+   "text": "AI",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.46473,
+    0.7956,
+    0.48133,
+    0.81042
+   ],
+   "interactable": false,
+   "text": "Copy",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.47254,
+    0.97225,
+    0.48914,
+    0.98707
+   ],
+   "interactable": false,
+   "text": "Copy",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.54331,
+    0.67316,
+    0.60887,
+    0.69816
+   ],
+   "interactable": false,
+   "text": "What's new",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.56102,
+    0.72483,
+    0.60977,
+    0.74057
+   ],
+   "interactable": false,
+   "text": "Nov 23, 2026",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.56102,
+    0.7452,
+    0.77852,
+    0.76372
+   ],
+   "interactable": false,
+   "text": "Improved formatting for pull requests from Agent Runners",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.56102,
+    0.7913,
+    0.60977,
+    0.80705
+   ],
+   "interactable": false,
+   "text": "Nov 20, 2026",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.56102,
+    0.81168,
+    0.69824,
+    0.83019
+   ],
+   "interactable": false,
+   "text": "Improved context for Agent Runners",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.56102,
+    0.85778,
+    0.60977,
+    0.87352
+   ],
+   "interactable": false,
+   "text": "Nov 20, 2026",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.56102,
+    0.87815,
+    0.69547,
+    0.89667
+   ],
+   "interactable": false,
+   "text": "Domain capture for Enterprise plans",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.56102,
+    0.92426,
+    0.60977,
+    0.94
+   ],
+   "interactable": false,
+   "text": "Nov 20, 2026",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.56102,
+    0.94463,
+    0.77963,
+    0.96315
+   ],
+   "interactable": false,
+   "text": "Organization Webhooks for project creation and publishing",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.73867,
+    0.67934,
+    0.75129,
+    0.69323
+   ],
+   "interactable": false,
+   "text": "RSS",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.7664,
+    0.67857,
+    0.79583,
+    0.69339
+   ],
+   "interactable": false,
+   "text": "See all \u2192",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.90894,
+    0.025,
+    0.92737,
+    0.04074
+   ],
+   "interactable": false,
+   "text": "Login",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.94478,
+    0.95926,
+    0.98177,
+    0.975
+   ],
+   "interactable": false,
+   "text": "Ask Netlify",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.95133,
+    0.025,
+    0.9776,
+    0.04074
+   ],
+   "interactable": false,
+   "text": "Sign Up",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "link",
+   "bbox": [
+    0.1984375,
+    0.5472222222222223,
+    0.24166666666666667,
+    0.5564814814814815
+   ],
+   "interactable": true,
+   "text": "Let's create \u2192",
+   "source": "review"
+  },
+  {
+   "id": 73,
+   "type": "link",
+   "bbox": [
+    0.40989583333333335,
+    0.5472222222222223,
+    0.4473958333333333,
+    0.5592592592592592
+   ],
+   "interactable": true,
+   "text": "Let's drop \u2192",
+   "source": "review"
+  },
+  {
+   "id": 74,
+   "type": "link",
+   "bbox": [
+    0.6208333333333333,
+    0.5472222222222223,
+    0.6630208333333333,
+    0.5592592592592592
+   ],
+   "interactable": true,
+   "text": "Let's set up \u2192",
+   "source": "review"
+  },
+  {
+   "id": 75,
+   "type": "icon",
+   "bbox": [
+    0.1984375,
+    0.4398148148148148,
+    0.21927083333333333,
+    0.47685185185185186
+   ],
+   "interactable": false,
+   "caption": "lightbulb",
+   "source": "review"
+  },
+  {
+   "id": 76,
+   "type": "icon",
+   "bbox": [
+    0.409375,
+    0.4398148148148148,
+    0.43020833333333336,
+    0.47685185185185186
+   ],
+   "interactable": false,
+   "caption": "rocket",
+   "source": "review"
+  },
+  {
+   "id": 77,
+   "type": "icon",
+   "bbox": [
+    0.6265625,
+    0.4527777777777778,
+    0.6359375,
+    0.4638888888888889
+   ],
+   "interactable": false,
+   "caption": "code",
+   "source": "review"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.1984375,
+    0.4898148148148148,
+    0.26666666666666666,
+    0.5064814814814815
+   ],
+   "interactable": false,
+   "text": "Create new app",
+   "source": "review"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.40989583333333335,
+    0.4898148148148148,
+    0.496875,
+    0.5064814814814815
+   ],
+   "interactable": false,
+   "text": "Launch existing app",
+   "source": "review"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.6208333333333333,
+    0.4898148148148148,
+    0.6973958333333333,
+    0.5064814814814815
+   ],
+   "interactable": false,
+   "text": "Set up your agent",
+   "source": "review"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.1984375,
+    0.5185185185185185,
+    0.3640625,
+    0.5305555555555556
+   ],
+   "interactable": false,
+   "text": "Imagine and build with prompts and agents on Netlify.",
+   "source": "review"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.40989583333333335,
+    0.5185185185185185,
+    0.5619791666666667,
+    0.5305555555555556
+   ],
+   "interactable": false,
+   "text": "Already built something? Drag and drop to go live.",
+   "source": "review"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.6213541666666667,
+    0.5185185185185185,
+    0.7588541666666667,
+    0.5305555555555556
+   ],
+   "interactable": false,
+   "text": "Equip your existing agent to build and launch.",
+   "source": "review"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.1984375,
+    0.5472222222222223,
+    0.24166666666666667,
+    0.5564814814814815
+   ],
+   "interactable": false,
+   "text": "Let's create \u2192",
+   "source": "review"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.40989583333333335,
+    0.5472222222222223,
+    0.4473958333333333,
+    0.5592592592592592
+   ],
+   "interactable": false,
+   "text": "Let's drop \u2192",
+   "source": "review"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.6208333333333333,
+    0.5472222222222223,
+    0.6630208333333333,
+    0.5592592592592592
+   ],
+   "interactable": false,
+   "text": "Let's set up \u2192",
+   "source": "review"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.5614583333333333,
+    0.9944444444444445,
+    0.609375,
+    1.0
+   ],
+   "interactable": false,
+   "text": "Nov 18, 2026",
+   "source": "review"
+  }
+ ]
+}
