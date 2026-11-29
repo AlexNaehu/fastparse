@@ -13,6 +13,7 @@ import time
 from pathlib import Path
 
 import numpy as np
+import torch
 from PIL import Image
 
 from fastparse.components.icon_classifier import crop_icons
@@ -61,6 +62,8 @@ def main() -> None:
                 except Exception as e:
                     with open(out / "failed.jsonl", "a") as f:
                         f.write(json.dumps({"id": r["id"], "error": repr(e)}) + "\n")
+                if args.device == "mps":
+                    torch.mps.empty_cache()  # the cache of per-shape buffers otherwise grows until the machine swaps
             tmp = out / "parts" / "tmp.npz"
             np.savez(tmp, crops=np.concatenate(crops) if crops else np.zeros((0, 64, 64, 3), np.uint8),
                      meta=json.dumps(meta), ids=json.dumps(ids))
