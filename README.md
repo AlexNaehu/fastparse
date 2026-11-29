@@ -32,7 +32,10 @@ fastparse/                 the package; everything the eval runs lives here
   paths.py                 repo paths and pinned model revisions
   components/base.py       Detector / OCR / Captioner interfaces
   components/omniparser_v2.py   baseline components (YOLO11-m, EasyOCR, PaddleOCR, Florence-2)
+  components/icon_classifier.py      icon captioner: batched INT8 label classifier (ONNX Runtime)
+  components/florence2_compressed.py  icon captioner: pruned, quantized Florence-2
   components/              new components go here, one file each
+  icon_labels.py           fixed icon label list: clustering of Florence-2 captions
   eval/run.py              fastparse-eval CLI
   eval/metrics.py          mAP, small-element recall, OCR CER, icon accuracy, model size
   eval/data.py             data/manifest.json loader
@@ -46,9 +49,10 @@ scripts/                   reusable tools
 experiments/               training notebooks and one-off studies; not imported by fastparse
   phase1/                  the studies behind docs/phase1_report.md
   distill/                 distilled detector: Colab notebook, how to share its weights
+  icon_captioner/          icon captioner: dataset, label list, classifier, pruned Florence-2 (see its README)
 tools/                     data collection (macOS): screenshots + draft labels, interaction recordings
-tests/                     pytest
-data/                      manifest.json, screens/, labels/, sequences/
+tests/                     pytest (test_icon_*.py, test_classifier_export.py, test_florence2_compressed.py: icon captioner)
+data/                      manifest.json, screens/, labels/, sequences/, icon_labels/ (label list and its overrides)
 results/                   one JSON per eval run
 third_party/OmniParser     pinned upstream clone (not in git)
 weights/                   all model weights (not in git)
