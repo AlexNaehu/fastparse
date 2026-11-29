@@ -4,18 +4,15 @@
 """
 import argparse
 import json
-import sys
 from collections import Counter
 from pathlib import Path
 
 import numpy as np
 
 from fastparse import paths
+from fastparse.icon_eval import BATCH, rate, save
 from fastparse.icon_labels import OTHER, to_label
 from fastparse.pipeline import build_pipeline
-
-sys.path.insert(0, str(Path(__file__).parent))  # python -I leaves the script dir off the path
-from eval_agreement import BATCH, rate, save  # noqa: E402
 
 BUCKETS = [("under_100", 0, 100), ("100_to_299", 100, 300), ("300_to_999", 300, 1000), ("1000_plus", 1000, float("inf"))]
 

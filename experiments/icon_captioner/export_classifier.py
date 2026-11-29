@@ -4,7 +4,7 @@ export() writes model_fp32.onnx (opset 17, dynamic batch, crops -> logits) and m
 static QDQ quantization, S8S8, per-channel). main() exports <run>/model.pt calibrated on 1,024 train crops and
 writes <run>/quant_check.json: val top-1 and FP32/INT8 agreement, op counts, file sizes, CPU latency.
 
-    python -I experiments/icon_captioner/export_classifier.py --run weights/icon_captioner/classifier \
+    python -I experiments/icon_captioner/export_classifier.py --run weights/icon_captioner/classifier_runs/<arch> \
         --icons data/icons --labels data/icon_labels
 """
 import argparse

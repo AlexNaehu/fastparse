@@ -16,15 +16,10 @@ import numpy as np
 
 from fastparse import paths
 from fastparse.eval.data import load_samples
+from fastparse.icon_eval import BATCH, rate, save
 from fastparse.icon_labels import OTHER, normalize_caption, to_label
 from fastparse.pipeline import build_pipeline
 from fastparse.timing import StageTimer
-
-BATCH = 128
-
-
-def rate(flags: list[bool]) -> float | None:
-    return round(float(np.mean(flags)), 4) if flags else None
 
 
 def _metrics(teacher: list[str], variant: list[str], label_map: dict[str, str]) -> dict:
@@ -89,12 +84,6 @@ def dev(args, label_map: dict[str, str]) -> None:
         save(f"agreement_dev_{name}.json", result)
         print(f"{name} (dev): n={result['n']} exact={result['exact_match']} label={result['label_agreement']} "
               f"excl_other={result['label_agreement_excl_teacher_other']}")
-
-
-def save(filename: str, result: dict) -> None:
-    out_dir = paths.RESULTS / "icon_captioner"
-    out_dir.mkdir(parents=True, exist_ok=True)
-    (out_dir / filename).write_text(json.dumps(result, indent=1) + "\n")
 
 
 def main() -> None:

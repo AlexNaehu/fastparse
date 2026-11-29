@@ -5,7 +5,7 @@ Reads data/icons (crops.npy, meta.jsonl) and data/icon_labels (labels.json, labe
 device and are augmented in batches there (random affine + brightness/contrast/saturation, no flips).
 
     python -I experiments/icon_captioner/train_classifier.py --arch efficientnet_lite0 \
-        --icons data/icons --labels data/icon_labels --out weights/icon_captioner/classifier
+        --icons data/icons --labels data/icon_labels --out weights/icon_captioner/classifier_runs/<arch>
 """
 import argparse
 import json

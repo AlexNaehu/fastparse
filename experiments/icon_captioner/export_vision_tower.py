@@ -2,12 +2,12 @@
 
 Spike for the compressed Florence-2 captioner. Exports the baseline captioner's image path
 (pixel_values (N, 3, 64, 64) -> the image features `generate` puts in front of the prompt embeddings)
-to ONNX, makes two static INT8 versions (everything quantizable, Conv only), and on CPU compares
-image-path latency for 128 icons and caption exact-match vs the stored baseline captions when each
-variant's features drive the unchanged PyTorch language model. Also times the language model alone
+to ONNX, makes two static INT8 versions (everything quantizable, Conv only) calibrated on 128 train crops, and
+on CPU compares image-path latency for 128 icons and, on 224 val crops, caption exact-match vs the stored
+baseline captions when each variant's features drive the unchanged PyTorch language model. Also times the language model alone
 in FP32 and with dynamic INT8 Linear layers (qnnpack).
 
-    .venv/bin/python -I experiments/icon_captioner/export_vision_tower.py --crops DIR  # DIR holds crops.npy + meta.jsonl
+    .venv/bin/python -I experiments/icon_captioner/export_vision_tower.py --crops DIR  # DIR holds crops.npy + meta.jsonl (data/icons)
 """
 import argparse
 import json
@@ -29,8 +29,9 @@ from fastparse import paths
 from fastparse.components.florence2_compressed import ImagePath
 from fastparse.components.omniparser_v2 import Florence2Captioner
 
-OUT = paths.WEIGHTS / "icon_captioner" / "florence2"
+OUT = paths.WEIGHTS / "icon_captioner" / "florence2" / "spike"
 BATCH = 128
+N_VAL = 224
 
 
 def median_ms(fn) -> float:
@@ -61,13 +62,19 @@ def main() -> None:
     ap.add_argument("--out", default="results/icon_captioner/vision_tower_runtime.json")
     args = ap.parse_args()
 
-    crops = np.load(args.crops / "crops.npy")
-    base = [json.loads(line)["caption"] for line in open(args.crops / "meta.jsonl")]
+    all_crops = np.load(args.crops / "crops.npy", mmap_mode="r")
+    meta = [json.loads(line) for line in open(args.crops / "meta.jsonl")]
+    rng = np.random.default_rng(0)
+    sample = lambda split, n: sorted(rng.choice([i for i, m in enumerate(meta) if m["split"] == split], n, replace=False))
+    calib_rows, val_rows = sample("train", BATCH), sample("val", N_VAL)
+    crops, base = all_crops[val_rows], [meta[i]["caption"] for i in val_rows]
     cap = Florence2Captioner(device="cpu", resize_crops=False)
     model = cap.model
     inputs = cap.processor(images=[Image.fromarray(c) for c in crops], text=["<CAPTION>"] * len(crops),
                            return_tensors="pt", do_resize=False)
     pv, ids = inputs["pixel_values"], inputs["input_ids"]
+    calib_pv = cap.processor(images=[Image.fromarray(c) for c in all_crops[calib_rows]], text=["<CAPTION>"] * BATCH,
+                             return_tensors="pt", do_resize=False)["pixel_values"]
     encoder = ImagePath(model).eval()
     exact = lambda caps: sum(a == b for a, b in zip(caps, base)) / len(base)
     cosine = lambda f: torch.nn.functional.cosine_similarity(f, ref, dim=-1).mean().item()
@@ -91,7 +98,7 @@ def main() -> None:
         prep = Path(tmp) / "vision_fp32_prep.onnx"
         quant_pre_process(str(files["ort_fp32"]), str(prep))
         for key, ops in [("ort_int8_all", None), ("ort_int8_conv", ["Conv"])]:
-            calib = iter({"pixel_values": pv[i:i + 16].numpy()} for i in range(0, BATCH, 16))
+            calib = iter({"pixel_values": calib_pv[i:i + 16].numpy()} for i in range(0, BATCH, 16))
             quantize_static(str(prep), str(files[key]), SimpleNamespace(get_next=lambda: next(calib, None)),
                             quant_format=QuantFormat.QDQ, activation_type=QuantType.QInt8,
                             weight_type=QuantType.QInt8, per_channel=True, op_types_to_quantize=ops)
@@ -118,7 +125,7 @@ def main() -> None:
                   dynamic_int8_ms=median_ms(lambda: captions(cap, ids[:BATCH], ref[:BATCH])),
                   dynamic_int8_caption_exact_match=exact(captions(cap, ids, ref)))
 
-    out = {"icons_timed": BATCH, "fidelity_crops": len(base), "image_features_shape": list(ref.shape),
+    out = {"icons_timed": BATCH, "fidelity_crops": len(base), "fidelity_split": "val", "image_features_shape": list(ref.shape),
            "image_path_ms": ms, "speedup_vs_torch_fp32": {k: ms["torch_fp32"] / v for k, v in ms.items()},
            "fidelity": fidelity, "onnx_mb": {k: p.stat().st_size / 2**20 for k, p in files.items()},
            "language_model_128": lm,
@@ -126,7 +133,7 @@ def main() -> None:
                        "ort_inter_op": so.inter_op_num_threads, "ort_execution_mode": "sequential",
                        "ort_graph_optimization": "all"},
            "quantization": {"format": "QDQ", "activations": "QInt8", "weights": "QInt8", "per_channel": True,
-                            "calibration": f"MinMax, first {BATCH} crops in batches of 16"},
+                            "calibration": f"MinMax, {BATCH} train crops in batches of 16"},
            "export": {"exporter": "torch.onnx.export (TorchScript)", "opset": 17, "dynamic_axes": "batch"},
            "versions": {"torch": torch.__version__, "onnxruntime": ort.__version__}, "platform": platform.platform()}
     Path(args.out).write_text(json.dumps(out, indent=1))

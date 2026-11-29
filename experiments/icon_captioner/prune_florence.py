@@ -2,10 +2,10 @@
 
 Fine-tunes every parameter with teacher-forced cross-entropy on (64x64 crop, teacher caption) pairs
 from the train split, keeps the epoch with the best exact caption match on val icons, and writes the
-runtime files of fastparse/components/florence2_compressed.py plus finetune.json into --out.
+runtime files of fastparse/components/florence2_compressed.py plus finetune.json into --out (default
+weights/icon_captioner/florence2/<level>, where the pipelines look). Level "none" is only exported, never trained.
 
-    .venv/bin/python -I experiments/icon_captioner/prune_florence.py --level medium --epochs 2 \
-        --out weights/icon_captioner/florence2/medium --icons data/icons --device mps
+    .venv/bin/python -I experiments/icon_captioner/prune_florence.py --level medium --icons data/icons --device mps
 """
 import argparse
 import json
@@ -17,6 +17,7 @@ import numpy as np
 import torch
 from PIL import Image
 
+from fastparse import paths
 from fastparse.components.florence2_compressed import LEVELS, PROMPT, export_compressed, kept_token_ids, prune_florence
 from fastparse.components.omniparser_v2 import Florence2Captioner
 
@@ -55,11 +56,14 @@ def exact_match(model, processor, prompt_ids, crops, captions, device) -> float:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--level", choices=list(LEVELS), required=True)
-    ap.add_argument("--epochs", type=int, default=2)
-    ap.add_argument("--out", type=Path, required=True)
+    ap.add_argument("--epochs", type=int, default=5, help="ignored for level none, which is not trained")
+    ap.add_argument("--out", type=Path, help="default: weights/icon_captioner/florence2/<level>")
     ap.add_argument("--icons", type=Path, default=Path("data/icons"))
     ap.add_argument("--device", default="mps")
     args = ap.parse_args()
+    if args.level == "none":
+        args.epochs = 0
+    args.out = args.out or paths.WEIGHTS / "icon_captioner" / "florence2" / args.level
 
     crops = np.load(args.icons / "crops.npy", mmap_mode="r")
     meta = [json.loads(line) for line in open(args.icons / "meta.jsonl")]

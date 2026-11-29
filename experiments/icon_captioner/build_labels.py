@@ -1,8 +1,9 @@
 """Group the icon dataset's Florence-2 captions into a fixed label list.
 
-Counts normalized train captions in data/icons/meta.jsonl, clusters them with
-fastparse.icon_labels.build_label_map, and writes label_map.json and labels.json
-(plus overrides.json edits applied: cluster-level "labels" and caption-level "captions" pins) and results/icon_captioner/label_stats.json.
+Counts normalized train captions in data/icons/meta.jsonl and clusters them with
+fastparse.icon_labels.build_label_map, applying the edits in --out/overrides.json (cluster-level "labels" and
+caption-level "captions" pins). Writes label_map.json and labels.json into --out and label_stats.json into
+results/icon_captioner/.
 
     python -I experiments/icon_captioner/build_labels.py --icons data/icons --out data/icon_labels
 """
@@ -13,7 +14,8 @@ from pathlib import Path
 
 import numpy as np
 
-from fastparse.icon_labels import OTHER, cluster_captions, cut_labels, normalize_caption, pin_captions, to_label
+from fastparse import paths
+from fastparse.icon_labels import OTHER, build_label_map, normalize_caption, to_label
 
 GRID_MIN_LABEL_COUNT = (20, 40, 80, 160)
 GRID_MAX_LABELS = (100, 200, 400, 800)
@@ -47,10 +49,13 @@ def main() -> None:
     overrides = json.loads((Path(args.out) / "overrides.json").read_text())
     label_overrides, caption_overrides = overrides["labels"], overrides["captions"]
 
-    assigned = cluster_captions(counts, embed, min_caption_count=args.min_caption_count,
-                                distance_threshold=args.distance_threshold, overrides=label_overrides, extra_captions=extra)
-    assigned = pin_captions(assigned, caption_overrides, label_overrides)
-    label_map = cut_labels(assigned, counts, min_label_count=args.min_label_count, max_labels=args.max_labels)
+    def build(min_label_count: int, max_labels: int) -> dict[str, str]:
+        return build_label_map(counts, embed, min_caption_count=args.min_caption_count,
+                               distance_threshold=args.distance_threshold, min_label_count=min_label_count,
+                               max_labels=max_labels, overrides=label_overrides, caption_overrides=caption_overrides,
+                               extra_captions=extra)
+
+    label_map = build(args.min_label_count, args.max_labels)
     labels = sorted({*label_map.values(), OTHER})
 
     split_n, split_other = Counter(), Counter()
@@ -70,7 +75,7 @@ def main() -> None:
     coverage = {}
     for mlc in GRID_MIN_LABEL_COUNT:
         for ml in GRID_MAX_LABELS:
-            m = cut_labels(assigned, counts, min_label_count=mlc, max_labels=ml)
+            m = build(mlc, ml)
             coverage[f"min_label_count={mlc},max_labels={ml}"] = {
                 "labels": len({l for l in m.values() if l != OTHER}),
                 "train_coverage": sum(n for c, n in counts.items() if m[c] != OTHER) / max(train_n, 1)}
@@ -81,7 +86,7 @@ def main() -> None:
     (out / "labels.json").write_text(json.dumps(labels, indent=1) + "\n")
     stats = {"labels": len(labels), "other_rate": other_rate, "top_labels": top, "coverage_grid": coverage,
              "args": {k: v for k, v in vars(args).items() if k not in ("icons", "out")}}
-    stats_path = Path("results/icon_captioner/label_stats.json")
+    stats_path = paths.RESULTS / "icon_captioner" / "label_stats.json"
     stats_path.parent.mkdir(parents=True, exist_ok=True)
     stats_path.write_text(json.dumps(stats, indent=1) + "\n")
 
