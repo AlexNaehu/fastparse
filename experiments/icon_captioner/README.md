@@ -51,6 +51,11 @@ Options worth knowing (all have defaults, see `--help`): `build_icon_dataset.py`
 takes `--epochs` (default 15), `--icons`, `--labels`, `--device`; `prune_florence.py` takes `--epochs`, `--out`, `--icons`, `--device`.
 `fetch_screens.py` takes `--out` and `--datasets`.
 
+The OS-Atlas Linux screenshots (267 screens, 18,443 icons, ids starting with `os_atlas/linux_`) are held out of
+everything: the team's frozen test set samples OS-Atlas Linux, and the subset is one desktop with many
+near-identical frames. Their rows keep split `held_out` in `meta.jsonl` (so indexes stay aligned with
+`crops.npy`); the label list, training, validation, calibration and our own test split never use them.
+
 Two analysis scripts are not part of the build:
 
 - `profile_florence.py --icons 128 --repeats 3` times the parts of Florence-2 captioning on CPU

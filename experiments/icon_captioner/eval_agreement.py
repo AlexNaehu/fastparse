@@ -127,7 +127,7 @@ def screens(args, label_map: dict[str, str]) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--variants", nargs="+", required=True, help="registered pipeline names")
-    ap.add_argument("--split", default="test")
+    ap.add_argument("--split", default="test", choices=("train", "val", "test"))
     ap.add_argument("--limit", type=int, help="seeded random subset of the split")
     ap.add_argument("--dev", action="store_true", help="end to end on the dev screenshots instead")
     ap.add_argument("--screens", help="end to end on every *.png under this folder (recursive); needs --tag")

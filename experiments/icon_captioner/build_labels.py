@@ -1,6 +1,6 @@
 """Group the icon dataset's Florence-2 captions into a fixed label list.
 
-Counts normalized train captions in data/icons/meta.jsonl and clusters them with
+Counts normalized train captions (held-out rows ignored) in data/icons/meta.jsonl and clusters them with
 fastparse.icon_labels.build_label_map, applying the edits in --out/overrides.json (cluster-level "labels" and
 caption-level "captions" pins). Writes label_map.json and labels.json into --out and label_stats.json into
 results/icon_captioner/.
@@ -19,6 +19,12 @@ from fastparse.icon_labels import OTHER, build_label_map, normalize_caption, to_
 
 GRID_MIN_LABEL_COUNT = (20, 40, 80, 160)
 GRID_MAX_LABELS = (100, 200, 400, 800)
+
+
+def read_captions(meta_path: Path) -> list[tuple[str, str]]:
+    """(split, normalized caption) per row of meta.jsonl, skipping held-out rows."""
+    rows = [json.loads(line) for line in meta_path.read_text().splitlines()]
+    return [(r["split"], normalize_caption(r["caption"])) for r in rows if r["split"] != "held_out"]
 
 
 def main() -> None:
@@ -42,8 +48,7 @@ def main() -> None:
             cache.update(zip(todo, model.encode(todo, normalize_embeddings=True)))
         return np.array([cache[t] for t in texts])
 
-    rows = [json.loads(line) for line in (Path(args.icons) / "meta.jsonl").read_text().splitlines()]
-    caps = [(r["split"], normalize_caption(r["caption"])) for r in rows]
+    caps = read_captions(Path(args.icons) / "meta.jsonl")
     counts = Counter(c for s, c in caps if s == "train")
     extra = {c for s, c in caps if s != "train"} - counts.keys()
     overrides = json.loads((Path(args.out) / "overrides.json").read_text())

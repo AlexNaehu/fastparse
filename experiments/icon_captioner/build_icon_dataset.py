@@ -2,6 +2,9 @@
 
 Runs the unchanged omniparser_v2 pipeline over every screenshot in the index, stores crops of the
 "detector+caption" elements in resumable part files, then merges them into crops.npy + meta.jsonl.
+Each row gets a split: train, val or test by a hash of the screen id, or held_out for the screens whose id starts
+with one of HELD_OUT_PREFIXES (OS-Atlas Linux). Held-out rows stay in crops.npy and meta.jsonl so indexes stay
+aligned, but no script may use them for labels, training, calibration or evaluation.
 
     .venv/bin/python -I experiments/icon_captioner/build_icon_dataset.py --index data/screens/public/index.jsonl --out data/icons
 """
@@ -20,7 +23,14 @@ from fastparse.components.icon_classifier import crop_icons
 from fastparse.pipeline import build_pipeline
 
 
+# The team test set samples OS-Atlas Linux; that subset is one desktop with many near-identical frames,
+# so all of it is held out of the label list, training, validation and our own test split.
+HELD_OUT_PREFIXES = ("os_atlas/linux_",)
+
+
 def split_of(screen_id: str) -> str:
+    if screen_id.startswith(HELD_OUT_PREFIXES):
+        return "held_out"
     n = int(hashlib.sha1(screen_id.encode()).hexdigest(), 16) % 10
     return "test" if n == 0 else "val" if n == 1 else "train"
 

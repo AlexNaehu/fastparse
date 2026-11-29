@@ -52,7 +52,7 @@ def analyze(teacher: list[str], variant: list[str], datasets: list[str], train_c
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--variant", default="icon_classifier")
-    ap.add_argument("--split", default="test")
+    ap.add_argument("--split", default="test", choices=("train", "val", "test"))
     ap.add_argument("--icons", default=paths.DATA / "icons")
     ap.add_argument("--labels", default=paths.DATA / "icon_labels")
     args = ap.parse_args()
