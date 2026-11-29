@@ -11,6 +11,7 @@ import argparse
 import fnmatch
 import hashlib
 import json
+import re
 import time
 import zipfile
 from pathlib import Path
@@ -125,6 +126,8 @@ def main():
             stem = "_".join(rel.with_suffix("").parts)
             rows.append({"id": f"{name}/{stem}", "dataset": name, "path": p.as_posix(),
                          "width": width, "height": height, "platform": platform, "app": app})
+    ids = {r["id"] for r in rows}  # drop pre-cut "_subN" crops whose whole original is indexed
+    rows = [r for r in rows if re.sub(r"_sub\d+$", "", r["id"]) not in ids - {r["id"]}]
     with open(out / "index.jsonl", "w") as f:
         f.writelines(json.dumps(r) + "\n" for r in rows)
     print(f"{len(rows)} screenshots indexed in {out / 'index.jsonl'}")
