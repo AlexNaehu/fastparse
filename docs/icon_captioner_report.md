@@ -4,11 +4,11 @@ Owner: Alex. Status as of 2026-11-29. Branch `alex/icon-captioner`. How to repro
 
 ## 1. Summary
 
-The proposal asked for three things for the icon captioning stage. All three exist and were measured on one laptop:
+The proposal lists three deliverables for the icon captioning stage. All three exist and were measured on one laptop:
 
-1. **A profile of the original Florence-2 captioner** (section 4). Most of its time is the vision tower, not the text decoder.
-2. **A compressed Florence-2** at three pruning levels plus an unpruned level, each in FP32 and INT8 (section 4). Pipelines `florence2_<level>` and `florence2_<level>_int8`.
-3. **An icon classifier** that picks one label from a list of 342 labels plus `other`, in INT8 (section 3). Pipelines `icon_classifier` and `icon_classifier_fp32`.
+1. **A compressed Florence-2 baseline** (section 4): the original captioner pruned at three levels and quantized to INT8, plus an unpruned level that only changes the runtime. Pipelines `florence2_<level>` and `florence2_<level>_int8`.
+2. **An INT8 icon classifier and its label list** (sections 2 and 3): one label out of 342 plus `other` per icon, all icons of a screen in one batch. Pipelines `icon_classifier` and `icon_classifier_fp32`.
+3. **Accuracy and speed for all three versions** - original, compressed and classifier (section 5). A profile of the original model (section 4) came first and changed where the pruning was aimed: most of its time is the vision tower, not the text decoder.
 
 Every accuracy number is agreement with the original fine-tuned Florence-2 (the "teacher"), not with a gold label, because the repo has no labelled screenshots yet. The pipeline names in the first column are the ones registered in `fastparse/pipeline.py`.
 
@@ -20,7 +20,7 @@ Every accuracy number is agreement with the original fine-tuned Florence-2 (the 
 | `florence2_medium` | medium | 84.3 | 24.1 | 437 | 4.5x | 652.8 |
 | `florence2_heavy` | heavy | 83.4 | 23.4 | 346 | 5.7x | 535.9 |
 | `florence2_heavy_int8` | heavy, INT8 | 83.0 | 23.3 | 325 | 6.0x | 277.8 |
-| `icon_classifier` | classifier, INT8 | 81.2 | 28.0 | 9.3 | 211.9x | 4.3 |
+| `icon_classifier` | classifier, INT8 | 81.2 | 28.0 | 9.3 | 212x | 4.3 |
 
 Read from `agreement_<variant>.json` (test split, 13,495 icons) and `speed/<pipeline>_cpu_*.json` (11 dev screenshots, CPU, 8 threads). The baseline row has no agreement file of its own; it is the reference, and its `other` rate is the teacher rate in `agreement_florence2_none.json`. All ten variants are in section 5.
 
@@ -113,7 +113,7 @@ From `florence_profile_cpu.json` (PyTorch, 8 threads). Inside the vision tower, 
 | 2 | 4x4 | 16 / 144 | 88.9 | 597 | 209 |
 | 3 | 2x2 | 4 / 144 | 97.2 | 192 | 360 |
 
-Same file. By operation the tower time is depthwise convolution with position encoding 31.8%, spatial attention 28.1%, patch embedding 28.9%, MLP 7.9%, channel attention 3.3%. So padded window attention is a large part of the cost but not all of it. Most of the depthwise-convolution time is in stage 0 (710 of 732 ms in `block_ops_ms_by_stage`) and is PyTorch CPU convolution cost, not padding. The ONNX Runtime result below is consistent with that, but I did not break it down by operation. Pruning was aimed at the vision tower first.
+Same file. By operation the tower time is depthwise convolution with position encoding 31.8%, spatial attention 28.1%, patch embedding 28.9%, MLP 7.9%, channel attention 3.3%. So padded window attention is a large part of the cost but not all of it. Most of the depthwise-convolution time is in stage 0 (710 of 732 ms in `block_ops_ms_by_stage`) and is PyTorch CPU convolution cost, not padding. The ONNX Runtime result below is consistent with that, but it was not broken down by operation. Pruning was aimed at the vision tower first.
 
 **Levels.** All compressed levels keep the baseline generation settings (prompt `<CAPTION>`, greedy, at most 20 new tokens).
 
@@ -156,7 +156,7 @@ From `training/florence2_<level>_finetune.json`. Best epoch: `light` 5, `medium`
 | `medium` | 84.3 | 83.9 | -0.4 |
 | `heavy` | 83.4 | 83.0 | -0.3 |
 
-From `agreement_florence2_<level>[_int8].json`. After fine-tuning, INT8 costs under half a point. On the unfine-tuned `none` level it costs 15.1 points, so quantization noise is something fine-tuning absorbs. Static INT8 of the whole vision tower was tried and rejected. In the spike on 224 val crops (`vision_tower_runtime.json`, 6 and 6 threads) the INT8 image path matched 2.2% of captions (cosine 0.45), and INT8 on the convolutions only matched 17.4%. Dynamic INT8 of the language side matched 70.1% of captions before any fine-tuning.
+From `agreement_florence2_<level>[_int8].json`. After fine-tuning, INT8 costs under half a point. On the `none` level, which was not fine-tuned, it costs 15.1 points. Why the fine-tuned levels are so much more robust to quantization was not investigated; they differ from `none` in the trimmed vocabulary and in having been trained on exactly this caption distribution. Static INT8 of the whole vision tower was tried and rejected. In the spike on 224 val crops (`vision_tower_runtime.json`, 6 and 6 threads) the INT8 image path matched 2.2% of captions (cosine 0.45), and INT8 on the convolutions only matched 17.4%. Dynamic INT8 of the language side matched 70.1% of captions before any fine-tuning.
 
 **ONNX Runtime alone.** For the image path of the unchanged model, ONNX Runtime FP32 took 983 ms against 1650 ms in PyTorch for 128 icons, a speedup of 1.7x with cosine 1.0 and 100.0% identical captions (`vision_tower_runtime.json`, equal thread counts). Whole stage on the dev screenshots: `omniparser_v2` 1962 ms against `florence2_none` 1023 ms (1.9x), with identical captions (`speed/`).
 
@@ -194,8 +194,8 @@ From `agreement_<variant>.json`: 13,495 test icons, 9,330 of them unseen crops. 
 | `florence2_light_int8` | 679 | 1053 | 192 / 483 | 2.9x | 383.8 | 278 | 3586 |
 | `florence2_medium_int8` | 392 | 674 | 150 / 237 | 5.0x | 307.6 | 281 | 3348 |
 | `florence2_heavy_int8` | 325 | 496 | 132 / 193 | 6.0x | 277.8 | 264 | 3689 |
-| `icon_classifier` | 9.3 | 15.1 | inference 8.6 | 211.9x | 4.3 | 275 | 3546 |
-| `icon_classifier_fp32` | 27.3 | 46.0 | inference 26.6 | 71.9x | 15.2 | 282 | 3027 |
+| `icon_classifier` | 9.3 | 15.1 | inference 8.6 | 212x | 4.3 | 275 | 3546 |
+| `icon_classifier_fp32` | 27.3 | 46.0 | inference 26.6 | 72x | 15.2 | 282 | 3027 |
 
 From `speed/<pipeline>_cpu_*.json`. Speedup is the baseline caption median divided by the row's. The detector is identical in every pipeline and serves as a noise control: its medians run from 263 to 283 ms (7.7% spread). The OCR median varies much more, from 2817 to 3689 ms, so compare the caption stage, not `total`, across pipelines. Run-to-run noise on this shared laptop is roughly 10%.
 
@@ -209,7 +209,7 @@ From `speed/<pipeline>_cpu_*.json`. Speedup is the baseline caption median divid
 | `heavy` | 346 | 325 | -6.1 | 3.91 | 4.56 |
 | `icon_classifier` | 27.3 | 9.3 | -66.1 | 0.5 | 0.14 |
 
-Per screen from `speed/` (8 threads, a screen's icons in one batch); per icon from `ms_per_icon` in `agreement_<variant>.json` (batch 128, 6 threads). For the classifier the pair is FP32 then INT8. The two regimes disagree for Florence-2, and I report both without picking one:
+Per screen from `speed/` (8 threads, a screen's icons in one batch); per icon from `ms_per_icon` in `agreement_<variant>.json` (batch 128, 6 threads). For the classifier the pair is FP32 then INT8. The two regimes disagree for Florence-2, and both are reported without picking one:
 
 - **Per screen**, the INT8 caption median is a little lower than FP32 at every level. That gain is inside the roughly 10% run-to-run noise, and the INT8 p90 is higher than the FP32 p90 at every level (table 5b).
 - **At batch 128**, INT8 is slower than FP32 at every level.
@@ -227,7 +227,7 @@ Test split, `icon_classifier` (INT8), label agreement 81.2% (`errors_icon_classi
 | Teacher said `other`, classifier gave a label | 4.0 |
 | Both gave labels, but different ones | 8.7 |
 
-More than half of the errors (54.0% of them) involve `other` on one side. `other` is the least well defined class, so I expect many of these to be boundary cases and not wrong icons; I did not inspect them one by one.
+More than half of the errors (54.0% of them) involve `other` on one side. `other` is the least well defined class, so many of these are probably boundary cases and not wrong icons; they were not inspected one by one.
 
 | Dataset | Test icons | Label agreement (%) |
 |-|-|-|
@@ -271,7 +271,7 @@ Labels with the lowest agreement (`worst_labels`): `create a new document or fil
 
 From `agreement_<variant>.json` and `agreement_dev_<variant>.json`. The dev set is 521 icons in 11 screenshots, so one standard error is about 2.0 points near 70% agreement; treat single cells loosely. The teacher's `other` rate is 29.2% on dev against 25.8% on test.
 
-Every trained model loses about 15 points on dev: `light` -14.7, `medium` -15.2, `heavy` -16.8, `icon_classifier` -15.5. `florence2_none_int8`, which was not trained on this data, does not (+3.5). I read this as domain shift: the training data is desktop screens, mostly macOS and Linux, and the dev set has Windows, web and mobile screens. One visible symptom: on dev `icon_classifier` says `other` 47.8% of the time against the teacher's 29.2%, while the pruned Florence-2 levels say it less often than the teacher. This is a reading of the numbers, not a tested cause; with no labelled Windows or web screens I cannot separate it from, say, the dev boxes differing in size or style.
+Every trained model loses about 15 points on dev: `light` -14.7, `medium` -15.2, `heavy` -16.8, `icon_classifier` -15.5. `florence2_none_int8`, which was not trained on this data, does not (+3.5). The likely reading is domain shift: the training data is desktop screens, mostly macOS and Linux, and the dev set has Windows, web and mobile screens. One visible symptom: on dev `icon_classifier` says `other` 47.8% of the time against the teacher's 29.2%, while the pruned Florence-2 levels say it less often than the teacher. This is a reading of the numbers, not a tested cause; with no labelled Windows or web screens it cannot be separated from, say, the dev boxes differing in size or style.
 
 ## 8. Findings
 
@@ -279,8 +279,8 @@ Every trained model loses about 15 points on dev: `light` -14.7, `medium` -15.2,
 2. **A runtime change alone about halves the baseline caption stage with identical captions.** `omniparser_v2` 1962 ms, `florence2_none` 1023 ms (1.9x), and the image path alone is 1.7x in ONNX Runtime at equal threads.
 3. **Pruning plus fine-tuning buys a further speedup at a measured agreement cost.** Against `none`: `light` 1.4x faster for -13.8 points of label agreement, `medium` 2.3x for -15.7, `heavy` 3.0x for -16.6. Over the baseline, `heavy` is 5.7x.
 4. **INT8 on Florence-2 costs almost no agreement after fine-tuning, and is not reliably faster on this CPU.** Agreement change -0.1 to -0.4 points at the three trained levels. Per screen the INT8 caption median is a little lower than FP32 at every level, inside the noise; at batch 128 it is slower at every level (section 5c). The solid benefit is size, 277.8 MB at `heavy`.
-5. **The classifier is two orders of magnitude faster than the baseline** (9.3 ms against 1962 ms, 211.9x; 37.4x faster than `heavy`) at 4.3 MB. Its label agreement (81.2%) is 2.2 to 5.1 points below the pruned Florence-2 levels. It outputs only label strings and `other`.
-6. **About 81% is a ceiling set by teacher noise.** `resnet50` is only 0.2 points better than `efficientnet_lite0`, and the largest error group involves `other`.
+5. **The classifier is two orders of magnitude faster than the baseline** (9.3 ms against 1962 ms, 212x; 37x faster than `heavy`) at 4.3 MB. Its label agreement (81.2%) is 2.2 to 5.1 points below the pruned Florence-2 levels. It outputs only label strings and `other`.
+6. **About 81% looks like the ceiling for this teacher and label list at 64x64.** `resnet50` is only 0.2 points better than `efficientnet_lite0`, and the largest error group involves `other`.
 7. **Dev gap.** Every trained model loses about 15 points of label agreement on the 11 dev screenshots; the untrained `none_int8` does not (section 7). Domain shift is the likely cause, on n = 521.
 8. **After the classifier, OCR limits the pipeline** (section 1): further speedup has to come from OCR.
 
