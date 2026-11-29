@@ -1,0 +1,21 @@
+{
+ "val_top1_fp32": 0.8094507945358238,
+ "val_top1_int8": 0.8054084192918873,
+ "argmax_agreement": 0.968357959297463,
+ "int8_op_counts": {
+  "QuantizeLinear": 62,
+  "DequantizeLinear": 162,
+  "QLinearConv": 0,
+  "Conv": 49
+ },
+ "size_mb": {
+  "fp32": 15.198179,
+  "int8": 4.251064
+ },
+ "latency_ms_batch128": {
+  "torch_fp32": 2574.534791521728,
+  "ort_fp32": 66.34679203853011,
+  "ort_int8": 20.21283353678882
+ },
+ "threads": 6
+}

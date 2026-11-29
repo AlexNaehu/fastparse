@@ -1,24 +1,25 @@
 {
  "icons_timed": 128,
  "fidelity_crops": 224,
+ "fidelity_split": "val",
  "image_features_shape": [
   224,
   5,
   768
  ],
  "image_path_ms": {
-  "torch_fp32": 2182.489584200084,
-  "torch_fp32_channels_last": 2196.0647921077907,
-  "ort_fp32": 1017.0467919670045,
-  "ort_int8_all": 1080.2392498590052,
-  "ort_int8_conv": 1033.7679577060044
+  "torch_fp32": 1650.4565407522023,
+  "torch_fp32_channels_last": 1884.0826251544058,
+  "ort_fp32": 982.6300828717649,
+  "ort_int8_all": 1067.2725420445204,
+  "ort_int8_conv": 1027.3693329654634
  },
  "speedup_vs_torch_fp32": {
   "torch_fp32": 1.0,
-  "torch_fp32_channels_last": 0.9938183937211266,
-  "ort_fp32": 2.145908724591788,
-  "ort_int8_all": 2.0203761199057957,
-  "ort_int8_conv": 2.1111987152737495
+  "torch_fp32_channels_last": 0.8760000855147968,
+  "ort_fp32": 1.6796316024934788,
+  "ort_int8_all": 1.5464246251388662,
+  "ort_int8_conv": 1.6064880348221227
  },
  "fidelity": {
   "torch_fp32": {
@@ -27,32 +28,32 @@
   },
   "ort_fp32": {
    "cosine": 1.0,
-   "max_abs_diff": 0.00011539459228515625,
+   "max_abs_diff": 5.21242618560791e-05,
    "caption_exact_match": 1.0
   },
   "ort_int8_all": {
-   "cosine": 0.451301246881485,
-   "max_abs_diff": 4.535800457000732,
-   "caption_exact_match": 0.03125
+   "cosine": 0.45184844732284546,
+   "max_abs_diff": 6.13803243637085,
+   "caption_exact_match": 0.022321428571428572
   },
   "ort_int8_conv": {
-   "cosine": 0.6904116272926331,
-   "max_abs_diff": 3.7350521087646484,
-   "caption_exact_match": 0.22321428571428573
+   "cosine": 0.6962855458259583,
+   "max_abs_diff": 4.849925994873047,
+   "caption_exact_match": 0.17410714285714285
   }
  },
  "onnx_mb": {
   "ort_fp32": 349.5202417373657,
-  "ort_int8_all": 90.77422142028809,
-  "ort_int8_conv": 331.5424156188965
+  "ort_int8_all": 90.77413558959961,
+  "ort_int8_conv": 331.54240703582764
  },
  "language_model_128": {
-  "fp32_ms": 539.8054998368025,
+  "fp32_ms": 788.4207498282194,
   "fp32_caption_exact_match": 1.0,
   "engine": "qnnpack",
   "dynamic_int8_linear_modules": 97,
-  "dynamic_int8_ms": 819.9985413812101,
-  "dynamic_int8_caption_exact_match": 0.8080357142857143
+  "dynamic_int8_ms": 816.9434578157961,
+  "dynamic_int8_caption_exact_match": 0.7008928571428571
  },
  "threads": {
   "torch": 6,
@@ -66,7 +67,7 @@
   "activations": "QInt8",
   "weights": "QInt8",
   "per_channel": true,
-  "calibration": "MinMax, first 128 crops in batches of 16"
+  "calibration": "MinMax, 128 train crops in batches of 16"
  },
  "export": {
   "exporter": "torch.onnx.export (TorchScript)",
