@@ -13,7 +13,7 @@ from pathlib import Path
 
 import numpy as np
 
-from fastparse.icon_labels import OTHER, build_label_map, normalize_caption, to_label
+from fastparse.icon_labels import OTHER, cluster_captions, cut_labels, normalize_caption, to_label
 
 GRID_MIN_LABEL_COUNT = (20, 40, 80, 160)
 GRID_MAX_LABELS = (100, 200, 400, 800)
@@ -46,12 +46,9 @@ def main() -> None:
     extra = {c for s, c in caps if s != "train"} - counts.keys()
     overrides = json.loads((Path(args.out) / "overrides.json").read_text())
 
-    def build(**kw):
-        return build_label_map(counts, embed, distance_threshold=args.distance_threshold,
-                               min_caption_count=args.min_caption_count, overrides=overrides,
-                               extra_captions=extra, **kw)
-
-    label_map = build(min_label_count=args.min_label_count, max_labels=args.max_labels)
+    assigned = cluster_captions(counts, embed, min_caption_count=args.min_caption_count,
+                                distance_threshold=args.distance_threshold, overrides=overrides, extra_captions=extra)
+    label_map = cut_labels(assigned, counts, min_label_count=args.min_label_count, max_labels=args.max_labels)
     labels = sorted({*label_map.values(), OTHER})
 
     split_n, split_other = Counter(), Counter()
@@ -71,7 +68,7 @@ def main() -> None:
     coverage = {}
     for mlc in GRID_MIN_LABEL_COUNT:
         for ml in GRID_MAX_LABELS:
-            m = build(min_label_count=mlc, max_labels=ml)
+            m = cut_labels(assigned, counts, min_label_count=mlc, max_labels=ml)
             coverage[f"min_label_count={mlc},max_labels={ml}"] = {
                 "labels": len({l for l in m.values() if l != OTHER}),
                 "train_coverage": sum(n for c, n in counts.items() if m[c] != OTHER) / max(train_n, 1)}

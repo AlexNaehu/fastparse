@@ -1,4 +1,5 @@
 import numpy as np
+import pytest
 
 from fastparse.eval.metrics import _norm_label
 from fastparse.icon_labels import OTHER, build_label_map, normalize_caption, to_label
@@ -47,6 +48,34 @@ def test_override_merges_two_clusters():
 def test_override_renames_and_drops():
     m = build_label_map({"gear": 50, "wrench": 30, "banana": 20}, embed, overrides={"gear": "cog", "banana": "other"}, **KW)
     assert m["gear"] == "cog" and m["wrench"] == "wrench" and m["banana"] == OTHER
+
+
+def _assert_labels_are_fixed_points(m):
+    for label in set(m.values()):
+        assert to_label(label, m) == label
+
+
+def test_renamed_label_maps_to_itself():
+    m = build_label_map({"gear": 50, "wrench": 30}, embed, overrides={"gear": "cog"}, **KW)
+    assert m["gear"] == "cog" and m["cog"] == "cog"
+    _assert_labels_are_fixed_points(m)
+
+
+def test_override_chain_collapses_to_one_class():
+    m = build_label_map({"gear": 50, "wrench": 30, "banana": 20}, embed, overrides={"wrench": "gear", "gear": "cog"}, **KW)
+    assert m["gear"] == m["wrench"] == "cog"
+    assert set(m.values()) == {"cog", "banana"}
+    _assert_labels_are_fixed_points(m)
+
+
+def test_override_cycle_raises():
+    with pytest.raises(ValueError, match="gear"):
+        build_label_map({"gear": 50, "wrench": 30}, embed, overrides={"gear": "wrench", "wrench": "gear"}, **KW)
+
+
+def test_caption_exactly_at_threshold_is_other():
+    m = build_label_map({"gear": 50}, embed, distance_threshold=1.0, extra_captions=["banana"], **KW)
+    assert m["banana"] == OTHER
 
 
 def test_cluster_under_min_label_count_becomes_other():
