@@ -8,7 +8,6 @@ everything runs in PyTorch FP16.
 """
 from __future__ import annotations
 
-import copy
 import json
 from pathlib import Path
 
@@ -91,12 +90,15 @@ class ImagePath(nn.Module):
 
 
 def quantize_language_model(lm: nn.Module) -> nn.Module:
-    torch.backends.quantized.engine = "qnnpack"
+    torch.backends.quantized.engine = "qnnpack"  # process-global: every quantized op in this process uses it
     return torch.ao.quantization.quantize_dynamic(lm, {nn.Linear}, dtype=torch.qint8)
 
 
 def export_compressed(model, out_dir, calib_pixel_values: torch.Tensor) -> None:
-    """Write the runtime files. Dynamic quantization needs no calibration, so the pixels only drive the ONNX trace."""
+    """Write the runtime files. Dynamic quantization needs no calibration, so the pixels only drive the ONNX trace.
+
+    ``config.json`` is the original architecture config; ``prune_config.json`` plus ``build_pruned`` define the real shapes.
+    """
     from onnxruntime.quantization import QuantType, quantize_dynamic
     from safetensors.torch import save_model
 
@@ -111,13 +113,14 @@ def export_compressed(model, out_dir, calib_pixel_values: torch.Tensor) -> None:
     (out / "config.json").write_text(json.dumps(config, indent=1))
     save_model(model, str(out / "model.safetensors"))
     with torch.no_grad():
-        torch.onnx.export(ImagePath(model), (calib_pixel_values,), str(out / "vision_fp32.onnx"),
+        # eval() on the wrapper: export restores the wrapper's training flag afterwards, recursively into the model.
+        torch.onnx.export(ImagePath(model).eval(), (calib_pixel_values,), str(out / "vision_fp32.onnx"),
                           input_names=["pixel_values"], output_names=["image_features"], opset_version=17,
                           dynamo=False, dynamic_axes={"pixel_values": {0: "n"}, "image_features": {0: "n"}})
     quantize_dynamic(str(out / "vision_fp32.onnx"), str(out / "vision_int8.onnx"),
                      op_types_to_quantize=["MatMul"], weight_type=QuantType.QInt8)
     torch.save(model.language_model.state_dict(), out / "lm_fp32.pt")
-    torch.save(quantize_language_model(copy.deepcopy(model.language_model)).state_dict(), out / "lm_int8.pt")
+    torch.save(quantize_language_model(model.language_model).state_dict(), out / "lm_int8.pt")
 
 
 def build_pruned(weights_dir: Path):
@@ -154,8 +157,9 @@ class CompressedFlorence2Captioner:
             del self.model.vision_tower  # the image path runs in ONNX Runtime
             if self.int8:
                 self.model.language_model = quantize_language_model(self.model.language_model)
-            self.model.language_model.load_state_dict(torch.load(self.model_files()[1]))
-            session = ort.InferenceSession(str(self.model_files()[0]), providers=["CPUExecutionProvider"])
+            vision_file, lm_file = self.model_files()
+            self.model.language_model.load_state_dict(torch.load(lm_file))
+            session = ort.InferenceSession(str(vision_file), providers=["CPUExecutionProvider"])
             self.device, self.dtype = "cpu", torch.float32
             self.vision = lambda pv: torch.from_numpy(session.run(None, {"pixel_values": pv.numpy()})[0])
 

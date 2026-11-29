@@ -1,13 +1,15 @@
 import numpy as np
 import onnx
+import onnxruntime as ort
 import pytest
 import torch
 from PIL import Image
 
 from fastparse import paths
-from fastparse.components.florence2_compressed import (LEVELS, PROMPT, CompressedFlorence2Captioner,
+from fastparse.components.florence2_compressed import (LEVELS, PROMPT, CompressedFlorence2Captioner, ImagePath,
                                                        RestrictedLMHead, export_compressed, kept_token_ids,
                                                        prune_florence)
+from fastparse.components.icon_classifier import crop_icons
 from fastparse.timing import StageTimer
 
 FLORENCE = paths.WEIGHTS / "icon_caption_florence"
@@ -53,7 +55,10 @@ def screen():
     from fastparse.components.omniparser_v2 import YoloDetector
     from fastparse.eval.data import load_samples
 
-    image = np.asarray(load_samples("dev")[0].load_image())
+    samples = load_samples("dev") if (paths.DATA / "manifest.json").exists() else []
+    if not samples or not samples[0].image_path.exists() or not (paths.WEIGHTS / "icon_detect" / "model.pt").exists():
+        pytest.skip("needs a dev screenshot and weights/icon_detect/model.pt")
+    image = np.asarray(samples[0].load_image())
     return image, YoloDetector(device="cpu").detect(image, StageTimer()).boxes
 
 
@@ -64,8 +69,6 @@ def baseline(screen):
 
 @pytest.fixture(scope="module")
 def none_export(screen, tmp_path_factory):
-    from fastparse.components.icon_classifier import crop_icons
-
     cap = load_florence()
     prune_florence(cap.model, LEVELS["none"])
     crops = crop_icons(*screen)[:4]
@@ -104,8 +107,6 @@ def test_none_export_reproduces_baseline(screen, baseline, none_export):
 def test_vocab_trim_alone_reproduces_baseline(screen, baseline):
     """Kept rows are the tokens the baseline generated. Re-tokenizing its caption text is not enough:
     on the first dev screen the baseline writes 'Alfilters' as Al|fil|ters, not the canonical A|lf|il|ters."""
-    from fastparse.components.icon_classifier import crop_icons
-
     cap = load_florence()
     ids = generate(cap, crop_icons(*screen), decode=False)
     kept = set(kept_token_ids(cap.processor.tokenizer, [])) | set(ids.flatten().tolist())
@@ -124,3 +125,29 @@ def test_int8_is_really_int8(screen, none_export):
     assert "MatMulInteger" in ops
     assert cap.model_files() == [none_export / "vision_int8.onnx", none_export / "lm_int8.pt"]
     assert len(cap.caption(*screen, StageTimer())) == len(screen[1])
+
+
+@real_weights
+def test_pruned_export_through_runtime(screen, tmp_path):
+    """medium structure + trimmed vocabulary, exported untrained: the runtime must match the pruned PyTorch model."""
+    cap = load_florence()
+    prune_florence(cap.model, {**LEVELS["medium"],
+                               "kept_token_ids": kept_token_ids(cap.processor.tokenizer, ["Search", "Close", "Settings"])})
+    icons = crop_icons(*screen)
+    crops = np.concatenate([icons] * (130 // len(icons) + 1))[:130]  # a full batch of 128 plus a tail of 2
+    pv = cap.processor(images=[Image.fromarray(c) for c in crops[:8]], text=[PROMPT] * 8, return_tensors="pt",
+                       do_resize=False)["pixel_values"]
+    export_compressed(cap.model, tmp_path, pv)
+
+    session = ort.InferenceSession(str(tmp_path / "vision_fp32.onnx"), providers=["CPUExecutionProvider"])
+    with torch.inference_mode():
+        expected = ImagePath(cap.model)(pv).numpy()
+    np.testing.assert_allclose(session.run(None, {"pixel_values": pv.numpy()})[0], expected, rtol=1e-3, atol=1e-3)
+
+    reference = [c.strip() for c in generate(cap, crops[:128]) + generate(cap, crops[128:])]
+    runtime = CompressedFlorence2Captioner(tmp_path, int8=False)
+    assert runtime.caption_crops(crops) == reference
+    assert runtime.caption_crops(crops[:1]) == [generate(cap, crops[:1])[0].strip()]
+
+    int8 = CompressedFlorence2Captioner(tmp_path, int8=True)
+    assert len(int8.caption_crops(crops)) == len(crops)

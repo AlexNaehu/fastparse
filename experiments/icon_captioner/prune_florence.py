@@ -64,6 +64,7 @@ def main() -> None:
     crops = np.load(args.icons / "crops.npy", mmap_mode="r")
     meta = [json.loads(line) for line in open(args.icons / "meta.jsonl")]
     rng = np.random.default_rng(0)
+    torch.manual_seed(0)
     train = [i for i, m in enumerate(meta) if m["split"] == "train"]
     val = [i for i, m in enumerate(meta) if m["split"] == "val"]
     train = np.sort(rng.permutation(train)[:MAX_TRAIN])
@@ -98,7 +99,9 @@ def main() -> None:
             order, losses, t0 = rng.permutation(train), [], time.time()
             for step in range(steps_per_epoch):
                 idx = np.sort(order[step * BATCH:(step + 1) * BATCH])
-                labels = tok([captions[i] for i in idx], return_tensors="pt", padding=True)["input_ids"]
+                # At most 20 label tokens, the generation limit, so no target is longer than generate can emit.
+                labels = tok([captions[i] for i in idx], return_tensors="pt", padding=True, truncation=True,
+                             max_length=20)["input_ids"]
                 labels[labels == tok.pad_token_id] = -100
                 loss = model(input_ids=prompt_ids[:len(idx)], pixel_values=pixels(processor, crops[idx]).to(args.device),
                              labels=labels.to(args.device)).loss
