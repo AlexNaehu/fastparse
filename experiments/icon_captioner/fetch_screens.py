@@ -1,20 +1,24 @@
 """Fetch public GUI screenshots into a local pool and write one index file.
 
 Downloads (pinned commits) the Linux/macOS parts of OS-Atlas, UI-Vision, Screen2AX-Tree and
-OmniACT, extracts whole screenshots, deletes the archives, and writes
+OmniACT, plus three parquet files of ScreenParse web screenshots (skipping the team's test sites,
+see team_test_sites.txt), extracts whole screenshots, deletes the archives, and writes
 <out>/index.jsonl with one row per unique screenshot (>= 400 px wide, openable by PIL,
 deduplicated by file sha1 across datasets). Downloaded data is only read as images/zip/parquet.
 
-    .venv/bin/python -I experiments/icon_captioner/fetch_screens.py [--out data/screens/public] [--datasets os_atlas ui_vision screen2ax omniact]
+    .venv/bin/python -I experiments/icon_captioner/fetch_screens.py [--out data/screens/public] [--datasets os_atlas ui_vision screen2ax omniact screenparse]
 """
 import argparse
 import fnmatch
 import hashlib
+import io
 import json
 import re
 import time
 import zipfile
+from collections import Counter
 from pathlib import Path
+from urllib.parse import urlparse
 
 import pyarrow.parquet as pq
 from huggingface_hub import hf_hub_download, list_repo_files
@@ -28,7 +32,10 @@ SOURCES = {
     "ui_vision": ("ServiceNow/ui-vision", "766c66aeffef16608d4916525902d9fb2598d7ce", ["images/*"]),
     "screen2ax": ("macpaw-research/Screen2AX-Tree", "be62204c771ab82b40640252408d1e98102abf0c", ["data/*.parquet"]),
     "omniact": ("Writer/omniact", "5e4bcb26745afc8d58ba9519ea9c9fb832386d26", ["data.zip"]),
+    "screenparse": ("docling-project/screenparse", "bc0113f94e262ac39bf881c60547a09b5b4e4462",
+                    [f"train/{i:06d}.parquet" for i in range(3)]),
 }
+TEST_SITES_FILE = Path(__file__).with_name("team_test_sites.txt")
 IMG_EXT = {".png", ".jpg", ".jpeg", ".webp"}
 OMNIACT_MAX = 1500
 
@@ -47,6 +54,41 @@ def hf(fn, *args, **kwargs):
             time.sleep(60)  # HF rate limit: wait and retry
 
 
+def host_of(url):
+    return (urlparse(url).hostname or "").removeprefix("www.")
+
+
+def is_test_site(host, words):
+    return any(label in words for label in host.split("."))
+
+
+def read_test_sites(path=TEST_SITES_FILE):
+    return frozenset(w.strip() for w in path.read_text().splitlines() if w.strip() and not w.startswith("#"))
+
+
+def extract_screenparse(root):
+    """Write each screenshot's bytes unchanged; keep url hosts in hosts.json (the parquet may be deleted later)."""
+    words, hosts, skipped = read_test_sites(), {}, Counter()
+    for p in sorted(root.glob("train/*.parquet")):
+        for batch in pq.ParquetFile(p).iter_batches(batch_size=16, columns=["id", "image", "url"]):
+            for row in batch.to_pylist():
+                host = host_of(row["url"])
+                if is_test_site(host, words):
+                    skipped[host] += 1
+                    continue
+                data = row["image"]["bytes"]
+                try:
+                    with Image.open(io.BytesIO(data)) as im:
+                        im.verify()
+                        ext = im.format.lower()
+                except (OSError, SyntaxError):
+                    continue
+                (root / f"{row['id']}.{ext}").write_bytes(data)
+                hosts[f"{row['id']}.{ext}"] = host
+    (root / "hosts.json").write_text(json.dumps(hosts))
+    print(f"screenparse: skipped {sum(skipped.values())} rows as team test sites; top hosts: {skipped.most_common(10)}")
+
+
 def extract_zip(zpath, dest, keep=lambda name: True):
     with zipfile.ZipFile(zpath) as z:
         for name in z.namelist():
@@ -60,9 +102,12 @@ def prepare(name, root):
     """Download and extract one dataset into root, then delete its archives."""
     repo, sha, patterns = SOURCES[name]
     # snapshot_download silently returns a partial dir when rate limited, so fetch file by file
-    for f in hf(list_repo_files, repo, repo_type="dataset", revision=sha):
-        if any(fnmatch.fnmatch(f, pat) for pat in patterns):
-            hf(hf_hub_download, repo, f, repo_type="dataset", revision=sha, local_dir=root)
+    # exact file names are fetched without listing the repo (ScreenParse has 935 GB of files)
+    exact = not any(c in pat for pat in patterns for c in "*?[")
+    files = patterns if exact else [f for f in hf(list_repo_files, repo, repo_type="dataset", revision=sha)
+                                    if any(fnmatch.fnmatch(f, pat) for pat in patterns)]
+    for f in files:
+        hf(hf_hub_download, repo, f, repo_type="dataset", revision=sha, local_dir=root)
     if name == "os_atlas":
         for z in sorted(root.glob("desktop_domain/*_images.zip")):
             extract_zip(z, root / z.name.split("_")[0])
@@ -78,13 +123,17 @@ def prepare(name, root):
                 for img in batch.column("image").to_pylist():
                     (root / f"{n:05d}.png").write_bytes(img["bytes"])
                     n += 1
+    elif name == "screenparse":
+        extract_screenparse(root)
     for z in [*root.glob("desktop_domain/*.zip"), root / "data.zip", *root.glob("data/*.parquet")]:
         z.unlink(missing_ok=True)
     (root / ".done").touch()
 
 
-def platform_app(name, rel):
+def platform_app(name, rel, hosts=None):
     parts = rel.parts
+    if name == "screenparse":
+        return "web", hosts[rel.name]
     if name == "os_atlas":
         return parts[0], None
     if name == "screen2ax":
@@ -97,6 +146,11 @@ def platform_app(name, rel):
     return None, None
 
 
+def unselected_rows(old_rows, selected):
+    """Existing index rows of datasets that are not being re-scanned, grouped by dataset."""
+    return {n: [r for r in old_rows if r["dataset"] == n] for n in SOURCES if n not in selected}
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--out", default="data/screens/public")
@@ -106,9 +160,17 @@ def main():
     for name in args.datasets:
         if not (out / name / ".done").exists():
             prepare(name, out / name)
+    index = out / "index.jsonl"
+    old_rows = [json.loads(line) for line in index.read_text().splitlines()] if index.exists() else []
+    kept = unselected_rows(old_rows, args.datasets)
     seen, rows = set(), []
     for name in SOURCES:
         root = out / name
+        if kept.get(name):  # not selected: keep its rows as they are, but still dedupe against them
+            seen.update(sha1(Path(r["path"]).read_bytes()) for r in kept[name])
+            rows.extend(kept[name])
+            continue
+        hosts = json.loads((root / "hosts.json").read_text()) if name == "screenparse" and root.exists() else None
         for p in sorted(root.rglob("*")) if root.exists() else []:
             rel = p.relative_to(root)
             if p.suffix.lower() not in IMG_EXT or any(s.startswith(".") for s in rel.parts):
@@ -122,7 +184,7 @@ def main():
             if width < 400 or h in seen:
                 continue
             seen.add(h)
-            platform, app = platform_app(name, rel)
+            platform, app = platform_app(name, rel, hosts)
             stem = "_".join(rel.with_suffix("").parts)
             rows.append({"id": f"{name}/{stem}", "dataset": name, "path": p.as_posix(),
                          "width": width, "height": height, "platform": platform, "app": app})
