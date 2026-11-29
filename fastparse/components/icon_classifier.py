@@ -36,7 +36,6 @@ class IconClassifierCaptioner:
         self.labels = json.loads((self.weights / "labels.json").read_text())
         provider = "CUDAExecutionProvider" if device.startswith("cuda") else "CPUExecutionProvider"
         self.session = ort.InferenceSession(str(self.onnx_path), providers=[provider])
-        self.size = self.session.get_inputs()[0].shape[2]
 
     @property
     def onnx_path(self) -> Path:
@@ -52,7 +51,7 @@ class IconClassifierCaptioner:
             return []
         with timer.stage("caption"):
             with timer.stage("caption.crop"):
-                crops = crop_icons(image, boxes, self.size)
+                crops = crop_icons(image, boxes)
             with timer.stage("caption.inference"):
                 return self.caption_crops(crops)
 

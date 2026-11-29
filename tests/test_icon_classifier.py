@@ -19,7 +19,7 @@ def weights(tmp_path):
     node = helper.make_node("ReduceMean", ["crops"], ["logits"], axes=[2, 3], keepdims=0)
     graph = helper.make_graph(
         [node], "dominant_color",
-        [helper.make_tensor_value_info("crops", TensorProto.FLOAT, ["N", 3, 32, 32])],
+        [helper.make_tensor_value_info("crops", TensorProto.FLOAT, ["N", 3, 64, 64])],
         [helper.make_tensor_value_info("logits", TensorProto.FLOAT, ["N", 3])])
     model = helper.make_model(graph, opset_imports=[helper.make_opsetid("", 13)])
     model.ir_version = 8
@@ -95,3 +95,9 @@ def test_model_files_exist_and_protocol(weights):
     assert isinstance(cap, Captioner) and cap.name == "icon_classifier_int8"
     assert sorted(p.name for p in cap.model_files()) == ["labels.json", "model_int8.onnx"]
     assert all(p.exists() for p in cap.model_files())
+
+
+def test_degenerate_box_keeps_caption_alignment(weights, image):
+    boxes = np.array([[0.0, 0, 0.25, 1], [0.5, 0.2, 0.5, 0.8], [0.7, 0, 1, 1]])
+    result = IconClassifierCaptioner(weights).caption(image, boxes, StageTimer())
+    assert len(result) == 3 and result[0] == "red" and result[2] == "blue"
