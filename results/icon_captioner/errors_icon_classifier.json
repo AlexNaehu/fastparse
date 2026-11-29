@@ -1,0 +1,378 @@
+{
+ "n": 13495,
+ "label_agreement": 0.8118,
+ "error_types": {
+  "label_to_other": 0.0614,
+  "other_to_label": 0.0403,
+  "label_to_different_label": 0.0866
+ },
+ "by_dataset": {
+  "omniact": {
+   "n": 372,
+   "label_agreement": 0.7688
+  },
+  "os_atlas": {
+   "n": 3043,
+   "label_agreement": 0.8239
+  },
+  "screen2ax": {
+   "n": 2573,
+   "label_agreement": 0.8169
+  },
+  "ui_vision": {
+   "n": 7507,
+   "label_agreement": 0.8072
+  }
+ },
+ "by_teacher_label_frequency": {
+  "1000_plus": {
+   "n": 2943,
+   "label_agreement": 0.8953
+  },
+  "100_to_299": {
+   "n": 2418,
+   "label_agreement": 0.7341
+  },
+  "300_to_999": {
+   "n": 3420,
+   "label_agreement": 0.8278
+  },
+  "other": {
+   "n": 3488,
+   "label_agreement": 0.844
+  },
+  "under_100": {
+   "n": 1226,
+   "label_agreement": 0.6281
+  }
+ },
+ "top_confusions": [
+  {
+   "teacher": "other",
+   "variant": "close",
+   "count": 38
+  },
+  {
+   "teacher": "other",
+   "variant": "blank",
+   "count": 32
+  },
+  {
+   "teacher": "other",
+   "variant": "calendar",
+   "count": 30
+  },
+  {
+   "teacher": "close",
+   "variant": "other",
+   "count": 30
+  },
+  {
+   "teacher": "calendar",
+   "variant": "other",
+   "count": 28
+  },
+  {
+   "teacher": "blank",
+   "variant": "other",
+   "count": 19
+  },
+  {
+   "teacher": "next",
+   "variant": "forward",
+   "count": 18
+  },
+  {
+   "teacher": "other",
+   "variant": "mail",
+   "count": 18
+  },
+  {
+   "teacher": "other",
+   "variant": "collapse",
+   "count": 17
+  },
+  {
+   "teacher": "create a new document or file",
+   "variant": "close",
+   "count": 17
+  },
+  {
+   "teacher": "empty screen",
+   "variant": "blank",
+   "count": 15
+  },
+  {
+   "teacher": "rectangle",
+   "variant": "square",
+   "count": 14
+  },
+  {
+   "teacher": "empty screen",
+   "variant": "other",
+   "count": 14
+  },
+  {
+   "teacher": "close",
+   "variant": "mail",
+   "count": 14
+  },
+  {
+   "teacher": "mail",
+   "variant": "other",
+   "count": 12
+  },
+  {
+   "teacher": "grid",
+   "variant": "other",
+   "count": 11
+  },
+  {
+   "teacher": "drawing",
+   "variant": "other",
+   "count": 11
+  },
+  {
+   "teacher": "square",
+   "variant": "rectangle",
+   "count": 11
+  },
+  {
+   "teacher": "empty bar",
+   "variant": "other",
+   "count": 10
+  },
+  {
+   "teacher": "interior",
+   "variant": "other",
+   "count": 10
+  },
+  {
+   "teacher": "other",
+   "variant": "trash",
+   "count": 9
+  },
+  {
+   "teacher": "downhill",
+   "variant": "other",
+   "count": 9
+  },
+  {
+   "teacher": "next",
+   "variant": "other",
+   "count": 9
+  },
+  {
+   "teacher": "line",
+   "variant": "minimize",
+   "count": 9
+  },
+  {
+   "teacher": "airplane",
+   "variant": "other",
+   "count": 9
+  },
+  {
+   "teacher": "list",
+   "variant": "other",
+   "count": 9
+  },
+  {
+   "teacher": "next",
+   "variant": "back",
+   "count": 9
+  },
+  {
+   "teacher": "line",
+   "variant": "other",
+   "count": 9
+  },
+  {
+   "teacher": "sound",
+   "variant": "other",
+   "count": 9
+  },
+  {
+   "teacher": "download",
+   "variant": "other",
+   "count": 9
+  },
+  {
+   "teacher": "mail",
+   "variant": "close",
+   "count": 9
+  },
+  {
+   "teacher": "trash",
+   "variant": "other",
+   "count": 8
+  },
+  {
+   "teacher": "pencil",
+   "variant": "other",
+   "count": 8
+  },
+  {
+   "teacher": "document",
+   "variant": "other",
+   "count": 8
+  },
+  {
+   "teacher": "add",
+   "variant": "add new project project project",
+   "count": 8
+  },
+  {
+   "teacher": "account",
+   "variant": "contact us",
+   "count": 8
+  },
+  {
+   "teacher": "circle",
+   "variant": "other",
+   "count": 8
+  },
+  {
+   "teacher": "other",
+   "variant": "interior",
+   "count": 8
+  },
+  {
+   "teacher": "blank",
+   "variant": "rectangle",
+   "count": 8
+  },
+  {
+   "teacher": "highway",
+   "variant": "other",
+   "count": 8
+  }
+ ],
+ "worst_labels": [
+  {
+   "label": "create a new document or file",
+   "n": 43,
+   "label_agreement": 0.186
+  },
+  {
+   "label": "create new item",
+   "n": 39,
+   "label_agreement": 0.359
+  },
+  {
+   "label": "empty bar",
+   "n": 25,
+   "label_agreement": 0.4
+  },
+  {
+   "label": "a horizontal orientation",
+   "n": 29,
+   "label_agreement": 0.4483
+  },
+  {
+   "label": "music app",
+   "n": 22,
+   "label_agreement": 0.5
+  },
+  {
+   "label": "slide 1",
+   "n": 26,
+   "label_agreement": 0.5
+  },
+  {
+   "label": "a horizontal bar of text",
+   "n": 29,
+   "label_agreement": 0.5172
+  },
+  {
+   "label": "frame",
+   "n": 27,
+   "label_agreement": 0.5185
+  },
+  {
+   "label": "video",
+   "n": 23,
+   "label_agreement": 0.5217
+  },
+  {
+   "label": "subscript",
+   "n": 24,
+   "label_agreement": 0.5417
+  },
+  {
+   "label": "add new tab",
+   "n": 33,
+   "label_agreement": 0.5455
+  },
+  {
+   "label": "grid",
+   "n": 74,
+   "label_agreement": 0.5811
+  },
+  {
+   "label": "empty screen",
+   "n": 80,
+   "label_agreement": 0.5875
+  },
+  {
+   "label": "downhill",
+   "n": 52,
+   "label_agreement": 0.5962
+  },
+  {
+   "label": "clipboard",
+   "n": 25,
+   "label_agreement": 0.6
+  },
+  {
+   "label": "mountain view",
+   "n": 20,
+   "label_agreement": 0.6
+  },
+  {
+   "label": "airplane",
+   "n": 28,
+   "label_agreement": 0.6071
+  },
+  {
+   "label": "a loading or buffering indicator",
+   "n": 34,
+   "label_agreement": 0.6176
+  },
+  {
+   "label": "a dropdown menu",
+   "n": 35,
+   "label_agreement": 0.6286
+  },
+  {
+   "label": "color picker",
+   "n": 27,
+   "label_agreement": 0.6296
+  },
+  {
+   "label": "power button",
+   "n": 25,
+   "label_agreement": 0.64
+  },
+  {
+   "label": "account",
+   "n": 37,
+   "label_agreement": 0.6486
+  },
+  {
+   "label": "blank",
+   "n": 156,
+   "label_agreement": 0.6538
+  },
+  {
+   "label": "horizontal",
+   "n": 26,
+   "label_agreement": 0.6538
+  },
+  {
+   "label": "numbering",
+   "n": 26,
+   "label_agreement": 0.6538
+  }
+ ]
+}
