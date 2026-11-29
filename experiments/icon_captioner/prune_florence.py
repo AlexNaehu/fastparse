@@ -113,6 +113,8 @@ def main() -> None:
                 if (step + 1) % 50 == 0 or step + 1 == steps_per_epoch:
                     print(f"epoch {epoch} step {step + 1}/{steps_per_epoch} loss {np.mean(losses[-50:]):.4f} "
                           f"({(time.time() - t0) / (step + 1):.2f} s/step)", flush=True)
+                    if args.device == "mps":
+                        torch.mps.empty_cache()  # label lengths vary per batch; the per-shape buffer cache grows to 20+ GB otherwise
             acc = exact_match(model, processor, prompt_ids, val_crops, val_caps, args.device)
             history.append({"epoch": epoch, "train_loss": float(np.mean(losses)), "val_exact_match": acc,
                             "train_seconds": time.time() - t0})
