@@ -20,11 +20,15 @@ All use the baseline detector, OCR and merge from `omniparser_v2`; only the capt
 | `icon_classifier_fp32` | Classifier, FP32 ONNX. |
 
 On CPU and MPS the Florence-2 image path runs in ONNX Runtime and the language side in PyTorch on CPU.
+On CUDA the `_int8` Florence-2 pipelines run the same FP16 PyTorch model as the non-INT8 ones (INT8 is CPU
+only), and the classifier needs the GPU build of ONNX Runtime (`onnxruntime-gpu`); without it the classifier
+raises an error instead of silently running on the CPU. The ONNX Runtime sessions use as many threads as
+PyTorch (`torch.get_num_threads()`), so `fastparse-eval --threads N` governs them too.
 
 ## Run order
 
-Steps 1 to 4 build the data and label list; 5 and 6 train the classifier; 7 builds the Florence-2 levels;
-8 measures. Times are approximate, on an Apple M5 Pro.
+Steps 1 to 3 build the data and label list; 4 to 6 train, export and install the classifier; 7 builds the
+Florence-2 levels; 8 measures. Times are approximate, on an Apple M5 Pro.
 
 | # | What | Command | Reads | Writes | Time |
 |---|---|---|---|---|---|
@@ -34,17 +38,17 @@ Steps 1 to 4 build the data and label list; 5 and 6 train the classifier; 7 buil
 | 4 | Train classifier (once per arch) | `.venv/bin/python -I experiments/icon_captioner/train_classifier.py --arch efficientnet_lite0 --out weights/icon_captioner/classifier_runs/efficientnet_lite0` | `data/icons`, `data/icon_labels` | `model.pt`, `labels.json`, `metrics.json` in `--out` | about 10 to 20 min each |
 | 5 | Export to ONNX FP32 and INT8 | `.venv/bin/python -I experiments/icon_captioner/export_classifier.py --run weights/icon_captioner/classifier_runs/efficientnet_lite0` | `<run>/model.pt`, `data/icons`, `data/icon_labels` | `model_fp32.onnx`, `model_int8.onnx`, `quant_check.json` in the run folder | minutes |
 | 6 | Install the chosen run | copy `model_fp32.onnx`, `model_int8.onnx`, `labels.json` from the chosen run into `weights/icon_captioner/classifier/` | | | seconds |
-| 7 | Prune, fine-tune, export one Florence-2 level | `.venv/bin/python -I experiments/icon_captioner/prune_florence.py --level medium --out weights/icon_captioner/florence2/medium --device mps` | `data/icons` | files listed below | about 25 min per level |
+| 7 | Prune, fine-tune, export one Florence-2 level | `.venv/bin/python -I experiments/icon_captioner/prune_florence.py --level medium --device mps` | `data/icons` | files listed below | about 25 min per level |
 | 8 | Agreement with Florence-2 | see "Measuring" | | `results/icon_captioner/agreement_*.json` | minutes |
 
-Repeat step 7 for `none`, `light`, `medium`, `heavy`. `--epochs` defaults to 2; `--epochs 0` skips
-fine-tuning and just prunes and exports. The `--out` folder name must equal the level (the pipeline looks in
-`weights/icon_captioner/florence2/<level>/`).
+Repeat step 7 for `none`, `light`, `medium`, `heavy`. `--epochs` defaults to 5 (what the committed levels were
+trained with); level `none` is never trained, only exported. `--out` defaults to
+`weights/icon_captioner/florence2/<level>/`, where the pipelines look.
 
 Options worth knowing (all have defaults, see `--help`): `build_icon_dataset.py` takes `--device`, `--limit`,
 `--part-size` and resumes from `data/icons/parts/` if interrupted; `build_labels.py` takes
 `--min-caption-count`, `--distance-threshold`, `--min-label-count`, `--max-labels`; `train_classifier.py`
-takes `--epochs` (default 15), `--icons`, `--labels`, `--device`; `prune_florence.py` takes `--icons`.
+takes `--epochs` (default 15), `--icons`, `--labels`, `--device`; `prune_florence.py` takes `--epochs`, `--out`, `--icons`, `--device`.
 `fetch_screens.py` takes `--out` and `--datasets`.
 
 Two analysis scripts are not part of the build:
@@ -52,8 +56,8 @@ Two analysis scripts are not part of the build:
 - `profile_florence.py --icons 128 --repeats 3` times the parts of Florence-2 captioning on CPU
   (writes `results/icon_captioner/florence_profile_cpu.json`).
 - `export_vision_tower.py --crops data/icons` is a spike on ONNX Runtime and INT8 for the image path
-  (writes `results/icon_captioner/vision_tower_runtime.json` and `vision_*.onnx` directly in
-  `weights/icon_captioner/florence2/`, which the pipelines do not use).
+  (calibrates on train crops, measures on val crops; writes `results/icon_captioner/vision_tower_runtime.json`
+  and `vision_*.onnx` in `weights/icon_captioner/florence2/spike/`, which the pipelines do not use).
 
 ## Weights layout
 
@@ -74,7 +78,8 @@ weights/icon_captioner/
     finetune.json              level, config, per-epoch val exact match, parameter counts
 ```
 
-Weights are not in git.
+Weights are not in git, and they are not yet on the team's Hugging Face repo. Until they are uploaded, produce
+them with the steps above.
 
 ## The label list
 
@@ -106,7 +111,8 @@ Agreement with the original Florence-2, on CPU (write `results/icon_captioner/ag
 
 By default it captions the held-out icon crops of `--split` (default `test`; `--limit N` for a seeded subset).
 `--dev` instead parses the dev screenshots with the baseline and captions the same boxes with each variant
-(`agreement_dev_<name>.json`). It reports exact caption match and label agreement.
+(`agreement_dev_<name>.json`). It reports exact caption match and label agreement, and the same numbers on the `unseen` rows: test crops
+whose pixels (by sha1) do not occur among the train crops (9,330 of the 13,495 test icons).
 
 Official speed (one pipeline at a time, with nothing else running on the machine):
 
