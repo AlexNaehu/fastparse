@@ -26,26 +26,35 @@ detector, OCR and merge are the baseline's.
    and on the GPU node, for example
    `fastparse-eval --pipeline icon_classifier --device cpu --split dev --tasks speed`.
    The weights are described under "Weights" below.
-2. **There are no gold icon labels yet.** When I measured, the repo had 11 unlabelled dev
+2. **26 of the 150 test screenshots are in my training data. This needs a decision from you.**
+   Every `osatlas_*` file in the test set you uploaded on 2026-11-29 is pixel-identical to an
+   OS-Atlas screenshot in my icon dataset: 20 are in my train split, 5 in val, 1 in test. The
+   list is in `results/icon_captioner/team_test_overlap.json`. My models score 89 to 94% on those
+   26 and 63 to 75% on the other 124, so icon numbers that include them are inflated. The
+   options: (a) you replace those 26 with screenshots from a source I did not train on, or
+   (b) I retrain the classifier and the three Florence-2 levels without them (about 2 hours on
+   my laptop) and re-upload. Until one of these happens, please score my part on the 124 only.
+   The other test sources (the web screenshots, `ariaui_*`, `gui360_*`) have no copy in my data.
+   Hunter and Landon: if your detector training used OS-Atlas, the same check applies to you.
+3. **There are no gold icon labels yet.** When I measured, the repo had 11 unlabelled dev
    screenshots and no train, val or test split, so every accuracy number I report is agreement
-   with the original Florence-2, not accuracy against a human label. The 150 test screenshots
-   added to the team Hugging Face repo on 2026-11-29 arrived after my runs; I have not run on
-   them and their labels are not on `main` yet. For the test set, icon labels need to come from
+   with the original Florence-2, not accuracy against a human label. The test screenshots have
+   no labels on `main` yet. For the test set, icon labels need to come from
    my label list (`data/icon_labels/labels.json`), or be mapped onto it with
    `data/icon_labels/label_map.json`, otherwise the shared icon accuracy task cannot score the
    classifier: it returns label strings such as `close`, not sentences.
-3. **A request for the shared eval.** An "agreement with a reference pipeline" task would make the
+4. **A request for the shared eval.** An "agreement with a reference pipeline" task would make the
    comparison with the original Florence-2 official. Today it lives in
    `experiments/icon_captioner/eval_agreement.py`. I did not touch `fastparse/eval/`.
-4. **Your Phase 1 guess about the captioner does not hold.** The report expected the decoding loop
+5. **Your Phase 1 guess about the captioner does not hold.** The report expected the decoding loop
    to dominate and the vision encoder to be cheap at 64x64. Measured: the vision tower is 80.9% of
    the time, the decoder layers 9.6% (`results/icon_captioner/florence_profile_cpu.json`).
-5. **OCR is now the limit.** With `icon_classifier` the caption stage is 9.3 ms per screen and OCR
+6. **OCR is now the limit.** With `icon_classifier` the caption stage is 9.3 ms per screen and OCR
    is about 93% of the total on my laptop. Any further CPU speedup has to come from OCR.
-6. **If OCR changes, my inputs change.** Icon boxes reach the captioner after the OCR merge. A
+7. **If OCR changes, my inputs change.** Icon boxes reach the captioner after the OCR merge. A
    different text finder changes which boxes are treated as icons, so agreement should be
    rechecked on the final OCR.
-7. **Shared files I edited:** `requirements.txt` (adds `onnx`, `onnxruntime`,
+8. **Shared files I edited:** `requirements.txt` (adds `onnx`, `onnxruntime`,
    `sentence-transformers`, `scikit-learn` and `pyarrow<20`), the bottom of `fastparse/pipeline.py` (ten
    registrations), `fastparse/paths.py` (`TEAM_WEIGHTS_REV` pinned to my weights upload),
    `.gitignore`, and the repo map in the top-level `README.md`. The baseline
@@ -114,11 +123,14 @@ Please read these before quoting any number from my part.
    `rectangle` and `square`).
 3. **About a quarter of icons are `other`.** Part of that is deliberate (junk captions from the
    teacher are dropped), part is rare captions. An agent gets no information from `other`.
-4. **The models drop about 15 points on the dev screenshots.** Training data is public desktop
-   screenshots, mostly macOS and Linux, with very few Windows, web or mobile screens. On the 11 dev
-   screenshots (521 icons) every trained model loses about 15 points of label agreement. Expect
-   the same on our own test set unless more varied data is added. Domain shift is the likely
-   cause but it was not tested.
+4. **The models are 11 to 19 points worse on screenshots unlike their training data.** Training
+   data is public desktop screenshots, mostly macOS and Linux, with very few Windows, web or
+   mobile screens. On the 11 dev screenshots (521 icons) every trained model loses about 15 points
+   of label agreement, and on the 124 clean team test screenshots (2,535 icons) 11 to 19 points:
+   `florence2_light` 74.9%, `florence2_heavy` 64.0%, `icon_classifier` 63.3%, against 81 to 86% on
+   my own held-out split. The headline numbers in the report are from my own split, so read them
+   as an upper bound. Heavier pruning generalizes worse. Domain shift is the likely cause; more
+   varied training data (web, Windows) is the fix and has not been tried.
 5. **Timings come from one shared laptop.** Run-to-run noise is about 10%. Speed runs were kept
    only when the unchanged detector stage showed its normal time. Ratios should carry over to the
    reference machines better than absolute milliseconds; neither is official until rerun there.

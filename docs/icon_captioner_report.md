@@ -24,6 +24,8 @@ Every accuracy number is agreement with the original fine-tuned Florence-2 (the 
 
 Read from `agreement_<variant>.json` (test split, 13,495 icons) and `speed/<pipeline>_cpu_*.json` (11 dev screenshots, CPU, 8 threads). The baseline row has no agreement file of its own; it is the reference, and its `other` rate is the teacher rate in `agreement_florence2_none.json`. All ten variants are in section 5.
 
+**These agreement numbers are on my own held-out split, which comes from the same public datasets as the training data.** On the team's 124 clean test screenshots, which the models never saw, label agreement is 11 to 19 points lower: 74.9% for `light`, 64.0% for `heavy`, 63.3% for `icon_classifier` (section 7b).
+
 **Why the caption stage is no longer the limit.** In the baseline run the stage medians are detector 283 ms, OCR 2817 ms, caption 1962 ms, total 5648 ms (`speed/omniparser_v2_cpu_*.json`; per-stage medians do not add up to the total median). With `icon_classifier` the caption stage is 9.3 ms and OCR is 3546 ms of a 3813 ms total, 93.0% of it. Further caption work cannot help much; OCR is next.
 
 ## 2. Data and label list
@@ -273,6 +275,32 @@ From `agreement_<variant>.json` and `agreement_dev_<variant>.json`. The dev set 
 
 Every trained model loses about 15 points on dev: `light` -14.7, `medium` -15.2, `heavy` -16.8, `icon_classifier` -15.5. `florence2_none_int8`, which was not trained on this data, does not (+3.5). The likely reading is domain shift: the training data is desktop screens, mostly macOS and Linux, and the dev set has Windows, web and mobile screens. One visible symptom: on dev `icon_classifier` says `other` 47.8% of the time against the teacher's 29.2%, while the pruned Florence-2 levels say it less often than the teacher. This is a reading of the numbers, not a tested cause; with no labelled Windows or web screens it cannot be separated from, say, the dev boxes differing in size or style.
 
+### 7b. The team's test screenshots (added 2026-11-29)
+
+After the measurements above, 150 test screenshots were added to the team weights repo (`data/screens/desktop`, 56, and `data/screens/web`, 94). They are not in `data/manifest.json` yet and have no labels on `main`, so this is again agreement with the original Florence-2, run with `eval_agreement.py --screens`.
+
+**Overlap with my training data.** 26 of the 150 (all the `osatlas_*` files) are pixel-identical to OS-Atlas screenshots in the icon dataset: 20 in my train split, 5 in val, 1 in test (`team_test_overlap.json`). The other 124 have no copy among the screenshots I indexed. The two groups are reported separately; only the 124 are a fair test.
+
+| Variant | My test split (%) | 124 clean team test screenshots (%) | Change (points) | Desktop part (%) | Web part (%) | Variant `other` rate (%) | 26 overlapping screenshots (%) |
+|-|-|-|-|-|-|-|-|
+| `florence2_none` | 100.0 | 100.0 | +0.0 | 100.0 | 100.0 | 31.3 | 100.0 |
+| `florence2_light` | 86.2 | 74.9 | -11.3 | 73.8 | 76.6 | 24.5 | 94.2 |
+| `florence2_medium` | 84.3 | 69.6 | -14.7 | 69.5 | 69.7 | 23.7 | 92.1 |
+| `florence2_heavy` | 83.4 | 64.0 | -19.3 | 63.8 | 64.3 | 25.9 | 90.9 |
+| `florence2_none_int8` | 84.9 | 87.2 | +2.2 | 85.8 | 89.3 | 31.9 | 86.4 |
+| `florence2_light_int8` | 86.2 | 75.0 | -11.2 | 74.1 | 76.4 | 24.4 | 93.8 |
+| `florence2_medium_int8` | 83.9 | 69.0 | -14.9 | 68.7 | 69.6 | 23.9 | 91.8 |
+| `florence2_heavy_int8` | 83.0 | 64.5 | -18.6 | 64.1 | 65.1 | 25.2 | 91.0 |
+| `icon_classifier` | 81.2 | 63.3 | -17.9 | 60.0 | 68.4 | 48.3 | 89.0 |
+| `icon_classifier_fp32` | 81.7 | 64.8 | -16.9 | 62.1 | 69.0 | 47.8 | 89.9 |
+
+Label agreement, from `agreement_<variant>.json`, `agreement_team_test_<variant>.json` (2,535 icons in 124 screenshots: 1,542 desktop, 993 web) and `agreement_team_test_seen_<variant>.json` (2,534 icons in 26 screenshots). The teacher's `other` rate is 31.3% on the clean screenshots (26.7% desktop, 38.5% web) and 23.5% on the overlapping ones.
+
+- **The dev-set gap is real and shows on a five times larger sample.** On screenshots the models never saw, every trained variant is 11 to 19 points below its number on my own test split. `florence2_none_int8`, which was not trained on my data, does not drop.
+- **Heavier pruning generalizes worse.** `light` keeps 74.9%, `heavy` falls to 64.0%, about the same as the classifier (63.3%), although on my test split `heavy` was only 2.8 points behind `light`.
+- **The classifier retreats to `other`**: 48.3% of its answers against the teacher's 31.3%.
+- **Seen screenshots score 89 to 94%**, above even my own test split, which is what training on them looks like. Any official icon number that includes those 26 screenshots would be inflated for every model trained in this part.
+
 ## 8. Findings
 
 1. **The vision tower dominates**, not the decoder: 80.9% of generate time in the profile against 9.6% for the decoder layers (section 4).
@@ -281,7 +309,7 @@ Every trained model loses about 15 points on dev: `light` -14.7, `medium` -15.2,
 4. **INT8 on Florence-2 costs almost no agreement after fine-tuning, and is not reliably faster on this CPU.** Agreement change -0.1 to -0.4 points at the three trained levels. Per screen the INT8 caption median is a little lower than FP32 at every level, inside the noise; at batch 128 it is slower at every level (section 5c). The solid benefit is size, 277.8 MB at `heavy`.
 5. **The classifier is two orders of magnitude faster than the baseline** (9.3 ms against 1962 ms, 212x; 37x faster than `heavy`) at 4.3 MB. Its label agreement (81.2%) is 2.2 to 5.1 points below the pruned Florence-2 levels. It outputs only label strings and `other`.
 6. **About 81% looks like the ceiling for this teacher and label list at 64x64.** `resnet50` is only 0.2 points better than `efficientnet_lite0`, and the largest error group involves `other`.
-7. **Dev gap.** Every trained model loses about 15 points of label agreement on the 11 dev screenshots; the untrained `none_int8` does not (section 7). Domain shift is the likely cause, on n = 521.
+7. **Dev gap.** Every trained model loses about 15 points of label agreement on the 11 dev screenshots; the untrained `none_int8` does not (section 7). Domain shift is the likely cause, on n = 521. The team's 124 clean test screenshots confirm it on 2,535 icons: 11 to 19 points below my test split, and `heavy` drops to the classifier's level (section 7b).
 8. **After the classifier, OCR limits the pipeline** (section 1): further speedup has to come from OCR.
 
 ## 9. Limitations
@@ -289,6 +317,7 @@ Every trained model loses about 15 points on dev: `light` -14.7, `medium` -15.2,
 - **Agreement with a teacher, not gold labels.** If the teacher is wrong, a variant that copies it scores well. The team has no labelled screenshots in the repo yet.
 - **`other` rate.** About a quarter of icons are `other`, partly by design (junk captions dropped). Agreement on `other` is easy to score and hard to interpret; the column "teacher not `other`" in 5a removes it.
 - **Data.** 3,361 screenshots, desktop heavy, few Windows screens. See section 7.
+- **Overlap with the team test set.** 26 of the team's 150 test screenshots are in my dataset (20 of them in train). Until those are swapped out of the test set or the models are retrained without them, icon results on the team test set must exclude them (section 7b).
 - **Boxes come from the baseline detector.** Icons were cropped by the baseline YOLO11-m and OCR merge. If the detector or OCR changes, the crops change and this should be rechecked.
 - **One shared laptop.** Apple M5 Pro, 18 cores, 24 GB, CPU only, torch 2.15.0, ONNX Runtime 1.32.0, Python 3.12.16. Speed runs were kept only if the detector median was at most 290 ms. Absolute times will differ on the team machines (M2 Pro, GPU node); ratios should carry over better. The official numbers will be re-measured with the same `fastparse-eval` command.
 - **CUDA paths exist but were not run.**
