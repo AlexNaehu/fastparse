@@ -292,7 +292,7 @@ Every trained model loses about 15 points on dev: `light` -14.7, `medium` -15.2,
 - **Boxes come from the baseline detector.** Icons were cropped by the baseline YOLO11-m and OCR merge. If the detector or OCR changes, the crops change and this should be rechecked.
 - **One shared laptop.** Apple M5 Pro, 18 cores, 24 GB, CPU only, torch 2.15.0, ONNX Runtime 1.32.0, Python 3.12.16. Speed runs were kept only if the detector median was at most 290 ms. Absolute times will differ on the team machines (M2 Pro, GPU node); ratios should carry over better. The official numbers will be re-measured with the same `fastparse-eval` command.
 - **CUDA paths exist but were not run.**
-- **Weights are local.** They are git-ignored and not yet in the team weights repo. The committed evidence is the JSON under `results/icon_captioner/`, including copies of the training outputs in `results/icon_captioner/training/`.
+- **Weights are not in git.** They are in the team weights repo under `icon_captioner/` (see the team notes). The committed evidence is the JSON under `results/icon_captioner/`, including copies of the training outputs in `results/icon_captioner/training/`.
 - **Dev set is small** (521 icons, 11 screenshots), and the fine-tune validation uses 2,000 val icons.
 
 ## 10. Integration notes for the team

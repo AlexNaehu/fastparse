@@ -26,9 +26,11 @@ detector, OCR and merge are the baseline's.
    and on the GPU node, for example
    `fastparse-eval --pipeline icon_classifier --device cpu --split dev --tasks speed`.
    The weights are described under "Weights" below.
-2. **There are no gold icon labels.** The repo has 11 unlabelled dev screenshots and no train, val
-   or test split, so every accuracy number I report is agreement with the original Florence-2, not
-   accuracy against a human label. When the test set is labelled, icon labels need to come from
+2. **There are no gold icon labels yet.** When I measured, the repo had 11 unlabelled dev
+   screenshots and no train, val or test split, so every accuracy number I report is agreement
+   with the original Florence-2, not accuracy against a human label. The 150 test screenshots
+   added to the team Hugging Face repo on 2026-11-29 arrived after my runs; I have not run on
+   them and their labels are not on `main` yet. For the test set, icon labels need to come from
    my label list (`data/icon_labels/labels.json`), or be mapped onto it with
    `data/icon_labels/label_map.json`, otherwise the shared icon accuracy task cannot score the
    classifier: it returns label strings such as `close`, not sentences.
@@ -45,7 +47,8 @@ detector, OCR and merge are the baseline's.
    rechecked on the final OCR.
 7. **Shared files I edited:** `requirements.txt` (adds `onnx`, `onnxruntime`,
    `sentence-transformers`, `scikit-learn` and `pyarrow<20`), the bottom of `fastparse/pipeline.py` (ten
-   registrations), `.gitignore`, and the repo map in the top-level `README.md`. The baseline
+   registrations), `fastparse/paths.py` (`TEAM_WEIGHTS_REV` pinned to my weights upload),
+   `.gitignore`, and the repo map in the top-level `README.md`. The baseline
    component and `fastparse/eval/` are unchanged.
 
 ## Hunter and Landon (detector: pruning and distillation)
@@ -80,10 +83,23 @@ detector, OCR and merge are the baseline's.
 
 ## Weights
 
-Weights are not in git. They are being uploaded to the team Hugging Face repo
-(`TEAM_WEIGHTS_REPO` in `fastparse/paths.py`) under the folder `icon_captioner/`; once that is
-done this section and `TEAM_WEIGHTS_REV` are updated in this branch. Until then they can be
-rebuilt with the steps in the experiments README.
+Weights are not in git. They are in the team Hugging Face repo (`TEAM_WEIGHTS_REPO` in
+`fastparse/paths.py`) under the folder `icon_captioner/`, 50 files, 7.7 GB, and `TEAM_WEIGHTS_REV`
+in this branch is pinned to that upload (`94fcb98e`).
+
+```bash
+python scripts/fetch_weights.py icon_captioner              # everything, 7.7 GB
+python scripts/fetch_weights.py icon_captioner/classifier   # only the classifier, 19 MB
+```
+
+- `icon_captioner/classifier/`: the installed classifier (`model_int8.onnx`, `model_fp32.onnx`, `labels.json`).
+- `icon_captioner/florence2/<level>/`: `none`, `light`, `medium`, `heavy`, each with the FP32 and
+  INT8 runtime files and the PyTorch weights used on CUDA.
+- `icon_captioner/classifier_runs/`: the three training runs behind the classifier comparison
+  (`efficientnet_lite0`, `mobilenetv2_100`, `resnet50`).
+
+The pin points at the newest commit of the weights repo as of 2026-11-29, which also contains the
+150 test screenshots. Whoever uploads next should move the pin forward, not back.
 
 ## Disclaimers about this research
 
