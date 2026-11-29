@@ -297,6 +297,8 @@ Every trained model loses about 15 points on dev: `light` -14.7, `medium` -15.2,
 
 ## 10. Integration notes for the team
 
+The message to each teammate, and the disclaimers that go with these numbers, are in [`icon_captioner_team_notes.md`](icon_captioner_team_notes.md). In short:
+
 - **Pipeline names:** `florence2_none`, `florence2_light`, `florence2_medium`, `florence2_heavy`, each with an `_int8` twin, plus `icon_classifier` and `icon_classifier_fp32`. The baseline stays `omniparser_v2`.
 - **Captions are label strings.** `icon_classifier` returns one of the 342 labels or the literal `other`. Downstream code that expects a sentence should expect short phrases such as `close` or `more options`.
 - **Shared eval scores against gold captions.** Its icon task will only be meaningful if gold labels use this label list (`data/icon_labels/labels.json`) or a label map (`data/icon_labels/label_map.json`).

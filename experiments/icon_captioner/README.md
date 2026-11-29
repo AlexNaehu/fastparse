@@ -78,6 +78,9 @@ weights/icon_captioner/
     finetune.json              level, config, per-epoch val exact match, parameter counts
 ```
 
+Notes for each teammate and the disclaimers on these results are in
+[`docs/icon_captioner_team_notes.md`](../../docs/icon_captioner_team_notes.md).
+
 Weights are not in git, and they are not yet on the team's Hugging Face repo. Until they are uploaded, produce
 them with the steps above.
 
