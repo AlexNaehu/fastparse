@@ -111,11 +111,14 @@ Agreement with the original Florence-2, on CPU (write `results/icon_captioner/ag
 ```bash
 .venv/bin/python -I experiments/icon_captioner/eval_agreement.py --variants icon_classifier florence2_medium
 .venv/bin/python -I experiments/icon_captioner/eval_agreement.py --variants florence2_none --dev
+.venv/bin/python -I experiments/icon_captioner/eval_agreement.py --variants icon_classifier --screens DIR --tag test150 [--exclude ids.txt]
 ```
 
 By default it captions the held-out icon crops of `--split` (default `test`; `--limit N` for a seeded subset).
 `--dev` instead parses the dev screenshots with the baseline and captions the same boxes with each variant
-(`agreement_dev_<name>.json`). It reports exact caption match and label agreement, and the same numbers on the `unseen` rows: test crops
+(`agreement_dev_<name>.json`). `--screens DIR --tag T` does the same on every `*.png` under DIR (recursive;
+`agreement_T_<name>.json`, with `by_group` per first folder, `.` for files directly in DIR); `--exclude FILE`
+skips the ids listed in it (one per line, path relative to DIR without `.png`, for example `web/shop_01`) and records `excluded`. It reports exact caption match and label agreement, and the same numbers on the `unseen` rows: test crops
 whose pixels (by sha1) do not occur among the train crops (9,330 of the 13,495 test icons).
 
 The training scripts write `metrics.json`, `quant_check.json` and `finetune.json` next to the weights, which are
