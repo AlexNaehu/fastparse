@@ -2,7 +2,7 @@
 
 Counts normalized train captions in data/icons/meta.jsonl, clusters them with
 fastparse.icon_labels.build_label_map, and writes label_map.json and labels.json
-(plus overrides.json edits applied) and results/icon_captioner/label_stats.json.
+(plus overrides.json edits applied: cluster-level "labels" and caption-level "captions" pins) and results/icon_captioner/label_stats.json.
 
     python -I experiments/icon_captioner/build_labels.py --icons data/icons --out data/icon_labels
 """
@@ -13,7 +13,7 @@ from pathlib import Path
 
 import numpy as np
 
-from fastparse.icon_labels import OTHER, cluster_captions, cut_labels, normalize_caption, to_label
+from fastparse.icon_labels import OTHER, cluster_captions, cut_labels, normalize_caption, pin_captions, to_label
 
 GRID_MIN_LABEL_COUNT = (20, 40, 80, 160)
 GRID_MAX_LABELS = (100, 200, 400, 800)
@@ -45,9 +45,11 @@ def main() -> None:
     counts = Counter(c for s, c in caps if s == "train")
     extra = {c for s, c in caps if s != "train"} - counts.keys()
     overrides = json.loads((Path(args.out) / "overrides.json").read_text())
+    label_overrides, caption_overrides = overrides["labels"], overrides["captions"]
 
     assigned = cluster_captions(counts, embed, min_caption_count=args.min_caption_count,
-                                distance_threshold=args.distance_threshold, overrides=overrides, extra_captions=extra)
+                                distance_threshold=args.distance_threshold, overrides=label_overrides, extra_captions=extra)
+    assigned = pin_captions(assigned, caption_overrides, label_overrides)
     label_map = cut_labels(assigned, counts, min_label_count=args.min_label_count, max_labels=args.max_labels)
     labels = sorted({*label_map.values(), OTHER})
 

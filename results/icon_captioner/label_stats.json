@@ -1,9 +1,9 @@
 {
- "labels": 332,
+ "labels": 343,
  "other_rate": {
-  "test": 0.2695072248981104,
-  "train": 0.28548946961385585,
-  "val": 0.27976024533035965
+  "test": 0.2584660985550204,
+  "train": 0.2729986870739735,
+  "val": 0.26944521884583217
  },
  "top_labels": [
   {
@@ -47,16 +47,16 @@
   },
   {
    "label": "search",
-   "count": 2132,
+   "count": 2078,
    "captions": [
     "find",
     "search function",
     "search",
     "find and find",
-    "google",
     "find or find",
     "a search function",
-    "search engine"
+    "search engine",
+    "search 6"
    ]
   },
   {
@@ -121,6 +121,20 @@
    ]
   },
   {
+   "label": "play",
+   "count": 1125,
+   "captions": [
+    "play",
+    "play button",
+    "play or start",
+    "play  start",
+    "play now",
+    "play button for video or audio",
+    "play button for controlling media",
+    "a play button"
+   ]
+  },
+  {
    "label": "more options",
    "count": 1063,
    "captions": [
@@ -135,20 +149,6 @@
    ]
   },
   {
-   "label": "play",
-   "count": 1042,
-   "captions": [
-    "play",
-    "play button",
-    "play now",
-    "play button for video or audio",
-    "play button for controlling media",
-    "a play button",
-    "play button for media player",
-    "play button for playing video"
-   ]
-  },
-  {
    "label": "list",
    "count": 957,
    "captions": [
@@ -160,6 +160,20 @@
     "a list or menu",
     "a list or menu option",
     "a list or list of items"
+   ]
+  },
+  {
+   "label": "app store",
+   "count": 943,
+   "captions": [
+    "app store",
+    "the app store app",
+    "apple store",
+    "the app store for apps",
+    "app store app",
+    "the app store for apples apps",
+    "apple app store",
+    "app store for windows"
    ]
   },
   {
@@ -188,20 +202,6 @@
     "at least one line",
     "line v",
     "1 line"
-   ]
-  },
-  {
-   "label": "app store",
-   "count": 827,
-   "captions": [
-    "app store",
-    "the app store app",
-    "the app store for apps",
-    "app store app",
-    "the app store for apples apps",
-    "apple app store",
-    "app store for windows",
-    "view as app store"
    ]
   },
   {
@@ -455,26 +455,17 @@
    ]
   },
   {
-   "label": "text box",
-   "count": 545,
+   "label": "forward",
+   "count": 532,
    "captions": [
-    "text box",
-    "text",
-    "textbox",
-    "text boxes for text boxes",
-    "text box for letter a",
-    "a text box or label",
-    "text boxes for input or output",
-    "text box for reading text boxes"
-   ]
-  },
-  {
-   "label": "white",
-   "count": 508,
-   "captions": [
-    "white",
-    "black",
-    "whitewhite"
+    "forward",
+    "forward or further",
+    "next or forward",
+    "move forward or forward",
+    "moving forward or moving forward",
+    "forward or forward",
+    "backward",
+    "forward or right"
    ]
   },
   {
@@ -492,6 +483,20 @@
    ]
   },
   {
+   "label": "text box",
+   "count": 481,
+   "captions": [
+    "text box",
+    "textbox",
+    "text boxes for text boxes",
+    "text box for letter a",
+    "a text box or label",
+    "text boxes for input or output",
+    "text box for reading text boxes",
+    "edit text boxes"
+   ]
+  },
+  {
    "label": "cut",
    "count": 474,
    "captions": [
@@ -506,83 +511,78 @@
    ]
   },
   {
-   "label": "print",
-   "count": 458,
+   "label": "white",
+   "count": 474,
    "captions": [
-    "print",
-    "print preview",
-    "free print",
-    "print document",
-    "print here",
-    "printer",
-    "print mostly"
+    "white",
+    "whitewhite"
    ]
   }
  ],
  "coverage_grid": {
   "min_label_count=20,max_labels=100": {
    "labels": 100,
-   "train_coverage": 0.5399273394363411
+   "train_coverage": 0.5418068020359346
   },
   "min_label_count=20,max_labels=200": {
    "labels": 200,
-   "train_coverage": 0.6509864930486862
+   "train_coverage": 0.6567417852196903
   },
   "min_label_count=20,max_labels=400": {
    "labels": 400,
-   "train_coverage": 0.7361648171795472
+   "train_coverage": 0.7455621301775148
   },
   "min_label_count=20,max_labels=800": {
-   "labels": 575,
-   "train_coverage": 0.7752828186543408
+   "labels": 589,
+   "train_coverage": 0.7886099170878221
   },
   "min_label_count=40,max_labels=100": {
    "labels": 100,
-   "train_coverage": 0.5399273394363411
+   "train_coverage": 0.5418068020359346
   },
   "min_label_count=40,max_labels=200": {
    "labels": 200,
-   "train_coverage": 0.6509864930486862
+   "train_coverage": 0.6567417852196903
   },
   "min_label_count=40,max_labels=400": {
-   "labels": 331,
-   "train_coverage": 0.7145105303861441
+   "labels": 342,
+   "train_coverage": 0.7270013129260265
   },
   "min_label_count=40,max_labels=800": {
-   "labels": 331,
-   "train_coverage": 0.7145105303861441
+   "labels": 342,
+   "train_coverage": 0.7270013129260265
   },
   "min_label_count=80,max_labels=100": {
    "labels": 100,
-   "train_coverage": 0.5399273394363411
+   "train_coverage": 0.5418068020359346
   },
   "min_label_count=80,max_labels=200": {
-   "labels": 192,
-   "train_coverage": 0.6454829949101635
+   "labels": 197,
+   "train_coverage": 0.6546105285876154
   },
   "min_label_count=80,max_labels=400": {
-   "labels": 192,
-   "train_coverage": 0.6454829949101635
+   "labels": 197,
+   "train_coverage": 0.6546105285876154
   },
   "min_label_count=80,max_labels=800": {
-   "labels": 192,
-   "train_coverage": 0.6454829949101635
+   "labels": 197,
+   "train_coverage": 0.6546105285876154
   },
   "min_label_count=160,max_labels=100": {
    "labels": 100,
-   "train_coverage": 0.5399273394363411
+   "train_coverage": 0.5418068020359346
   },
   "min_label_count=160,max_labels=200": {
-   "labels": 119,
-   "train_coverage": 0.5709789392277117
+   "labels": 122,
+   "train_coverage": 0.5780831280012949
   },
   "min_label_count=160,max_labels=400": {
-   "labels": 119,
-   "train_coverage": 0.5709789392277117
+   "labels": 122,
+   "train_coverage": 0.5780831280012949
   },
   "min_label_count=160,max_labels=800": {
-   "labels": 119,
-   "train_coverage": 0.5709789392277117
+   "labels": 122,
+   "train_coverage": 0.5780831280012949
   }
  },
  "args": {

@@ -73,6 +73,9 @@ def cluster_captions(
         names.append(frequent[members[0]])
         c = (emb[members] * np.array([counts[frequent[i]] for i in members])[:, None]).sum(axis=0)
         centroids.append(c / np.linalg.norm(c))
+    unknown = sorted(set(overrides) - set(names))
+    if unknown:
+        raise ValueError(f"override keys that are not cluster names: {unknown}")
     cluster_label = [overrides.get(n, n) for n in names]
 
     assigned |= {c: cluster_label[k] for c, k in zip(frequent, ids)}
@@ -82,6 +85,15 @@ def cluster_captions(
         near = dist.argmin(axis=1)
         assigned |= {c: cluster_label[k] if dist[i, k] < distance_threshold else OTHER for i, (c, k) in enumerate(zip(rest, near))}
     return assigned
+
+
+def pin_captions(assigned: dict[str, str], caption_overrides: dict[str, str], overrides: dict[str, str]) -> dict[str, str]:
+    """Move each pinned caption to its target label (cluster-level ``overrides`` apply to the target name)."""
+    unknown = sorted(set(caption_overrides) - assigned.keys())
+    if unknown:
+        raise ValueError(f"caption override keys that are not known captions: {unknown}")
+    resolved = _resolve_overrides(overrides)
+    return assigned | {c: resolved.get(t, t) for c, t in caption_overrides.items()}
 
 
 def cut_labels(
@@ -109,14 +121,18 @@ def build_label_map(
     min_label_count: int = 40,
     max_labels: int = 400,
     overrides: dict[str, str] | None = None,
+    caption_overrides: dict[str, str] | None = None,
     extra_captions: Iterable[str] = (),
 ) -> dict[str, str]:
     """Map every caption in ``counts`` and ``extra_captions`` to a label name or ``OTHER``.
 
     ``counts``: normalized train caption -> train count. ``embed`` returns one L2-normalized row per string.
     ``overrides``: cluster name -> another label name (merge or rename) or "other" (drop); chains are followed.
+    ``caption_overrides``: caption -> label name; pins a caption to that label (created if no cluster has the name),
+    leaving its cluster. ``overrides`` still apply to the target name. Unknown keys raise ``ValueError``.
     """
     assigned = cluster_captions(
         counts, embed, min_caption_count=min_caption_count, distance_threshold=distance_threshold,
         overrides=overrides, extra_captions=extra_captions)
+    assigned = pin_captions(assigned, caption_overrides or {}, overrides or {})
     return cut_labels(assigned, counts, min_label_count=min_label_count, max_labels=max_labels)

@@ -100,3 +100,32 @@ def test_to_label_unseen_caption_is_other():
 def test_normalize_caption_agrees_with_eval_norm_label():
     for s in ["Gear Icon!", "  a-b_c 12 ", "", "Wi-Fi (on)", "ÉCLAIR"]:
         assert normalize_caption(s) == _norm_label(s)
+
+
+def test_caption_override_splits_a_merged_cluster():
+    m = build_label_map({"gear": 50, "cog": 20, "settings": 10}, embed, caption_overrides={"cog": "cog"}, **KW)
+    assert m["gear"] == m["settings"] == "gear" and m["cog"] == "cog"
+    _assert_labels_are_fixed_points(m)
+
+
+def test_caption_override_to_existing_label_joins_it():
+    m = build_label_map({"gear": 50, "wrench": 30, "banana": 20}, embed, caption_overrides={"banana": "wrench"}, **KW)
+    assert m["banana"] == m["wrench"] == "wrench"
+
+
+def test_caption_override_target_follows_cluster_overrides():
+    m = build_label_map({"gear": 50, "wrench": 30, "banana": 20}, embed, overrides={"wrench": "gear"},
+                        caption_overrides={"banana": "wrench"}, **KW)
+    assert m["banana"] == "gear"
+
+
+def test_pinned_label_under_min_label_count_is_other():
+    m = build_label_map({"gear": 50, "cog": 8}, embed, min_caption_count=5, min_label_count=20, caption_overrides={"cog": "cog"})
+    assert m == {"gear": "gear", "cog": OTHER}
+
+
+def test_unknown_override_keys_raise():
+    with pytest.raises(ValueError, match="nope"):
+        build_label_map({"gear": 50}, embed, overrides={"nope": "other"}, **KW)
+    with pytest.raises(ValueError, match="nope"):
+        build_label_map({"gear": 50}, embed, caption_overrides={"nope": "gear"}, **KW)
