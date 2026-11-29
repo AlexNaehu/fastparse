@@ -4,7 +4,7 @@ Reads data/icons (crops.npy, meta.jsonl) and data/icon_labels (labels.json, labe
 (state_dict, arch, labels), labels.json and metrics.json into --out. Crops stay in memory as uint8 on the
 device and are augmented in batches there (random affine + brightness/contrast/saturation, no flips).
 
-    python -I experiments/icon_captioner/train_classifier.py --arch tf_efficientnet_lite0 \
+    python -I experiments/icon_captioner/train_classifier.py --arch efficientnet_lite0 \
         --icons data/icons --labels data/icon_labels --out weights/icon_captioner/classifier
 """
 import argparse
@@ -77,7 +77,7 @@ def val_metrics(pred: np.ndarray, y: np.ndarray, other: int) -> dict:
 
 def main() -> None:
     ap = argparse.ArgumentParser()
-    ap.add_argument("--arch", default="tf_efficientnet_lite0")
+    ap.add_argument("--arch", default="efficientnet_lite0")
     ap.add_argument("--icons", type=Path, default=Path("data/icons"))
     ap.add_argument("--labels", type=Path, default=Path("data/icon_labels"))
     ap.add_argument("--out", type=Path, required=True)
