@@ -1,6 +1,6 @@
 # Icon captioner
 
-Makes the icon-captioning stage (about 20% of CPU time) faster. Two approaches, both compared against the
+Makes the icon-captioning stage (a large share of CPU time in the baseline; stage timings are in the report) faster. Two approaches, both compared against the
 original Florence-2 captioner (the "teacher"): (1) a structurally pruned, fine-tuned and quantized
 Florence-2 as an intermediate baseline, (2) a small image classifier distilled from Florence-2 that picks a
 label from a fixed list (plus `other`) and runs on all icons of a screen in one batch, INT8.
@@ -113,6 +113,10 @@ By default it captions the held-out icon crops of `--split` (default `test`; `--
 `--dev` instead parses the dev screenshots with the baseline and captions the same boxes with each variant
 (`agreement_dev_<name>.json`). It reports exact caption match and label agreement, and the same numbers on the `unseen` rows: test crops
 whose pixels (by sha1) do not occur among the train crops (9,330 of the 13,495 test icons).
+
+The training scripts write `metrics.json`, `quant_check.json` and `finetune.json` next to the weights, which are
+git-ignored. `results/icon_captioner/training/` holds copies of those files (for example
+`classifier_efficientnet_lite0_metrics.json`, `florence2_medium_finetune.json`); the copies are the committed evidence.
 
 Official speed (one pipeline at a time, with nothing else running on the machine):
 
