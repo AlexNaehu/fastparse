@@ -48,3 +48,4 @@ onnx                   # classifier export
 onnxruntime            # INT8 classifier inference
 sentence-transformers  # caption embeddings for the label list
 scikit-learn           # caption clustering for the label list
+pyarrow<20             # parquet reading in fetch_screens.py; 20+ needs numpy 2
