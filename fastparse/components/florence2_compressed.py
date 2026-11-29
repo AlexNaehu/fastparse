@@ -110,6 +110,7 @@ def export_compressed(model, out_dir, calib_pixel_values: torch.Tensor) -> None:
     # as a plain PretrainedConfig, whose to_dict blanks its model_type.
     config = model.config.to_dict()
     config["vision_config"]["model_type"] = "davit"
+    del config["_name_or_path"]  # the local path the model was loaded from; meaningless on another machine
     (out / "config.json").write_text(json.dumps(config, indent=1))
     save_model(model, str(out / "model.safetensors"))
     with torch.no_grad():
