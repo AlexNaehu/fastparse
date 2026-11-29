@@ -14,28 +14,36 @@ import numpy as np
 from fastparse import paths
 from fastparse.timing import StageTimer
 
+SIZE = 64
 
-def crop_icons(image: np.ndarray, boxes: np.ndarray, size: int = 64) -> np.ndarray:
+
+def crop_icons(image: np.ndarray, boxes: np.ndarray) -> np.ndarray:
     """Same crops as Florence2Captioner: int-truncated box, resize, zeros for an empty crop."""
     h, w = image.shape[:2]
-    out = np.zeros((len(boxes), size, size, 3), np.uint8)
+    out = np.zeros((len(boxes), SIZE, SIZE, 3), np.uint8)
     for i, (x1, y1, x2, y2) in enumerate(boxes):
         crop = image[int(y1 * h):int(y2 * h), int(x1 * w):int(x2 * w), :]
         if crop.size:
-            out[i] = cv2.resize(crop, (size, size))
+            out[i] = cv2.resize(crop, (SIZE, SIZE))
     return out
 
 
 class IconClassifierCaptioner:
     def __init__(self, weights: str | Path = paths.WEIGHTS / "icon_captioner" / "classifier", device: str = "cpu",
-                 precision: str = "int8", name: str | None = None):
+                 precision: str = "int8"):
         import onnxruntime as ort
+        import torch
 
         self.weights, self.precision = Path(weights), precision
-        self.name = name or f"icon_classifier_{precision}"
+        self.name = f"icon_classifier_{precision}"
         self.labels = json.loads((self.weights / "labels.json").read_text())
         provider = "CUDAExecutionProvider" if device.startswith("cuda") else "CPUExecutionProvider"
-        self.session = ort.InferenceSession(str(self.onnx_path), providers=[provider])
+        options = ort.SessionOptions()
+        options.intra_op_num_threads = torch.get_num_threads()  # so fastparse-eval --threads governs it like the baseline
+        self.session = ort.InferenceSession(str(self.onnx_path), options, providers=[provider])
+        if device.startswith("cuda") and provider not in self.session.get_providers():
+            raise RuntimeError("the icon classifier on CUDA needs the GPU build of ONNX Runtime (onnxruntime-gpu); "
+                               "this build would silently run on the CPU")
 
     @property
     def onnx_path(self) -> Path:

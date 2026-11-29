@@ -134,14 +134,13 @@ def build_pruned(weights_dir: Path):
 
 
 class CompressedFlorence2Captioner:
-    def __init__(self, weights_dir: str | Path, device: str = "cpu", int8: bool = False, batch_size: int = 128,
-                 name: str | None = None):
+    def __init__(self, weights_dir: str | Path, device: str = "cpu", int8: bool = False, batch_size: int = 128):
         from transformers import AutoProcessor
 
         self.weights, self.batch_size = Path(weights_dir), batch_size
         self.cuda = device.startswith("cuda")
         self.int8 = int8 and not self.cuda
-        self.name = name or f"florence2_compressed_{self.weights.name}" + ("_int8" if self.int8 else "")
+        self.name = f"florence2_compressed_{self.weights.name}" + ("_int8" if self.int8 else "")
         self.processor = AutoProcessor.from_pretrained(paths.FLORENCE_PROCESSOR_REPO, trust_remote_code=True,
                                                        revision=paths.FLORENCE_PROCESSOR_REV)
         self.model = build_pruned(self.weights)
@@ -159,7 +158,9 @@ class CompressedFlorence2Captioner:
                 self.model.language_model = quantize_language_model(self.model.language_model)
             vision_file, lm_file = self.model_files()
             self.model.language_model.load_state_dict(torch.load(lm_file))
-            session = ort.InferenceSession(str(vision_file), providers=["CPUExecutionProvider"])
+            options = ort.SessionOptions()
+            options.intra_op_num_threads = torch.get_num_threads()  # so fastparse-eval --threads governs it like the baseline
+            session = ort.InferenceSession(str(vision_file), options, providers=["CPUExecutionProvider"])
             self.device, self.dtype = "cpu", torch.float32
             self.vision = lambda pv: torch.from_numpy(session.run(None, {"pixel_values": pv.numpy()})[0])
 
