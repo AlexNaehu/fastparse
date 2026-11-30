@@ -32,7 +32,7 @@ Florence-2 levels; 8 measures. Times are approximate, on an Apple M5 Pro.
 
 | # | What | Command | Reads | Writes | Time |
 |---|---|---|---|---|---|
-| 1 | Fetch public screenshots | `.venv/bin/python -I experiments/icon_captioner/fetch_screens.py` | Hugging Face datasets (OS-Atlas, UI-Vision, Screen2AX-Tree, OmniACT, ScreenParse; pinned commits) | `data/screens/public/` and `index.jsonl` | about 4.7 GB download |
+| 1 | Fetch public screenshots | `.venv/bin/python -I experiments/icon_captioner/fetch_screens.py` | Hugging Face datasets (OS-Atlas, UI-Vision, Screen2AX-Tree, OmniACT, ScreenParse; pinned commits) | `data/screens/public/` and `index.jsonl` | about 10.6 GB download |
 | 2 | Build icon dataset | `.venv/bin/python -I experiments/icon_captioner/build_icon_dataset.py --index data/screens/public/index.jsonl --out data/icons` | `index.jsonl`, runs the `omniparser_v2` pipeline | `data/icons/crops.npy`, `meta.jsonl`, `parts/`, `failed.jsonl` | about 1.5 to 2.5 h on MPS |
 | 3 | Build label list | `.venv/bin/python -I experiments/icon_captioner/build_labels.py --icons data/icons --out data/icon_labels` | `data/icons/meta.jsonl`, `data/icon_labels/overrides.json` | `data/icon_labels/label_map.json`, `labels.json`, `results/icon_captioner/label_stats.json` | minutes |
 | 4 | Train classifier (once per arch) | `.venv/bin/python -I experiments/icon_captioner/train_classifier.py --arch efficientnet_lite0 --out weights/icon_captioner/classifier_runs/efficientnet_lite0` | `data/icons`, `data/icon_labels` | `model.pt`, `labels.json`, `metrics.json` in `--out` | about 10 to 20 min each |
@@ -52,7 +52,8 @@ takes `--epochs` (default 15), `--icons`, `--labels`, `--device`; `prune_florenc
 `fetch_screens.py` takes `--out` and `--datasets`.
 
 `screenparse` is the web source: `docling-project/screenparse` at revision `bc0113f94e262ac39bf881c60547a09b5b4e4462`,
-files `train/000000.parquet` to `train/000002.parquet` only (about 1.8 GB, CC-BY-4.0). Screenshots of sites listed in
+twelve of its 1,448 files only: `train/000000.parquet` to `000002`, then every 160th up to `001440` (the files are
+sorted by site name; about 7.7 GB, CC-BY-4.0). Screenshots of sites listed in
 `team_test_sites.txt` (words matched against the labels of the URL host) are skipped, so the models never train on the
 team's test sites. `--datasets screenparse` adds its rows to `index.jsonl` and leaves the rows of the other datasets as they are.
 

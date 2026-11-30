@@ -33,7 +33,8 @@ SOURCES = {
     "screen2ax": ("macpaw-research/Screen2AX-Tree", "be62204c771ab82b40640252408d1e98102abf0c", ["data/*.parquet"]),
     "omniact": ("Writer/omniact", "5e4bcb26745afc8d58ba9519ea9c9fb832386d26", ["data.zip"]),
     "screenparse": ("docling-project/screenparse", "bc0113f94e262ac39bf881c60547a09b5b4e4462",
-                    [f"train/{i:06d}.parquet" for i in range(3)]),
+                    # the files are sorted by host: the first three, then every 160th, to cover the whole alphabet
+                    [f"train/{i:06d}.parquet" for i in (0, 1, 2, *range(160, 1441, 160))]),
 }
 TEST_SITES_FILE = Path(__file__).with_name("team_test_sites.txt")
 IMG_EXT = {".png", ".jpg", ".jpeg", ".webp"}
