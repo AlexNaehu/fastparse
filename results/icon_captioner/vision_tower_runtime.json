@@ -8,18 +8,18 @@
   768
  ],
  "image_path_ms": {
-  "torch_fp32": 1650.4565407522023,
-  "torch_fp32_channels_last": 1884.0826251544058,
-  "ort_fp32": 982.6300828717649,
-  "ort_int8_all": 1067.2725420445204,
-  "ort_int8_conv": 1027.3693329654634
+  "torch_fp32": 1636.615208350122,
+  "torch_fp32_channels_last": 1645.1811660081148,
+  "ort_fp32": 1003.2586669549346,
+  "ort_int8_all": 1074.4742909446359,
+  "ort_int8_conv": 1039.3000412732363
  },
  "speedup_vs_torch_fp32": {
   "torch_fp32": 1.0,
-  "torch_fp32_channels_last": 0.8760000855147968,
-  "ort_fp32": 1.6796316024934788,
-  "ort_int8_all": 1.5464246251388662,
-  "ort_int8_conv": 1.6064880348221227
+  "torch_fp32_channels_last": 0.9947933043272205,
+  "ort_fp32": 1.631299347074205,
+  "ort_int8_all": 1.5231776340700285,
+  "ort_int8_conv": 1.574728320365619
  },
  "fidelity": {
   "torch_fp32": {
@@ -28,32 +28,32 @@
   },
   "ort_fp32": {
    "cosine": 1.0,
-   "max_abs_diff": 5.21242618560791e-05,
+   "max_abs_diff": 4.017353057861328e-05,
    "caption_exact_match": 1.0
   },
   "ort_int8_all": {
-   "cosine": 0.45184844732284546,
-   "max_abs_diff": 6.13803243637085,
-   "caption_exact_match": 0.022321428571428572
+   "cosine": 0.4175938367843628,
+   "max_abs_diff": 5.599169731140137,
+   "caption_exact_match": 0.004464285714285714
   },
   "ort_int8_conv": {
-   "cosine": 0.6962855458259583,
-   "max_abs_diff": 4.849925994873047,
-   "caption_exact_match": 0.17410714285714285
+   "cosine": 0.6654742956161499,
+   "max_abs_diff": 4.297054767608643,
+   "caption_exact_match": 0.16517857142857142
   }
  },
  "onnx_mb": {
   "ort_fp32": 349.5202417373657,
-  "ort_int8_all": 90.77413558959961,
-  "ort_int8_conv": 331.54240703582764
+  "ort_int8_all": 90.774169921875,
+  "ort_int8_conv": 331.54242420196533
  },
  "language_model_128": {
-  "fp32_ms": 788.4207498282194,
+  "fp32_ms": 530.2496659569442,
   "fp32_caption_exact_match": 1.0,
   "engine": "qnnpack",
   "dynamic_int8_linear_modules": 97,
-  "dynamic_int8_ms": 816.9434578157961,
-  "dynamic_int8_caption_exact_match": 0.7008928571428571
+  "dynamic_int8_ms": 815.0121658109128,
+  "dynamic_int8_caption_exact_match": 0.7767857142857143
  },
  "threads": {
   "torch": 6,
