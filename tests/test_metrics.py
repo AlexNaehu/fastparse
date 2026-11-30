@@ -48,6 +48,19 @@ def test_detector_perfect_and_missed_small():
     assert r["recall@0.5"] == 0.5 and r["recall_small@0.5"] == 0
 
 
+def test_map_counts_more_than_100_boxes_per_screen():
+    # 150 non-overlapping boxes on one screen, predicted perfectly: every mAP must be 1.0. pycocotools'
+    # stats[0] caps detections at 100 per image, which used to report mAP@0.5:0.95 = 100/150.
+    boxes = [[0.01 + 0.066 * (i % 15), 0.01 + 0.099 * (i // 15),
+              0.06 + 0.066 * (i % 15), 0.09 + 0.099 * (i // 15)] for i in range(150)]
+    label = _label([Element(i, "icon", b, True) for i, b in enumerate(boxes)], w=2000, h=1000)
+    d = _det(boxes, scores=np.linspace(1.0, 0.5, 150))
+    r = metrics.detector_metrics([(label, d, d, 1.0)])
+    assert r["gt_boxes"] == 150
+    assert r["mAP@0.5"] == pytest.approx(1.0)
+    assert r["mAP@0.5:0.95"] == pytest.approx(1.0)
+
+
 def test_small_uses_logical_pixels():
     # 40 x 40 px at scale 2 is 20 x 20 logical px: small. At scale 1 it is not.
     box = [0.0, 0.0, 0.04, 0.08]
