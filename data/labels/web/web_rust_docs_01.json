@@ -37,6 +37,17 @@
    "retexted": 0,
    "to_caption": 2,
    "added": 2
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 1,
+   "retexted": 1,
+   "to_caption": 2,
+   "recaptioned": 0,
+   "retyped": 2,
+   "reboxed": 4,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -45,10 +56,10 @@
    "id": 0,
    "type": "link",
    "bbox": [
-    0.03112,
-    0.01556,
-    0.13542,
-    0.05375
+    0.05,
+    0.019444444444444445,
+    0.071875,
+    0.049444444444444444
    ],
    "interactable": true,
    "caption": "std",
@@ -357,31 +368,31 @@
    "id": 24,
    "type": "link",
    "bbox": [
-    0.17014,
-    0.01111,
-    0.18587,
-    0.04556
+    0.1701388888888889,
+    0.016666666666666666,
+    0.18506944444444445,
+    0.03777777777777778
    ],
    "interactable": true,
-   "text": "std",
+   "caption": "std",
    "source": "dom:a"
   },
   {
    "id": 25,
    "type": "link",
    "bbox": [
-    0.19121,
-    0.01111,
-    0.208,
-    0.04556
+    0.19131944444444443,
+    0.016666666666666666,
+    0.20798611111111112,
+    0.03777777777777778
    ],
    "interactable": true,
-   "text": "vec",
+   "caption": "vec",
    "source": "dom:a"
   },
   {
    "id": 26,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.25741,
     0.03889,
@@ -498,7 +509,7 @@
   },
   {
    "id": 35,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.17014,
     0.32111,
@@ -1242,11 +1253,11 @@
    "bbox": [
     0.1701388888888889,
     0.12333333333333334,
-    0.196875,
+    0.2652777777777778,
     0.13833333333333334
    ],
    "interactable": false,
-   "text": "Since",
+   "text": "Since 1.0.0 \u00b7 Source",
    "source": "review"
   },
   {
@@ -1260,19 +1271,6 @@
    ],
    "interactable": false,
    "text": "The vec! macro is provided for convenient initialization:",
-   "source": "review"
-  },
-  {
-   "id": 94,
-   "type": "text",
-   "bbox": [
-    0.20034722222222223,
-    0.125,
-    0.2652777777777778,
-    0.13833333333333334
-   ],
-   "interactable": false,
-   "text": "1.0.0 \u00b7 Source",
    "source": "review"
   }
  ]

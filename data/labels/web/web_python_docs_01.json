@@ -37,6 +37,17 @@
    "retexted": 0,
    "to_caption": 15,
    "added": 9
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 3,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 3,
+   "reboxed": 0,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -108,7 +119,7 @@
   },
   {
    "id": 5,
-   "type": "button",
+   "type": "input",
    "bbox": [
     0.0762,
     0.02264,
@@ -121,7 +132,7 @@
   },
   {
    "id": 6,
-   "type": "button",
+   "type": "input",
    "bbox": [
     0.26787,
     0.02264,
@@ -199,7 +210,7 @@
   },
   {
    "id": 12,
-   "type": "button",
+   "type": "input",
    "bbox": [
     0.8127,
     0.05597,
@@ -1025,7 +1036,7 @@
     0.35555555555555557
    ],
    "interactable": false,
-   "text": "systems. Path classes are divided between pure paths , which provide purely computational operations without",
+   "text": "systems. Path classes are divided between pure paths, which provide purely computational operations without",
    "source": "review"
   },
   {
@@ -1038,7 +1049,7 @@
     0.38333333333333336
    ],
    "interactable": false,
-   "text": "I/O, and concrete paths , which inherit from pure paths but also provide I/O operations.",
+   "text": "I/O, and concrete paths, which inherit from pure paths but also provide I/O operations.",
    "source": "review"
   },
   {
@@ -1077,7 +1088,7 @@
     0.9527777777777777
    ],
    "interactable": false,
-   "text": "WindowsPath when running on Unix, but you can instantiate PureWindowsPath .",
+   "text": "WindowsPath when running on Unix, but you can instantiate PureWindowsPath.",
    "source": "review"
   },
   {

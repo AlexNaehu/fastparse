@@ -24,13 +24,24 @@
    "retexted": 0,
    "to_caption": 5,
    "added": 2
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 6,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 61,
+   "reboxed": 5,
+   "added": 0
   }
  },
  "timings_ms": {},
  "elements": [
   {
    "id": 0,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1875,
     0.09027777777777778,
@@ -69,7 +80,7 @@
   },
   {
    "id": 3,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.388671875,
     0.06319444444444444,
@@ -82,20 +93,20 @@
   },
   {
    "id": 4,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2625,
     0.09027777777777778,
     0.275390625,
     0.11458333333333333
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Merge and Center Cells",
    "source": "atspi:push-button"
   },
   {
    "id": 5,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.379296875,
     0.09027777777777778,
@@ -160,7 +171,7 @@
   },
   {
    "id": 10,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.304296875,
     0.09027777777777778,
@@ -173,7 +184,7 @@
   },
   {
    "id": 11,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.37578125,
     0.06319444444444444,
@@ -212,7 +223,7 @@
   },
   {
    "id": 14,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.42109375,
     0.09027777777777778,
@@ -225,7 +236,7 @@
   },
   {
    "id": 15,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.454296875,
     0.09027777777777778,
@@ -238,7 +249,7 @@
   },
   {
    "id": 16,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.249609375,
     0.09027777777777778,
@@ -251,14 +262,14 @@
   },
   {
    "id": 17,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.059765625,
     0.9680555555555556,
     0.06953125,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move To End",
    "source": "atspi:push-button"
   },
@@ -277,7 +288,7 @@
   },
   {
    "id": 19,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.278515625,
     0.09027777777777778,
@@ -290,20 +301,20 @@
   },
   {
    "id": 20,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.204296875,
     0.06319444444444444,
     0.221484375,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Undo",
    "source": "atspi:push-button"
   },
   {
    "id": 21,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2078125,
     0.09027777777777778,
@@ -323,13 +334,13 @@
     0.146875,
     0.20208333333333334
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Reload",
    "source": "atspi:menu-item"
   },
   {
    "id": 23,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.175390625,
     0.06319444444444444,
@@ -342,27 +353,27 @@
   },
   {
    "id": 24,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.221484375,
     0.06319444444444444,
     0.238671875,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Redo",
    "source": "atspi:push-button"
   },
   {
    "id": 25,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.05,
     0.9680555555555556,
     0.059765625,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move Right",
    "source": "atspi:push-button"
   },
@@ -381,7 +392,7 @@
   },
   {
    "id": 27,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.241796875,
     0.06319444444444444,
@@ -394,7 +405,7 @@
   },
   {
    "id": 28,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.18828125,
     0.06319444444444444,
@@ -420,7 +431,7 @@
   },
   {
    "id": 30,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.308203125,
     0.06319444444444444,
@@ -441,12 +452,12 @@
     0.48333333333333334
    ],
    "interactable": true,
-   "text": "Exit LibreOffice",
+   "text": "Exit LibreOffice Ctrl+Q",
    "source": "atspi:menu-item"
   },
   {
    "id": 32,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.270703125,
     0.06319444444444444,
@@ -498,7 +509,7 @@
   },
   {
    "id": 36,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.21875,
@@ -511,7 +522,7 @@
   },
   {
    "id": 37,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3203125,
     0.09027777777777778,
@@ -532,12 +543,12 @@
     0.4125
    ],
    "interactable": true,
-   "text": "Print...",
+   "text": "Print... Ctrl+P",
    "source": "atspi:menu-item"
   },
   {
    "id": 39,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1703125,
     0.09027777777777778,
@@ -550,7 +561,7 @@
   },
   {
    "id": 40,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.463671875,
     0.06319444444444444,
@@ -563,7 +574,7 @@
   },
   {
    "id": 41,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.32109375,
     0.06319444444444444,
@@ -628,7 +639,7 @@
   },
   {
    "id": 46,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.97109375,
     0.11944444444444445,
@@ -641,20 +652,20 @@
   },
   {
    "id": 47,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.040234375,
     0.9680555555555556,
     0.05,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move Left",
    "source": "atspi:push-button"
   },
   {
    "id": 48,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.19444444444444445,
@@ -667,7 +678,7 @@
   },
   {
    "id": 49,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.434765625,
     0.06319444444444444,
@@ -680,7 +691,7 @@
   },
   {
    "id": 50,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.14583333333333334,
@@ -693,7 +704,7 @@
   },
   {
    "id": 51,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.29140625,
     0.09027777777777778,
@@ -706,7 +717,7 @@
   },
   {
    "id": 52,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.23359375,
     0.09027777777777778,
@@ -732,7 +743,7 @@
   },
   {
    "id": 54,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3375,
     0.09027777777777778,
@@ -745,7 +756,7 @@
   },
   {
    "id": 55,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2546875,
     0.06319444444444444,
@@ -771,7 +782,7 @@
   },
   {
    "id": 57,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.437109375,
     0.09027777777777778,
@@ -784,7 +795,7 @@
   },
   {
    "id": 58,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.220703125,
     0.09027777777777778,
@@ -797,7 +808,7 @@
   },
   {
    "id": 59,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.44765625,
     0.06319444444444444,
@@ -810,7 +821,7 @@
   },
   {
    "id": 60,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.154296875,
     0.09027777777777778,
@@ -823,7 +834,7 @@
   },
   {
    "id": 61,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.287890625,
     0.06319444444444444,
@@ -844,12 +855,12 @@
     0.2548611111111111
    ],
    "interactable": true,
-   "text": "Save As...",
+   "text": "Save As... Shift+Ctrl+S",
    "source": "atspi:menu-item"
   },
   {
    "id": 63,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.24305555555555555,
@@ -901,7 +912,7 @@
   },
   {
    "id": 67,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.333984375,
     0.06319444444444444,
@@ -914,7 +925,7 @@
   },
   {
    "id": 68,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4765625,
     0.06319444444444444,
@@ -940,7 +951,7 @@
   },
   {
    "id": 70,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.491796875,
     0.09027777777777778,
@@ -953,7 +964,7 @@
   },
   {
    "id": 71,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.155078125,
     0.06319444444444444,
@@ -966,7 +977,7 @@
   },
   {
    "id": 72,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3921875,
     0.09027777777777778,
@@ -979,7 +990,7 @@
   },
   {
    "id": 73,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.346875,
     0.06319444444444444,
@@ -992,7 +1003,7 @@
   },
   {
    "id": 74,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4046875,
     0.06319444444444444,
@@ -1018,7 +1029,7 @@
   },
   {
    "id": 76,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.471484375,
     0.09027777777777778,
@@ -1044,7 +1055,7 @@
   },
   {
    "id": 78,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.362890625,
     0.06319444444444444,
@@ -1070,7 +1081,7 @@
   },
   {
    "id": 80,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.350390625,
     0.09027777777777778,
@@ -1083,20 +1094,20 @@
   },
   {
    "id": 81,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.03046875,
     0.9680555555555556,
     0.040234375,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move To Home",
    "source": "atspi:push-button"
   },
   {
    "id": 82,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.512109375,
     0.09027777777777778,
@@ -1122,7 +1133,7 @@
   },
   {
    "id": 84,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.1701388888888889,
@@ -1143,7 +1154,7 @@
     0.2375
    ],
    "interactable": true,
-   "text": "Save",
+   "text": "Save Ctrl+S",
    "source": "atspi:menu-item"
   },
   {
@@ -1155,7 +1166,7 @@
     0.146875,
     0.21944444444444444
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Versions...",
    "source": "atspi:menu-item"
   },
@@ -1169,12 +1180,12 @@
     0.09652777777777778
    ],
    "interactable": true,
-   "text": "Open...",
+   "text": "Open... Ctrl+O",
    "source": "atspi:menu-item"
   },
   {
    "id": 88,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.36328125,
     0.09027777777777778,
@@ -1187,7 +1198,7 @@
   },
   {
    "id": 89,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.421875,
     0.06319444444444444,
@@ -1213,7 +1224,7 @@
   },
   {
    "id": 91,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.509765625,
     0.06319444444444444,
@@ -1239,7 +1250,7 @@
   },
   {
    "id": 93,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.408203125,
     0.09027777777777778,
@@ -1265,7 +1276,7 @@
   },
   {
    "id": 95,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.49375,
     0.06319444444444444,
@@ -1330,7 +1341,7 @@
   },
   {
    "id": 100,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.525,
     0.09027777777777778,
@@ -1358,8 +1369,8 @@
    "id": 102,
    "type": "menu",
    "bbox": [
-    0.2375,
-    0.04861111111111111,
+    0.236328125,
+    0.044444444444444446,
     0.2546875,
     0.06180555555555556
    ],
@@ -1371,13 +1382,13 @@
    "id": 103,
    "type": "menu",
    "bbox": [
-    0.03984375,
-    0.3819444444444444,
-    0.143359375,
-    0.3923611111111111
+    0.028125,
+    0.37777777777777777,
+    0.146875,
+    0.3951388888888889
    ],
    "interactable": true,
-   "text": "Print Preview",
+   "text": "Print Preview Shift+Ctrl+O",
    "source": "review"
   },
   {
@@ -1397,10 +1408,10 @@
    "id": 105,
    "type": "icon",
    "bbox": [
-    0.96484375,
-    0.03263888888888889,
-    0.96796875,
-    0.03333333333333333
+    0.9625,
+    0.024305555555555556,
+    0.9703125,
+    0.03819444444444445
    ],
    "interactable": true,
    "caption": "minimize window",
@@ -1410,10 +1421,10 @@
    "id": 106,
    "type": "icon",
    "bbox": [
-    0.978125,
-    0.02847222222222222,
-    0.98125,
-    0.034027777777777775
+    0.97578125,
+    0.024305555555555556,
+    0.98359375,
+    0.03819444444444445
    ],
    "interactable": true,
    "caption": "maximize window",
@@ -1463,9 +1474,9 @@
    "type": "icon",
    "bbox": [
     0.92890625,
-    0.99375,
+    0.9909722222222223,
     0.932421875,
-    0.9944444444444445
+    0.9972222222222222
    ],
    "interactable": true,
    "caption": "zoom out",

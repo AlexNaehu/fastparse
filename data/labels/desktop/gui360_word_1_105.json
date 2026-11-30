@@ -32,6 +32,17 @@
    "retexted": 1,
    "to_caption": 0,
    "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 4,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 3,
+   "reboxed": 1,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -51,7 +62,7 @@
   },
   {
    "id": 1,
-   "type": "menu",
+   "type": "input",
    "bbox": [
     0.375,
     0.021739130434782608,
@@ -273,7 +284,7 @@
   },
   {
    "id": 18,
-   "type": "input",
+   "type": "button",
    "bbox": [
     0.823076923076923,
     0.08016304347826086,
@@ -889,7 +900,7 @@
   },
   {
    "id": 66,
-   "type": "button",
+   "type": "checkbox",
    "bbox": [
     0.6932692307692307,
     0.25679347826086957,
@@ -930,19 +941,6 @@
    "type": "input",
    "bbox": [
     0.11538461538461539,
-    0.3220108695652174,
-    0.8673076923076923,
-    0.4470108695652174
-   ],
-   "interactable": true,
-   "caption": "Header -Section 1-",
-   "source": "uia:Edit"
-  },
-  {
-   "id": 70,
-   "type": "input",
-   "bbox": [
-    0.11538461538461539,
     0.4470108695652174,
     0.8673076923076923,
     0.9592391304347826
@@ -952,19 +950,7 @@
    "source": "uia:Edit"
   },
   {
-   "id": 71,
-   "type": "other",
-   "bbox": [
-    0.9759615384615384,
-    0.30027173913043476,
-    0.9923076923076923,
-    0.9592391304347826
-   ],
-   "interactable": true,
-   "source": "uia:ScrollBar"
-  },
-  {
-   "id": 72,
+   "id": 70,
    "type": "button",
    "bbox": [
     0.011538461538461539,
@@ -977,7 +963,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 73,
+   "id": 71,
    "type": "button",
    "bbox": [
     0.08173076923076923,
@@ -990,7 +976,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 74,
+   "id": 72,
    "type": "button",
    "bbox": [
     0.20865384615384616,
@@ -1003,7 +989,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 75,
+   "id": 73,
    "type": "button",
    "bbox": [
     0.43365384615384617,
@@ -1016,7 +1002,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 76,
+   "id": 74,
    "type": "button",
    "bbox": [
     0.46442307692307694,
@@ -1029,7 +1015,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 77,
+   "id": 75,
    "type": "button",
    "bbox": [
     0.8201923076923077,
@@ -1042,33 +1028,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 78,
-   "type": "button",
-   "bbox": [
-    0.8375,
-    0.9605978260869565,
-    0.8817307692307692,
-    0.9891304347826086
-   ],
-   "interactable": true,
-   "caption": "Zoom Out",
-   "source": "uia:Button"
-  },
-  {
-   "id": 79,
-   "type": "button",
-   "bbox": [
-    0.8865384615384615,
-    0.9605978260869565,
-    0.9336538461538462,
-    0.9891304347826086
-   ],
-   "interactable": true,
-   "caption": "Zoom In",
-   "source": "uia:Button"
-  },
-  {
-   "id": 80,
+   "id": 76,
    "type": "button",
    "bbox": [
     0.9336538461538462,
@@ -1081,7 +1041,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 81,
+   "id": 77,
    "type": "button",
    "bbox": [
     0.9509615384615384,
@@ -1094,7 +1054,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 82,
+   "id": 78,
    "type": "icon",
    "bbox": [
     0.023076923076923078,
@@ -1107,7 +1067,7 @@
    "source": "review"
   },
   {
-   "id": 83,
+   "id": 79,
    "type": "icon",
    "bbox": [
     0.07596153846153846,
@@ -1120,7 +1080,7 @@
    "source": "review"
   },
   {
-   "id": 84,
+   "id": 80,
    "type": "icon",
    "bbox": [
     0.07307692307692308,
@@ -1133,7 +1093,7 @@
    "source": "review"
   },
   {
-   "id": 85,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.11057692307692307,
@@ -1146,7 +1106,7 @@
    "source": "review"
   },
   {
-   "id": 86,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.2826923076923077,
@@ -1159,7 +1119,7 @@
    "source": "review"
   },
   {
-   "id": 87,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.03461538461538462,
@@ -1172,7 +1132,7 @@
    "source": "review"
   },
   {
-   "id": 88,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.3875,
@@ -1185,7 +1145,7 @@
    "source": "review"
   },
   {
-   "id": 89,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.46153846153846156,
@@ -1198,7 +1158,7 @@
    "source": "review"
   },
   {
-   "id": 90,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.5125,
@@ -1211,7 +1171,7 @@
    "source": "review"
   },
   {
-   "id": 91,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.5673076923076923,
@@ -1224,7 +1184,7 @@
    "source": "review"
   },
   {
-   "id": 92,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.6221153846153846,
@@ -1237,7 +1197,7 @@
    "source": "review"
   },
   {
-   "id": 93,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.6971153846153846,
@@ -1250,7 +1210,7 @@
    "source": "review"
   },
   {
-   "id": 94,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.7490384615384615,
@@ -1263,7 +1223,7 @@
    "source": "review"
   },
   {
-   "id": 95,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.026923076923076925,
@@ -1276,7 +1236,7 @@
    "source": "review"
   },
   {
-   "id": 96,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.22115384615384615,
@@ -1289,7 +1249,7 @@
    "source": "review"
   },
   {
-   "id": 97,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.45384615384615384,
@@ -1302,7 +1262,7 @@
    "source": "review"
   },
   {
-   "id": 98,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.5711538461538461,
@@ -1315,7 +1275,7 @@
    "source": "review"
   },
   {
-   "id": 99,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.6230769230769231,
@@ -1328,7 +1288,7 @@
    "source": "review"
   },
   {
-   "id": 100,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.6971153846153846,
@@ -1341,7 +1301,7 @@
    "source": "review"
   },
   {
-   "id": 101,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.75,
@@ -1354,7 +1314,7 @@
    "source": "review"
   },
   {
-   "id": 102,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.04230769230769231,
@@ -1367,7 +1327,7 @@
    "source": "review"
   },
   {
-   "id": 103,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.10096153846153846,
@@ -1380,7 +1340,7 @@
    "source": "review"
   },
   {
-   "id": 104,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.20673076923076922,
@@ -1393,7 +1353,7 @@
    "source": "review"
   },
   {
-   "id": 105,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.3663461538461538,
@@ -1406,7 +1366,7 @@
    "source": "review"
   },
   {
-   "id": 106,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.4653846153846154,
@@ -1419,7 +1379,7 @@
    "source": "review"
   },
   {
-   "id": 107,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.5240384615384616,
@@ -1432,7 +1392,7 @@
    "source": "review"
   },
   {
-   "id": 108,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.625,
@@ -1445,7 +1405,7 @@
    "source": "review"
   },
   {
-   "id": 109,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.6990384615384615,
@@ -1458,7 +1418,7 @@
    "source": "review"
   },
   {
-   "id": 110,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.7730769230769231,
@@ -1471,7 +1431,7 @@
    "source": "review"
   },
   {
-   "id": 111,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.8278846153846153,
@@ -1484,7 +1444,7 @@
    "source": "review"
   },
   {
-   "id": 112,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.7490384615384615,
@@ -1497,7 +1457,7 @@
    "source": "review"
   },
   {
-   "id": 113,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.8471153846153846,
@@ -1510,7 +1470,7 @@
    "source": "review"
   },
   {
-   "id": 114,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.9326923076923077,
@@ -1523,7 +1483,7 @@
    "source": "review"
   },
   {
-   "id": 115,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.7894230769230769,
@@ -1536,20 +1496,20 @@
    "source": "review"
   },
   {
-   "id": 116,
+   "id": 112,
    "type": "button",
    "bbox": [
-    0.32403846153846155,
-    0.970108695652174,
-    0.4221153846153846,
-    0.9809782608695652
+    0.3173076923076923,
+    0.9605978260869565,
+    0.4307692307692308,
+    0.9891304347826086
    ],
    "interactable": true,
    "text": "Text Predictions: On",
    "source": "review"
   },
   {
-   "id": 117,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.020192307692307693,
@@ -1562,7 +1522,7 @@
    "source": "review"
   },
   {
-   "id": 118,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.08942307692307692,
@@ -1575,7 +1535,7 @@
    "source": "review"
   },
   {
-   "id": 119,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.13942307692307693,
@@ -1588,7 +1548,7 @@
    "source": "review"
   },
   {
-   "id": 120,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.2153846153846154,
@@ -1601,7 +1561,7 @@
    "source": "review"
   },
   {
-   "id": 121,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.48846153846153845,
@@ -1614,7 +1574,7 @@
    "source": "review"
   },
   {
-   "id": 122,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.9586538461538462,
@@ -1624,6 +1584,19 @@
    ],
    "interactable": false,
    "text": "96%",
+   "source": "review"
+  },
+  {
+   "id": 119,
+   "type": "other",
+   "bbox": [
+    0.8375,
+    0.9605978260869565,
+    0.9336538461538462,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "zoom slider",
    "source": "review"
   }
  ]
