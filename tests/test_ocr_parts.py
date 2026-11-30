@@ -143,3 +143,36 @@ def test_aligned_scoring_ignores_overlapping_labels():
     m = metrics.cer_aligned(pairs)
     assert m["CER"] == pytest.approx(6 / 14) and m["read_rate"] == pytest.approx(2 / 3)
     assert metrics.ocr_metrics([(label, ocr_bench.as_parse(items, 200, 100))])["CER"] > m["CER"]
+
+
+def test_detector_box_finder_converts_and_sorts():
+    from fastparse.components.base import Detections
+
+    class FakeDetector:
+        def detect(self, image, timer, conf=None):
+            boxes = np.array([[0.5, 0.5, 0.9, 0.8], [0.1, 0.1, 0.4, 0.3], [0.2, 0.2, 0.2, 0.4]], np.float32)
+            return Detections(boxes=boxes, scores=np.ones(3), labels=["icon"] * 3)
+
+        def model_files(self):
+            return []
+
+    finder = object.__new__(ocr_parts.DetectorBoxFinder)
+    finder.detector = FakeDetector()
+    quads = finder.find(np.zeros((100, 200, 3), np.uint8))
+    # pixels, top-to-bottom; the zero-width box is dropped
+    assert [q[0] + q[2] for q in quads] == [[20, 10, 80, 30], [100, 50, 180, 80]]
+    assert "yolo" in ocr_parts.FINDERS
+
+
+def test_bench_against_baseline_on_unlabeled_split(tiny_split, monkeypatch):
+    tmp_path, manifest = tiny_split
+    m = json.loads(manifest.read_text())
+    m["images"][0].update(label=None, split="dev")
+    manifest.write_text(json.dumps(m))
+    monkeypatch.setattr(ocr_bench, "BASELINE_READER", "fake")
+    base = _bench(tmp_path, manifest, "--split", "dev", "--labels", "baseline", "--finder", "craft")
+    assert base["labels"] == "baseline" and base["run"].startswith("dev-vs-baseline__")
+    assert base["reader_metrics"]["CER"] == 0 and base["finder_metrics"]["text_recall"] == 1.0
+    monkeypatch.setitem(ocr_parts.FINDERS, "far", lambda device="cpu": FakeFinder(boxes=((120, 60, 190, 90),)))
+    other = _bench(tmp_path, manifest, "--split", "dev", "--labels", "baseline", "--finder", "far")
+    assert other["finder_metrics"]["text_recall"] == 0.0 and other["reader_metrics"]["CER"] == 1.0

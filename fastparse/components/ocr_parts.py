@@ -201,7 +201,8 @@ class EasyOCRReader:
 
     name = "easyocr"
 
-    def __init__(self, device: str = "cpu", quantize: bool = True, qnnpack: bool = False, **recognize_kwargs):
+    def __init__(self, device: str = "cpu", quantize: bool = True, qnnpack: bool = False, min_score: float = 0.0,
+                 **recognize_kwargs):
         import easyocr
         import torch
 
@@ -210,6 +211,7 @@ class EasyOCRReader:
         self.reader = easyocr.Reader(["en"], gpu=False if device == "cpu" else device, detector=False,
                                      quantize=quantize, verbose=False)
         self.quantized = any("quantized" in type(m).__module__ for m in self.reader.recognizer.modules())
+        self.min_score = min_score  # drop readings below this confidence (e.g. icons read as text)
         self.recognize_kwargs = recognize_kwargs
 
     def read(self, image: np.ndarray, quads: list[Quad]) -> list[TextItem]:
@@ -228,7 +230,7 @@ class EasyOCRReader:
         result = self.reader.recognize(grey, horizontal, free, reformat=False, **self.recognize_kwargs)
         scale = np.array([w, h, w, h], dtype=np.float32)
         return [TextItem(bbox=(np.asarray(_quad_to_xyxy(q), dtype=np.float32) / scale).tolist(), text=t,
-                         score=float(s)) for q, t, s in result]
+                         score=float(s)) for q, t, s in result if s >= self.min_score]
 
     def model_files(self) -> list[Path]:
         return [_easyocr_dir() / "english_g2.pth"]
@@ -265,3 +267,31 @@ class PaddleDBFinder:
 
     def model_files(self) -> list[Path]:
         return [Path(self.engine.args.det_model_dir)]
+
+
+@register_finder("yolo")
+class DetectorBoxFinder:
+    """The icon detector's boxes used as text boxes, so no text finder runs at all (Phase 1 option (a)).
+
+    Pair it with ``easyocr:min_score=...`` so icons the reader can't read are dropped. It misses text the
+    detector doesn't box (labels, paragraphs), which ``text_recall`` and CER show. In ``fastparse-ocr-bench``
+    its ``ocr.det`` time is the detector's; in a full pipeline the detector runs anyway, so that time is shared.
+    ``weights`` / ``imgsz`` / ``conf`` are passed to ``YoloDetector`` (default: the OmniParser V2 detector).
+    """
+
+    name = "yolo"
+
+    def __init__(self, device: str = "cpu", **detector_kwargs):
+        from fastparse.components.omniparser_v2 import YoloDetector
+
+        self.detector = YoloDetector(device=device, **detector_kwargs)
+
+    def find(self, image: np.ndarray) -> list[Quad]:
+        h, w = image.shape[:2]
+        boxes = np.rint(self.detector.detect(image, StageTimer()).boxes.astype(np.float64) * [w, h, w, h])
+        out = [xyxy_to_quad(*map(int, b)) for b in boxes if b[2] > b[0] and b[3] > b[1]]
+        out.sort(key=lambda b: (b[0][1], b[0][0]))
+        return out
+
+    def model_files(self) -> list[Path]:
+        return self.detector.model_files()

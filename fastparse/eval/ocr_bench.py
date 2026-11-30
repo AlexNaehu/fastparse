@@ -13,6 +13,9 @@ halves, so finder work and reader work can each be judged on their own:
     # ... or read the labels' own text boxes, which isolates the reader from finder mistakes entirely
     fastparse-ocr-bench --boxes gt --reader easyocr:qnnpack=True
 
+    # an unlabeled split: score agreement with the baseline's own output instead of hand labels
+    fastparse-ocr-bench --split dev --labels baseline --finder craft:canvas_size=1280
+
 ``--boxes`` sets where the reader's boxes come from: ``run`` (run ``--finder`` live, timed), ``cache``
 (``--finder``'s boxes from ``results/ocr_cache/``, untimed), or ``gt`` (labeled text elements).
 ``--reader none`` skips reading.
@@ -26,6 +29,9 @@ Metrics: finder: ``text_recall`` (labeled text elements with a found box center 
 Reader: ``CER`` as in fastparse-eval (missed text counts as all deletions), ``CER_case_insensitive``.
 With ``--boxes gt`` each labeled box is scored only against its own reading (``metrics.cer_aligned``),
 because labels contain overlapping and duplicated text elements that the center rule would merge.
+``--labels baseline`` replaces the hand labels with the baseline's OCR output (CRAFT boxes read by
+``easyocr``), computed once per screenshot and cached. Every metric then measures agreement with the
+baseline rather than accuracy: the baseline itself scores CER 0 and text_recall 1.
 Writes ``results/ocr_bench/<finder or gt>__<reader>_<device>_<time>.json``.
 
 The cache is keyed by the finder spec string. If you change a finder's weights without changing its
@@ -94,6 +100,30 @@ def cached_boxes(spec: str, samples: list[Sample], device: str, refresh: bool = 
     return out
 
 
+BASELINE_FINDER, BASELINE_READER = "craft", "easyocr"
+
+
+def baseline_labels(samples: list[Sample], device: str) -> dict[str, ParseResult]:
+    """The baseline's OCR output per screenshot as a text-only ParseResult, cached.
+
+    Call before building any other reader: ``qnnpack=True`` switches the quantized engine for the whole
+    process, which would turn this FP32 baseline reader into INT8 on ARM.
+    """
+    from fastparse.components.ocr_parts import build_reader
+
+    cache = CACHE / _safe(f"baseline_labels__{BASELINE_FINDER}__{BASELINE_READER}")
+    todo = [s for s in samples if not (cache / f"{s.id}.json").exists()]
+    if todo:
+        boxes = cached_boxes(BASELINE_FINDER, todo, device)
+        reader = build_reader(BASELINE_READER, device)
+        cache.mkdir(parents=True, exist_ok=True)
+        print(f"[baseline labels] reading {len(todo)} screenshots -> {cache}", flush=True)
+        for s in todo:
+            img = np.asarray(s.load_image())
+            as_parse(reader.read(img, boxes[s.id]), img.shape[1], img.shape[0]).save(cache / f"{s.id}.json")
+    return {s.id: ParseResult.load(cache / f"{s.id}.json") for s in samples}
+
+
 def gt_text(label: ParseResult) -> list[Element]:
     return [e for e in label.elements if e.text and metrics._norm(e.text)]
 
@@ -145,6 +175,8 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--reference", default="craft", help="finder whose cached boxes the finder is compared to ('none' to skip)")
     ap.add_argument("--device", default="cpu")
     ap.add_argument("--split", default="test")
+    ap.add_argument("--labels", choices=["gt", "baseline"], default="gt",
+                    help="score against hand labels, or against the baseline's own output (any split)")
     ap.add_argument("--manifest", type=Path, default=paths.DATA / "manifest.json")
     ap.add_argument("--limit", type=int, default=None)
     ap.add_argument("--ids", default=None, help="comma-separated screenshot ids")
@@ -162,17 +194,18 @@ def main(argv: list[str] | None = None) -> None:
 
     if args.threads:
         torch.set_num_threads(args.threads)
-    samples = load_samples(args.split, args.manifest, labeled_only=True)
+    samples = load_samples(args.split, args.manifest, labeled_only=args.labels == "gt")
     if args.ids:
         samples = [s for s in samples if s.id in set(args.ids.split(","))]
     samples = samples[: args.limit]
     if not samples:
-        sys.exit(f"no labeled screenshots in split {args.split!r} of {args.manifest}")
+        sys.exit(f"no {'labeled ' if args.labels == 'gt' else ''}screenshots in split {args.split!r} of {args.manifest}")
     use_reader = args.reader.lower() != "none"
     use_ref = args.boxes != "gt" and args.reference.lower() != "none"
     source = {"run": args.finder, "cache": f"{args.finder} (cached)", "gt": "gt"}[args.boxes]
     print(f"[ocr-bench] boxes from {source}, reader {args.reader if use_reader else 'none'}: "
-          f"{len(samples)} screenshots ({args.split})")
+          f"{len(samples)} screenshots ({args.split}), scored against {args.labels} labels")
+    labels = baseline_labels(samples, args.device) if args.labels == "baseline" else None
 
     # Models and cached inputs first, untimed.
     # Benchmarking the reference finder itself: its live output fills the reference cache, no extra pass.
@@ -181,7 +214,7 @@ def main(argv: list[str] | None = None) -> None:
     cached = cached_boxes(args.finder, samples, args.device, args.refresh_cache) if args.boxes == "cache" else {}
     finder = build_finder(args.finder, args.device) if args.boxes == "run" else None
     reader = build_reader(args.reader, args.device) if use_reader else None
-    labels = {s.id: s.load_label() for s in samples}
+    labels = labels or {s.id: s.load_label() for s in samples}
 
     def quads_for(s: Sample, img: np.ndarray):
         if args.boxes == "gt":
@@ -232,6 +265,7 @@ def main(argv: list[str] | None = None) -> None:
     result = {"run": None, "finder": args.finder if args.boxes != "gt" else None,
               "reader": args.reader if use_reader else None, "boxes": args.boxes,
               "reference": args.reference if use_ref else None, "device": args.device, "split": args.split,
+              "labels": args.labels,
               "time": dt.datetime.now().isoformat(timespec="seconds"), "env": env_info(args.device),
               "protocol": {"warmup": args.warmup, "repeats": args.repeats, "timed": sorted(per_image[0]["ms"])},
               "model_size_mb": metrics.model_size_mb(files),
@@ -261,6 +295,8 @@ def main(argv: list[str] | None = None) -> None:
     print(f"[size] {result['model_size_mb']}")
 
     tag = f"{_safe(args.finder) if args.boxes != 'gt' else 'gt'}{'-cached' if args.boxes == 'cache' else ''}"
+    if args.labels == "baseline":
+        tag = f"{args.split}-vs-baseline__{tag}"
     result["run"] = f"{tag}__{_safe(args.reader)}_{args.device}_{dt.datetime.now():%Y%m%d-%H%M%S}"
     args.out.mkdir(parents=True, exist_ok=True)
     out = args.out / f"{result['run']}.json"
