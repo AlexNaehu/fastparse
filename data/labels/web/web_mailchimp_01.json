@@ -13,6 +13,22 @@
    "deleted": 0,
    "retexted": 0,
    "added": 0
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 15,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -40,7 +56,7 @@
     0.43171
    ],
    "interactable": true,
-   "text": "Select",
+   "caption": "Select",
    "source": "dom:button"
   },
   {
@@ -53,7 +69,7 @@
     0.58727
    ],
    "interactable": true,
-   "text": "sales",
+   "caption": "sales",
    "source": "dom:input"
   },
   {
@@ -66,7 +82,7 @@
     0.58727
    ],
    "interactable": true,
-   "text": "automation",
+   "caption": "automation",
    "source": "dom:input"
   },
   {
@@ -79,7 +95,7 @@
     0.62431
    ],
    "interactable": true,
-   "text": "customers",
+   "caption": "customers",
    "source": "dom:input"
   },
   {
@@ -92,7 +108,7 @@
     0.62431
    ],
    "interactable": true,
-   "text": "analytics",
+   "caption": "analytics",
    "source": "dom:input"
   },
   {
@@ -105,7 +121,7 @@
     0.66134
    ],
    "interactable": true,
-   "text": "sms",
+   "caption": "sms",
    "source": "dom:input"
   },
   {
@@ -118,7 +134,7 @@
     0.66134
    ],
    "interactable": true,
-   "text": "relationships",
+   "caption": "relationships",
    "source": "dom:input"
   },
   {
@@ -131,7 +147,7 @@
     0.69838
    ],
    "interactable": true,
-   "text": "email",
+   "caption": "email",
    "source": "dom:input"
   },
   {
@@ -144,7 +160,7 @@
     0.69838
    ],
    "interactable": true,
-   "text": "integrations",
+   "caption": "integrations",
    "source": "dom:input"
   },
   {
@@ -157,7 +173,7 @@
     0.73542
    ],
    "interactable": true,
-   "text": "support",
+   "caption": "support",
    "source": "dom:input"
   },
   {
@@ -170,7 +186,7 @@
     0.73542
    ],
    "interactable": true,
-   "text": "switch.tool",
+   "caption": "switch.tool",
    "source": "dom:input"
   },
   {
@@ -183,7 +199,7 @@
     0.82384
    ],
    "interactable": true,
-   "text": "No thank you",
+   "caption": "No thank you",
    "source": "dom:button"
   },
   {
@@ -196,7 +212,7 @@
     0.82234
    ],
    "interactable": true,
-   "text": "Customize my experience",
+   "caption": "Customize my experience",
    "source": "dom:button"
   },
   {
@@ -209,7 +225,7 @@
     0.97963
    ],
    "interactable": true,
-   "text": "Cookie Statement",
+   "caption": "Cookie Statement",
    "source": "dom:a"
   },
   {
@@ -222,7 +238,7 @@
     0.97917
    ],
    "interactable": true,
-   "text": "Customize settings",
+   "caption": "Customize settings",
    "source": "dom:button"
   },
   {
@@ -248,7 +264,7 @@
     0.53241
    ],
    "interactable": true,
-   "text": "Feedback",
+   "caption": "Feedback",
    "source": "dom:button"
   },
   {
@@ -292,19 +308,6 @@
    "id": 21,
    "type": "text",
    "bbox": [
-    0.01042,
-    0.96667,
-    0.1802,
-    0.97963
-   ],
-   "interactable": false,
-   "text": "changed at anytime. To learn more, read our Cookie Statement",
-   "source": "dom:text"
-  },
-  {
-   "id": 22,
-   "type": "text",
-   "bbox": [
     0.22135,
     0.17616,
     0.55991,
@@ -315,7 +318,7 @@
    "source": "dom:text"
   },
   {
-   "id": 23,
+   "id": 22,
    "type": "text",
    "bbox": [
     0.22135,
@@ -328,7 +331,7 @@
    "source": "dom:text"
   },
   {
-   "id": 24,
+   "id": 23,
    "type": "text",
    "bbox": [
     0.22135,
@@ -341,7 +344,7 @@
    "source": "dom:text"
   },
   {
-   "id": 25,
+   "id": 24,
    "type": "text",
    "bbox": [
     0.22135,
@@ -354,7 +357,7 @@
    "source": "dom:text"
   },
   {
-   "id": 26,
+   "id": 25,
    "type": "text",
    "bbox": [
     0.22135,
@@ -367,7 +370,7 @@
    "source": "dom:text"
   },
   {
-   "id": 27,
+   "id": 26,
    "type": "text",
    "bbox": [
     0.22135,
@@ -380,7 +383,7 @@
    "source": "dom:text"
   },
   {
-   "id": 28,
+   "id": 27,
    "type": "text",
    "bbox": [
     0.23021,
@@ -393,7 +396,7 @@
    "source": "dom:text"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "text",
    "bbox": [
     0.24219,
@@ -406,7 +409,7 @@
    "source": "dom:text"
   },
   {
-   "id": 30,
+   "id": 29,
    "type": "text",
    "bbox": [
     0.24219,
@@ -419,7 +422,7 @@
    "source": "dom:text"
   },
   {
-   "id": 31,
+   "id": 30,
    "type": "text",
    "bbox": [
     0.24219,
@@ -432,7 +435,7 @@
    "source": "dom:text"
   },
   {
-   "id": 32,
+   "id": 31,
    "type": "text",
    "bbox": [
     0.24219,
@@ -445,7 +448,7 @@
    "source": "dom:text"
   },
   {
-   "id": 33,
+   "id": 32,
    "type": "text",
    "bbox": [
     0.24219,
@@ -458,7 +461,7 @@
    "source": "dom:text"
   },
   {
-   "id": 34,
+   "id": 33,
    "type": "text",
    "bbox": [
     0.4151,
@@ -471,7 +474,7 @@
    "source": "dom:text"
   },
   {
-   "id": 35,
+   "id": 34,
    "type": "text",
    "bbox": [
     0.4151,
@@ -484,7 +487,7 @@
    "source": "dom:text"
   },
   {
-   "id": 36,
+   "id": 35,
    "type": "text",
    "bbox": [
     0.4151,
@@ -497,7 +500,7 @@
    "source": "dom:text"
   },
   {
-   "id": 37,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.4151,
@@ -510,7 +513,7 @@
    "source": "dom:text"
   },
   {
-   "id": 38,
+   "id": 37,
    "type": "text",
    "bbox": [
     0.4151,
@@ -523,7 +526,7 @@
    "source": "dom:text"
   },
   {
-   "id": 39,
+   "id": 38,
    "type": "text",
    "bbox": [
     0.59975,
@@ -536,7 +539,7 @@
    "source": "dom:text"
   },
   {
-   "id": 40,
+   "id": 39,
    "type": "text",
    "bbox": [
     0.67565,
@@ -549,7 +552,7 @@
    "source": "dom:text"
   },
   {
-   "id": 41,
+   "id": 40,
    "type": "text",
    "bbox": [
     0.90163,
@@ -562,7 +565,7 @@
    "source": "dom:text"
   },
   {
-   "id": 42,
+   "id": 41,
    "type": "text",
    "bbox": [
     0.9875,
@@ -573,6 +576,19 @@
    "interactable": false,
    "text": "Feedback",
    "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.010416666666666666,
+    0.9685185185185186,
+    0.18020833333333333,
+    0.9796296296296296
+   ],
+   "interactable": false,
+   "text": "changed at anytime. To learn more, read our Cookie Statement",
+   "source": "review"
   }
  ]
 }

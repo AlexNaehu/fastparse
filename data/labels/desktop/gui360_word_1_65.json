@@ -16,6 +16,30 @@
    "deleted": 4,
    "retexted": 11,
    "added": 60
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 6,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 28
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -56,7 +80,7 @@
     0.07608695652173914
    ],
    "interactable": true,
-   "text": "UFO",
+   "caption": "UFO",
    "source": "uia:MenuItem"
   },
   {
@@ -303,7 +327,7 @@
     0.11684782608695653
    ],
    "interactable": true,
-   "text": "Share",
+   "caption": "Share",
    "source": "uia:MenuItem"
   },
   {
@@ -674,7 +698,7 @@
     0.25
    ],
    "interactable": true,
-   "text": "Paragraph",
+   "caption": "Paragraph",
    "source": "uia:MenuItem"
   },
   {
@@ -687,7 +711,7 @@
     0.21603260869565216
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "uia:MenuItem"
   },
   {
@@ -713,7 +737,7 @@
     0.25
    ],
    "interactable": true,
-   "text": "Editing",
+   "caption": "Editing",
    "source": "uia:MenuItem"
   },
   {
@@ -867,7 +891,7 @@
     0.297554347826087
    ],
    "interactable": true,
-   "text": "Orientation",
+   "caption": "Orientation",
    "source": "uia:MenuItem"
   },
   {
@@ -1561,19 +1585,6 @@
    "id": 119,
    "type": "text",
    "bbox": [
-    0.29423076923076924,
-    0.970108695652174,
-    0.3923076923076923,
-    0.9809782608695652
-   ],
-   "interactable": false,
-   "text": "Text Predictions: On",
-   "source": "review"
-  },
-  {
-   "id": 120,
-   "type": "text",
-   "bbox": [
     0.45865384615384613,
     0.970108695652174,
     0.5807692307692308,
@@ -1584,7 +1595,7 @@
    "source": "review"
   },
   {
-   "id": 121,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.9586538461538462,
@@ -1597,7 +1608,7 @@
    "source": "review"
   },
   {
-   "id": 122,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.21153846153846154,
@@ -1610,7 +1621,7 @@
    "source": "review"
   },
   {
-   "id": 123,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.36153846153846153,
@@ -1623,7 +1634,7 @@
    "source": "review"
   },
   {
-   "id": 124,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.36153846153846153,
@@ -1636,7 +1647,7 @@
    "source": "review"
   },
   {
-   "id": 125,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.47596153846153844,
@@ -1649,7 +1660,7 @@
    "source": "review"
   },
   {
-   "id": 126,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.6288461538461538,
@@ -1662,7 +1673,7 @@
    "source": "review"
   },
   {
-   "id": 127,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.6278846153846154,
@@ -1675,7 +1686,7 @@
    "source": "review"
   },
   {
-   "id": 128,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.21153846153846154,
@@ -1688,7 +1699,7 @@
    "source": "review"
   },
   {
-   "id": 129,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.36153846153846153,
@@ -1701,7 +1712,7 @@
    "source": "review"
   },
   {
-   "id": 130,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.47596153846153844,
@@ -1714,7 +1725,7 @@
    "source": "review"
   },
   {
-   "id": 131,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.475,
@@ -1727,7 +1738,7 @@
    "source": "review"
   },
   {
-   "id": 132,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.47596153846153844,
@@ -1740,7 +1751,7 @@
    "source": "review"
   },
   {
-   "id": 133,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.4740384615384615,
@@ -1753,7 +1764,7 @@
    "source": "review"
   },
   {
-   "id": 134,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.6278846153846154,
@@ -1766,7 +1777,7 @@
    "source": "review"
   },
   {
-   "id": 135,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.6288461538461538,
@@ -1779,7 +1790,7 @@
    "source": "review"
   },
   {
-   "id": 136,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.6288461538461538,
@@ -1792,7 +1803,7 @@
    "source": "review"
   },
   {
-   "id": 137,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.21153846153846154,
@@ -1805,7 +1816,7 @@
    "source": "review"
   },
   {
-   "id": 138,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.36153846153846153,
@@ -1818,7 +1829,7 @@
    "source": "review"
   },
   {
-   "id": 139,
+   "id": 138,
    "type": "text",
    "bbox": [
     0.47596153846153844,
@@ -1831,7 +1842,7 @@
    "source": "review"
   },
   {
-   "id": 140,
+   "id": 139,
    "type": "text",
    "bbox": [
     0.47596153846153844,
@@ -1844,7 +1855,7 @@
    "source": "review"
   },
   {
-   "id": 141,
+   "id": 140,
    "type": "text",
    "bbox": [
     0.475,
@@ -1854,6 +1865,383 @@
    ],
    "interactable": false,
    "text": "complex patterns in data.",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.6222826086956522,
+    0.7451923076923077,
+    0.6385869565217391
+   ],
+   "interactable": false,
+   "text": "Autonomous vehicles,",
+   "source": "review"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.6453804347826086,
+    0.7336538461538461,
+    0.6616847826086957
+   ],
+   "interactable": false,
+   "text": "speech recognition,",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.6288461538461538,
+    0.6684782608695652,
+    0.7346153846153847,
+    0.6847826086956522
+   ],
+   "interactable": false,
+   "text": "medical diagnostics",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "text",
+   "bbox": [
+    0.21153846153846154,
+    0.6997282608695652,
+    0.3076923076923077,
+    0.7146739130434783
+   ],
+   "interactable": false,
+   "text": "Natural Language",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.6983695652173914,
+    0.5903846153846154,
+    0.7146739130434783
+   ],
+   "interactable": false,
+   "text": "Enabling machines to",
+   "source": "review"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.21153846153846154,
+    0.7214673913043478,
+    0.2721153846153846,
+    0.7377717391304348
+   ],
+   "interactable": false,
+   "text": "Processing",
+   "source": "review"
+  },
+  {
+   "id": 147,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.7214673913043478,
+    0.614423076923077,
+    0.7377717391304348
+   ],
+   "interactable": false,
+   "text": "understand, interpret, and",
+   "source": "review"
+  },
+  {
+   "id": 148,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.7214673913043478,
+    0.7461538461538462,
+    0.7377717391304348
+   ],
+   "interactable": false,
+   "text": "translation, sentiment",
+   "source": "review"
+  },
+  {
+   "id": 149,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.7459239130434783,
+    0.5615384615384615,
+    0.7608695652173914
+   ],
+   "interactable": false,
+   "text": "generate human",
+   "source": "review"
+  },
+  {
+   "id": 150,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.7445652173913043,
+    0.6711538461538461,
+    0.7608695652173914
+   ],
+   "interactable": false,
+   "text": "analysis",
+   "source": "review"
+  },
+  {
+   "id": 151,
+   "type": "text",
+   "bbox": [
+    0.47307692307692306,
+    0.7703804347826086,
+    0.5259615384615385,
+    0.7907608695652174
+   ],
+   "interactable": false,
+   "text": "language.",
+   "source": "review"
+  },
+  {
+   "id": 152,
+   "type": "text",
+   "bbox": [
+    0.21057692307692308,
+    0.7921195652173914,
+    0.30288461538461536,
+    0.8084239130434783
+   ],
+   "interactable": false,
+   "text": "Computer Vision",
+   "source": "review"
+  },
+  {
+   "id": 153,
+   "type": "text",
+   "bbox": [
+    0.36153846153846153,
+    0.7934782608695652,
+    0.39134615384615384,
+    0.8057065217391305
+   ],
+   "interactable": false,
+   "text": "15.00",
+   "source": "review"
+  },
+  {
+   "id": 154,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.7921195652173914,
+    0.5903846153846154,
+    0.8084239130434783
+   ],
+   "interactable": false,
+   "text": "Teaching machines to",
+   "source": "review"
+  },
+  {
+   "id": 155,
+   "type": "text",
+   "bbox": [
+    0.6288461538461538,
+    0.7921195652173914,
+    0.7259615384615384,
+    0.8084239130434783
+   ],
+   "interactable": false,
+   "text": "Facial recognition,",
+   "source": "review"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.8152173913043478,
+    0.5865384615384616,
+    0.8315217391304348
+   ],
+   "interactable": false,
+   "text": "interpret and analyze",
+   "source": "review"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.6288461538461538,
+    0.8152173913043478,
+    0.7192307692307692,
+    0.8315217391304348
+   ],
+   "interactable": false,
+   "text": "medical imaging,",
+   "source": "review"
+  },
+  {
+   "id": 158,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.8383152173913043,
+    0.6009615384615384,
+    0.8546195652173914
+   ],
+   "interactable": false,
+   "text": "visual data from images",
+   "source": "review"
+  },
+  {
+   "id": 159,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.8383152173913043,
+    0.739423076923077,
+    0.8546195652173914
+   ],
+   "interactable": false,
+   "text": "surveillance systems",
+   "source": "review"
+  },
+  {
+   "id": 160,
+   "type": "text",
+   "bbox": [
+    0.4740384615384615,
+    0.8627717391304348,
+    0.5365384615384615,
+    0.8817934782608695
+   ],
+   "interactable": false,
+   "text": "and videos.",
+   "source": "review"
+  },
+  {
+   "id": 161,
+   "type": "text",
+   "bbox": [
+    0.21153846153846154,
+    0.8858695652173914,
+    0.34423076923076923,
+    0.9021739130434783
+   ],
+   "interactable": false,
+   "text": "Reinforcement Learning",
+   "source": "review"
+  },
+  {
+   "id": 162,
+   "type": "text",
+   "bbox": [
+    0.3605769230769231,
+    0.8872282608695652,
+    0.39134615384615384,
+    0.8994565217391305
+   ],
+   "interactable": false,
+   "text": "22.00",
+   "source": "review"
+  },
+  {
+   "id": 163,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.8858695652173914,
+    0.6105769230769231,
+    0.9021739130434783
+   ],
+   "interactable": false,
+   "text": "Training AI agents to learn",
+   "source": "review"
+  },
+  {
+   "id": 164,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.8858695652173914,
+    0.7259615384615384,
+    0.9021739130434783
+   ],
+   "interactable": false,
+   "text": "Game AI, robotics,",
+   "source": "review"
+  },
+  {
+   "id": 165,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.9089673913043478,
+    0.6076923076923076,
+    0.9252717391304348
+   ],
+   "interactable": false,
+   "text": "optimal decision-making",
+   "source": "review"
+  },
+  {
+   "id": 166,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.9103260869565217,
+    0.7365384615384616,
+    0.9225543478260869
+   ],
+   "interactable": false,
+   "text": "autonomous control",
+   "source": "review"
+  },
+  {
+   "id": 167,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.9320652173913043,
+    0.5932692307692308,
+    0.9483695652173914
+   ],
+   "interactable": false,
+   "text": "through trial and error.",
+   "source": "review"
+  },
+  {
+   "id": 168,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.9334239130434783,
+    0.6721153846153847,
+    0.9483695652173914
+   ],
+   "interactable": false,
+   "text": "systems",
+   "source": "review"
+  },
+  {
+   "id": 169,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.6983695652173914,
+    0.7298076923076923,
+    0.7146739130434783
+   ],
+   "interactable": false,
+   "text": "Chatbots, machine",
    "source": "review"
   }
  ]

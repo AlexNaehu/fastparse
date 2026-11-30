@@ -16,6 +16,22 @@
    "deleted": 4,
    "retexted": 11,
    "added": 58
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 6,
+   "added": 0
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -56,7 +72,7 @@
     0.07608695652173914
    ],
    "interactable": true,
-   "text": "UFO",
+   "caption": "UFO",
    "source": "uia:MenuItem"
   },
   {
@@ -277,7 +293,7 @@
     0.11684782608695653
    ],
    "interactable": true,
-   "text": "Share",
+   "caption": "Share",
    "source": "uia:MenuItem"
   },
   {
@@ -661,7 +677,7 @@
     0.25
    ],
    "interactable": true,
-   "text": "Paragraph",
+   "caption": "Paragraph",
    "source": "uia:MenuItem"
   },
   {
@@ -674,7 +690,7 @@
     0.21603260869565216
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "uia:MenuItem"
   },
   {
@@ -700,7 +716,7 @@
     0.25
    ],
    "interactable": true,
-   "text": "Editing",
+   "caption": "Editing",
    "source": "uia:MenuItem"
   },
   {
@@ -854,7 +870,7 @@
     0.297554347826087
    ],
    "interactable": true,
-   "text": "Orientation",
+   "caption": "Orientation",
    "source": "uia:MenuItem"
   },
   {
@@ -1574,19 +1590,6 @@
    "id": 120,
    "type": "text",
    "bbox": [
-    0.28846153846153844,
-    0.970108695652174,
-    0.38653846153846155,
-    0.9809782608695652
-   ],
-   "interactable": false,
-   "text": "Text Predictions: On",
-   "source": "review"
-  },
-  {
-   "id": 121,
-   "type": "text",
-   "bbox": [
     0.45384615384615384,
     0.96875,
     0.5721153846153846,
@@ -1597,7 +1600,7 @@
    "source": "review"
   },
   {
-   "id": 122,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.9586538461538462,
@@ -1610,7 +1613,7 @@
    "source": "review"
   },
   {
-   "id": 123,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.6826923076923077,
@@ -1623,7 +1626,7 @@
    "source": "review"
   },
   {
-   "id": 124,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.6817307692307693,
@@ -1636,7 +1639,7 @@
    "source": "review"
   },
   {
-   "id": 125,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.6826923076923077,
@@ -1649,7 +1652,7 @@
    "source": "review"
   },
   {
-   "id": 126,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.6826923076923077,
@@ -1662,7 +1665,7 @@
    "source": "review"
   },
   {
-   "id": 127,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.6826923076923077,
@@ -1675,7 +1678,7 @@
    "source": "review"
   },
   {
-   "id": 128,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.6826923076923077,
@@ -1688,7 +1691,7 @@
    "source": "review"
   },
   {
-   "id": 129,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.6817307692307693,
@@ -1701,7 +1704,7 @@
    "source": "review"
   },
   {
-   "id": 130,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.6817307692307693,
@@ -1714,7 +1717,7 @@
    "source": "review"
   },
   {
-   "id": 131,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.6817307692307693,
@@ -1727,7 +1730,7 @@
    "source": "review"
   },
   {
-   "id": 132,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.6826923076923077,
@@ -1740,7 +1743,7 @@
    "source": "review"
   },
   {
-   "id": 133,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.6817307692307693,
@@ -1753,7 +1756,7 @@
    "source": "review"
   },
   {
-   "id": 134,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.6817307692307693,
@@ -1766,7 +1769,7 @@
    "source": "review"
   },
   {
-   "id": 135,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.6817307692307693,
@@ -1779,7 +1782,7 @@
    "source": "review"
   },
   {
-   "id": 136,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.6817307692307693,
@@ -1792,7 +1795,7 @@
    "source": "review"
   },
   {
-   "id": 137,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.6826923076923077,
@@ -1805,7 +1808,7 @@
    "source": "review"
   },
   {
-   "id": 138,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.6817307692307693,
@@ -1815,6 +1818,19 @@
    ],
    "interactable": false,
    "text": "camouflage, warning,",
+   "source": "review"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.698076923076923,
+    0.9497282608695652,
+    0.8115384615384615,
+    0.9605978260869565
+   ],
+   "interactable": false,
+   "text": "or mimicry. Found in",
    "source": "review"
   }
  ]

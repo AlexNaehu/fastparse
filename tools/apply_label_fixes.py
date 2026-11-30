@@ -1,16 +1,19 @@
 """Apply hand-review fixes to draft labels: delete wrong elements, correct text, add missing ones.
 
     python tools/apply_label_fixes.py data/labels/review.json
+    python tools/apply_label_fixes.py data/labels/review2.json --key review2   # a later review round
 
 The fixes file maps a screenshot id to
     {"verdict": "keep" | "fix" | "drop", "reason": "...",
      "delete": [element ids], "retext": {"<element id>": "visible text", or "" for none},
+     "to_caption": [element ids whose text is a name not drawn on screen: text moves to caption],
      "add": [{"type": ..., "interactable": ..., "bbox_px": [x1, y1, x2, y2], "text": ..., "caption": ...}]}
 "drop" removes the screenshot from the manifest and deletes its files. Added boxes are given in
 screenshot pixels and snapped to the element's visible edges (the pixels that differ from the box's
 border color), so a reviewer's slightly loose box becomes a tight one. Element ids are renumbered.
-Each label records what was changed in meta["review"]; a label that already has it is left alone,
-so reapplying the same fixes file changes nothing.
+Each label records what was changed in meta[<key>] (default "review"); a label that already has
+that key is left alone, so reapplying the same fixes file changes nothing. Use a new --key for each
+later review round.
 """
 from __future__ import annotations
 
@@ -44,15 +47,19 @@ def snap(img: np.ndarray, box: list[float], tol: int = 24) -> list[int]:
     return [x1 + xs.min(), y1 + ys.min(), x1 + xs.max() + 1, y1 + ys.max() + 1]
 
 
-def apply(label: ParseResult, fix: dict) -> dict:
-    img = np.asarray(Image.open(DATA / label.image).convert("RGB"))
+def apply(label: ParseResult, fix: dict, image: np.ndarray | None = None) -> dict:
+    img = image if image is not None else np.asarray(Image.open(DATA / label.image).convert("RGB"))
     gone = set(fix.get("delete", []))
     retext = {int(k): v for k, v in fix.get("retext", {}).items()}
+    to_caption = set(fix.get("to_caption", []))
     kept = [e for e in label.elements if e.id not in gone]
     deleted = len(label.elements) - len(kept)
     for e in kept:
         if e.id in retext:
             e.text = retext[e.id] or None  # "": the name is not rendered as text
+        if e.id in to_caption and e.text:
+            e.caption = e.caption or e.text  # the accessible name, not visible text
+            e.text = None
     for a in fix.get("add", []):
         x1, y1, x2, y2 = snap(img, a["bbox_px"])
         kept.append(Element(id=0, type=a["type"], interactable=bool(a["interactable"]),
@@ -62,12 +69,13 @@ def apply(label: ParseResult, fix: dict) -> dict:
         e.id = i
     label.elements = kept
     return {"verdict": fix["verdict"], "reason": fix.get("reason", ""), "deleted": deleted,
-            "retexted": len(retext), "added": len(fix.get("add", []))}
+            "retexted": len(retext), "to_caption": len(to_caption), "added": len(fix.get("add", []))}
 
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("fixes", type=Path)
+    ap.add_argument("--key", default="review", help="meta key recording this round (one per review round)")
     args = ap.parse_args()
     fixes = json.loads(args.fixes.read_text())
     manifest_path = DATA / "manifest.json"
@@ -85,11 +93,11 @@ def main() -> None:
             print(f"drop {entry['id']}: {fix.get('reason', '')}")
             continue
         label = ParseResult.load(label_path)
-        if "review" not in label.meta:
-            label.meta["review"] = r = apply(label, fix)
+        if args.key not in label.meta:
+            label.meta[args.key] = r = apply(label, fix)
             label.validate()
             label.save(label_path)
-            print(f"{fix['verdict']:4s} {entry['id']:40s} -{r['deleted']} ~{r['retexted']} +{r['added']}")
+            print(f"{fix['verdict']:4s} {entry['id']:40s} -{r['deleted']} ~{r['retexted']} >{r['to_caption']} +{r['added']}")
         keep.append(entry)
     manifest["images"] = keep
     manifest_path.write_text(json.dumps(manifest, indent=1))

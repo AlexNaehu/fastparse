@@ -6,6 +6,11 @@
     python tools/view_parses.py --parses runA/parses --parses runB/parses   # combine runs (later fill gaps)
 
     python tools/view_parses.py --split test                           # labels only (label review)
+    python tools/view_parses.py --parses ... --proposals data/labels/review2_proposed.json   # + Labels tab
+
+With --proposals, a Labels tab shows each proposed label change on the screenshot, grouped by category,
+to approve or reject; the page saves decisions in the browser and downloads the approved ones as a
+fixes file for tools/apply_label_fixes.py.
 
 Open the HTML file in a browser (no server needed). Each part is judged against the true labels it
 should match:
@@ -215,8 +220,40 @@ def screen_payload(s: Sample, label: ParseResult, pred: ParseResult | None, out_
     return item
 
 
+def fixes_payload(s: Sample, label: ParseResult, pred: ParseResult | None, changes: list[dict]) -> dict:
+    """Proposed label changes for one screenshot, plus OCR scores now vs. with all of them applied."""
+    import copy
+
+    from PIL import Image
+
+    from tools.apply_label_fixes import apply
+
+    out = {"changes": changes}
+    if pred is None or not changes:
+        return out
+    w, h = label.width, label.height
+    fix = {"verdict": "fix", "delete": [], "retext": {}, "to_caption": [], "add": []}
+    for c in changes:
+        if c["op"] in ("delete", "to_caption"):
+            fix[c["op"]].append(c["id"])
+        elif c["op"] == "retext":
+            fix["retext"][str(c["id"])] = c["text"]
+        elif c["op"] == "add":
+            b = c["bbox"]
+            fix["add"].append({"type": c.get("type", "text"), "interactable": c.get("inter", False), "text": c["text"],
+                               "bbox_px": [b[0] * w, b[1] * h, b[2] * w, b[3] * h]})
+    fixed = copy.deepcopy(label)
+    apply(fixed, fix, np.asarray(Image.open(s.image_path).convert("RGB")))
+    ocr_raw, _, _, _ = _stages(pred)
+    ocr = ParseResult([Element(i, "text", o["bbox"], False, text=o["text"]) for i, o in enumerate(ocr_raw)], w, h)
+    score = lambda lab, p: round(metrics.ocr_metrics([(lab, p)])["CER"], 4)  # noqa: E731
+    out["score"] = {"ocr_now": score(label, ocr), "ocr_fixed": score(fixed, ocr),
+                    "e2e_now": score(label, pred), "e2e_fixed": score(fixed, pred)}
+    return out
+
+
 def build(parses: list[Path] | Path | None, split: str, out: Path, manifest: Path = paths.DATA / "manifest.json",
-          limit: int | None = None) -> dict:
+          limit: int | None = None, proposals: Path | None = None) -> dict:
     dirs = [parses] if isinstance(parses, Path) else list(parses or [])
     found: dict[str, Path] = {}
     for d in dirs:  # later directories fill ids the earlier ones don't have
@@ -229,13 +266,20 @@ def build(parses: list[Path] | Path | None, split: str, out: Path, manifest: Pat
     if not samples:
         sys.exit(f"no labeled screenshots in split {split!r}" + (" with a parse" if dirs else ""))
     out.parent.mkdir(parents=True, exist_ok=True)
-    screens = [screen_payload(s, s.load_label(), ParseResult.load(found[s.id]) if dirs else None, out.parent.resolve())
-               for s in samples]
+    props = json.loads(Path(proposals).read_text()) if proposals else None
+    screens = []
+    for s in samples:
+        label, pred = s.load_label(), ParseResult.load(found[s.id]) if dirs else None
+        item = screen_payload(s, label, pred, out.parent.resolve())
+        if props is not None:
+            item["fixes"] = fixes_payload(s, label, pred, props["screens"].get(s.id, []))
+        screens.append(item)
     title = f"labels · {split}"
     if dirs:
         first = ParseResult.load(found[samples[0].id])
         title = f"{first.meta.get('pipeline', '?')} · " + " + ".join(Path(d).parent.name for d in dirs)
     data = {"title": title, "has_pred": bool(dirs), "screens": screens,
+            "fix_categories": props["categories"] if props else None,
             "colors": {k: "rgb(%d,%d,%d)" % c for k, c in COLORS.items()}}
     payload = json.dumps(data, separators=(",", ":")).replace("</", "<\\/")
     out.write_text(TEMPLATE.read_text().replace("/*__DATA__*/{}", payload))
@@ -249,10 +293,11 @@ def main() -> None:
     ap.add_argument("--split", default="test")
     ap.add_argument("--manifest", type=Path, default=paths.DATA / "manifest.json")
     ap.add_argument("--limit", type=int, default=None)
+    ap.add_argument("--proposals", type=Path, default=None, help="proposed label changes to review (adds a Labels tab)")
     ap.add_argument("--out", type=Path, default=None, help="default: next to the first parses dir, or results/label_viewer.html")
     args = ap.parse_args()
     out = args.out or (args.parses[0].parent / "viewer.html" if args.parses else paths.RESULTS / "label_viewer.html")
-    data = build(args.parses, args.split, out, args.manifest, args.limit)
+    data = build(args.parses, args.split, out, args.manifest, args.limit, args.proposals)
     print(f"{len(data['screens'])} screenshots -> {out.resolve()}")
 
 

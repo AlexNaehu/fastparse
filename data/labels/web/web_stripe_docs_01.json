@@ -13,6 +13,22 @@
    "deleted": 2,
    "retexted": 0,
    "added": 2
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 2,
+   "retexted": 0,
+   "to_caption": 42,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -51,7 +67,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Ask AI",
+   "caption": "Ask AI",
    "source": "dom:button"
   },
   {
@@ -64,7 +80,7 @@
     0.04667
    ],
    "interactable": true,
-   "text": "Create account",
+   "caption": "Create account",
    "source": "dom:a"
   },
   {
@@ -77,7 +93,7 @@
     0.05111
    ],
    "interactable": true,
-   "text": "Sign in",
+   "caption": "Sign in",
    "source": "dom:a"
   },
   {
@@ -90,7 +106,7 @@
     0.12333
    ],
    "interactable": true,
-   "text": "Get started",
+   "caption": "Get started",
    "source": "dom:a"
   },
   {
@@ -103,7 +119,7 @@
     0.12333
    ],
    "interactable": true,
-   "text": "Payments",
+   "caption": "Payments",
    "source": "dom:a"
   },
   {
@@ -116,7 +132,7 @@
     0.12333
    ],
    "interactable": true,
-   "text": "Revenue",
+   "caption": "Revenue",
    "source": "dom:a"
   },
   {
@@ -129,7 +145,7 @@
     0.12333
    ],
    "interactable": true,
-   "text": "Risk",
+   "caption": "Risk",
    "source": "dom:a"
   },
   {
@@ -142,7 +158,7 @@
     0.12333
    ],
    "interactable": true,
-   "text": "Data",
+   "caption": "Data",
    "source": "dom:a"
   },
   {
@@ -155,7 +171,7 @@
     0.12333
    ],
    "interactable": true,
-   "text": "Money management",
+   "caption": "Money management",
    "source": "dom:a"
   },
   {
@@ -168,7 +184,7 @@
     0.12333
    ],
    "interactable": true,
-   "text": "Stablecoins",
+   "caption": "Stablecoins",
    "source": "dom:a"
   },
   {
@@ -181,7 +197,7 @@
     0.12333
    ],
    "interactable": true,
-   "text": "Embedded finance",
+   "caption": "Embedded finance",
    "source": "dom:a"
   },
   {
@@ -194,7 +210,7 @@
     0.12333
    ],
    "interactable": true,
-   "text": "Developer resources",
+   "caption": "Developer resources",
    "source": "dom:a"
   },
   {
@@ -207,7 +223,7 @@
     0.11333
    ],
    "interactable": true,
-   "text": "APIs & SDKs",
+   "caption": "APIs & SDKs",
    "source": "dom:button"
   },
   {
@@ -220,7 +236,7 @@
     0.11333
    ],
    "interactable": true,
-   "text": "Help",
+   "caption": "Help",
    "source": "dom:button"
   },
   {
@@ -233,7 +249,7 @@
     0.19556
    ],
    "interactable": true,
-   "text": "Accept a payment",
+   "caption": "Accept a payment",
    "source": "dom:a"
   },
   {
@@ -246,7 +262,7 @@
     0.29889
    ],
    "interactable": true,
-   "text": "Overview",
+   "caption": "Overview",
    "source": "dom:a"
   },
   {
@@ -259,7 +275,7 @@
     0.33444
    ],
    "interactable": true,
-   "text": "Find your use case",
+   "caption": "Find your use case",
    "source": "dom:a"
   },
   {
@@ -272,7 +288,7 @@
     0.37
    ],
    "interactable": true,
-   "text": "Use Payment Links",
+   "caption": "Use Payment Links",
    "source": "dom:a"
   },
   {
@@ -285,7 +301,7 @@
     0.40556
    ],
    "interactable": true,
-   "text": "Build a payments page",
+   "caption": "Build a payments page",
    "source": "dom:a"
   },
   {
@@ -298,7 +314,7 @@
     0.44111
    ],
    "interactable": true,
-   "text": "Build an in-app integration",
+   "caption": "Build an in-app integration",
    "source": "dom:a"
   },
   {
@@ -311,7 +327,7 @@
     0.47667
    ],
    "interactable": true,
-   "text": "Use Managed Payments",
+   "caption": "Use Managed Payments",
    "source": "dom:a"
   },
   {
@@ -324,7 +340,7 @@
     0.51222
    ],
    "interactable": true,
-   "text": "Recurring payments",
+   "caption": "Recurring payments",
    "source": "dom:a"
   },
   {
@@ -337,7 +353,7 @@
     0.54778
    ],
    "interactable": true,
-   "text": "Process off-session payments",
+   "caption": "Process off-session payments",
    "source": "dom:a"
   },
   {
@@ -350,7 +366,7 @@
     0.58333
    ],
    "interactable": true,
-   "text": "Migrate legacy integrations",
+   "caption": "Migrate legacy integrations",
    "source": "dom:a"
   },
   {
@@ -363,7 +379,7 @@
     0.68667
    ],
    "interactable": true,
-   "text": "Overview",
+   "caption": "Overview",
    "source": "dom:a"
   },
   {
@@ -376,7 +392,7 @@
     0.72222
    ],
    "interactable": true,
-   "text": "How Terminal works",
+   "caption": "How Terminal works",
    "source": "dom:a"
   },
   {
@@ -389,7 +405,7 @@
     0.75778
    ],
    "interactable": true,
-   "text": "Availability",
+   "caption": "Availability",
    "source": "dom:a"
   },
   {
@@ -402,7 +418,7 @@
     0.79333
    ],
    "interactable": true,
-   "text": "Readers",
+   "caption": "Readers",
    "source": "dom:a"
   },
   {
@@ -415,7 +431,7 @@
     0.82889
    ],
    "interactable": true,
-   "text": "Encryption",
+   "caption": "Encryption",
    "source": "dom:a"
   },
   {
@@ -428,7 +444,7 @@
     0.86444
    ],
    "interactable": true,
-   "text": "Ready-made apps",
+   "caption": "Ready-made apps",
    "source": "dom:a"
   },
   {
@@ -441,7 +457,7 @@
     0.9
    ],
    "interactable": true,
-   "text": "Custom integration",
+   "caption": "Custom integration",
    "source": "dom:a"
   },
   {
@@ -454,7 +470,7 @@
     0.95111
    ],
    "interactable": true,
-   "text": "United States",
+   "caption": "United States",
    "source": "dom:button"
   },
   {
@@ -467,7 +483,7 @@
     0.98222
    ],
    "interactable": true,
-   "text": "English (United States)",
+   "caption": "English (United States)",
    "source": "dom:button"
   },
   {
@@ -492,7 +508,7 @@
     0.29446
    ],
    "interactable": true,
-   "text": "Ask about this page",
+   "caption": "Ask about this page",
    "source": "dom:button"
   },
   {
@@ -505,7 +521,7 @@
     0.29446
    ],
    "interactable": true,
-   "text": "Copy for LLM",
+   "caption": "Copy for LLM",
    "source": "dom:button"
   },
   {
@@ -518,7 +534,7 @@
     0.29444
    ],
    "interactable": true,
-   "text": "View as Markdown",
+   "caption": "View as Markdown",
    "source": "dom:button"
   },
   {
@@ -531,7 +547,7 @@
     0.29556
    ],
    "interactable": true,
-   "text": "Set up agent",
+   "caption": "Set up agent",
    "source": "dom:button"
   },
   {
@@ -544,7 +560,7 @@
     0.78222
    ],
    "interactable": true,
-   "text": "Most popular",
+   "caption": "Most popular",
    "source": "dom:tab"
   },
   {
@@ -557,7 +573,7 @@
     0.78222
    ],
    "interactable": true,
-   "text": "Online",
+   "caption": "Online",
    "source": "dom:tab"
   },
   {
@@ -570,7 +586,7 @@
     0.78222
    ],
    "interactable": true,
-   "text": "In-person",
+   "caption": "In-person",
    "source": "dom:tab"
   },
   {
@@ -583,7 +599,7 @@
     0.78222
    ],
    "interactable": true,
-   "text": "Subscriptions",
+   "caption": "Subscriptions",
    "source": "dom:tab"
   },
   {
@@ -596,7 +612,7 @@
     0.78222
    ],
    "interactable": true,
-   "text": "Invoicing",
+   "caption": "Invoicing",
    "source": "dom:tab"
   },
   {
@@ -703,19 +719,6 @@
    "type": "text",
    "bbox": [
     0.01944,
-    0.13889,
-    0.06433,
-    0.15778
-   ],
-   "interactable": false,
-   "text": "Overview",
-   "source": "dom:text"
-  },
-  {
-   "id": 54,
-   "type": "text",
-   "bbox": [
-    0.01944,
     0.17444,
     0.10038,
     0.19333
@@ -725,7 +728,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.01944,
@@ -738,7 +741,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.01944,
@@ -751,7 +754,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.01944,
@@ -764,7 +767,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.01944,
@@ -777,7 +780,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.01944,
@@ -790,7 +793,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.01944,
@@ -803,7 +806,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.01944,
@@ -816,7 +819,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.01944,
@@ -829,7 +832,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.01944,
@@ -842,7 +845,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.01944,
@@ -855,7 +858,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.01944,
@@ -868,7 +871,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.01944,
@@ -881,7 +884,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.01944,
@@ -894,7 +897,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.01944,
@@ -907,7 +910,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.01944,
@@ -920,7 +923,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.01944,
@@ -933,7 +936,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.025,
@@ -946,7 +949,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.025,
@@ -959,7 +962,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.08644,
@@ -972,7 +975,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.14931,
@@ -985,7 +988,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.20605,
@@ -998,7 +1001,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.22778,
@@ -1011,7 +1014,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.22778,
@@ -1024,7 +1027,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.22778,
@@ -1037,7 +1040,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.22778,
@@ -1050,7 +1053,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.22778,
@@ -1063,7 +1066,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.22778,
@@ -1076,20 +1079,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
-   "type": "text",
-   "bbox": [
-    0.22778,
-    0.53889,
-    0.3238,
-    0.55889
-   ],
-   "interactable": false,
-   "text": "Find your use case",
-   "source": "dom:text"
-  },
-  {
-   "id": 83,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.22778,
@@ -1102,7 +1092,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.22778,
@@ -1115,7 +1105,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.2375,
@@ -1128,7 +1118,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.24097,
@@ -1141,7 +1131,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.24097,
@@ -1154,7 +1144,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.24097,
@@ -1167,7 +1157,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.24262,
@@ -1180,7 +1170,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.28111,
@@ -1193,7 +1183,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.31416,
@@ -1206,7 +1196,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.35132,
@@ -1219,7 +1209,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.36179,
@@ -1232,7 +1222,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.39289,
@@ -1245,7 +1235,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.42276,
@@ -1258,7 +1248,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.42847,
@@ -1271,7 +1261,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.44259,
@@ -1284,7 +1274,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.46455,
@@ -1297,7 +1287,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.49097,
@@ -1310,7 +1300,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.49097,
@@ -1323,7 +1313,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.49097,
@@ -1336,7 +1326,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.51821,
@@ -1349,7 +1339,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.52454,
@@ -1362,7 +1352,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.55332,
@@ -1375,7 +1365,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.56867,
@@ -1388,7 +1378,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.57095,
@@ -1401,7 +1391,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.85374,
@@ -1414,7 +1404,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.86445,
@@ -1427,7 +1417,7 @@
    "source": "dom:text"
   },
   {
-   "id": 109,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.94608,
@@ -1440,7 +1430,7 @@
    "source": "dom:text"
   },
   {
-   "id": 110,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.95051,
@@ -1453,7 +1443,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
+   "id": 109,
    "type": "link",
    "bbox": [
     0.22847222222222222,
@@ -1462,11 +1452,11 @@
     0.5588888888888889
    ],
    "interactable": true,
-   "text": "Find your use case",
+   "caption": "Find your use case",
    "source": "review"
   },
   {
-   "id": 112,
+   "id": 110,
    "type": "link",
    "bbox": [
     0.019791666666666666,
@@ -1475,7 +1465,33 @@
     0.155
    ],
    "interactable": true,
+   "caption": "Overview",
+   "source": "review"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.019791666666666666,
+    0.14222222222222222,
+    0.0642361111111111,
+    0.155
+   ],
+   "interactable": false,
    "text": "Overview",
+   "source": "review"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.22847222222222222,
+    0.5422222222222223,
+    0.3236111111111111,
+    0.5588888888888889
+   ],
+   "interactable": false,
+   "text": "Find your use case",
    "source": "review"
   }
  ]

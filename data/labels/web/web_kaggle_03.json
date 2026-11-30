@@ -13,6 +13,30 @@
    "deleted": 7,
    "retexted": 0,
    "added": 10
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 24,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -39,7 +63,7 @@
     0.12
    ],
    "interactable": true,
-   "text": "Create",
+   "caption": "Create",
    "source": "dom:button"
   },
   {
@@ -52,7 +76,7 @@
     0.18667
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:link"
   },
   {
@@ -65,7 +89,7 @@
     0.23556
    ],
    "interactable": true,
-   "text": "Competitions",
+   "caption": "Competitions",
    "source": "dom:link"
   },
   {
@@ -78,7 +102,7 @@
     0.28444
    ],
    "interactable": true,
-   "text": "Benchmarks",
+   "caption": "Benchmarks",
    "source": "dom:link"
   },
   {
@@ -91,7 +115,7 @@
     0.33333
    ],
    "interactable": true,
-   "text": "Arenas",
+   "caption": "Arenas",
    "source": "dom:link"
   },
   {
@@ -104,7 +128,7 @@
     0.38222
    ],
    "interactable": true,
-   "text": "Game Arena",
+   "caption": "Game Arena",
    "source": "dom:link"
   },
   {
@@ -117,7 +141,7 @@
     0.43111
    ],
    "interactable": true,
-   "text": "Data Hub",
+   "caption": "Data Hub",
    "source": "dom:link"
   },
   {
@@ -130,7 +154,7 @@
     0.48
    ],
    "interactable": true,
-   "text": "More",
+   "caption": "More",
    "source": "dom:link"
   },
   {
@@ -156,7 +180,7 @@
     0.06
    ],
    "interactable": true,
-   "text": "Login",
+   "caption": "Login",
    "source": "dom:a"
   },
   {
@@ -169,7 +193,7 @@
     0.06
    ],
    "interactable": true,
-   "text": "Sign Up",
+   "caption": "Sign Up",
    "source": "dom:a"
   },
   {
@@ -182,7 +206,7 @@
     0.98667
    ],
    "interactable": true,
-   "text": "Learn more",
+   "caption": "Learn more",
    "source": "dom:a"
   },
   {
@@ -195,7 +219,7 @@
     0.28035
    ],
    "interactable": true,
-   "text": "Documentation",
+   "caption": "Documentation",
    "source": "dom:a"
   },
   {
@@ -208,7 +232,7 @@
     0.3559
    ],
    "interactable": true,
-   "text": "New Notebook",
+   "caption": "New Notebook",
    "source": "dom:button"
   },
   {
@@ -234,7 +258,7 @@
     0.54222
    ],
    "interactable": true,
-   "text": "Filters",
+   "caption": "Filters",
    "source": "dom:button"
   },
   {
@@ -247,7 +271,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "All notebooks",
+   "caption": "All notebooks",
    "source": "dom:checkbox"
   },
   {
@@ -260,7 +284,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "Recently Viewed",
+   "caption": "Recently Viewed",
    "source": "dom:checkbox"
   },
   {
@@ -273,7 +297,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "Package",
+   "caption": "Package",
    "source": "dom:checkbox"
   },
   {
@@ -286,7 +310,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "Python",
+   "caption": "Python",
    "source": "dom:checkbox"
   },
   {
@@ -299,7 +323,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "R",
+   "caption": "R",
    "source": "dom:checkbox"
   },
   {
@@ -312,7 +336,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "Beginner",
+   "caption": "Beginner",
    "source": "dom:checkbox"
   },
   {
@@ -325,7 +349,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "NLP",
+   "caption": "NLP",
    "source": "dom:checkbox"
   },
   {
@@ -338,7 +362,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "Random Forest",
+   "caption": "Random Forest",
    "source": "dom:checkbox"
   },
   {
@@ -351,7 +375,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "GPU",
+   "caption": "GPU",
    "source": "dom:checkbox"
   },
   {
@@ -364,7 +388,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "TPU",
+   "caption": "TPU",
    "source": "dom:checkbox"
   },
   {
@@ -377,7 +401,7 @@
     0.71333
    ],
    "interactable": true,
-   "text": "See all (628)",
+   "caption": "See all (628)",
    "source": "dom:button"
   },
   {
@@ -996,19 +1020,6 @@
   },
   {
    "id": 76,
-   "type": "text",
-   "bbox": [
-    0.94079,
-    0.96556,
-    0.98333,
-    0.98222
-   ],
-   "interactable": false,
-   "text": "OK, Got it.",
-   "source": "dom:text"
-  },
-  {
-   "id": 77,
    "type": "button",
    "bbox": [
     0.9409722222222222,
@@ -1017,11 +1028,11 @@
     0.9805555555555555
    ],
    "interactable": true,
-   "text": "OK, Got it.",
+   "caption": "OK, Got it.",
    "source": "review"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "icon",
    "bbox": [
     0.019097222222222224,
@@ -1034,7 +1045,7 @@
    "source": "review"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "icon",
    "bbox": [
     0.14791666666666667,
@@ -1047,7 +1058,7 @@
    "source": "review"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "icon",
    "bbox": [
     0.14791666666666667,
@@ -1060,7 +1071,7 @@
    "source": "review"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "icon",
    "bbox": [
     0.36215277777777777,
@@ -1073,7 +1084,7 @@
    "source": "review"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "icon",
    "bbox": [
     0.5552083333333333,
@@ -1086,7 +1097,7 @@
    "source": "review"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "icon",
    "bbox": [
     0.7482638888888888,
@@ -1099,7 +1110,7 @@
    "source": "review"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "icon",
    "bbox": [
     0.9413194444444445,
@@ -1112,7 +1123,7 @@
    "source": "review"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "icon",
    "bbox": [
     0.228125,
@@ -1125,7 +1136,7 @@
    "source": "review"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "icon",
    "bbox": [
     0.22881944444444444,
@@ -1135,6 +1146,19 @@
    ],
    "interactable": false,
    "caption": "search",
+   "source": "review"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.9409722222222222,
+    0.9683333333333334,
+    0.9829861111111111,
+    0.9805555555555555
+   ],
+   "interactable": false,
+   "text": "OK, Got it.",
    "source": "review"
   }
  ]

@@ -13,6 +13,30 @@
    "deleted": 12,
    "retexted": 2,
    "added": 0
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 21,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -27,7 +51,7 @@
     0.04833
    ],
    "interactable": true,
-   "text": "Observable",
+   "caption": "Observable",
    "source": "dom:a"
   },
   {
@@ -40,7 +64,7 @@
     0.04833
    ],
    "interactable": true,
-   "text": "Sign up",
+   "caption": "Sign up",
    "source": "dom:button"
   },
   {
@@ -89,7 +113,7 @@
     0.19889
    ],
    "interactable": true,
-   "text": "Trending",
+   "caption": "Trending",
    "source": "dom:a"
   },
   {
@@ -102,7 +126,7 @@
     0.19889
    ],
    "interactable": true,
-   "text": "Recent",
+   "caption": "Recent",
    "source": "dom:a"
   },
   {
@@ -115,7 +139,7 @@
     0.19889
    ],
    "interactable": true,
-   "text": "Top",
+   "caption": "Top",
    "source": "dom:a"
   },
   {
@@ -128,7 +152,7 @@
     0.19889
    ],
    "interactable": true,
-   "text": "Authors",
+   "caption": "Authors",
    "source": "dom:a"
   },
   {
@@ -141,7 +165,7 @@
     0.19889
    ],
    "interactable": true,
-   "text": "Collections",
+   "caption": "Collections",
    "source": "dom:a"
   },
   {
@@ -154,7 +178,7 @@
     0.2
    ],
    "interactable": true,
-   "text": "None",
+   "caption": "None",
    "source": "dom:button"
   },
   {
@@ -167,7 +191,7 @@
     0.2
    ],
    "interactable": true,
-   "text": "Trending",
+   "caption": "Trending",
    "source": "dom:button"
   },
   {
@@ -205,7 +229,7 @@
     0.45722
    ],
    "interactable": true,
-   "text": "Geodesics with Obstacles",
+   "caption": "Geodesics with Obstacles",
    "source": "dom:a"
   },
   {
@@ -218,7 +242,7 @@
     0.47722
    ],
    "interactable": true,
-   "text": "Christophe Yamahata",
+   "caption": "Christophe Yamahata",
    "source": "dom:a"
   },
   {
@@ -243,7 +267,7 @@
     0.45722
    ],
    "interactable": true,
-   "text": "React",
+   "caption": "React",
    "source": "dom:a"
   },
   {
@@ -294,7 +318,7 @@
     0.45722
    ],
    "interactable": true,
-   "text": "Themes",
+   "caption": "Themes",
    "source": "dom:a"
   },
   {
@@ -345,7 +369,7 @@
     0.45722
    ],
    "interactable": true,
-   "text": "Equal-area polyhedral globes",
+   "caption": "Equal-area polyhedral globes",
    "source": "dom:a"
   },
   {
@@ -383,7 +407,7 @@
     0.71667
    ],
    "interactable": true,
-   "text": "3-Digit Hex",
+   "caption": "3-Digit Hex",
    "source": "dom:a"
   },
   {
@@ -421,7 +445,7 @@
     0.71667
    ],
    "interactable": true,
-   "text": "Day 27: New tool",
+   "caption": "Day 27: New tool",
    "source": "dom:a"
   },
   {
@@ -459,7 +483,7 @@
     0.71667
    ],
    "interactable": true,
-   "text": "Overlapping bars",
+   "caption": "Overlapping bars",
    "source": "dom:a"
   },
   {
@@ -497,7 +521,7 @@
     0.71667
    ],
    "interactable": true,
-   "text": "Bertin unfolded",
+   "caption": "Bertin unfolded",
    "source": "dom:a"
   },
   {
@@ -535,7 +559,7 @@
     0.97611
    ],
    "interactable": true,
-   "text": "OEIS A279212",
+   "caption": "OEIS A279212",
    "source": "dom:a"
   },
   {
@@ -573,7 +597,7 @@
     0.97611
    ],
    "interactable": true,
-   "text": "Logarithmic horn chart",
+   "caption": "Logarithmic horn chart",
    "source": "dom:a"
   },
   {
@@ -611,7 +635,7 @@
     0.97611
    ],
    "interactable": true,
-   "text": "Lucide",
+   "caption": "Lucide",
    "source": "dom:a"
   },
   {
@@ -662,7 +686,7 @@
     0.97611
    ],
    "interactable": true,
-   "text": "How dirty is the air in every Euro...",
+   "caption": "How dirty is the air in every Euro...",
    "source": "dom:a"
   },
   {
@@ -1082,19 +1106,6 @@
    "type": "text",
    "bbox": [
     0.21389,
-    0.45944,
-    0.32937,
-    0.47611
-   ],
-   "interactable": false,
-   "text": "Christophe Yamahata Nov 29",
-   "source": "dom:text"
-  },
-  {
-   "id": 85,
-   "type": "text",
-   "bbox": [
-    0.21389,
     0.71889,
     0.26432,
     0.73556
@@ -1104,7 +1115,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.21389,
@@ -1117,7 +1128,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.25931,
@@ -1130,7 +1141,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.2766,
@@ -1143,7 +1154,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.27682,
@@ -1156,7 +1167,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.30347,
@@ -1169,7 +1180,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.34187,
@@ -1182,7 +1193,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.35567,
@@ -1195,7 +1206,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.39722,
@@ -1208,7 +1219,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.39722,
@@ -1221,7 +1232,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.39722,
@@ -1234,7 +1245,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.40426,
@@ -1247,7 +1258,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.41111,
@@ -1260,7 +1271,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.41111,
@@ -1273,7 +1284,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.425,
@@ -1286,7 +1297,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.48468,
@@ -1299,7 +1310,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.50139,
@@ -1312,7 +1323,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.50381,
@@ -1325,7 +1336,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.5195,
@@ -1338,7 +1349,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.52133,
@@ -1351,7 +1362,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.52141,
@@ -1364,7 +1375,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.58664,
@@ -1377,7 +1388,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.59444,
@@ -1390,7 +1401,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.59444,
@@ -1403,7 +1414,7 @@
    "source": "dom:text"
   },
   {
-   "id": 109,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.59444,
@@ -1416,7 +1427,7 @@
    "source": "dom:text"
   },
   {
-   "id": 110,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.60833,
@@ -1429,7 +1440,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.61751,
@@ -1442,7 +1453,7 @@
    "source": "dom:text"
   },
   {
-   "id": 112,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.62222,
@@ -1455,7 +1466,7 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
+   "id": 112,
    "type": "text",
    "bbox": [
     0.62222,
@@ -1468,7 +1479,7 @@
    "source": "dom:text"
   },
   {
-   "id": 114,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.70457,
@@ -1481,7 +1492,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.71863,
@@ -1494,7 +1505,7 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.71885,
@@ -1507,7 +1518,7 @@
    "source": "dom:text"
   },
   {
-   "id": 117,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.73649,
@@ -1520,7 +1531,7 @@
    "source": "dom:text"
   },
   {
-   "id": 118,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.79167,
@@ -1533,7 +1544,7 @@
    "source": "dom:text"
   },
   {
-   "id": 119,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.79167,
@@ -1546,7 +1557,7 @@
    "source": "dom:text"
   },
   {
-   "id": 120,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.79167,
@@ -1559,7 +1570,7 @@
    "source": "dom:text"
   },
   {
-   "id": 121,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.80556,
@@ -1572,7 +1583,7 @@
    "source": "dom:text"
   },
   {
-   "id": 122,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.80556,
@@ -1585,7 +1596,7 @@
    "source": "dom:text"
   },
   {
-   "id": 123,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.80556,
@@ -1598,7 +1609,7 @@
    "source": "dom:text"
   },
   {
-   "id": 124,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.85811,
@@ -1611,7 +1622,7 @@
    "source": "dom:text"
   },
   {
-   "id": 125,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.87921,
@@ -1624,7 +1635,7 @@
    "source": "dom:text"
   },
   {
-   "id": 126,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.89647,
@@ -1637,7 +1648,7 @@
    "source": "dom:text"
   },
   {
-   "id": 127,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.90777,
@@ -1650,7 +1661,7 @@
    "source": "dom:text"
   },
   {
-   "id": 128,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.92552,
@@ -1663,7 +1674,7 @@
    "source": "dom:text"
   },
   {
-   "id": 129,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.93647,
@@ -1674,6 +1685,32 @@
    "interactable": false,
    "text": "Sign up",
    "source": "dom:text"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.2142361111111111,
+    0.4633333333333333,
+    0.32916666666666666,
+    0.4761111111111111
+   ],
+   "interactable": false,
+   "text": "Christophe Yamahata Nov 29",
+   "source": "review"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.6052083333333333,
+    0.25555555555555554,
+    0.6517361111111111,
+    0.27055555555555555
+   ],
+   "interactable": false,
+   "text": "Themes",
+   "source": "review"
   }
  ]
 }

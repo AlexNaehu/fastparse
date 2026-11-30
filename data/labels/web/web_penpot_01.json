@@ -13,6 +13,30 @@
    "deleted": 4,
    "retexted": 1,
    "added": 21
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 2,
+   "retexted": 0,
+   "to_caption": 10,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 3,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -39,7 +63,7 @@
     0.07111
    ],
    "interactable": true,
-   "text": "Pricing",
+   "caption": "Pricing",
    "source": "dom:a"
   },
   {
@@ -52,7 +76,7 @@
     0.07111
    ],
    "interactable": true,
-   "text": "Log In",
+   "caption": "Log In",
    "source": "dom:a"
   },
   {
@@ -65,7 +89,7 @@
     0.07222
    ],
    "interactable": true,
-   "text": "Sign up for free",
+   "caption": "Sign up for free",
    "source": "dom:a"
   },
   {
@@ -78,7 +102,7 @@
     0.07111
    ],
    "interactable": true,
-   "text": "Contact Sales",
+   "caption": "Contact Sales",
    "source": "dom:a"
   },
   {
@@ -91,7 +115,7 @@
     0.19889
    ],
    "interactable": true,
-   "text": "Any agent can design in Penpot. Try our open MCP Server",
+   "caption": "Any agent can design in Penpot. Try our open MCP Server",
    "source": "dom:a"
   },
   {
@@ -104,7 +128,7 @@
     0.18778
    ],
    "interactable": true,
-   "text": "Try our open MCP Server",
+   "caption": "Try our open MCP Server",
    "source": "dom:a"
   },
   {
@@ -117,7 +141,7 @@
     0.61976
    ],
    "interactable": true,
-   "text": "Sign up, it's free",
+   "caption": "Sign up, it's free",
    "source": "dom:a"
   },
   {
@@ -130,7 +154,7 @@
     0.62087
    ],
    "interactable": true,
-   "text": "Self-host install",
+   "caption": "Self-host install",
    "source": "dom:a"
   },
   {
@@ -143,7 +167,7 @@
     0.93778
    ],
    "interactable": true,
-   "text": "Cookie Policy",
+   "caption": "Cookie Policy",
    "source": "dom:a"
   },
   {
@@ -156,7 +180,7 @@
     0.93833
    ],
    "interactable": true,
-   "text": "Accept all",
+   "caption": "Accept all",
    "source": "dom:button"
   },
   {
@@ -169,7 +193,7 @@
     0.93833
    ],
    "interactable": true,
-   "text": "Reject all",
+   "caption": "Reject all",
    "source": "dom:button"
   },
   {
@@ -182,7 +206,7 @@
     0.93833
    ],
    "interactable": true,
-   "text": "Customize cookies",
+   "caption": "Customize cookies",
    "source": "dom:button"
   },
   {
@@ -304,32 +328,6 @@
    "id": 22,
    "type": "text",
    "bbox": [
-    0.34886,
-    0.03333,
-    0.405,
-    0.05444
-   ],
-   "interactable": false,
-   "text": "Resources",
-   "source": "dom:text"
-  },
-  {
-   "id": 23,
-   "type": "text",
-   "bbox": [
-    0.36615,
-    0.17222,
-    0.60074,
-    0.18778
-   ],
-   "interactable": false,
-   "text": "Any agent can design in Penpot. Try our open MCP Server",
-   "source": "dom:text"
-  },
-  {
-   "id": 24,
-   "type": "text",
-   "bbox": [
     0.38793,
     0.49087,
     0.61206,
@@ -340,7 +338,7 @@
    "source": "dom:text"
   },
   {
-   "id": 25,
+   "id": 23,
    "type": "text",
    "bbox": [
     0.39306,
@@ -353,7 +351,7 @@
    "source": "dom:text"
   },
   {
-   "id": 26,
+   "id": 24,
    "type": "text",
    "bbox": [
     0.44667,
@@ -366,7 +364,7 @@
    "source": "dom:text"
   },
   {
-   "id": 27,
+   "id": 25,
    "type": "text",
    "bbox": [
     0.51812,
@@ -379,7 +377,7 @@
    "source": "dom:text"
   },
   {
-   "id": 28,
+   "id": 26,
    "type": "text",
    "bbox": [
     0.63063,
@@ -392,7 +390,7 @@
    "source": "dom:text"
   },
   {
-   "id": 29,
+   "id": 27,
    "type": "text",
    "bbox": [
     0.67478,
@@ -405,7 +403,7 @@
    "source": "dom:text"
   },
   {
-   "id": 30,
+   "id": 28,
    "type": "text",
    "bbox": [
     0.72401,
@@ -418,7 +416,7 @@
    "source": "dom:text"
   },
   {
-   "id": 31,
+   "id": 29,
    "type": "text",
    "bbox": [
     0.74457,
@@ -431,7 +429,7 @@
    "source": "dom:text"
   },
   {
-   "id": 32,
+   "id": 30,
    "type": "text",
    "bbox": [
     0.81364,
@@ -444,7 +442,7 @@
    "source": "dom:text"
   },
   {
-   "id": 33,
+   "id": 31,
    "type": "text",
    "bbox": [
     0.87414,
@@ -457,7 +455,7 @@
    "source": "dom:text"
   },
   {
-   "id": 34,
+   "id": 32,
    "type": "button",
    "bbox": [
     0.171875,
@@ -466,11 +464,11 @@
     0.050555555555555555
    ],
    "interactable": true,
-   "text": "Product",
+   "caption": "Product",
    "source": "review"
   },
   {
-   "id": 35,
+   "id": 33,
    "type": "button",
    "bbox": [
     0.2503472222222222,
@@ -479,11 +477,11 @@
     0.05388888888888889
    ],
    "interactable": true,
-   "text": "Community",
+   "caption": "Community",
    "source": "review"
   },
   {
-   "id": 36,
+   "id": 34,
    "type": "button",
    "bbox": [
     0.34965277777777776,
@@ -492,11 +490,11 @@
     0.050555555555555555
    ],
    "interactable": true,
-   "text": "Resources",
+   "caption": "Resources",
    "source": "review"
   },
   {
-   "id": 37,
+   "id": 35,
    "type": "icon",
    "bbox": [
     0.22465277777777778,
@@ -509,7 +507,7 @@
    "source": "review"
   },
   {
-   "id": 38,
+   "id": 36,
    "type": "icon",
    "bbox": [
     0.2520833333333333,
@@ -522,7 +520,7 @@
    "source": "review"
   },
   {
-   "id": 39,
+   "id": 37,
    "type": "icon",
    "bbox": [
     0.4496527777777778,
@@ -535,7 +533,7 @@
    "source": "review"
   },
   {
-   "id": 40,
+   "id": 38,
    "type": "icon",
    "bbox": [
     0.81875,
@@ -548,7 +546,7 @@
    "source": "review"
   },
   {
-   "id": 41,
+   "id": 39,
    "type": "icon",
    "bbox": [
     0.8420138888888888,
@@ -561,7 +559,7 @@
    "source": "review"
   },
   {
-   "id": 42,
+   "id": 40,
    "type": "icon",
    "bbox": [
     0.86875,
@@ -574,7 +572,7 @@
    "source": "review"
   },
   {
-   "id": 43,
+   "id": 41,
    "type": "icon",
    "bbox": [
     0.1111111111111111,
@@ -587,7 +585,7 @@
    "source": "review"
   },
   {
-   "id": 44,
+   "id": 42,
    "type": "text",
    "bbox": [
     0.1361111111111111,
@@ -600,7 +598,7 @@
    "source": "review"
   },
   {
-   "id": 45,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.1361111111111111,
@@ -613,7 +611,7 @@
    "source": "review"
   },
   {
-   "id": 46,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.3326388888888889,
@@ -626,7 +624,7 @@
    "source": "review"
   },
   {
-   "id": 47,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.5065972222222223,
@@ -639,7 +637,7 @@
    "source": "review"
   },
   {
-   "id": 48,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.5059027777777778,
@@ -652,7 +650,7 @@
    "source": "review"
   },
   {
-   "id": 49,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.7288194444444445,
@@ -665,7 +663,7 @@
    "source": "review"
   },
   {
-   "id": 50,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.7663194444444444,
@@ -678,7 +676,7 @@
    "source": "review"
   },
   {
-   "id": 51,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.7295138888888889,
@@ -691,7 +689,7 @@
    "source": "review"
   },
   {
-   "id": 52,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.7840277777777778,
@@ -704,7 +702,7 @@
    "source": "review"
   },
   {
-   "id": 53,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.8430555555555556,
@@ -717,7 +715,7 @@
    "source": "review"
   },
   {
-   "id": 54,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.12395833333333334,
@@ -727,6 +725,32 @@
    ],
    "interactable": false,
    "text": "Page",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.34965277777777776,
+    0.03777777777777778,
+    0.4045138888888889,
+    0.050555555555555555
+   ],
+   "interactable": false,
+   "text": "Resources",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.3663194444444444,
+    0.17444444444444446,
+    0.6010416666666667,
+    0.18777777777777777
+   ],
+   "interactable": false,
+   "text": "Any agent can design in Penpot. Try our open MCP Server",
    "source": "review"
   }
  ]

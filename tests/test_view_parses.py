@@ -137,3 +137,36 @@ def test_old_parse_without_stages_and_combined_runs(split):
     (s,) = _payload(out.read_text())["screens"]
     assert not s["merge"]["stats"]["stages_recorded"]
     assert len(s["ocr"]["items"]) == 2 and len(s["detector"]["boxes"]) == 3
+
+
+def test_label_proposals_tab_and_apply(split, tmp_path):
+    """Proposals reach the page with before/after OCR scores, and the fix tool applies each op."""
+    import numpy as np
+
+    from tools.apply_label_fixes import apply
+
+    tmp, manifest = split
+    props = {"categories": {"hidden_name": {"title": "t", "explain": "e"}}, "screens": {"s1": [
+        {"cid": "s1#0", "op": "delete", "id": 2, "category": "collapsed_box", "reason": "r",
+         "was": {"type": "text", "inter": False, "text": "Inbox", "caption": None, "bbox": TITLE}},
+        {"cid": "s1#1", "op": "to_caption", "id": 0, "category": "hidden_name", "reason": "r",
+         "was": {"type": "button", "inter": True, "text": "Send", "caption": None, "bbox": SEND}}]}}
+    pp = tmp / "props.json"
+    pp.write_text(json.dumps(props))
+    out = tmp / "run" / "v.html"
+    view_parses.build(tmp / "run" / "parses", "test", out, manifest, proposals=pp)
+    data = _payload(out.read_text())
+    (s,) = data["screens"]
+    assert data["fix_categories"] and [c["cid"] for c in s["fixes"]["changes"]] == ["s1#0", "s1#1"]
+    sc = s["fixes"]["score"]
+    assert sc["ocr_fixed"] != sc["ocr_now"]  # dropping the missed "Inbox" and the found "Send" changes CER
+
+    label = ParseResult.load(tmp / "labels" / "s1.json")
+    img = np.zeros((100, 200, 3), np.uint8)
+    r = apply(label, {"verdict": "fix", "delete": [2], "to_caption": [0], "retext": {"1": "Cancel!"},
+                      "add": [{"type": "text", "interactable": False, "text": "New", "bbox_px": [10, 80, 40, 90]}]}, img)
+    els = {e.text or e.caption: e for e in label.elements}
+    assert r["deleted"] == 1 and r["to_caption"] == 1 and r["added"] == 1
+    assert els["Send"].text is None and els["Send"].caption == "Send"
+    assert "Inbox" not in els and "Cancel!" in els and els["New"].text == "New"
+    assert [e.id for e in label.elements] == list(range(len(label.elements)))  # renumbered

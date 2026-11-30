@@ -13,6 +13,14 @@
    "deleted": 2,
    "retexted": 0,
    "added": 21
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 26,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -39,7 +47,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:a"
   },
   {
@@ -52,7 +60,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Contact",
+   "caption": "Contact",
    "source": "dom:a"
   },
   {
@@ -77,7 +85,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "3",
+   "caption": "3",
    "source": "dom:a"
   },
   {
@@ -90,7 +98,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "15",
+   "caption": "15",
    "source": "dom:a"
   },
   {
@@ -127,7 +135,7 @@
     0.06333
    ],
    "interactable": true,
-   "text": "AdminLTE 3",
+   "caption": "AdminLTE 3",
    "source": "dom:a"
   },
   {
@@ -140,7 +148,7 @@
     0.11333
    ],
    "interactable": true,
-   "text": "Alexander Pierce",
+   "caption": "Alexander Pierce",
    "source": "dom:a"
   },
   {
@@ -153,7 +161,7 @@
     0.19778
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:input"
   },
   {
@@ -178,7 +186,7 @@
     0.25111
    ],
    "interactable": true,
-   "text": "Dashboard",
+   "caption": "Dashboard",
    "source": "dom:a"
   },
   {
@@ -191,7 +199,7 @@
     0.2991
    ],
    "interactable": true,
-   "text": "Dashboard v1",
+   "caption": "Dashboard v1",
    "source": "dom:a"
   },
   {
@@ -204,7 +212,7 @@
     0.34708
    ],
    "interactable": true,
-   "text": "Dashboard v2",
+   "caption": "Dashboard v2",
    "source": "dom:a"
   },
   {
@@ -217,7 +225,7 @@
     0.39507
    ],
    "interactable": true,
-   "text": "Dashboard v3",
+   "caption": "Dashboard v3",
    "source": "dom:a"
   },
   {
@@ -254,7 +262,7 @@
     0.53903
    ],
    "interactable": true,
-   "text": "Charts",
+   "caption": "Charts",
    "source": "dom:a"
   },
   {
@@ -267,7 +275,7 @@
     0.58701
    ],
    "interactable": true,
-   "text": "UI Elements",
+   "caption": "UI Elements",
    "source": "dom:a"
   },
   {
@@ -280,7 +288,7 @@
     0.635
    ],
    "interactable": true,
-   "text": "Forms",
+   "caption": "Forms",
    "source": "dom:a"
   },
   {
@@ -293,7 +301,7 @@
     0.68299
    ],
    "interactable": true,
-   "text": "Tables",
+   "caption": "Tables",
    "source": "dom:a"
   },
   {
@@ -318,7 +326,7 @@
     0.82075
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "dom:a"
   },
   {
@@ -331,7 +339,7 @@
     0.86873
    ],
    "interactable": true,
-   "text": "Kanban Board",
+   "caption": "Kanban Board",
    "source": "dom:a"
   },
   {
@@ -344,7 +352,7 @@
     0.91672
    ],
    "interactable": true,
-   "text": "Mailbox",
+   "caption": "Mailbox",
    "source": "dom:a"
   },
   {
@@ -357,7 +365,7 @@
     0.9647
    ],
    "interactable": true,
-   "text": "Pages",
+   "caption": "Pages",
    "source": "dom:a"
   },
   {
@@ -370,7 +378,7 @@
     1
    ],
    "interactable": true,
-   "text": "Extras",
+   "caption": "Extras",
    "source": "dom:a"
   },
   {
@@ -396,7 +404,7 @@
     0.30198
    ],
    "interactable": true,
-   "text": "More info",
+   "caption": "More info",
    "source": "dom:a"
   },
   {
@@ -409,7 +417,7 @@
     0.30198
    ],
    "interactable": true,
-   "text": "More info",
+   "caption": "More info",
    "source": "dom:a"
   },
   {
@@ -422,7 +430,7 @@
     0.30198
    ],
    "interactable": true,
-   "text": "More info",
+   "caption": "More info",
    "source": "dom:a"
   },
   {
@@ -435,7 +443,7 @@
     0.30198
    ],
    "interactable": true,
-   "text": "More info",
+   "caption": "More info",
    "source": "dom:a"
   },
   {
@@ -448,7 +456,7 @@
     0.37665
    ],
    "interactable": true,
-   "text": "Area",
+   "caption": "Area",
    "source": "dom:a"
   },
   {
@@ -461,7 +469,7 @@
     0.37665
    ],
    "interactable": true,
-   "text": "Donut",
+   "caption": "Donut",
    "source": "dom:a"
   },
   {
@@ -1439,19 +1447,6 @@
    "id": 111,
    "type": "text",
    "bbox": [
-    0.88264,
-    0.08444,
-    0.91063,
-    0.10667
-   ],
-   "interactable": false,
-   "text": "Home",
-   "source": "dom:text"
-  },
-  {
-   "id": 112,
-   "type": "text",
-   "bbox": [
     0.88777,
     0.01889,
     0.89097,
@@ -1462,7 +1457,7 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
+   "id": 112,
    "type": "text",
    "bbox": [
     0.91627,
@@ -1475,7 +1470,7 @@
    "source": "dom:text"
   },
   {
-   "id": 114,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.91653,
@@ -1488,7 +1483,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.92564,
@@ -1501,7 +1496,7 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 115,
    "type": "icon",
    "bbox": [
     0.6805555555555556,
@@ -1514,7 +1509,7 @@
    "source": "review"
   },
   {
-   "id": 117,
+   "id": 116,
    "type": "icon",
    "bbox": [
     0.6805555555555556,
@@ -1527,7 +1522,7 @@
    "source": "review"
   },
   {
-   "id": 118,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.014930555555555556,
@@ -1540,7 +1535,7 @@
    "source": "review"
   },
   {
-   "id": 119,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.20277777777777778,
@@ -1553,7 +1548,7 @@
    "source": "review"
   },
   {
-   "id": 120,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.20277777777777778,
@@ -1566,7 +1561,7 @@
    "source": "review"
   },
   {
-   "id": 121,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.20277777777777778,
@@ -1579,7 +1574,7 @@
    "source": "review"
   },
   {
-   "id": 122,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.20277777777777778,
@@ -1592,7 +1587,7 @@
    "source": "review"
   },
   {
-   "id": 123,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.20277777777777778,
@@ -1605,7 +1600,7 @@
    "source": "review"
   },
   {
-   "id": 124,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.20277777777777778,
@@ -1618,7 +1613,7 @@
    "source": "review"
   },
   {
-   "id": 125,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.20277777777777778,
@@ -1631,7 +1626,7 @@
    "source": "review"
   },
   {
-   "id": 126,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.20277777777777778,
@@ -1644,7 +1639,7 @@
    "source": "review"
   },
   {
-   "id": 127,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.203125,
@@ -1657,7 +1652,7 @@
    "source": "review"
   },
   {
-   "id": 128,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.20416666666666666,
@@ -1670,7 +1665,7 @@
    "source": "review"
   },
   {
-   "id": 129,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.2708333333333333,
@@ -1683,7 +1678,7 @@
    "source": "review"
   },
   {
-   "id": 130,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.3434027777777778,
@@ -1696,7 +1691,7 @@
    "source": "review"
   },
   {
-   "id": 131,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.41388888888888886,
@@ -1709,7 +1704,7 @@
    "source": "review"
   },
   {
-   "id": 132,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.48333333333333334,
@@ -1722,7 +1717,7 @@
    "source": "review"
   },
   {
-   "id": 133,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.5496527777777778,
@@ -1735,7 +1730,7 @@
    "source": "review"
   },
   {
-   "id": 134,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.6190972222222222,
@@ -1748,7 +1743,7 @@
    "source": "review"
   },
   {
-   "id": 135,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.6777777777777778,
@@ -1761,7 +1756,7 @@
    "source": "review"
   },
   {
-   "id": 136,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.678125,

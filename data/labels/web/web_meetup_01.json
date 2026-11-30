@@ -13,6 +13,30 @@
    "deleted": 3,
    "retexted": 0,
    "added": 2
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 11,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -39,7 +63,7 @@
     0.05778
    ],
    "interactable": true,
-   "text": "Search for anything",
+   "caption": "Search for anything",
    "source": "dom:input"
   },
   {
@@ -52,7 +76,7 @@
     0.05778
    ],
    "interactable": true,
-   "text": "Arlington, MA",
+   "caption": "Arlington, MA",
    "source": "dom:combobox"
   },
   {
@@ -78,7 +102,7 @@
     0.05778
    ],
    "interactable": true,
-   "text": "English",
+   "caption": "English",
    "source": "dom:button"
   },
   {
@@ -91,7 +115,7 @@
     0.05778
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:button"
   },
   {
@@ -104,7 +128,7 @@
     0.06667
    ],
    "interactable": true,
-   "text": "Sign up",
+   "caption": "Sign up",
    "source": "dom:button"
   },
   {
@@ -117,7 +141,7 @@
     0.15556
    ],
    "interactable": true,
-   "text": "Events",
+   "caption": "Events",
    "source": "dom:button"
   },
   {
@@ -130,7 +154,7 @@
     0.15556
    ],
    "interactable": true,
-   "text": "Groups",
+   "caption": "Groups",
    "source": "dom:button"
   },
   {
@@ -143,7 +167,7 @@
     0.22
    ],
    "interactable": true,
-   "text": "Any day",
+   "caption": "Any day",
    "source": "dom:button"
   },
   {
@@ -156,7 +180,7 @@
     0.22
    ],
    "interactable": true,
-   "text": "Any size",
+   "caption": "Any size",
    "source": "dom:button"
   },
   {
@@ -169,7 +193,7 @@
     0.22
    ],
    "interactable": true,
-   "text": "Any type",
+   "caption": "Any type",
    "source": "dom:button"
   },
   {
@@ -182,7 +206,7 @@
     0.22
    ],
    "interactable": true,
-   "text": "Within 18 miles",
+   "caption": "Within 18 miles",
    "source": "dom:button"
   },
   {
@@ -280,7 +304,7 @@
     0.94552
    ],
    "interactable": true,
-   "text": "Privacy Policy",
+   "caption": "Privacy Policy",
    "source": "dom:a"
   },
   {
@@ -293,7 +317,7 @@
     0.9672
    ],
    "interactable": true,
-   "text": "Your privacy choices",
+   "caption": "Your privacy choices",
    "source": "dom:a"
   },
   {
@@ -861,19 +885,6 @@
    "id": 66,
    "type": "text",
    "bbox": [
-    0.03264,
-    0.94943,
-    0.47375,
-    0.9672
-   ],
-   "interactable": false,
-   "text": "to use our sites, you consent to the use of these technologies. See Your privacy choices for opt-out options.",
-   "source": "dom:text"
-  },
-  {
-   "id": 67,
-   "type": "text",
-   "bbox": [
     0.03611,
     0.29667,
     0.07472,
@@ -884,7 +895,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.0375,
@@ -897,7 +908,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.04583,
@@ -910,7 +921,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.09454,
@@ -923,7 +934,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.11083,
@@ -936,7 +947,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.19451,
@@ -949,7 +960,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.19494,
@@ -962,7 +973,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.26875,
@@ -975,7 +986,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.26875,
@@ -988,7 +999,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.26875,
@@ -1001,7 +1012,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.26875,
@@ -1014,7 +1025,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.29215,
@@ -1027,7 +1038,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.30347,
@@ -1040,7 +1051,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.39493,
@@ -1053,7 +1064,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.4037,
@@ -1066,7 +1077,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.50345,
@@ -1079,7 +1090,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.50972,
@@ -1092,7 +1103,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.50972,
@@ -1105,7 +1116,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.50972,
@@ -1118,7 +1129,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.50972,
@@ -1131,7 +1142,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.50972,
@@ -1144,7 +1155,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.50972,
@@ -1157,7 +1168,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.54444,
@@ -1170,7 +1181,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.57254,
@@ -1183,7 +1194,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.6055,
@@ -1196,7 +1207,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.66917,
@@ -1209,7 +1220,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.68369,
@@ -1222,7 +1233,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.71209,
@@ -1235,7 +1246,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.75069,
@@ -1248,7 +1259,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.75069,
@@ -1261,7 +1272,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.75069,
@@ -1274,7 +1285,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.75069,
@@ -1287,7 +1298,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.75069,
@@ -1300,7 +1311,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.76597,
@@ -1313,7 +1324,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.76721,
@@ -1326,7 +1337,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.78542,
@@ -1339,7 +1350,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.79207,
@@ -1352,7 +1363,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.82451,
@@ -1365,7 +1376,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.86839,
@@ -1378,7 +1389,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.87338,
@@ -1391,7 +1402,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.87688,
@@ -1404,7 +1415,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.92731,
@@ -1417,7 +1428,7 @@
    "source": "dom:text"
   },
   {
-   "id": 109,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.93028,
@@ -1430,7 +1441,7 @@
    "source": "dom:text"
   },
   {
-   "id": 110,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.1625,
@@ -1443,7 +1454,7 @@
    "source": "review"
   },
   {
-   "id": 111,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.31527777777777777,
@@ -1453,6 +1464,19 @@
    ],
    "interactable": false,
    "text": "Arlington, MA",
+   "source": "review"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.03263888888888889,
+    0.9522222222222222,
+    0.4732638888888889,
+    0.9666666666666667
+   ],
+   "interactable": false,
+   "text": "to use our sites, you consent to the use of these technologies. See Your privacy choices for opt-out options.",
    "source": "review"
   }
  ]

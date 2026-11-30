@@ -13,6 +13,22 @@
    "deleted": 2,
    "retexted": 12,
    "added": 2
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 4,
+   "retexted": 0,
+   "to_caption": 17,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -27,7 +43,7 @@
     0.02556
    ],
    "interactable": true,
-   "text": "Claim credits",
+   "caption": "Claim credits",
    "source": "dom:a"
   },
   {
@@ -40,7 +56,7 @@
     0.08167
    ],
    "interactable": true,
-   "text": "HUB",
+   "caption": "HUB",
    "source": "dom:a"
   },
   {
@@ -53,7 +69,7 @@
     0.09472
    ],
    "interactable": true,
-   "text": "Search Docker Hub",
+   "caption": "Search Docker Hub",
    "source": "dom:button"
   },
   {
@@ -118,7 +134,7 @@
     0.0925
    ],
    "interactable": true,
-   "text": "Sign in",
+   "caption": "Sign in",
    "source": "dom:a"
   },
   {
@@ -131,7 +147,7 @@
     0.0925
    ],
    "interactable": true,
-   "text": "Sign up",
+   "caption": "Sign up",
    "source": "dom:a"
   },
   {
@@ -170,7 +186,7 @@
     0.32
    ],
    "interactable": true,
-   "text": "DATABASES & STORAGE",
+   "caption": "DATABASES & STORAGE",
    "source": "dom:a"
   },
   {
@@ -183,7 +199,7 @@
     0.40667
    ],
    "interactable": true,
-   "text": "Overview",
+   "caption": "Overview",
    "source": "dom:tab"
   },
   {
@@ -196,7 +212,7 @@
     0.40667
    ],
    "interactable": true,
-   "text": "Tags",
+   "caption": "Tags",
    "source": "dom:tab"
   },
   {
@@ -209,7 +225,7 @@
     0.51333
    ],
    "interactable": true,
-   "text": "https://github.com/docker-library/docs/tree/master/postgres/README.md",
+   "caption": "https://github.com/docker-library/docs/tree/master/postgres/README.md",
    "source": "dom:a"
   },
   {
@@ -222,7 +238,7 @@
     0.51333
    ],
    "interactable": true,
-   "text": "docker/hub-feedback#238",
+   "caption": "docker/hub-feedback#238",
    "source": "dom:a"
   },
   {
@@ -235,7 +251,7 @@
     0.53556
    ],
    "interactable": true,
-   "text": "docker/roadmap#475",
+   "caption": "docker/roadmap#475",
    "source": "dom:a"
   },
   {
@@ -248,7 +264,7 @@
     0.6522
    ],
    "interactable": true,
-   "text": "the PostgreSQL Docker Community",
+   "caption": "the PostgreSQL Docker Community",
    "source": "dom:a"
   },
   {
@@ -261,7 +277,7 @@
     0.72332
    ],
    "interactable": true,
-   "text": "the Docker Community Slack",
+   "caption": "the Docker Community Slack",
    "source": "dom:a"
   },
   {
@@ -313,7 +329,7 @@
     0.8533
    ],
    "interactable": true,
-   "text": "19.0 , 19 , latest , 19.0-trixie , 19-trixie , trixie",
+   "caption": "19.0 , 19 , latest , 19.0-trixie , 19-trixie , trixie",
    "source": "dom:a"
   },
   {
@@ -326,7 +342,7 @@
     0.90274
    ],
    "interactable": true,
-   "text": "19.0-bookworm , 19-bookworm , bookworm",
+   "caption": "19.0-bookworm , 19-bookworm , bookworm",
    "source": "dom:a"
   },
   {
@@ -339,7 +355,7 @@
     0.57776
    ],
    "interactable": true,
-   "text": "latest",
+   "caption": "latest",
    "source": "dom:combobox"
   },
   {
@@ -378,7 +394,7 @@
     0.98421
    ],
    "interactable": true,
-   "text": "Cookies Settings",
+   "caption": "Cookies Settings",
    "source": "dom:button"
   },
   {
@@ -391,7 +407,7 @@
     0.98421
    ],
    "interactable": true,
-   "text": "Reject All",
+   "caption": "Reject All",
    "source": "dom:button"
   },
   {
@@ -404,7 +420,7 @@
     0.98421
    ],
    "interactable": true,
-   "text": "Accept All Cookies",
+   "caption": "Accept All Cookies",
    "source": "dom:button"
   },
   {
@@ -546,19 +562,6 @@
    "id": 41,
    "type": "text",
    "bbox": [
-    0.02778,
-    0.14667,
-    0.06122,
-    0.16444
-   ],
-   "interactable": false,
-   "text": "Explore",
-   "source": "dom:text"
-  },
-  {
-   "id": 42,
-   "type": "text",
-   "bbox": [
     0.03889,
     0.37028,
     0.08036,
@@ -569,7 +572,7 @@
    "source": "dom:text"
   },
   {
-   "id": 43,
+   "id": 42,
    "type": "text",
    "bbox": [
     0.05069,
@@ -582,20 +585,7 @@
    "source": "dom:text"
   },
   {
-   "id": 44,
-   "type": "text",
-   "bbox": [
-    0.05069,
-    0.49556,
-    0.42858,
-    0.51333
-   ],
-   "interactable": false,
-   "text": "found at https://github.com/docker-library/docs/tree/master/postgres/README.md",
-   "source": "dom:text"
-  },
-  {
-   "id": 45,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.05069,
@@ -608,7 +598,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.05069,
@@ -621,7 +611,7 @@
    "source": "dom:text"
   },
   {
-   "id": 47,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.05069,
@@ -634,7 +624,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.06678,
@@ -647,7 +637,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.07292,
@@ -660,7 +650,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.07292,
@@ -673,7 +663,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.07292,
@@ -686,7 +676,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.07292,
@@ -699,20 +689,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
-   "type": "text",
-   "bbox": [
-    0.07654,
-    0.14667,
-    0.14488,
-    0.16444
-   ],
-   "interactable": false,
-   "text": "Official Images",
-   "source": "dom:text"
-  },
-  {
-   "id": 54,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.07917,
@@ -725,7 +702,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.07917,
@@ -738,7 +715,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.11181,
@@ -751,7 +728,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.1199,
@@ -764,7 +741,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.13333,
@@ -777,7 +754,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.13333,
@@ -790,7 +767,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.13889,
@@ -803,7 +780,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.14888,
@@ -816,7 +793,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.15043,
@@ -829,7 +806,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.1602,
@@ -842,7 +819,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.16127,
@@ -855,7 +832,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.17281,
@@ -868,7 +845,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.20138,
@@ -881,7 +858,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.21494,
@@ -894,7 +871,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.23771,
@@ -907,7 +884,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.25469,
@@ -920,7 +897,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.28326,
@@ -933,7 +910,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.28572,
@@ -946,7 +923,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.34046,
@@ -959,7 +936,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.35339,
@@ -972,7 +949,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.35677,
@@ -985,7 +962,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.35816,
@@ -998,7 +975,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.36339,
@@ -1011,7 +988,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.38281,
@@ -1024,7 +1001,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.3866,
@@ -1037,7 +1014,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.40953,
@@ -1050,20 +1027,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
-   "type": "text",
-   "bbox": [
-    0.44108,
-    0.49556,
-    0.60628,
-    0.51333
-   ],
-   "interactable": false,
-   "text": ". See also docker/hub-feedback#238",
-   "source": "dom:text"
-  },
-  {
-   "id": 81,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.53958,
@@ -1076,7 +1040,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.55818,
@@ -1089,7 +1053,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.62139,
@@ -1102,7 +1066,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.62836,
@@ -1115,7 +1079,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1128,7 +1092,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1141,7 +1105,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1154,7 +1118,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1167,7 +1131,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1180,7 +1144,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1193,7 +1157,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1206,7 +1170,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1219,7 +1183,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1232,7 +1196,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.69582,
@@ -1245,7 +1209,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.69929,
@@ -1258,7 +1222,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.69929,
@@ -1271,7 +1235,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.72107,
@@ -1284,7 +1248,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.74229,
@@ -1297,7 +1261,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.82493,
@@ -1310,7 +1274,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.89185,
@@ -1323,7 +1287,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.94191,
@@ -1336,7 +1300,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 98,
    "type": "icon",
    "bbox": [
     0.9850694444444444,
@@ -1349,7 +1313,7 @@
    "source": "review"
   },
   {
-   "id": 103,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.09375,
@@ -1359,6 +1323,32 @@
    ],
    "interactable": false,
    "text": "HUB",
+   "source": "review"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.050694444444444445,
+    0.49777777777777776,
+    0.4288194444444444,
+    0.5133333333333333
+   ],
+   "interactable": false,
+   "text": "found at https://github.com/docker-library/docs/tree/master/postgres/README.md",
+   "source": "review"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.44166666666666665,
+    0.49777777777777776,
+    0.60625,
+    0.5122222222222222
+   ],
+   "interactable": false,
+   "text": ". See also docker/hub-feedback#238",
    "source": "review"
   }
  ]

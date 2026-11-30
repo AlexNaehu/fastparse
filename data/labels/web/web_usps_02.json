@@ -13,6 +13,22 @@
    "deleted": 7,
    "retexted": 1,
    "added": 7
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 27,
+   "retexted": 0,
+   "to_caption": 17,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -27,7 +43,7 @@
     0.04056
    ],
    "interactable": true,
-   "text": "English",
+   "caption": "English",
    "source": "dom:a"
   },
   {
@@ -40,7 +56,7 @@
     0.04056
    ],
    "interactable": true,
-   "text": "Locations",
+   "caption": "Locations",
    "source": "dom:a"
   },
   {
@@ -53,7 +69,7 @@
     0.04056
    ],
    "interactable": true,
-   "text": "Support",
+   "caption": "Support",
    "source": "dom:a"
   },
   {
@@ -66,7 +82,7 @@
     0.04056
    ],
    "interactable": true,
-   "text": "Informed Delivery",
+   "caption": "Informed Delivery",
    "source": "dom:a"
   },
   {
@@ -79,7 +95,7 @@
     0.04056
    ],
    "interactable": true,
-   "text": "Register / Sign In",
+   "caption": "Register / Sign In",
    "source": "dom:a"
   },
   {
@@ -104,7 +120,7 @@
     0.08799
    ],
    "interactable": true,
-   "text": "Quick Tools",
+   "caption": "Quick Tools",
    "source": "dom:menuitem"
   },
   {
@@ -117,7 +133,7 @@
     0.08799
    ],
    "interactable": true,
-   "text": "Send",
+   "caption": "Send",
    "source": "dom:menuitem"
   },
   {
@@ -130,7 +146,7 @@
     0.08799
    ],
    "interactable": true,
-   "text": "Receive",
+   "caption": "Receive",
    "source": "dom:menuitem"
   },
   {
@@ -143,7 +159,7 @@
     0.08799
    ],
    "interactable": true,
-   "text": "Shop",
+   "caption": "Shop",
    "source": "dom:menuitem"
   },
   {
@@ -156,7 +172,7 @@
     0.08799
    ],
    "interactable": true,
-   "text": "Business",
+   "caption": "Business",
    "source": "dom:menuitem"
   },
   {
@@ -169,7 +185,7 @@
     0.08799
    ],
    "interactable": true,
-   "text": "International",
+   "caption": "International",
    "source": "dom:menuitem"
   },
   {
@@ -182,7 +198,7 @@
     0.08799
    ],
    "interactable": true,
-   "text": "Help",
+   "caption": "Help",
    "source": "dom:menuitem"
   },
   {
@@ -195,7 +211,7 @@
     0.16021
    ],
    "interactable": true,
-   "text": "FAQs",
+   "caption": "FAQs",
    "source": "dom:a"
   },
   {
@@ -221,7 +237,7 @@
     0.47243
    ],
    "interactable": true,
-   "text": "Find by Address",
+   "caption": "Find by Address",
    "source": "dom:button"
   },
   {
@@ -247,7 +263,7 @@
     0.47243
    ],
    "interactable": true,
-   "text": "Find by City & State",
+   "caption": "Find by City & State",
    "source": "dom:button"
   },
   {
@@ -260,7 +276,7 @@
     0.28354
    ],
    "interactable": true,
-   "text": "Cities by ZIP Code\u2122",
+   "caption": "Cities by ZIP Code\u2122",
    "source": "dom:button"
   },
   {
@@ -273,7 +289,7 @@
     0.47243
    ],
    "interactable": true,
-   "text": "Find Cities by ZIP",
+   "caption": "Find Cities by ZIP",
    "source": "dom:button"
   },
   {
@@ -597,7 +613,7 @@
     0.65
    ],
    "interactable": true,
-   "text": "Feedback",
+   "caption": "Feedback",
    "source": "dom:button"
   },
   {
@@ -614,18 +630,6 @@
   },
   {
    "id": 46,
-   "type": "image",
-   "bbox": [
-    0.06944,
-    0.57465,
-    0.22292,
-    0.60465
-   ],
-   "interactable": false,
-   "source": "dom:a"
-  },
-  {
-   "id": 47,
    "type": "text",
    "bbox": [
     0.06944,
@@ -638,46 +642,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
-   "type": "text",
-   "bbox": [
-    0.06944,
-    0.66576,
-    0.10906,
-    0.68021
-   ],
-   "interactable": false,
-   "text": "Contact Us",
-   "source": "dom:text"
-  },
-  {
-   "id": 49,
-   "type": "text",
-   "bbox": [
-    0.06944,
-    0.68799,
-    0.10468,
-    0.70243
-   ],
-   "interactable": false,
-   "text": "Site Index",
-   "source": "dom:text"
-  },
-  {
-   "id": 50,
-   "type": "text",
-   "bbox": [
-    0.06944,
-    0.71021,
-    0.08842,
-    0.72465
-   ],
-   "interactable": false,
-   "text": "FAQs",
-   "source": "dom:text"
-  },
-  {
-   "id": 51,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.06944,
@@ -690,20 +655,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
-   "type": "text",
-   "bbox": [
-    0.06944,
-    0.77132,
-    0.09691,
-    0.78576
-   ],
-   "interactable": false,
-   "text": "Careers",
-   "source": "dom:text"
-  },
-  {
-   "id": 53,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.06944,
@@ -716,7 +668,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.10417,
@@ -729,7 +681,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.12096,
@@ -742,7 +694,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.12887,
@@ -755,7 +707,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.19351,
@@ -768,20 +720,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
-   "type": "text",
-   "bbox": [
-    0.19465,
-    0.25354,
-    0.27757,
-    0.28354
-   ],
-   "interactable": false,
-   "text": "By Address",
-   "source": "dom:text"
-  },
-  {
-   "id": 59,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.22358,
@@ -794,7 +733,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.28148,
@@ -807,85 +746,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
-   "type": "text",
-   "bbox": [
-    0.28148,
-    0.66576,
-    0.3484,
-    0.68021
-   ],
-   "interactable": false,
-   "text": "About USPS Home",
-   "source": "dom:text"
-  },
-  {
-   "id": 62,
-   "type": "text",
-   "bbox": [
-    0.28148,
-    0.68799,
-    0.31941,
-    0.70243
-   ],
-   "interactable": false,
-   "text": "Newsroom",
-   "source": "dom:text"
-  },
-  {
-   "id": 63,
-   "type": "text",
-   "bbox": [
-    0.28148,
-    0.71021,
-    0.36228,
-    0.72465
-   ],
-   "interactable": false,
-   "text": "USPS Service Updates",
-   "source": "dom:text"
-  },
-  {
-   "id": 64,
-   "type": "text",
-   "bbox": [
-    0.28148,
-    0.73243,
-    0.35663,
-    0.74687
-   ],
-   "interactable": false,
-   "text": "Forms & Publications",
-   "source": "dom:text"
-  },
-  {
-   "id": 65,
-   "type": "text",
-   "bbox": [
-    0.28148,
-    0.75465,
-    0.35734,
-    0.7691
-   ],
-   "interactable": false,
-   "text": "Government Services",
-   "source": "dom:text"
-  },
-  {
-   "id": 66,
-   "type": "text",
-   "bbox": [
-    0.28148,
-    0.77687,
-    0.35649,
-    0.79132
-   ],
-   "interactable": false,
-   "text": "Rights & Permissions",
-   "source": "dom:text"
-  },
-  {
-   "id": 67,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.30363,
@@ -898,7 +759,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.34255,
@@ -911,7 +772,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.37867,
@@ -924,7 +785,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.42216,
@@ -937,20 +798,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
-   "type": "text",
-   "bbox": [
-    0.4373,
-    0.25354,
-    0.56268,
-    0.28354
-   ],
-   "interactable": false,
-   "text": "By City and State",
-   "source": "dom:text"
-  },
-  {
-   "id": 72,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.44804,
@@ -963,7 +811,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.479,
@@ -976,7 +824,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.49351,
@@ -989,98 +837,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
-   "type": "text",
-   "bbox": [
-    0.49351,
-    0.66576,
-    0.5954,
-    0.68021
-   ],
-   "interactable": false,
-   "text": "Business Customer Gateway",
-   "source": "dom:text"
-  },
-  {
-   "id": 76,
-   "type": "text",
-   "bbox": [
-    0.49351,
-    0.68799,
-    0.55522,
-    0.70243
-   ],
-   "interactable": false,
-   "text": "Postal Inspectors",
-   "source": "dom:text"
-  },
-  {
-   "id": 77,
-   "type": "text",
-   "bbox": [
-    0.49351,
-    0.71021,
-    0.55649,
-    0.72465
-   ],
-   "interactable": false,
-   "text": "Inspector General",
-   "source": "dom:text"
-  },
-  {
-   "id": 78,
-   "type": "text",
-   "bbox": [
-    0.49351,
-    0.73243,
-    0.5473,
-    0.74687
-   ],
-   "interactable": false,
-   "text": "Postal Explorer",
-   "source": "dom:text"
-  },
-  {
-   "id": 79,
-   "type": "text",
-   "bbox": [
-    0.49351,
-    0.75465,
-    0.57956,
-    0.7691
-   ],
-   "interactable": false,
-   "text": "National Postal Museum",
-   "source": "dom:text"
-  },
-  {
-   "id": 80,
-   "type": "text",
-   "bbox": [
-    0.49351,
-    0.77687,
-    0.58482,
-    0.79132
-   ],
-   "interactable": false,
-   "text": "Resources for Developers",
-   "source": "dom:text"
-  },
-  {
-   "id": 81,
-   "type": "text",
-   "bbox": [
-    0.49351,
-    0.7991,
-    0.52792,
-    0.81354
-   ],
-   "interactable": false,
-   "text": "PostalPro",
-   "source": "dom:text"
-  },
-  {
-   "id": 82,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.52256,
@@ -1093,7 +850,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.61629,
@@ -1106,7 +863,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.62273,
@@ -1119,7 +876,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.65233,
@@ -1132,7 +889,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.6814,
@@ -1145,20 +902,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
-   "type": "text",
-   "bbox": [
-    0.69069,
-    0.25104,
-    0.83708,
-    0.28354
-   ],
-   "interactable": false,
-   "text": "Cities by ZIP Code \u2122",
-   "source": "dom:text"
-  },
-  {
-   "id": 88,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.70554,
@@ -1171,85 +915,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
-   "type": "text",
-   "bbox": [
-    0.70554,
-    0.66576,
-    0.75524,
-    0.68021
-   ],
-   "interactable": false,
-   "text": "Privacy Policy",
-   "source": "dom:text"
-  },
-  {
-   "id": 90,
-   "type": "text",
-   "bbox": [
-    0.70554,
-    0.68799,
-    0.75169,
-    0.70243
-   ],
-   "interactable": false,
-   "text": "Terms of Use",
-   "source": "dom:text"
-  },
-  {
-   "id": 91,
-   "type": "text",
-   "bbox": [
-    0.70554,
-    0.71021,
-    0.7231,
-    0.72465
-   ],
-   "interactable": false,
-   "text": "FOIA",
-   "source": "dom:text"
-  },
-  {
-   "id": 92,
-   "type": "text",
-   "bbox": [
-    0.70554,
-    0.73243,
-    0.80377,
-    0.74687
-   ],
-   "interactable": false,
-   "text": "No FEAR Act/EEO Contacts",
-   "source": "dom:text"
-  },
-  {
-   "id": 93,
-   "type": "text",
-   "bbox": [
-    0.70554,
-    0.75465,
-    0.76201,
-    0.7691
-   ],
-   "interactable": false,
-   "text": "Fair Chance Act",
-   "source": "dom:text"
-  },
-  {
-   "id": 94,
-   "type": "text",
-   "bbox": [
-    0.70554,
-    0.77687,
-    0.78834,
-    0.79132
-   ],
-   "interactable": false,
-   "text": "Accessibility Statement",
-   "source": "dom:text"
-  },
-  {
-   "id": 95,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.7175,
@@ -1262,7 +928,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.73522,
@@ -1275,7 +941,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.75488,
@@ -1288,7 +954,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.82221,
@@ -1301,7 +967,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.86319,
@@ -1314,7 +980,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.8642,
@@ -1327,7 +993,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.90764,
@@ -1340,7 +1006,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.98125,
@@ -1353,7 +1019,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 76,
    "type": "icon",
    "bbox": [
     0.9315972222222222,
@@ -1366,7 +1032,7 @@
    "source": "review"
   },
   {
-   "id": 104,
+   "id": 77,
    "type": "icon",
    "bbox": [
     0.06944444444444445,
@@ -1379,7 +1045,7 @@
    "source": "review"
   },
   {
-   "id": 105,
+   "id": 78,
    "type": "icon",
    "bbox": [
     0.10138888888888889,
@@ -1392,7 +1058,7 @@
    "source": "review"
   },
   {
-   "id": 106,
+   "id": 79,
    "type": "icon",
    "bbox": [
     0.13333333333333333,
@@ -1405,7 +1071,7 @@
    "source": "review"
   },
   {
-   "id": 107,
+   "id": 80,
    "type": "icon",
    "bbox": [
     0.16458333333333333,
@@ -1418,7 +1084,7 @@
    "source": "review"
   },
   {
-   "id": 108,
+   "id": 81,
    "type": "icon",
    "bbox": [
     0.19652777777777777,
@@ -1431,7 +1097,7 @@
    "source": "review"
   },
   {
-   "id": 109,
+   "id": 82,
    "type": "icon",
    "bbox": [
     0.22847222222222222,
@@ -1441,6 +1107,19 @@
    ],
    "interactable": true,
    "caption": "YouTube",
+   "source": "review"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.6913194444444445,
+    0.25555555555555554,
+    0.8364583333333333,
+    0.2822222222222222
+   ],
+   "interactable": false,
+   "text": "Cities by ZIP Code \u2122",
    "source": "review"
   }
  ]

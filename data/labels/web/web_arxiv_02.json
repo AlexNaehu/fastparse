@@ -13,6 +13,30 @@
    "deleted": 5,
    "retexted": 0,
    "added": 5
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 15,
+   "retexted": 0,
+   "to_caption": 15,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 9,
+   "added": 4
   }
  },
  "timings_ms": {},
@@ -39,7 +63,7 @@
     0.04444
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:a"
   },
   {
@@ -52,7 +76,7 @@
     0.04444
    ],
    "interactable": true,
-   "text": "Submit",
+   "caption": "Submit",
    "source": "dom:a"
   },
   {
@@ -65,7 +89,7 @@
     0.04444
    ],
    "interactable": true,
-   "text": "Donate",
+   "caption": "Donate",
    "source": "dom:a"
   },
   {
@@ -78,7 +102,7 @@
     0.04444
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:a"
   },
   {
@@ -91,7 +115,7 @@
     0.18568
    ],
    "interactable": true,
-   "text": "Yadong Lu",
+   "caption": "Yadong Lu",
    "source": "dom:a"
   },
   {
@@ -104,7 +128,7 @@
     0.18568
    ],
    "interactable": true,
-   "text": "Jianwei Yang",
+   "caption": "Jianwei Yang",
    "source": "dom:a"
   },
   {
@@ -117,7 +141,7 @@
     0.18568
    ],
    "interactable": true,
-   "text": "Yelong Shen",
+   "caption": "Yelong Shen",
    "source": "dom:a"
   },
   {
@@ -130,7 +154,7 @@
     0.18568
    ],
    "interactable": true,
-   "text": "Ahmed Awadallah",
+   "caption": "Ahmed Awadallah",
    "source": "dom:a"
   },
   {
@@ -143,7 +167,7 @@
     0.50398
    ],
    "interactable": true,
-   "text": "arXiv:2408.00203",
+   "caption": "arXiv:2408.00203",
    "source": "dom:a"
   },
   {
@@ -156,7 +180,7 @@
     0.52569
    ],
    "interactable": true,
-   "text": "arXiv:2408.00203v1",
+   "caption": "arXiv:2408.00203v1",
    "source": "dom:a"
   },
   {
@@ -169,7 +193,7 @@
     0.55135
    ],
    "interactable": true,
-   "text": "https://doi.org/10.48550/arXiv.2408.00203",
+   "caption": "https://doi.org/10.48550/arXiv.2408.00203",
    "source": "dom:a"
   },
   {
@@ -182,7 +206,7 @@
     0.61101
    ],
    "interactable": true,
-   "text": "view email",
+   "caption": "view email",
    "source": "dom:a"
   },
   {
@@ -234,7 +258,7 @@
     0.18283
    ],
    "interactable": true,
-   "text": "view license",
+   "caption": "view license",
    "source": "dom:a"
   },
   {
@@ -286,7 +310,7 @@
     0.34016
    ],
    "interactable": true,
-   "text": "new",
+   "caption": "new",
    "source": "dom:a"
   },
   {
@@ -299,7 +323,7 @@
     0.34016
    ],
    "interactable": true,
-   "text": "recent",
+   "caption": "recent",
    "source": "dom:a"
   },
   {
@@ -312,7 +336,7 @@
     0.34016
    ],
    "interactable": true,
-   "text": "2024-08",
+   "caption": "2024-08",
    "source": "dom:a"
   },
   {
@@ -338,7 +362,7 @@
     0.40354
    ],
    "interactable": true,
-   "text": "cs.AI",
+   "caption": "cs.AI",
    "source": "dom:a"
   },
   {
@@ -351,7 +375,7 @@
     0.42132
    ],
    "interactable": true,
-   "text": "cs.CL",
+   "caption": "cs.CL",
    "source": "dom:a"
   },
   {
@@ -364,7 +388,7 @@
     0.4391
    ],
    "interactable": true,
-   "text": "cs.LG",
+   "caption": "cs.LG",
    "source": "dom:a"
   },
   {
@@ -416,7 +440,7 @@
     0.57198
    ],
    "interactable": true,
-   "text": "Export BibTeX Citation",
+   "caption": "Export BibTeX Citation",
    "source": "dom:button"
   },
   {
@@ -455,7 +479,7 @@
     0.71106
    ],
    "interactable": true,
-   "text": "Bibliographic Tools",
+   "caption": "Bibliographic Tools",
    "source": "dom:tab"
   },
   {
@@ -468,7 +492,7 @@
     0.8147
    ],
    "interactable": true,
-   "text": "What is the Explorer?",
+   "caption": "What is the Explorer?",
    "source": "dom:a"
   },
   {
@@ -481,7 +505,7 @@
     0.8547
    ],
    "interactable": true,
-   "text": "What is Connected Papers?",
+   "caption": "What is Connected Papers?",
    "source": "dom:a"
   },
   {
@@ -494,7 +518,7 @@
     0.8947
    ],
    "interactable": true,
-   "text": "What is Litmaps?",
+   "caption": "What is Litmaps?",
    "source": "dom:a"
   },
   {
@@ -507,7 +531,7 @@
     0.9347
    ],
    "interactable": true,
-   "text": "What are Smart Citations?",
+   "caption": "What are Smart Citations?",
    "source": "dom:a"
   },
   {
@@ -520,7 +544,7 @@
     0.71106
    ],
    "interactable": true,
-   "text": "Code, Data, Media",
+   "caption": "Code, Data, Media",
    "source": "dom:tab"
   },
   {
@@ -533,7 +557,7 @@
     0.71106
    ],
    "interactable": true,
-   "text": "Demos",
+   "caption": "Demos",
    "source": "dom:tab"
   },
   {
@@ -546,7 +570,7 @@
     0.71106
    ],
    "interactable": true,
-   "text": "Related Papers",
+   "caption": "Related Papers",
    "source": "dom:tab"
   },
   {
@@ -559,23 +583,11 @@
     0.71106
    ],
    "interactable": true,
-   "text": "About arXivLabs",
+   "caption": "About arXivLabs",
    "source": "dom:tab"
   },
   {
    "id": 42,
-   "type": "image",
-   "bbox": [
-    0.01667,
-    0.00667,
-    0.07686,
-    0.05
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 43,
    "type": "image",
    "bbox": [
     0.83447,
@@ -587,7 +599,7 @@
    "source": "dom:img"
   },
   {
-   "id": 44,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.01389,
@@ -600,7 +612,7 @@
    "source": "dom:text"
   },
   {
-   "id": 45,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.01389,
@@ -613,7 +625,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.01389,
@@ -626,20 +638,7 @@
    "source": "dom:text"
   },
   {
-   "id": 47,
-   "type": "text",
-   "bbox": [
-    0.01389,
-    0.16568,
-    0.32255,
-    0.18568
-   ],
-   "interactable": false,
-   "text": "Yadong Lu, Jianwei Yang, Yelong Shen, Ahmed Awadallah",
-   "source": "dom:text"
-  },
-  {
-   "id": 48,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.01389,
@@ -652,7 +651,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.01389,
@@ -665,7 +664,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.01389,
@@ -678,7 +677,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.01528,
@@ -691,7 +690,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.01528,
@@ -704,7 +703,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.0268,
@@ -717,7 +716,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.02778,
@@ -730,7 +729,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.02778,
@@ -743,7 +742,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.02778,
@@ -756,7 +755,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.02778,
@@ -769,7 +768,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.02778,
@@ -782,7 +781,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.02778,
@@ -795,7 +794,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.02778,
@@ -808,7 +807,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.02778,
@@ -821,7 +820,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.02778,
@@ -834,7 +833,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.02778,
@@ -847,7 +846,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.02844,
@@ -860,7 +859,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.0566,
@@ -873,33 +872,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
-   "type": "text",
-   "bbox": [
-    0.0566,
-    0.48953,
-    0.15844,
-    0.50398
-   ],
-   "interactable": false,
-   "text": "arXiv:2408.00203 [cs.CV]",
-   "source": "dom:text"
-  },
-  {
-   "id": 67,
-   "type": "text",
-   "bbox": [
-    0.0566,
-    0.51125,
-    0.24605,
-    0.52569
-   ],
-   "interactable": false,
-   "text": "(or arXiv:2408.00203v1 [cs.CV] for this version)",
-   "source": "dom:text"
-  },
-  {
-   "id": 68,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.0566,
@@ -912,7 +885,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.06721,
@@ -925,7 +898,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.06721,
@@ -938,7 +911,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.06721,
@@ -951,7 +924,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.06721,
@@ -964,7 +937,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.14162,
@@ -977,7 +950,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.2475,
@@ -990,7 +963,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.30543,
@@ -1003,7 +976,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.3981,
@@ -1016,7 +989,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.79439,
@@ -1029,7 +1002,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.83178,
@@ -1042,7 +1015,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.83178,
@@ -1055,7 +1028,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.83178,
@@ -1068,20 +1041,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
-   "type": "text",
-   "bbox": [
-    0.83178,
-    0.32238,
-    0.93409,
-    0.34016
-   ],
-   "interactable": false,
-   "text": "new | recent | 2024-08",
-   "source": "dom:text"
-  },
-  {
-   "id": 82,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.83178,
@@ -1094,20 +1054,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
-   "type": "text",
-   "bbox": [
-    0.83178,
-    0.36799,
-    0.84098,
-    0.38576
-   ],
-   "interactable": false,
-   "text": "cs",
-   "source": "dom:text"
-  },
-  {
-   "id": 84,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.83178,
@@ -1120,7 +1067,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.83178,
@@ -1133,7 +1080,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.83447,
@@ -1146,7 +1093,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.83493,
@@ -1159,33 +1106,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
-   "type": "text",
-   "bbox": [
-    0.83734,
-    0.30174,
-    0.86636,
-    0.31951
-   ],
-   "interactable": false,
-   "text": "< prev",
-   "source": "dom:text"
-  },
-  {
-   "id": 89,
-   "type": "text",
-   "bbox": [
-    0.84078,
-    0.2328,
-    0.90981,
-    0.25057
-   ],
-   "interactable": false,
-   "text": "Audio Summary",
-   "source": "dom:text"
-  },
-  {
-   "id": 90,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.8418,
@@ -1198,7 +1119,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.84528,
@@ -1211,7 +1132,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.84528,
@@ -1224,7 +1145,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.84528,
@@ -1237,85 +1158,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
-   "type": "text",
-   "bbox": [
-    0.84546,
-    0.10318,
-    0.89411,
-    0.12318
-   ],
-   "interactable": false,
-   "text": "View PDF",
-   "source": "dom:text"
-  },
-  {
-   "id": 95,
-   "type": "text",
-   "bbox": [
-    0.84546,
-    0.12318,
-    0.95661,
-    0.14318
-   ],
-   "interactable": false,
-   "text": "HTML (experimental)",
-   "source": "dom:text"
-  },
-  {
-   "id": 96,
-   "type": "text",
-   "bbox": [
-    0.84546,
-    0.14318,
-    0.90465,
-    0.16318
-   ],
-   "interactable": false,
-   "text": "TeX Source",
-   "source": "dom:text"
-  },
-  {
-   "id": 97,
-   "type": "text",
-   "bbox": [
-    0.84567,
-    0.48316,
-    0.86337,
-    0.50094
-   ],
-   "interactable": false,
-   "text": "SciX",
-   "source": "dom:text"
-  },
-  {
-   "id": 98,
-   "type": "text",
-   "bbox": [
-    0.84567,
-    0.50094,
-    0.91113,
-    0.51872
-   ],
-   "interactable": false,
-   "text": "Google Scholar",
-   "source": "dom:text"
-  },
-  {
-   "id": 99,
-   "type": "text",
-   "bbox": [
-    0.84567,
-    0.51872,
-    0.91975,
-    0.53649
-   ],
-   "interactable": false,
-   "text": "Semantic Scholar",
-   "source": "dom:text"
-  },
-  {
-   "id": 100,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.88046,
@@ -1328,7 +1171,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.89087,
@@ -1341,7 +1184,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.8935,
@@ -1354,20 +1197,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
-   "type": "text",
-   "bbox": [
-    0.89794,
-    0.30174,
-    0.92743,
-    0.31951
-   ],
-   "interactable": false,
-   "text": "next >",
-   "source": "dom:text"
-  },
-  {
-   "id": 104,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.95183,
@@ -1380,7 +1210,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 90,
    "type": "checkbox",
    "bbox": [
     0.035416666666666666,
@@ -1392,7 +1222,7 @@
    "source": "review"
   },
   {
-   "id": 106,
+   "id": 91,
    "type": "checkbox",
    "bbox": [
     0.035416666666666666,
@@ -1404,7 +1234,7 @@
    "source": "review"
   },
   {
-   "id": 107,
+   "id": 92,
    "type": "checkbox",
    "bbox": [
     0.035416666666666666,
@@ -1416,7 +1246,7 @@
    "source": "review"
   },
   {
-   "id": 108,
+   "id": 93,
    "type": "checkbox",
    "bbox": [
     0.035416666666666666,
@@ -1428,7 +1258,7 @@
    "source": "review"
   },
   {
-   "id": 109,
+   "id": 94,
    "type": "icon",
    "bbox": [
     0.23819444444444443,
@@ -1438,6 +1268,58 @@
    ],
    "interactable": true,
    "caption": "DOI info",
+   "source": "review"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.013888888888888888,
+    0.16833333333333333,
+    0.321875,
+    0.18611111111111112
+   ],
+   "interactable": false,
+   "text": "Yadong Lu, Jianwei Yang, Yelong Shen, Ahmed Awadallah",
+   "source": "review"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.05694444444444444,
+    0.49166666666666664,
+    0.1579861111111111,
+    0.5044444444444445
+   ],
+   "interactable": false,
+   "text": "arXiv:2408.00203 [cs.CV]",
+   "source": "review"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.05694444444444444,
+    0.5127777777777778,
+    0.24583333333333332,
+    0.5255555555555556
+   ],
+   "interactable": false,
+   "text": "(or arXiv:2408.00203v1 [cs.CV] for this version)",
+   "source": "review"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.325,
+    0.9336805555555555,
+    0.3388888888888889
+   ],
+   "interactable": false,
+   "text": "new | recent | 2024-08",
    "source": "review"
   }
  ]

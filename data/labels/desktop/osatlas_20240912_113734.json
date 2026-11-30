@@ -16,6 +16,30 @@
    "deleted": 14,
    "retexted": 0,
    "added": 35
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 7,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -134,7 +158,7 @@
     0.21666666666666667
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "atspi:radio-button"
   },
   {
@@ -264,7 +288,7 @@
     0.16805555555555557
    ],
    "interactable": true,
-   "text": "Properties",
+   "caption": "Properties",
    "source": "atspi:radio-button"
   },
   {
@@ -316,7 +340,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.72/StatusNotifierItem",
+   "caption": ":1.72/StatusNotifierItem",
    "source": "atspi:menu"
   },
   {
@@ -524,7 +548,7 @@
     0.2652777777777778
    ],
    "interactable": true,
-   "text": "Navigator",
+   "caption": "Navigator",
    "source": "atspi:radio-button"
   },
   {
@@ -784,7 +808,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": "org.kde.StatusNotifierItem-14077-1",
+   "caption": "org.kde.StatusNotifierItem-14077-1",
    "source": "atspi:menu"
   },
   {
@@ -875,7 +899,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -1187,7 +1211,7 @@
     0.24097222222222223
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "atspi:radio-button"
   },
   {
@@ -1226,7 +1250,7 @@
     0.19236111111111112
    ],
    "interactable": true,
-   "text": "Page",
+   "caption": "Page",
    "source": "atspi:radio-button"
   },
   {
@@ -1597,19 +1621,6 @@
    "id": 121,
    "type": "text",
    "bbox": [
-    0.0046875,
-    0.005555555555555556,
-    0.02890625,
-    0.013194444444444444
-   ],
-   "interactable": false,
-   "text": "Activities",
-   "source": "review"
-  },
-  {
-   "id": 122,
-   "type": "text",
-   "bbox": [
     0.497265625,
     0.005555555555555556,
     0.53125,
@@ -1620,7 +1631,7 @@
    "source": "review"
   },
   {
-   "id": 123,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.471875,
@@ -1633,7 +1644,7 @@
    "source": "review"
   },
   {
-   "id": 124,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.03203125,
@@ -1646,7 +1657,7 @@
    "source": "review"
   },
   {
-   "id": 125,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.1890625,
@@ -1659,7 +1670,7 @@
    "source": "review"
   },
   {
-   "id": 126,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.370703125,
@@ -1672,7 +1683,7 @@
    "source": "review"
   },
   {
-   "id": 127,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.6,
@@ -1685,7 +1696,7 @@
    "source": "review"
   },
   {
-   "id": 128,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.984375,
@@ -1695,6 +1706,19 @@
    ],
    "interactable": false,
    "text": "100%",
+   "source": "review"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.0375,
+    0.09722222222222222,
+    0.071484375,
+    0.1076388888888889
+   ],
+   "interactable": false,
+   "text": "Default Style",
    "source": "review"
   }
  ]

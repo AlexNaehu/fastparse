@@ -16,6 +16,38 @@
    "deleted": 2,
    "retexted": 0,
    "added": 40
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 7,
+   "added": 5
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 3
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 5
   }
  },
  "timings_ms": {},
@@ -225,7 +257,7 @@
     0.2652777777777778
    ],
    "interactable": true,
-   "text": "Navigator",
+   "caption": "Navigator",
    "source": "atspi:radio-button"
   },
   {
@@ -459,7 +491,7 @@
     0.21666666666666667
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "atspi:radio-button"
   },
   {
@@ -693,7 +725,7 @@
     0.19236111111111112
    ],
    "interactable": true,
-   "text": "Page",
+   "caption": "Page",
    "source": "atspi:radio-button"
   },
   {
@@ -1083,7 +1115,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -1317,7 +1349,7 @@
     0.24097222222222223
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "atspi:radio-button"
   },
   {
@@ -1629,7 +1661,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.21/StatusNotifierItem",
+   "caption": ":1.21/StatusNotifierItem",
    "source": "atspi:menu"
   },
   {
@@ -1642,7 +1674,7 @@
     0.16805555555555557
    ],
    "interactable": true,
-   "text": "Properties",
+   "caption": "Properties",
    "source": "atspi:radio-button"
   },
   {
@@ -1733,7 +1765,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.72/StatusNotifierItem",
+   "caption": ":1.72/StatusNotifierItem",
    "source": "atspi:menu"
   },
   {
@@ -2306,6 +2338,175 @@
    ],
    "interactable": true,
    "caption": "blue puzzle row",
+   "source": "review"
+  },
+  {
+   "id": 176,
+   "type": "text",
+   "bbox": [
+    0.471875,
+    0.027083333333333334,
+    0.55625,
+    0.035416666666666666
+   ],
+   "interactable": false,
+   "text": "Untitled 1 - LibreOffice Writer",
+   "source": "review"
+  },
+  {
+   "id": 177,
+   "type": "text",
+   "bbox": [
+    0.86953125,
+    0.12430555555555556,
+    0.890625,
+    0.13472222222222222
+   ],
+   "interactable": false,
+   "text": "Gallery",
+   "source": "review"
+  },
+  {
+   "id": 178,
+   "type": "text",
+   "bbox": [
+    0.89140625,
+    0.25277777777777777,
+    0.9171875,
+    0.2625
+   ],
+   "interactable": false,
+   "text": "Diagrams",
+   "source": "review"
+  },
+  {
+   "id": 179,
+   "type": "text",
+   "bbox": [
+    0.370703125,
+    0.9888888888888889,
+    0.398828125,
+    0.9979166666666667
+   ],
+   "interactable": false,
+   "text": "Default Style",
+   "source": "review"
+  },
+  {
+   "id": 180,
+   "type": "text",
+   "bbox": [
+    0.98671875,
+    0.9902777777777778,
+    0.99609375,
+    0.9965277777777778
+   ],
+   "interactable": false,
+   "text": "100%",
+   "source": "review"
+  },
+  {
+   "id": 181,
+   "type": "text",
+   "bbox": [
+    0.0046875,
+    0.005555555555555556,
+    0.02890625,
+    0.013194444444444444
+   ],
+   "interactable": false,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 182,
+   "type": "text",
+   "bbox": [
+    0.037109375,
+    0.09722222222222222,
+    0.048828125,
+    0.10555555555555556
+   ],
+   "interactable": false,
+   "text": "Title",
+   "source": "review"
+  },
+  {
+   "id": 183,
+   "type": "text",
+   "bbox": [
+    0.12265625,
+    0.09722222222222222,
+    0.15703125,
+    0.10555555555555556
+   ],
+   "interactable": false,
+   "text": "Liberation Sa",
+   "source": "review"
+  },
+  {
+   "id": 184,
+   "type": "text",
+   "bbox": [
+    0.19296875,
+    0.9895833333333334,
+    0.23515625,
+    0.9979166666666667
+   ],
+   "interactable": false,
+   "text": "0 words, 0 characters",
+   "source": "review"
+  },
+  {
+   "id": 185,
+   "type": "text",
+   "bbox": [
+    0.6,
+    0.9888888888888889,
+    0.628125,
+    0.9986111111111111
+   ],
+   "interactable": false,
+   "text": "English (USA)",
+   "source": "review"
+  },
+  {
+   "id": 186,
+   "type": "text",
+   "bbox": [
+    0.904296875,
+    0.1486111111111111,
+    0.939453125,
+    0.15694444444444444
+   ],
+   "interactable": false,
+   "text": "New Theme...",
+   "source": "review"
+  },
+  {
+   "id": 187,
+   "type": "text",
+   "bbox": [
+    0.03203125,
+    0.9895833333333334,
+    0.05546875,
+    0.9979166666666667
+   ],
+   "interactable": false,
+   "text": "Page 1 of 1",
+   "source": "review"
+  },
+  {
+   "id": 188,
+   "type": "text",
+   "bbox": [
+    0.497265625,
+    0.005555555555555556,
+    0.53125,
+    0.014583333333333334
+   ],
+   "interactable": false,
+   "text": "Sep 12  14:36",
    "source": "review"
   }
  ]

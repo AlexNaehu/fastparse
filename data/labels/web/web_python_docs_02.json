@@ -13,6 +13,22 @@
    "deleted": 0,
    "retexted": 0,
    "added": 5
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 47,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 4
   }
  },
  "timings_ms": {},
@@ -27,7 +43,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "index",
+   "caption": "index",
    "source": "dom:a"
   },
   {
@@ -40,7 +56,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "modules",
+   "caption": "modules",
    "source": "dom:a"
   },
   {
@@ -53,7 +69,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "Python",
+   "caption": "Python",
    "source": "dom:a"
   },
   {
@@ -66,7 +82,7 @@
     0.04375
    ],
    "interactable": true,
-   "text": "English",
+   "caption": "English",
    "source": "dom:select"
   },
   {
@@ -79,7 +95,7 @@
     0.04375
    ],
    "interactable": true,
-   "text": "3.15.2",
+   "caption": "3.15.2",
    "source": "dom:select"
   },
   {
@@ -92,7 +108,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "3.15.2 documentation",
+   "caption": "3.15.2 documentation",
    "source": "dom:a"
   },
   {
@@ -105,7 +121,7 @@
     0.04375
    ],
    "interactable": true,
-   "text": "Quick search",
+   "caption": "Quick search",
    "source": "dom:input"
   },
   {
@@ -118,7 +134,7 @@
     0.04375
    ],
    "interactable": true,
-   "text": "Go",
+   "caption": "Go",
    "source": "dom:input"
   },
   {
@@ -131,7 +147,7 @@
     0.04375
    ],
    "interactable": true,
-   "text": "Auto",
+   "caption": "Auto",
    "source": "dom:select"
   },
   {
@@ -157,7 +173,7 @@
     0.30356
    ],
    "interactable": true,
-   "text": "all \"What's new\" documents since Python 2.0",
+   "caption": "all \"What's new\" documents since Python 2.0",
    "source": "dom:a"
   },
   {
@@ -737,19 +753,6 @@
    "type": "text",
    "bbox": [
     0.01806,
-    0.12689,
-    0.13762,
-    0.14467
-   ],
-   "interactable": false,
-   "text": "Download these documents",
-   "source": "dom:text"
-  },
-  {
-   "id": 56,
-   "type": "text",
-   "bbox": [
-    0.01806,
     0.17392,
     0.1099,
     0.19837
@@ -759,7 +762,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.01806,
@@ -772,345 +775,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.20762,
-    0.15113,
-    0.2254
-   ],
-   "interactable": false,
-   "text": "Python 3.16 (in development)",
-   "source": "dom:text"
-  },
-  {
-   "id": 59,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.22687,
-    0.11123,
-    0.24465
-   ],
-   "interactable": false,
-   "text": "Python 3.15 (stable)",
-   "source": "dom:text"
-  },
-  {
-   "id": 60,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.24613,
-    0.11147,
-    0.26391
-   ],
-   "interactable": false,
-   "text": "Python 3.14 (stable)",
-   "source": "dom:text"
-  },
-  {
-   "id": 61,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.26538,
-    0.14358,
-    0.28316
-   ],
-   "interactable": false,
-   "text": "Python 3.13 (security-fixes)",
-   "source": "dom:text"
-  },
-  {
-   "id": 62,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.28464,
-    0.14336,
-    0.30241
-   ],
-   "interactable": false,
-   "text": "Python 3.12 (security-fixes)",
-   "source": "dom:text"
-  },
-  {
-   "id": 63,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.30389,
-    0.14207,
-    0.32167
-   ],
-   "interactable": false,
-   "text": "Python 3.11 (security-fixes)",
-   "source": "dom:text"
-  },
-  {
-   "id": 64,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.32314,
-    0.10288,
-    0.34092
-   ],
-   "interactable": false,
-   "text": "Python 3.10 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 65,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.3424,
-    0.09862,
-    0.36017
-   ],
-   "interactable": false,
-   "text": "Python 3.9 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 66,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.36165,
-    0.09869,
-    0.37943
-   ],
-   "interactable": false,
-   "text": "Python 3.8 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 67,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.3809,
-    0.09805,
-    0.39868
-   ],
-   "interactable": false,
-   "text": "Python 3.7 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 68,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.40016,
-    0.09862,
-    0.41793
-   ],
-   "interactable": false,
-   "text": "Python 3.6 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 69,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.41941,
-    0.09851,
-    0.43719
-   ],
-   "interactable": false,
-   "text": "Python 3.5 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 70,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.43866,
-    0.09877,
-    0.45644
-   ],
-   "interactable": false,
-   "text": "Python 3.4 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 71,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.45792,
-    0.09862,
-    0.47569
-   ],
-   "interactable": false,
-   "text": "Python 3.3 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 72,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.47717,
-    0.09849,
-    0.49495
-   ],
-   "interactable": false,
-   "text": "Python 3.2 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 73,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.49642,
-    0.09711,
-    0.5142
-   ],
-   "interactable": false,
-   "text": "Python 3.1 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 74,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.51568,
-    0.09856,
-    0.53345
-   ],
-   "interactable": false,
-   "text": "Python 3.0 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 75,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.53493,
-    0.098,
-    0.55271
-   ],
-   "interactable": false,
-   "text": "Python 2.7 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 76,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.55418,
-    0.09859,
-    0.57196
-   ],
-   "interactable": false,
-   "text": "Python 2.6 (EOL)",
-   "source": "dom:text"
-  },
-  {
-   "id": 77,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.57344,
-    0.07411,
-    0.59122
-   ],
-   "interactable": false,
-   "text": "All versions",
-   "source": "dom:text"
-  },
-  {
-   "id": 78,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.65417,
-    0.06778,
-    0.67194
-   ],
-   "interactable": false,
-   "text": "PEP Index",
-   "source": "dom:text"
-  },
-  {
-   "id": 79,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.67342,
-    0.09859,
-    0.6912
-   ],
-   "interactable": false,
-   "text": "Beginner's Guide",
-   "source": "dom:text"
-  },
-  {
-   "id": 80,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.69267,
-    0.06474,
-    0.71045
-   ],
-   "interactable": false,
-   "text": "Book List",
-   "source": "dom:text"
-  },
-  {
-   "id": 81,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.71193,
-    0.10231,
-    0.7297
-   ],
-   "interactable": false,
-   "text": "Audio/Visual Talks",
-   "source": "dom:text"
-  },
-  {
-   "id": 82,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.73118,
-    0.13681,
-    0.74896
-   ],
-   "interactable": false,
-   "text": "Python Developer\u2019s Guide",
-   "source": "dom:text"
-  },
-  {
-   "id": 83,
-   "type": "text",
-   "bbox": [
-    0.03186,
-    0.02264,
-    0.07351,
-    0.04153
-   ],
-   "interactable": false,
-   "text": "Python \u00bb",
-   "source": "dom:text"
-  },
-  {
-   "id": 84,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.24643,
@@ -1123,7 +788,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.26749,
@@ -1136,7 +801,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.26749,
@@ -1149,7 +814,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.26749,
@@ -1162,7 +827,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.26749,
@@ -1175,46 +840,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.25134,
-    0.46828,
-    0.278
-   ],
-   "interactable": false,
-   "text": "What's new in Python 3.15?",
-   "source": "dom:text"
-  },
-  {
-   "id": 90,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.28467,
-    0.51707,
-    0.30356
-   ],
-   "interactable": false,
-   "text": "Or all \"What's new\" documents since Python 2.0",
-   "source": "dom:text"
-  },
-  {
-   "id": 91,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.32578,
-    0.34158,
-    0.35245
-   ],
-   "interactable": false,
-   "text": "Tutorial",
-   "source": "dom:text"
-  },
-  {
-   "id": 92,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1227,20 +853,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.40023,
-    0.41012,
-    0.42689
-   ],
-   "interactable": false,
-   "text": "Built-ins reference",
-   "source": "dom:text"
-  },
-  {
-   "id": 94,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1253,20 +866,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.47467,
-    0.40192,
-    0.50134
-   ],
-   "interactable": false,
-   "text": "Library reference",
-   "source": "dom:text"
-  },
-  {
-   "id": 96,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1279,20 +879,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.54911,
-    0.42078,
-    0.57578
-   ],
-   "interactable": false,
-   "text": "Language reference",
-   "source": "dom:text"
-  },
-  {
-   "id": 98,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1305,20 +892,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.62356,
-    0.44745,
-    0.65023
-   ],
-   "interactable": false,
-   "text": "Python setup and usage",
-   "source": "dom:text"
-  },
-  {
-   "id": 100,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1331,20 +905,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.762,
-    0.45506,
-    0.78866
-   ],
-   "interactable": false,
-   "text": "Python developer's guide",
-   "source": "dom:text"
-  },
-  {
-   "id": 102,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1357,20 +918,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.83644,
-    0.48227,
-    0.86311
-   ],
-   "interactable": false,
-   "text": "Python Packaging User Guide",
-   "source": "dom:text"
-  },
-  {
-   "id": 104,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1383,20 +931,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.91089,
-    0.40396,
-    0.93755
-   ],
-   "interactable": false,
-   "text": "Audio/visual talks",
-   "source": "dom:text"
-  },
-  {
-   "id": 106,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1409,7 +944,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1422,33 +957,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
-   "type": "text",
-   "bbox": [
-    0.3289,
-    0.02264,
-    0.43697,
-    0.04153
-   ],
-   "interactable": false,
-   "text": "3.15.2 documentation \u00bb",
-   "source": "dom:text"
-  },
-  {
-   "id": 109,
-   "type": "text",
-   "bbox": [
-    0.55638,
-    0.25134,
-    0.66417,
-    0.278
-   ],
-   "interactable": false,
-   "text": "Python HOWTOs",
-   "source": "dom:text"
-  },
-  {
-   "id": 110,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.55638,
@@ -1461,20 +970,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
-   "type": "text",
-   "bbox": [
-    0.55638,
-    0.32578,
-    0.71752,
-    0.35245
-   ],
-   "interactable": false,
-   "text": "Installing Python modules",
-   "source": "dom:text"
-  },
-  {
-   "id": 112,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.55638,
@@ -1487,20 +983,7 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
-   "type": "text",
-   "bbox": [
-    0.55638,
-    0.40023,
-    0.72102,
-    0.42689
-   ],
-   "interactable": false,
-   "text": "Extending and embedding",
-   "source": "dom:text"
-  },
-  {
-   "id": 114,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.55638,
@@ -1513,20 +996,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
-   "type": "text",
-   "bbox": [
-    0.55638,
-    0.47467,
-    0.64971,
-    0.50134
-   ],
-   "interactable": false,
-   "text": "Python's C API",
-   "source": "dom:text"
-  },
-  {
-   "id": 116,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.55638,
@@ -1539,20 +1009,7 @@
    "source": "dom:text"
   },
   {
-   "id": 117,
-   "type": "text",
-   "bbox": [
-    0.55638,
-    0.54911,
-    0.5901,
-    0.57578
-   ],
-   "interactable": false,
-   "text": "FAQs",
-   "source": "dom:text"
-  },
-  {
-   "id": 118,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.55638,
@@ -1565,20 +1022,7 @@
    "source": "dom:text"
   },
   {
-   "id": 119,
-   "type": "text",
-   "bbox": [
-    0.55638,
-    0.62356,
-    0.64018,
-    0.65023
-   ],
-   "interactable": false,
-   "text": "Deprecations",
-   "source": "dom:text"
-  },
-  {
-   "id": 120,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.55638,
@@ -1591,20 +1035,7 @@
    "source": "dom:text"
   },
   {
-   "id": 121,
-   "type": "text",
-   "bbox": [
-    0.55638,
-    0.762,
-    0.75652,
-    0.78866
-   ],
-   "interactable": false,
-   "text": "Python Enhancement Proposals",
-   "source": "dom:text"
-  },
-  {
-   "id": 122,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.55638,
@@ -1617,20 +1048,7 @@
    "source": "dom:text"
   },
   {
-   "id": 123,
-   "type": "text",
-   "bbox": [
-    0.55638,
-    0.83644,
-    0.71582,
-    0.86311
-   ],
-   "interactable": false,
-   "text": "Static Typing with Python",
-   "source": "dom:text"
-  },
-  {
-   "id": 124,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.55638,
@@ -1643,7 +1061,7 @@
    "source": "dom:text"
   },
   {
-   "id": 125,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.69434,
@@ -1656,7 +1074,7 @@
    "source": "dom:text"
   },
   {
-   "id": 126,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.7687,
@@ -1669,20 +1087,7 @@
    "source": "dom:text"
   },
   {
-   "id": 127,
-   "type": "text",
-   "bbox": [
-    0.90362,
-    0.02264,
-    0.98194,
-    0.04153
-   ],
-   "interactable": false,
-   "text": "| modules | index",
-   "source": "dom:text"
-  },
-  {
-   "id": 128,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.08020833333333334,
@@ -1695,7 +1100,7 @@
    "source": "review"
   },
   {
-   "id": 129,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.27152777777777776,
@@ -1708,7 +1113,7 @@
    "source": "review"
   },
   {
-   "id": 130,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.7368055555555556,
@@ -1721,7 +1126,7 @@
    "source": "review"
   },
   {
-   "id": 131,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.8819444444444444,
@@ -1734,7 +1139,7 @@
    "source": "review"
   },
   {
-   "id": 132,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.7770833333333333,
@@ -1744,6 +1149,58 @@
    ],
    "interactable": false,
    "text": "Quick search",
+   "source": "review"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.03263888888888889,
+    0.025555555555555557,
+    0.07291666666666667,
+    0.04111111111111111
+   ],
+   "interactable": false,
+   "text": "Python \u00bb",
+   "source": "review"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.29583333333333334,
+    0.2877777777777778,
+    0.5170138888888889,
+    0.30333333333333334
+   ],
+   "interactable": false,
+   "text": "Or all \"What's new\" documents since Python 2.0",
+   "source": "review"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.3295138888888889,
+    0.025555555555555557,
+    0.43645833333333334,
+    0.03833333333333333
+   ],
+   "interactable": false,
+   "text": "3.15.2 documentation \u00bb",
+   "source": "review"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.9045138888888888,
+    0.025555555555555557,
+    0.9819444444444444,
+    0.04055555555555555
+   ],
+   "interactable": false,
+   "text": "| modules | index",
    "source": "review"
   }
  ]

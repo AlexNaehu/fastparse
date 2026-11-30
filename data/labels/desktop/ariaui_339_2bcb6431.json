@@ -16,6 +16,30 @@
    "deleted": 22,
    "retexted": 1,
    "added": 35
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 1
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 3,
+   "to_caption": 0,
+   "added": 0
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -160,6 +184,7 @@
     0.09722222222222222
    ],
    "interactable": true,
+   "text": "about:logins",
    "caption": "about:logins",
    "source": "atspi:entry"
   },
@@ -238,6 +263,7 @@
     0.14629629629629629
    ],
    "interactable": true,
+   "text": "Sign in to sync",
    "caption": "Sign in to sync",
    "source": "atspi:push-button"
   },
@@ -264,6 +290,7 @@
     0.14814814814814814
    ],
    "interactable": true,
+   "text": "Search Passwords",
    "caption": "Search Passwords",
    "source": "atspi:entry"
   },
@@ -343,7 +370,7 @@
     0.025
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -409,7 +436,7 @@
     0.6722222222222223
    ],
    "interactable": true,
-   "text": "Open files read-only",
+   "caption": "Open files read-only",
    "source": "review"
   },
   {
@@ -513,7 +540,7 @@
     0.42777777777777776
    ],
    "interactable": true,
-   "text": "Downloads",
+   "caption": "Downloads",
    "source": "review"
   },
   {
@@ -656,7 +683,7 @@
     0.05277777777777778
    ],
    "interactable": true,
-   "text": "New Tab",
+   "caption": "New Tab",
    "source": "review"
   },
   {
@@ -669,7 +696,7 @@
     0.05277777777777778
    ],
    "interactable": true,
-   "text": "Passwords",
+   "caption": "Passwords",
    "source": "review"
   },
   {
@@ -800,6 +827,32 @@
    ],
    "interactable": false,
    "text": "up here.",
+   "source": "review"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.009375,
+    0.007407407407407408,
+    0.041666666666666664,
+    0.017592592592592594
+   ],
+   "interactable": false,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.47760416666666666,
+    0.007407407407407408,
+    0.5229166666666667,
+    0.016666666666666666
+   ],
+   "interactable": false,
+   "text": "Nov 15  02:50",
    "source": "review"
   }
  ]

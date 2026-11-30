@@ -16,6 +16,30 @@
    "deleted": 4,
    "retexted": 11,
    "added": 50
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 7,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 1,
+   "to_caption": 0,
+   "added": 0
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -56,7 +80,7 @@
     0.07608695652173914
    ],
    "interactable": true,
-   "text": "UFO",
+   "caption": "UFO",
    "source": "uia:MenuItem"
   },
   {
@@ -108,6 +132,7 @@
     0.11684782608695653
    ],
    "interactable": true,
+   "text": "File",
    "caption": "File Tab",
    "source": "uia:Button"
   },
@@ -277,7 +302,7 @@
     0.11684782608695653
    ],
    "interactable": true,
-   "text": "Share",
+   "caption": "Share",
    "source": "uia:MenuItem"
   },
   {
@@ -648,7 +673,7 @@
     0.25
    ],
    "interactable": true,
-   "text": "Paragraph",
+   "caption": "Paragraph",
    "source": "uia:MenuItem"
   },
   {
@@ -661,7 +686,7 @@
     0.21603260869565216
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "uia:MenuItem"
   },
   {
@@ -687,7 +712,7 @@
     0.25
    ],
    "interactable": true,
-   "text": "Editing",
+   "caption": "Editing",
    "source": "uia:MenuItem"
   },
   {
@@ -725,7 +750,7 @@
     0.22554347826086957
    ],
    "interactable": true,
-   "text": "Sensitivity",
+   "caption": "Sensitivity",
    "source": "uia:MenuItem"
   },
   {
@@ -841,7 +866,7 @@
     0.297554347826087
    ],
    "interactable": true,
-   "text": "Orientation",
+   "caption": "Orientation",
    "source": "uia:MenuItem"
   },
   {
@@ -1652,19 +1677,6 @@
    "id": 126,
    "type": "text",
    "bbox": [
-    0.29423076923076924,
-    0.970108695652174,
-    0.3923076923076923,
-    0.9809782608695652
-   ],
-   "interactable": false,
-   "text": "Text Predictions: On",
-   "source": "review"
-  },
-  {
-   "id": 127,
-   "type": "text",
-   "bbox": [
     0.4596153846153846,
     0.96875,
     0.5778846153846153,
@@ -1675,7 +1687,7 @@
    "source": "review"
   },
   {
-   "id": 128,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.9586538461538462,
@@ -1685,6 +1697,19 @@
    ],
    "interactable": false,
    "text": "96%",
+   "source": "review"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.2048076923076923,
+    0.9470108695652174,
+    0.7317307692307692,
+    0.9660326086956522
+   ],
+   "interactable": false,
+   "text": "In the upper left corner of the rectangle, there is a small vertical black line extending",
    "source": "review"
   }
  ]

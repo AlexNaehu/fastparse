@@ -13,7 +13,26 @@
    "deleted": 0,
    "retexted": 0,
    "added": 40
-  }
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 9,
+   "retexted": 0,
+   "to_caption": 19,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 2
+  },
+  "review7": [
+   "added channel name 'Arm\u00ae', 'CC' badge and the chapters line"
+  ]
  },
  "timings_ms": {},
  "elements": [
@@ -52,7 +71,7 @@
     0.04444
    ],
    "interactable": true,
-   "text": "tinyml",
+   "caption": "tinyml",
    "source": "dom:combobox"
   },
   {
@@ -117,7 +136,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Sign in",
+   "caption": "Sign in",
    "source": "dom:a"
   },
   {
@@ -130,7 +149,7 @@
     0.12
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:link"
   },
   {
@@ -143,7 +162,7 @@
     0.16444
    ],
    "interactable": true,
-   "text": "Shorts",
+   "caption": "Shorts",
    "source": "dom:link"
   },
   {
@@ -156,7 +175,7 @@
     0.20889
    ],
    "interactable": true,
-   "text": "Subscriptions",
+   "caption": "Subscriptions",
    "source": "dom:link"
   },
   {
@@ -169,7 +188,7 @@
     0.25333
    ],
    "interactable": true,
-   "text": "You",
+   "caption": "You",
    "source": "dom:link"
   },
   {
@@ -182,7 +201,7 @@
     0.29778
    ],
    "interactable": true,
-   "text": "History",
+   "caption": "History",
    "source": "dom:link"
   },
   {
@@ -195,7 +214,7 @@
     0.43222
    ],
    "interactable": true,
-   "text": "Sign in",
+   "caption": "Sign in",
    "source": "dom:a"
   },
   {
@@ -208,7 +227,7 @@
     0.54444
    ],
    "interactable": true,
-   "text": "Music",
+   "caption": "Music",
    "source": "dom:link"
   },
   {
@@ -221,7 +240,7 @@
     0.58889
    ],
    "interactable": true,
-   "text": "Movies & TV",
+   "caption": "Movies & TV",
    "source": "dom:link"
   },
   {
@@ -234,7 +253,7 @@
     0.63333
    ],
    "interactable": true,
-   "text": "Live",
+   "caption": "Live",
    "source": "dom:link"
   },
   {
@@ -247,7 +266,7 @@
     0.67778
    ],
    "interactable": true,
-   "text": "Show more",
+   "caption": "Show more",
    "source": "dom:button"
   },
   {
@@ -260,7 +279,7 @@
     0.78556
    ],
    "interactable": true,
-   "text": "Try Premium for $0",
+   "caption": "Try Premium for $0",
    "source": "dom:link"
   },
   {
@@ -273,7 +292,7 @@
     0.83
    ],
    "interactable": true,
-   "text": "YouTube TV",
+   "caption": "YouTube TV",
    "source": "dom:link"
   },
   {
@@ -286,7 +305,7 @@
     0.87444
    ],
    "interactable": true,
-   "text": "YouTube Music",
+   "caption": "YouTube Music",
    "source": "dom:link"
   },
   {
@@ -299,7 +318,7 @@
     0.91889
    ],
    "interactable": true,
-   "text": "YouTube Kids",
+   "caption": "YouTube Kids",
    "source": "dom:link"
   },
   {
@@ -312,24 +331,11 @@
     0.96333
    ],
    "interactable": true,
-   "text": "YouTube Labs",
+   "caption": "YouTube Labs",
    "source": "dom:link"
   },
   {
    "id": 23,
-   "type": "link",
-   "bbox": [
-    0.00833,
-    0.99111,
-    0.15,
-    1
-   ],
-   "interactable": true,
-   "text": "Report history",
-   "source": "dom:link"
-  },
-  {
-   "id": 24,
    "type": "image",
    "bbox": [
     0.05,
@@ -341,7 +347,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 25,
+   "id": 24,
    "type": "text",
    "bbox": [
     0.01667,
@@ -354,7 +360,7 @@
    "source": "dom:text"
   },
   {
-   "id": 26,
+   "id": 25,
    "type": "text",
    "bbox": [
     0.01667,
@@ -367,7 +373,7 @@
    "source": "dom:text"
   },
   {
-   "id": 27,
+   "id": 26,
    "type": "text",
    "bbox": [
     0.02222,
@@ -380,7 +386,7 @@
    "source": "dom:text"
   },
   {
-   "id": 28,
+   "id": 27,
    "type": "text",
    "bbox": [
     0.02222,
@@ -393,7 +399,7 @@
    "source": "dom:text"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "text",
    "bbox": [
     0.05,
@@ -406,7 +412,7 @@
    "source": "dom:text"
   },
   {
-   "id": 30,
+   "id": 29,
    "type": "text",
    "bbox": [
     0.05,
@@ -419,7 +425,7 @@
    "source": "dom:text"
   },
   {
-   "id": 31,
+   "id": 30,
    "type": "text",
    "bbox": [
     0.05,
@@ -432,7 +438,7 @@
    "source": "dom:text"
   },
   {
-   "id": 32,
+   "id": 31,
    "type": "text",
    "bbox": [
     0.05,
@@ -445,7 +451,7 @@
    "source": "dom:text"
   },
   {
-   "id": 33,
+   "id": 32,
    "type": "text",
    "bbox": [
     0.05,
@@ -458,7 +464,7 @@
    "source": "dom:text"
   },
   {
-   "id": 34,
+   "id": 33,
    "type": "text",
    "bbox": [
     0.05,
@@ -471,7 +477,7 @@
    "source": "dom:text"
   },
   {
-   "id": 35,
+   "id": 34,
    "type": "text",
    "bbox": [
     0.05,
@@ -484,7 +490,7 @@
    "source": "dom:text"
   },
   {
-   "id": 36,
+   "id": 35,
    "type": "text",
    "bbox": [
     0.05,
@@ -497,7 +503,7 @@
    "source": "dom:text"
   },
   {
-   "id": 37,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.05,
@@ -510,7 +516,7 @@
    "source": "dom:text"
   },
   {
-   "id": 38,
+   "id": 37,
    "type": "text",
    "bbox": [
     0.05,
@@ -523,7 +529,7 @@
    "source": "dom:text"
   },
   {
-   "id": 39,
+   "id": 38,
    "type": "text",
    "bbox": [
     0.05,
@@ -536,7 +542,7 @@
    "source": "dom:text"
   },
   {
-   "id": 40,
+   "id": 39,
    "type": "text",
    "bbox": [
     0.05,
@@ -549,7 +555,7 @@
    "source": "dom:text"
   },
   {
-   "id": 41,
+   "id": 40,
    "type": "text",
    "bbox": [
     0.05,
@@ -562,7 +568,7 @@
    "source": "dom:text"
   },
   {
-   "id": 42,
+   "id": 41,
    "type": "text",
    "bbox": [
     0.05,
@@ -575,7 +581,7 @@
    "source": "dom:text"
   },
   {
-   "id": 43,
+   "id": 42,
    "type": "button",
    "bbox": [
     0.18368055555555557,
@@ -584,11 +590,11 @@
     0.11
    ],
    "interactable": true,
-   "text": "All",
+   "caption": "All",
    "source": "review"
   },
   {
-   "id": 44,
+   "id": 43,
    "type": "button",
    "bbox": [
     0.22534722222222223,
@@ -601,7 +607,7 @@
    "source": "review"
   },
   {
-   "id": 45,
+   "id": 44,
    "type": "button",
    "bbox": [
     0.2767361111111111,
@@ -614,7 +620,7 @@
    "source": "review"
   },
   {
-   "id": 46,
+   "id": 45,
    "type": "button",
    "bbox": [
     0.3472222222222222,
@@ -627,7 +633,7 @@
    "source": "review"
   },
   {
-   "id": 47,
+   "id": 46,
    "type": "button",
    "bbox": [
     0.3996527777777778,
@@ -640,7 +646,7 @@
    "source": "review"
   },
   {
-   "id": 48,
+   "id": 47,
    "type": "button",
    "bbox": [
     0.5020833333333333,
@@ -653,7 +659,7 @@
    "source": "review"
   },
   {
-   "id": 49,
+   "id": 48,
    "type": "button",
    "bbox": [
     0.9246527777777778,
@@ -662,11 +668,11 @@
     0.10333333333333333
    ],
    "interactable": true,
-   "text": "Filters",
+   "caption": "Filters",
    "source": "review"
   },
   {
-   "id": 50,
+   "id": 49,
    "type": "icon",
    "bbox": [
     0.975,
@@ -679,7 +685,7 @@
    "source": "review"
   },
   {
-   "id": 51,
+   "id": 50,
    "type": "icon",
    "bbox": [
     0.9680555555555556,
@@ -692,7 +698,7 @@
    "source": "review"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "icon",
    "bbox": [
     0.9680555555555556,
@@ -705,7 +711,7 @@
    "source": "review"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "icon",
    "bbox": [
     0.9618055555555556,
@@ -718,7 +724,7 @@
    "source": "review"
   },
   {
-   "id": 54,
+   "id": 53,
    "type": "icon",
    "bbox": [
     0.49756944444444445,
@@ -731,7 +737,7 @@
    "source": "review"
   },
   {
-   "id": 55,
+   "id": 54,
    "type": "image",
    "bbox": [
     0.18333333333333332,
@@ -743,7 +749,7 @@
    "source": "review"
   },
   {
-   "id": 56,
+   "id": 55,
    "type": "image",
    "bbox": [
     0.18333333333333332,
@@ -755,7 +761,7 @@
    "source": "review"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "image",
    "bbox": [
     0.18333333333333332,
@@ -767,7 +773,7 @@
    "source": "review"
   },
   {
-   "id": 58,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.29097222222222224,
@@ -780,7 +786,7 @@
    "source": "review"
   },
   {
-   "id": 59,
+   "id": 58,
    "type": "link",
    "bbox": [
     0.5416666666666666,
@@ -793,7 +799,7 @@
    "source": "review"
   },
   {
-   "id": 60,
+   "id": 59,
    "type": "link",
    "bbox": [
     0.5416666666666666,
@@ -806,7 +812,7 @@
    "source": "review"
   },
   {
-   "id": 61,
+   "id": 60,
    "type": "link",
    "bbox": [
     0.5420138888888889,
@@ -819,7 +825,7 @@
    "source": "review"
   },
   {
-   "id": 62,
+   "id": 61,
    "type": "image",
    "bbox": [
     0.5416666666666666,
@@ -831,7 +837,7 @@
    "source": "review"
   },
   {
-   "id": 63,
+   "id": 62,
    "type": "image",
    "bbox": [
     0.5416666666666666,
@@ -843,7 +849,7 @@
    "source": "review"
   },
   {
-   "id": 64,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.19166666666666668,
@@ -856,72 +862,7 @@
    "source": "review"
   },
   {
-   "id": 65,
-   "type": "text",
-   "bbox": [
-    0.22534722222222223,
-    0.08555555555555555,
-    0.25381944444444443,
-    0.09833333333333333
-   ],
-   "interactable": false,
-   "text": "Shorts",
-   "source": "review"
-  },
-  {
-   "id": 66,
-   "type": "text",
-   "bbox": [
-    0.2767361111111111,
-    0.08555555555555555,
-    0.3246527777777778,
-    0.09833333333333333
-   ],
-   "interactable": false,
-   "text": "Unwatched",
-   "source": "review"
-  },
-  {
-   "id": 67,
-   "type": "text",
-   "bbox": [
-    0.3472222222222222,
-    0.08555555555555555,
-    0.3767361111111111,
-    0.09833333333333333
-   ],
-   "interactable": false,
-   "text": "Videos",
-   "source": "review"
-  },
-  {
-   "id": 68,
-   "type": "text",
-   "bbox": [
-    0.3996527777777778,
-    0.08555555555555555,
-    0.4791666666666667,
-    0.10111111111111111
-   ],
-   "interactable": false,
-   "text": "Recently uploaded",
-   "source": "review"
-  },
-  {
-   "id": 69,
-   "type": "text",
-   "bbox": [
-    0.5020833333333333,
-    0.08611111111111111,
-    0.5194444444444445,
-    0.09833333333333333
-   ],
-   "interactable": false,
-   "text": "Live",
-   "source": "review"
-  },
-  {
-   "id": 70,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.9274305555555555,
@@ -934,46 +875,7 @@
    "source": "review"
   },
   {
-   "id": 71,
-   "type": "text",
-   "bbox": [
-    0.5416666666666666,
-    0.14944444444444444,
-    0.6590277777777778,
-    0.16777777777777778
-   ],
-   "interactable": false,
-   "text": "Agentic coding for all",
-   "source": "review"
-  },
-  {
-   "id": 72,
-   "type": "text",
-   "bbox": [
-    0.5416666666666666,
-    0.45666666666666667,
-    0.6840277777777778,
-    0.4766666666666667
-   ],
-   "interactable": false,
-   "text": "TinyML Book Introduction",
-   "source": "review"
-  },
-  {
-   "id": 73,
-   "type": "text",
-   "bbox": [
-    0.5420138888888889,
-    0.7855555555555556,
-    0.6326388888888889,
-    0.8055555555555556
-   ],
-   "interactable": false,
-   "text": "What is TinyML?",
-   "source": "review"
-  },
-  {
-   "id": 74,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.5420138888888889,
@@ -986,7 +888,7 @@
    "source": "review"
   },
   {
-   "id": 75,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.5416666666666666,
@@ -999,7 +901,7 @@
    "source": "review"
   },
   {
-   "id": 76,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.5423611111111111,
@@ -1012,7 +914,7 @@
    "source": "review"
   },
   {
-   "id": 77,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.5642361111111112,
@@ -1025,7 +927,7 @@
    "source": "review"
   },
   {
-   "id": 78,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.5416666666666666,
@@ -1038,7 +940,7 @@
    "source": "review"
   },
   {
-   "id": 79,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.5420138888888889,
@@ -1051,7 +953,7 @@
    "source": "review"
   },
   {
-   "id": 80,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.5420138888888889,
@@ -1064,7 +966,7 @@
    "source": "review"
   },
   {
-   "id": 81,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.9482638888888889,
@@ -1077,7 +979,7 @@
    "source": "review"
   },
   {
-   "id": 82,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.05451388888888889,
@@ -1088,6 +990,68 @@
    "interactable": false,
    "text": "Sign in",
    "source": "review"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.5059027777777778,
+    0.7366666666666667,
+    0.5222222222222223,
+    0.7472222222222222
+   ],
+   "interactable": false,
+   "text": "2:34",
+   "source": "review"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.8302083333333333,
+    0.9694444444444444,
+    0.9486111111111111,
+    0.9827777777777778
+   ],
+   "interactable": false,
+   "text": "How small is \"tiny\" in the conte\u2026",
+   "source": "review"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.563,
+    0.849,
+    0.586,
+    0.863
+   ],
+   "interactable": false,
+   "text": "Arm\u00ae"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.544,
+    0.915,
+    0.556,
+    0.929
+   ],
+   "interactable": false,
+   "text": "CC"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.589,
+    0.965,
+    0.828,
+    0.987
+   ],
+   "interactable": false,
+   "text": "7 chapters What is Machine Learning (ML)? | What is Tiny ML? |"
   }
  ]
 }

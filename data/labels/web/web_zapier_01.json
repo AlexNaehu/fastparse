@@ -13,6 +13,14 @@
    "deleted": 0,
    "retexted": 3,
    "added": 0
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 16,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -39,7 +47,7 @@
     0.05056
    ],
    "interactable": true,
-   "text": "Products",
+   "caption": "Products",
    "source": "dom:button"
   },
   {
@@ -52,7 +60,7 @@
     0.05056
    ],
    "interactable": true,
-   "text": "Solutions",
+   "caption": "Solutions",
    "source": "dom:button"
   },
   {
@@ -65,7 +73,7 @@
     0.05056
    ],
    "interactable": true,
-   "text": "Resources",
+   "caption": "Resources",
    "source": "dom:button"
   },
   {
@@ -78,7 +86,7 @@
     0.05056
    ],
    "interactable": true,
-   "text": "Enterprise",
+   "caption": "Enterprise",
    "source": "dom:a"
   },
   {
@@ -91,7 +99,7 @@
     0.05056
    ],
    "interactable": true,
-   "text": "Pricing",
+   "caption": "Pricing",
    "source": "dom:a"
   },
   {
@@ -104,7 +112,7 @@
     0.05056
    ],
    "interactable": true,
-   "text": "GitHub",
+   "caption": "GitHub",
    "source": "dom:a"
   },
   {
@@ -117,7 +125,7 @@
     0.05056
    ],
    "interactable": true,
-   "text": "Explore apps",
+   "caption": "Explore apps",
    "source": "dom:a"
   },
   {
@@ -130,7 +138,7 @@
     0.05056
    ],
    "interactable": true,
-   "text": "Contact sales",
+   "caption": "Contact sales",
    "source": "dom:a"
   },
   {
@@ -143,7 +151,7 @@
     0.05056
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:a"
   },
   {
@@ -156,7 +164,7 @@
     0.05056
    ],
    "interactable": true,
-   "text": "Sign up",
+   "caption": "Sign up",
    "source": "dom:a"
   },
   {
@@ -218,7 +226,7 @@
     0.69667
    ],
    "interactable": true,
-   "text": "Zapier AI",
+   "caption": "Zapier AI",
    "source": "dom:link"
   },
   {
@@ -231,7 +239,7 @@
     0.69667
    ],
    "interactable": true,
-   "text": "Zapier Tools",
+   "caption": "Zapier Tools",
    "source": "dom:link"
   },
   {
@@ -244,7 +252,7 @@
     0.81556
    ],
    "interactable": true,
-   "text": "Zapier Partner Deals",
+   "caption": "Zapier Partner Deals",
    "source": "dom:a"
   },
   {
@@ -257,7 +265,7 @@
     0.91111
    ],
    "interactable": true,
-   "text": "Most Popular",
+   "caption": "Most Popular",
    "source": "dom:button"
   },
   {
@@ -270,7 +278,7 @@
     0.95556
    ],
    "interactable": true,
-   "text": "Premium",
+   "caption": "Premium",
    "source": "dom:button"
   },
   {
@@ -283,7 +291,7 @@
     1
    ],
    "interactable": true,
-   "text": "Beta",
+   "caption": "Beta",
    "source": "dom:button"
   },
   {
@@ -336,18 +344,6 @@
   },
   {
    "id": 25,
-   "type": "image",
-   "bbox": [
-    0.02778,
-    0.015,
-    0.1,
-    0.04611
-   ],
-   "interactable": false,
-   "source": "dom:svg"
-  },
-  {
-   "id": 26,
    "type": "icon",
    "bbox": [
     0.45248,
@@ -359,7 +355,7 @@
    "source": "dom:span"
   },
   {
-   "id": 27,
+   "id": 26,
    "type": "icon",
    "bbox": [
     0.21528,
@@ -371,7 +367,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 28,
+   "id": 27,
    "type": "icon",
    "bbox": [
     0.12778,
@@ -383,7 +379,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "icon",
    "bbox": [
     0.30833,
@@ -395,7 +391,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 30,
+   "id": 29,
    "type": "icon",
    "bbox": [
     0.48889,
@@ -407,7 +403,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 31,
+   "id": 30,
    "type": "icon",
    "bbox": [
     0.66944,
@@ -419,7 +415,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 32,
+   "id": 31,
    "type": "icon",
    "bbox": [
     0.85,
@@ -431,7 +427,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 33,
+   "id": 32,
    "type": "icon",
    "bbox": [
     0.30694,
@@ -444,7 +440,7 @@
    "source": "dom:img"
   },
   {
-   "id": 34,
+   "id": 33,
    "type": "icon",
    "bbox": [
     0.63507,
@@ -457,7 +453,7 @@
    "source": "dom:img"
   },
   {
-   "id": 35,
+   "id": 34,
    "type": "icon",
    "bbox": [
     0.30694,
@@ -470,7 +466,7 @@
    "source": "dom:img"
   },
   {
-   "id": 36,
+   "id": 35,
    "type": "icon",
    "bbox": [
     0.63507,
@@ -483,7 +479,7 @@
    "source": "dom:img"
   },
   {
-   "id": 37,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.075,
@@ -496,7 +492,7 @@
    "source": "dom:text"
   },
   {
-   "id": 38,
+   "id": 37,
    "type": "text",
    "bbox": [
     0.075,
@@ -509,7 +505,7 @@
    "source": "dom:text"
   },
   {
-   "id": 39,
+   "id": 38,
    "type": "text",
    "bbox": [
     0.07984,
@@ -522,7 +518,7 @@
    "source": "dom:text"
   },
   {
-   "id": 40,
+   "id": 39,
    "type": "text",
    "bbox": [
     0.08889,
@@ -535,7 +531,7 @@
    "source": "dom:text"
   },
   {
-   "id": 41,
+   "id": 40,
    "type": "text",
    "bbox": [
     0.08889,
@@ -548,7 +544,7 @@
    "source": "dom:text"
   },
   {
-   "id": 42,
+   "id": 41,
    "type": "text",
    "bbox": [
     0.08889,
@@ -561,7 +557,7 @@
    "source": "dom:text"
   },
   {
-   "id": 43,
+   "id": 42,
    "type": "text",
    "bbox": [
     0.08889,
@@ -574,7 +570,7 @@
    "source": "dom:text"
   },
   {
-   "id": 44,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.10266,
@@ -587,7 +583,7 @@
    "source": "dom:text"
   },
   {
-   "id": 45,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.11806,
@@ -600,7 +596,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.12083,
@@ -613,7 +609,7 @@
    "source": "dom:text"
   },
   {
-   "id": 47,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.15192,
@@ -626,7 +622,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.17482,
@@ -639,7 +635,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.18389,
@@ -652,7 +648,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.18824,
@@ -665,7 +661,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.25982,
@@ -678,7 +674,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.29514,
@@ -691,7 +687,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.29514,
@@ -704,7 +700,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.31114,
@@ -717,7 +713,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.31316,
@@ -730,7 +726,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.31408,
@@ -743,7 +739,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.33734,
@@ -756,7 +752,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.3375,
@@ -769,7 +765,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.3375,
@@ -782,7 +778,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.3375,
@@ -795,7 +791,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.3375,
@@ -808,7 +804,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.3375,
@@ -821,7 +817,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.40102,
@@ -834,7 +830,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.41007,
@@ -847,7 +843,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.4207,
@@ -860,7 +856,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.46568,
@@ -873,7 +869,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.47655,
@@ -886,7 +882,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.47926,
@@ -899,7 +895,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.52795,
@@ -912,7 +908,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.64455,
@@ -925,7 +921,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.65332,
@@ -938,7 +934,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.6589,
@@ -951,7 +947,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.66563,
@@ -964,7 +960,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.66563,
@@ -977,7 +973,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.66563,
@@ -990,7 +986,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.66563,
@@ -1003,7 +999,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.66563,
@@ -1016,7 +1012,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.72256,
@@ -1029,7 +1025,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.76814,
@@ -1042,7 +1038,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.79891,
@@ -1055,7 +1051,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.82384,
@@ -1068,7 +1064,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.87817,
@@ -1081,7 +1077,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.9108,
@@ -1094,7 +1090,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.92782,

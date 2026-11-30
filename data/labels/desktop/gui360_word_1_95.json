@@ -16,6 +16,22 @@
    "deleted": 4,
    "retexted": 11,
    "added": 60
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 3,
+   "retexted": 0,
+   "to_caption": 6,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -56,7 +72,7 @@
     0.07608695652173914
    ],
    "interactable": true,
-   "text": "UFO",
+   "caption": "UFO",
    "source": "uia:MenuItem"
   },
   {
@@ -277,7 +293,7 @@
     0.11684782608695653
    ],
    "interactable": true,
-   "text": "Share",
+   "caption": "Share",
    "source": "uia:MenuItem"
   },
   {
@@ -648,7 +664,7 @@
     0.25
    ],
    "interactable": true,
-   "text": "Paragraph",
+   "caption": "Paragraph",
    "source": "uia:MenuItem"
   },
   {
@@ -661,7 +677,7 @@
     0.21603260869565216
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "uia:MenuItem"
   },
   {
@@ -687,7 +703,7 @@
     0.25
    ],
    "interactable": true,
-   "text": "Editing",
+   "caption": "Editing",
    "source": "uia:MenuItem"
   },
   {
@@ -841,7 +857,7 @@
     0.297554347826087
    ],
    "interactable": true,
-   "text": "Orientation",
+   "caption": "Orientation",
    "source": "uia:MenuItem"
   },
   {
@@ -1151,7 +1167,7 @@
     0.5475543478260869
    ],
    "interactable": true,
-   "text": "artificial",
+   "caption": "artificial",
    "source": "review"
   },
   {
@@ -1164,7 +1180,7 @@
     0.5774456521739131
    ],
    "interactable": true,
-   "text": "intelligence, computer science, robotics, economics, and philosophy",
+   "caption": "intelligence, computer science, robotics, economics, and philosophy",
    "source": "review"
   },
   {
@@ -1626,19 +1642,6 @@
    "id": 124,
    "type": "text",
    "bbox": [
-    0.34134615384615385,
-    0.970108695652174,
-    0.4394230769230769,
-    0.9809782608695652
-   ],
-   "interactable": false,
-   "text": "Text Predictions: On",
-   "source": "review"
-  },
-  {
-   "id": 125,
-   "type": "text",
-   "bbox": [
     0.5057692307692307,
     0.970108695652174,
     0.6278846153846154,
@@ -1649,7 +1652,7 @@
    "source": "review"
   },
   {
-   "id": 126,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.9586538461538462,
@@ -1662,7 +1665,7 @@
    "source": "review"
   },
   {
-   "id": 127,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.44903846153846155,
@@ -1675,33 +1678,7 @@
    "source": "review"
   },
   {
-   "id": 128,
-   "type": "text",
-   "bbox": [
-    0.20384615384615384,
-    0.53125,
-    0.6990384615384615,
-    0.5489130434782609
-   ],
-   "interactable": false,
-   "text": "An agent is a broad concept that spans multiple disciplines, including artificial",
-   "source": "review"
-  },
-  {
-   "id": 129,
-   "type": "text",
-   "bbox": [
-    0.20384615384615384,
-    0.5597826086956522,
-    0.7125,
-    0.5774456521739131
-   ],
-   "interactable": false,
-   "text": "intelligence, computer science, robotics, economics, and philosophy. In its most",
-   "source": "review"
-  },
-  {
-   "id": 130,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.20384615384615384,
@@ -1714,7 +1691,7 @@
    "source": "review"
   },
   {
-   "id": 131,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.2048076923076923,
@@ -1727,7 +1704,7 @@
    "source": "review"
   },
   {
-   "id": 132,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.2048076923076923,
@@ -1740,7 +1717,7 @@
    "source": "review"
   },
   {
-   "id": 133,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.20384615384615384,
@@ -1753,7 +1730,7 @@
    "source": "review"
   },
   {
-   "id": 134,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.2048076923076923,
@@ -1766,7 +1743,7 @@
    "source": "review"
   },
   {
-   "id": 135,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.20384615384615384,
@@ -1779,7 +1756,7 @@
    "source": "review"
   },
   {
-   "id": 136,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.20384615384615384,
@@ -1792,7 +1769,7 @@
    "source": "review"
   },
   {
-   "id": 137,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.20384615384615384,
@@ -1805,7 +1782,7 @@
    "source": "review"
   },
   {
-   "id": 138,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.2048076923076923,
@@ -1818,7 +1795,7 @@
    "source": "review"
   },
   {
-   "id": 139,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.2048076923076923,
@@ -1831,7 +1808,7 @@
    "source": "review"
   },
   {
-   "id": 140,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.2048076923076923,
@@ -1844,7 +1821,7 @@
    "source": "review"
   },
   {
-   "id": 141,
+   "id": 138,
    "type": "text",
    "bbox": [
     0.2048076923076923,
@@ -1854,6 +1831,32 @@
    ],
    "interactable": false,
    "text": "Deliberative agents build internal models of the world and plan actions based on",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.20384615384615384,
+    0.53125,
+    0.6990384615384615,
+    0.5489130434782609
+   ],
+   "interactable": false,
+   "text": "An agent is a broad concept that spans multiple disciplines, including artificial",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.20384615384615384,
+    0.5597826086956522,
+    0.7125,
+    0.5774456521739131
+   ],
+   "interactable": false,
+   "text": "intelligence, computer science, robotics, economics, and philosophy. In its most",
    "source": "review"
   }
  ]

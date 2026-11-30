@@ -13,6 +13,22 @@
    "deleted": 3,
    "retexted": 2,
    "added": 4
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 3,
+   "retexted": 0,
+   "to_caption": 33,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -27,7 +43,7 @@
     0.04222
    ],
    "interactable": true,
-   "text": "DOCS",
+   "caption": "DOCS",
    "source": "dom:a"
   },
   {
@@ -40,7 +56,7 @@
     0.04639
    ],
    "interactable": true,
-   "text": "Directory",
+   "caption": "Directory",
    "source": "dom:a"
   },
   {
@@ -53,7 +69,7 @@
     0.04639
    ],
    "interactable": true,
-   "text": "API",
+   "caption": "API",
    "source": "dom:a"
   },
   {
@@ -66,7 +82,7 @@
     0.04639
    ],
    "interactable": true,
-   "text": "SDKs",
+   "caption": "SDKs",
    "source": "dom:a"
   },
   {
@@ -79,7 +95,7 @@
     0.04639
    ],
    "interactable": true,
-   "text": "Changelog",
+   "caption": "Changelog",
    "source": "dom:a"
   },
   {
@@ -92,7 +108,7 @@
     0.05111
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:button"
   },
   {
@@ -131,7 +147,7 @@
     0.05111
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:a"
   },
   {
@@ -157,7 +173,7 @@
     0.22111
    ],
    "interactable": true,
-   "text": "Overview",
+   "caption": "Overview",
    "source": "dom:a"
   },
   {
@@ -170,7 +186,7 @@
     0.25889
    ],
    "interactable": true,
-   "text": "API",
+   "caption": "API",
    "source": "dom:a"
   },
   {
@@ -183,7 +199,7 @@
     0.29667
    ],
    "interactable": true,
-   "text": "Agent Setup",
+   "caption": "Agent Setup",
    "source": "dom:a"
   },
   {
@@ -196,7 +212,7 @@
     0.33444
    ],
    "interactable": true,
-   "text": "Directory",
+   "caption": "Directory",
    "source": "dom:a"
   },
   {
@@ -209,7 +225,7 @@
     0.37222
    ],
    "interactable": true,
-   "text": "Changelog",
+   "caption": "Changelog",
    "source": "dom:a"
   },
   {
@@ -222,7 +238,7 @@
     0.41
    ],
    "interactable": true,
-   "text": "Resources",
+   "caption": "Resources",
    "source": "dom:button"
   },
   {
@@ -235,7 +251,7 @@
     0.44778
    ],
    "interactable": true,
-   "text": "API & IaC",
+   "caption": "API & IaC",
    "source": "dom:button"
   },
   {
@@ -248,7 +264,7 @@
     0.48556
    ],
    "interactable": true,
-   "text": "Support",
+   "caption": "Support",
    "source": "dom:a"
   },
   {
@@ -261,7 +277,7 @@
     0.57667
    ],
    "interactable": true,
-   "text": "Cloudflare CLI",
+   "caption": "Cloudflare CLI",
    "source": "dom:a"
   },
   {
@@ -274,7 +290,7 @@
     0.66778
    ],
    "interactable": true,
-   "text": "Compute",
+   "caption": "Compute",
    "source": "dom:button"
   },
   {
@@ -287,7 +303,7 @@
     0.70556
    ],
    "interactable": true,
-   "text": "AI",
+   "caption": "AI",
    "source": "dom:button"
   },
   {
@@ -300,7 +316,7 @@
     0.74333
    ],
    "interactable": true,
-   "text": "Storage & Database",
+   "caption": "Storage & Database",
    "source": "dom:button"
   },
   {
@@ -313,7 +329,7 @@
     0.78111
    ],
    "interactable": true,
-   "text": "Media",
+   "caption": "Media",
    "source": "dom:button"
   },
   {
@@ -326,7 +342,7 @@
     0.87222
    ],
    "interactable": true,
-   "text": "Application Security",
+   "caption": "Application Security",
    "source": "dom:button"
   },
   {
@@ -339,7 +355,7 @@
     0.91
    ],
    "interactable": true,
-   "text": "Cloudflare One",
+   "caption": "Cloudflare One",
    "source": "dom:button"
   },
   {
@@ -352,7 +368,7 @@
     0.94778
    ],
    "interactable": true,
-   "text": "Domains & DNS",
+   "caption": "Domains & DNS",
    "source": "dom:button"
   },
   {
@@ -365,7 +381,7 @@
     0.98556
    ],
    "interactable": true,
-   "text": "Networking",
+   "caption": "Networking",
    "source": "dom:button"
   },
   {
@@ -378,7 +394,7 @@
     1
    ],
    "interactable": true,
-   "text": "Monetize",
+   "caption": "Monetize",
    "source": "dom:button"
   },
   {
@@ -391,7 +407,7 @@
     0.38521
    ],
    "interactable": true,
-   "text": "Get started",
+   "caption": "Get started",
    "source": "dom:a"
   },
   {
@@ -404,7 +420,7 @@
     0.38521
    ],
    "interactable": true,
-   "text": "Copy prompt",
+   "caption": "Copy prompt",
    "source": "dom:button"
   },
   {
@@ -417,7 +433,7 @@
     0.54521
    ],
    "interactable": true,
-   "text": "Wrangler",
+   "caption": "Wrangler",
    "source": "dom:button"
   },
   {
@@ -430,7 +446,7 @@
     0.64187
    ],
    "interactable": true,
-   "text": "Compute",
+   "caption": "Compute",
    "source": "dom:tab"
   },
   {
@@ -443,7 +459,7 @@
     0.64187
    ],
    "interactable": true,
-   "text": "AI",
+   "caption": "AI",
    "source": "dom:tab"
   },
   {
@@ -456,7 +472,7 @@
     0.64187
    ],
    "interactable": true,
-   "text": "Storage & Databases",
+   "caption": "Storage & Databases",
    "source": "dom:tab"
   },
   {
@@ -469,7 +485,7 @@
     0.64187
    ],
    "interactable": true,
-   "text": "Media",
+   "caption": "Media",
    "source": "dom:tab"
   },
   {
@@ -495,7 +511,7 @@
     0.93632
    ],
    "interactable": true,
-   "text": "Create your first Worker",
+   "caption": "Create your first Worker",
    "source": "dom:a"
   },
   {
@@ -508,7 +524,7 @@
     0.92854
    ],
    "interactable": true,
-   "text": "Workers",
+   "caption": "Workers",
    "source": "dom:a"
   },
   {
@@ -521,7 +537,7 @@
     0.92854
    ],
    "interactable": true,
-   "text": "Containers",
+   "caption": "Containers",
    "source": "dom:a"
   },
   {
@@ -534,7 +550,7 @@
     0.92854
    ],
    "interactable": true,
-   "text": "Durable Objects",
+   "caption": "Durable Objects",
    "source": "dom:a"
   },
   {
@@ -547,7 +563,7 @@
     0.92854
    ],
    "interactable": true,
-   "text": "Queues",
+   "caption": "Queues",
    "source": "dom:a"
   },
   {
@@ -560,7 +576,7 @@
     0.92854
    ],
    "interactable": true,
-   "text": "Flagship",
+   "caption": "Flagship",
    "source": "dom:a"
   },
   {
@@ -864,19 +880,6 @@
    "id": 65,
    "type": "text",
    "bbox": [
-    0.03611,
-    0.99583,
-    0.07609,
-    1
-   ],
-   "interactable": false,
-   "text": "Monetize",
-   "source": "dom:text"
-  },
-  {
-   "id": 66,
-   "type": "text",
-   "bbox": [
     0.15628,
     0.02278,
     0.18072,
@@ -887,7 +890,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.225,
@@ -900,7 +903,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.24833,
@@ -913,7 +916,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.24833,
@@ -926,7 +929,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.24833,
@@ -939,7 +942,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.24833,
@@ -952,7 +955,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.25944,
@@ -965,7 +968,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.26291,
@@ -978,7 +981,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.27125,
@@ -991,7 +994,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.27125,
@@ -1004,7 +1007,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.27878,
@@ -1017,7 +1020,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.27958,
@@ -1030,7 +1033,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.28027,
@@ -1043,7 +1046,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.3018,
@@ -1056,7 +1059,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.30732,
@@ -1069,7 +1072,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.33313,
@@ -1082,7 +1085,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.34464,
@@ -1095,7 +1098,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.37095,
@@ -1108,7 +1111,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.41059,
@@ -1121,20 +1124,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
-   "type": "text",
-   "bbox": [
-    0.42891,
-    0.90743,
-    0.70961,
-    0.92632
-   ],
-   "interactable": false,
-   "text": "Workers \u00b7 Containers \u00b7 Durable Objects \u00b7 Queues \u00b7 Flagship",
-   "source": "dom:text"
-  },
-  {
-   "id": 86,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.49467,
@@ -1147,7 +1137,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.77972,
@@ -1160,7 +1150,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.82775,
@@ -1173,7 +1163,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.84302,
@@ -1186,7 +1176,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.94671,
@@ -1199,7 +1189,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 89,
    "type": "button",
    "bbox": [
     0.93125,
@@ -1212,20 +1202,7 @@
    "source": "review"
   },
   {
-   "id": 92,
-   "type": "text",
-   "bbox": [
-    0.93125,
-    0.5277777777777778,
-    0.9416666666666667,
-    0.5377777777777778
-   ],
-   "interactable": false,
-   "text": "CF",
-   "source": "review"
-  },
-  {
-   "id": 93,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.8836805555555556,
@@ -1238,7 +1215,7 @@
    "source": "review"
   },
   {
-   "id": 94,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.7715277777777778,
@@ -1248,6 +1225,19 @@
    ],
    "interactable": false,
    "text": "Select your preferred CLI",
+   "source": "review"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.42916666666666664,
+    0.9116666666666666,
+    0.709375,
+    0.9266666666666666
+   ],
+   "interactable": false,
+   "text": "Workers \u00b7 Containers \u00b7 Durable Objects \u00b7 Queues \u00b7 Flagship",
    "source": "review"
   }
  ]

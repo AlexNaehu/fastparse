@@ -13,6 +13,30 @@
    "deleted": 1,
    "retexted": 0,
    "added": 3
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 4,
+   "retexted": 0,
+   "to_caption": 21,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 4,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -39,7 +63,7 @@
     0.08056
    ],
    "interactable": true,
-   "text": "STORE",
+   "caption": "STORE",
    "source": "dom:a"
   },
   {
@@ -52,7 +76,7 @@
     0.08056
    ],
    "interactable": true,
-   "text": "COMMUNITY",
+   "caption": "COMMUNITY",
    "source": "dom:a"
   },
   {
@@ -65,7 +89,7 @@
     0.07556
    ],
    "interactable": true,
-   "text": "ABOUT",
+   "caption": "ABOUT",
    "source": "dom:a"
   },
   {
@@ -78,7 +102,7 @@
     0.07556
    ],
    "interactable": true,
-   "text": "SUPPORT",
+   "caption": "SUPPORT",
    "source": "dom:a"
   },
   {
@@ -91,7 +115,7 @@
     0.03
    ],
    "interactable": true,
-   "text": "Install Steam",
+   "caption": "Install Steam",
    "source": "dom:a"
   },
   {
@@ -104,7 +128,7 @@
     0.02778
    ],
    "interactable": true,
-   "text": "sign in",
+   "caption": "sign in",
    "source": "dom:a"
   },
   {
@@ -117,7 +141,7 @@
     0.16667
    ],
    "interactable": true,
-   "text": "Browse",
+   "caption": "Browse",
    "source": "dom:button"
   },
   {
@@ -130,7 +154,7 @@
     0.16667
    ],
    "interactable": true,
-   "text": "Recommendations",
+   "caption": "Recommendations",
    "source": "dom:button"
   },
   {
@@ -143,7 +167,7 @@
     0.16667
    ],
    "interactable": true,
-   "text": "Categories",
+   "caption": "Categories",
    "source": "dom:button"
   },
   {
@@ -156,7 +180,7 @@
     0.16667
    ],
    "interactable": true,
-   "text": "Hardware",
+   "caption": "Hardware",
    "source": "dom:button"
   },
   {
@@ -169,7 +193,7 @@
     0.16667
    ],
    "interactable": true,
-   "text": "Ways to Play",
+   "caption": "Ways to Play",
    "source": "dom:button"
   },
   {
@@ -182,7 +206,7 @@
     0.16667
    ],
    "interactable": true,
-   "text": "Special Sections",
+   "caption": "Special Sections",
    "source": "dom:button"
   },
   {
@@ -195,7 +219,7 @@
     0.16
    ],
    "interactable": true,
-   "text": "Search the store",
+   "caption": "Search the store",
    "source": "dom:combobox"
   },
   {
@@ -220,7 +244,7 @@
     0.22222
    ],
    "interactable": true,
-   "text": "Open in Desktop App",
+   "caption": "Open in Desktop App",
    "source": "dom:button"
   },
   {
@@ -233,7 +257,7 @@
     0.27778
    ],
    "interactable": true,
-   "text": "All Games",
+   "caption": "All Games",
    "source": "dom:a"
   },
   {
@@ -246,7 +270,7 @@
     0.27778
    ],
    "interactable": true,
-   "text": "Action Games",
+   "caption": "Action Games",
    "source": "dom:a"
   },
   {
@@ -259,7 +283,7 @@
     0.27778
    ],
    "interactable": true,
-   "text": "Portal 2",
+   "caption": "Portal 2",
    "source": "dom:a"
   },
   {
@@ -272,7 +296,7 @@
     0.31444
    ],
    "interactable": true,
-   "text": "Community Hub",
+   "caption": "Community Hub",
    "source": "dom:a"
   },
   {
@@ -335,7 +359,7 @@
     0.8991
    ],
    "interactable": true,
-   "text": "Singleplayer",
+   "caption": "Singleplayer",
    "source": "dom:a"
   },
   {
@@ -348,7 +372,7 @@
     0.8991
    ],
    "interactable": true,
-   "text": "Platformer",
+   "caption": "Platformer",
    "source": "dom:a"
   },
   {
@@ -361,7 +385,7 @@
     0.8991
    ],
    "interactable": true,
-   "text": "Puzzle",
+   "caption": "Puzzle",
    "source": "dom:a"
   },
   {
@@ -374,7 +398,7 @@
     0.8991
    ],
    "interactable": true,
-   "text": "First-Person",
+   "caption": "First-Person",
    "source": "dom:a"
   },
   {
@@ -387,7 +411,7 @@
     0.8991
    ],
    "interactable": true,
-   "text": "Story Rich",
+   "caption": "Story Rich",
    "source": "dom:a"
   },
   {
@@ -400,7 +424,7 @@
     0.8991
    ],
    "interactable": true,
-   "text": "+",
+   "caption": "+",
    "source": "dom:button"
   },
   {
@@ -413,7 +437,7 @@
     0.98908
    ],
    "interactable": true,
-   "text": "Sign in",
+   "caption": "Sign in",
    "source": "dom:a"
   },
   {
@@ -566,19 +590,6 @@
    "type": "text",
    "bbox": [
     0.08333,
-    0.26111,
-    0.22653,
-    0.27778
-   ],
-   "interactable": false,
-   "text": "All Games > Action Games > Portal 2",
-   "source": "dom:text"
-  },
-  {
-   "id": 44,
-   "type": "text",
-   "bbox": [
-    0.08333,
     0.27889,
     0.14935,
     0.31444
@@ -588,7 +599,7 @@
    "source": "dom:text"
   },
   {
-   "id": 45,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.08472,
@@ -601,20 +612,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
-   "type": "text",
-   "bbox": [
-    0.09444,
-    0.97352,
-    0.34873,
-    0.98908
-   ],
-   "interactable": false,
-   "text": "Sign in to add this item to your wishlist, follow it, or mark it as ignored",
-   "source": "dom:text"
-  },
-  {
-   "id": 47,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.10278,
@@ -627,7 +625,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.14231,
@@ -640,7 +638,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.22176,
@@ -653,7 +651,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.22176,
@@ -666,7 +664,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.22708,
@@ -679,7 +677,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.24784,
@@ -692,7 +690,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.27237,
@@ -705,7 +703,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.31992,
@@ -718,7 +716,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.35128,
@@ -731,7 +729,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.38749,
@@ -744,7 +742,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.3995,
@@ -757,7 +755,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.46853,
@@ -770,7 +768,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.65625,
@@ -783,7 +781,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.65625,
@@ -796,7 +794,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.65625,
@@ -809,7 +807,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.65625,
@@ -822,7 +820,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.65625,
@@ -835,7 +833,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.65625,
@@ -848,7 +846,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.65625,
@@ -861,7 +859,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.65625,
@@ -874,7 +872,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.65625,
@@ -887,7 +885,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.66111,
@@ -900,7 +898,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.71427,
@@ -913,7 +911,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.75434,
@@ -926,7 +924,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.75434,
@@ -939,7 +937,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.75434,
@@ -952,33 +950,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
-   "type": "text",
-   "bbox": [
-    0.75434,
-    0.72915,
-    0.77626,
-    0.74582
-   ],
-   "interactable": false,
-   "text": "Valve",
-   "source": "dom:text"
-  },
-  {
-   "id": 74,
-   "type": "text",
-   "bbox": [
-    0.75434,
-    0.74915,
-    0.77626,
-    0.76582
-   ],
-   "interactable": false,
-   "text": "Valve",
-   "source": "dom:text"
-  },
-  {
-   "id": 75,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.76062,
@@ -991,7 +963,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.76865,
@@ -1004,7 +976,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.79467,
@@ -1017,7 +989,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.82777,
@@ -1030,7 +1002,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.83087,
@@ -1043,7 +1015,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.84738,
@@ -1056,7 +1028,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.86796,
@@ -1069,7 +1041,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.89374,
@@ -1082,7 +1054,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 79,
    "type": "link",
    "bbox": [
     0.8684027777777777,
@@ -1091,11 +1063,11 @@
     0.02722222222222222
    ],
    "interactable": true,
-   "text": "language",
+   "caption": "language",
    "source": "review"
   },
   {
-   "id": 84,
+   "id": 80,
    "type": "image",
    "bbox": [
     0.08472222222222223,
@@ -1107,7 +1079,7 @@
    "source": "review"
   },
   {
-   "id": 85,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.5930555555555556,
@@ -1117,6 +1089,32 @@
    ],
    "interactable": false,
    "text": "Search the store",
+   "source": "review"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.08333333333333333,
+    0.2638888888888889,
+    0.22604166666666667,
+    0.275
+   ],
+   "interactable": false,
+   "text": "All Games > Action Games > Portal 2",
+   "source": "review"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.09479166666666666,
+    0.9755555555555555,
+    0.3482638888888889,
+    0.9883333333333333
+   ],
+   "interactable": false,
+   "text": "Sign in to add this item to your wishlist, follow it, or mark it as ignored",
    "source": "review"
   }
  ]
