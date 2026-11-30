@@ -9,6 +9,7 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).parents[1] / "experiments" / "icon_captioner"))
 
+import fetch_screens  # noqa: E402
 from fetch_screens import extract_screenparse, host_of, indexable, is_test_site, read_test_sites, unselected_rows  # noqa: E402
 
 WORDS = frozenset({"python", "amazon", "netlify"})
@@ -49,8 +50,12 @@ def test_extract_screenparse_skips_unsafe_ids_and_bad_images(tmp_path):
     buf = io.BytesIO()
     Image.new("RGB", (4, 4)).save(buf, "PNG")
     png = buf.getvalue()
+    buf = io.BytesIO()
+    Image.new("RGB", (4, 4)).save(buf, "GIF")
+    gif = buf.getvalue()
     rows = [("good", png, "https://www.Example.com/x"), ("../evil", png, "https://a.com"),
-            ("/abs/evil", png, "https://b.com"), ("broken", b"not an image", "https://c.com")]
+            ("/abs/evil", png, "https://b.com"), ("broken", b"not an image", "https://c.com"),
+            ("anim", gif, "https://d.com")]
     pq.write_table(pa.table({"id": [r[0] for r in rows], "image": [{"bytes": r[1]} for r in rows],
                              "url": [r[2] for r in rows]}), root / "train" / "000000.parquet")
     extract_screenparse(root)
@@ -64,3 +69,33 @@ def test_indexable():
     assert not indexable("hf.co", read_test_sites())
     assert not indexable("", WORDS)
     assert indexable("example.org", WORDS)
+
+
+def _png(color):
+    buf = io.BytesIO()
+    Image.new("RGB", (400, 300), color).save(buf, "PNG")
+    return buf.getvalue()
+
+
+def test_main_filters_screenparse_at_index_time(tmp_path, monkeypatch):
+    out, sp = tmp_path / "out", tmp_path / "out" / "screenparse"
+    sp.mkdir(parents=True)
+    (out / "os_atlas").mkdir()
+    (out / "os_atlas" / ".done").touch()
+    (sp / ".done").touch()
+    hosts = {"a.png": "example.org", "b.png": "docs.python.org", "c.png": ""}
+    for i, name in enumerate(hosts):
+        (sp / name).write_bytes(_png((i, i, i)))
+    (sp / "hosts.json").write_text(json.dumps(hosts))
+    sites = tmp_path / "sites.txt"
+    sites.write_text("python\n")
+    monkeypatch.setattr(fetch_screens, "read_test_sites", lambda: read_test_sites(sites))
+
+    def run(*datasets):
+        monkeypatch.setattr(sys, "argv", ["fetch_screens.py", "--out", str(out), "--datasets", *datasets])
+        fetch_screens.main()
+        return [json.loads(line)["id"] for line in (out / "index.jsonl").read_text().splitlines()]
+
+    assert run("screenparse") == ["screenparse/a"]
+    sites.write_text("python\nexample\n")
+    assert run("os_atlas") == []

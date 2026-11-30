@@ -40,6 +40,14 @@ def load_part(path: Path):
     return z["crops"], json.loads(str(z["meta"])), json.loads(str(z["ids"]))
 
 
+def merge_parts(parts, screen_ids):
+    """Concatenate part files, keeping only icons of screenshots that are in the index (crops and meta stay aligned)."""
+    crops = np.concatenate([p[0] for p in parts]) if parts else np.zeros((0, 64, 64, 3), np.uint8)
+    meta = [m for p in parts for m in p[1]]
+    keep = [m["screen_id"] in screen_ids for m in meta]
+    return crops[keep], [m for m, k in zip(meta, keep) if k]
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--index", default="data/screens/public/index.jsonl")
@@ -86,10 +94,10 @@ def main() -> None:
                   f"{per:.2f} s/screenshot, ETA {per * (len(todo) - finished) / 60:.1f} min", flush=True)
 
     parts = [load_part(p) for p in sorted((out / "parts").glob("part_*.npz"))]
-    crops = np.concatenate([p[0] for p in parts]) if parts else np.zeros((0, 64, 64, 3), np.uint8)
+    crops, meta = merge_parts(parts, {r["id"] for r in rows})
     np.save(out / "crops.npy", crops)
     with open(out / "meta.jsonl", "w") as f:
-        for crop, m in zip(crops, (m for p in parts for m in p[1])):
+        for crop, m in zip(crops, meta):
             f.write(json.dumps({**m, "split": split_of(m["screen_id"]), "crop_sha1": hashlib.sha1(crop.tobytes()).hexdigest()}) + "\n")
     print(f"merged {len(crops)} crops from {len(parts)} parts into {out}")
 

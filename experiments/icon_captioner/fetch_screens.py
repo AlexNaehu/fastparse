@@ -5,7 +5,8 @@ OmniACT, plus twelve parquet files of ScreenParse web screenshots, extracts whol
 deletes the archives, and writes <out>/index.jsonl with one row per unique screenshot (>= 400 px
 wide, openable by PIL, deduplicated by file sha1 across datasets). ScreenParse screenshots are
 extracted with their URL host, but indexed only when the host is known and not a team test site
-(see team_test_sites.txt; the file is read each time the index is built). Downloaded data is only read as images/zip/parquet.
+(see team_test_sites.txt; the file is read each time the index is built, also for ScreenParse rows
+kept from an earlier index). Downloaded data is only read as images/zip/parquet.
 
     .venv/bin/python -I experiments/icon_captioner/fetch_screens.py [--out data/screens/public] [--datasets os_atlas ui_vision screen2ax omniact screenparse]
 """
@@ -170,12 +171,17 @@ def main():
     old_rows = [json.loads(line) for line in index.read_text().splitlines()] if index.exists() else []
     kept = unselected_rows(old_rows, args.datasets)
     words, skipped = read_test_sites(), 0
-    seen, rows = set(), []
+    seen, rows, filtered = set(), [], False
     for name in SOURCES:
         root = out / name
         if kept.get(name):  # not selected: keep its rows as they are, but still dedupe against them
-            seen.update(sha1(Path(r["path"]).read_bytes()) for r in kept[name])
-            rows.extend(kept[name])
+            krows = kept[name]
+            if name == "screenparse":  # the host is stored in the row's app field
+                skipped += sum(is_test_site(r["app"], words) for r in krows)
+                krows = [r for r in krows if indexable(r["app"], words)]
+                filtered = True
+            seen.update(sha1(Path(r["path"]).read_bytes()) for r in krows)
+            rows.extend(krows)
             continue
         hosts = json.loads((root / "hosts.json").read_text()) if name == "screenparse" and root.exists() else None
         for p in sorted(root.rglob("*")) if root.exists() else []:
@@ -198,7 +204,7 @@ def main():
             stem = "_".join(rel.with_suffix("").parts)
             rows.append({"id": f"{name}/{stem}", "dataset": name, "path": p.as_posix(),
                          "width": width, "height": height, "platform": platform, "app": app})
-    if "screenparse" in args.datasets:
+    if filtered or "screenparse" in args.datasets:
         print(f"screenparse: skipped {skipped} rows as team test sites")
     ids = {r["id"] for r in rows}  # drop pre-cut "_subN" crops whose whole original is indexed
     rows = [r for r in rows if re.sub(r"_sub\d+$", "", r["id"]) not in ids - {r["id"]}]
