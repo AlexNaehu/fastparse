@@ -1,0 +1,624 @@
+{
+ "image": "screens/web/web_steam_store_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Steam Store",
+  "url": "https://store.steampowered.com/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Logo link box is a thin misaligned strip; search/carousel icons lack captions; the language dropdown control, search placeholder and banner headline text are missing.",
+   "deleted": 5,
+   "retexted": 0,
+   "added": 8
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.22222,
+    0,
+    0.26751,
+    0.08056
+   ],
+   "interactable": true,
+   "text": "STORE",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.26751,
+    0,
+    0.34642,
+    0.08056
+   ],
+   "interactable": true,
+   "text": "COMMUNITY",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.34642,
+    0,
+    0.39464,
+    0.07556
+   ],
+   "interactable": true,
+   "text": "ABOUT",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.39464,
+    0,
+    0.45484,
+    0.07556
+   ],
+   "interactable": true,
+   "text": "SUPPORT",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.74435,
+    0.00667,
+    0.8207,
+    0.03
+   ],
+   "interactable": true,
+   "text": "Install Steam",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.82499,
+    0.01222,
+    0.85383,
+    0.02778
+   ],
+   "interactable": true,
+   "text": "sign in",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.07778,
+    0.11556,
+    0.13536,
+    0.16667
+   ],
+   "interactable": true,
+   "text": "Browse",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.13536,
+    0.11556,
+    0.2409,
+    0.16667
+   ],
+   "interactable": true,
+   "text": "Recommendations",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.2409,
+    0.11556,
+    0.31298,
+    0.16667
+   ],
+   "interactable": true,
+   "text": "Categories",
+   "source": "dom:button"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.31298,
+    0.11556,
+    0.38054,
+    0.16667
+   ],
+   "interactable": true,
+   "text": "Hardware",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.38054,
+    0.11556,
+    0.46159,
+    0.16667
+   ],
+   "interactable": true,
+   "text": "Ways to Play",
+   "source": "dom:button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.46159,
+    0.11556,
+    0.55703,
+    0.16667
+   ],
+   "interactable": true,
+   "text": "Special Sections",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "input",
+   "bbox": [
+    0.58542,
+    0.12222,
+    0.89514,
+    0.16
+   ],
+   "interactable": true,
+   "text": "Search the store",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0,
+    0.16667,
+    1,
+    0.66667
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.77898,
+    0.68333,
+    0.91667,
+    0.71667
+   ],
+   "interactable": true,
+   "text": "Send a Gift Card",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.08333,
+    0.72778,
+    0.91667,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "image",
+   "bbox": [
+    0.77898,
+    0.67889,
+    0.82678,
+    0.72111
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 17,
+   "type": "image",
+   "bbox": [
+    0.08333,
+    0.72778,
+    0.66667,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 18,
+   "type": "image",
+   "bbox": [
+    0.67917,
+    0.81444,
+    0.78819,
+    0.91257
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 19,
+   "type": "image",
+   "bbox": [
+    0.79514,
+    0.81444,
+    0.90417,
+    0.91257
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 20,
+   "type": "image",
+   "bbox": [
+    0.67917,
+    0.92368,
+    0.78819,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 21,
+   "type": "image",
+   "bbox": [
+    0.79514,
+    0.92368,
+    0.90417,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.08333,
+    0.68556,
+    0.2673,
+    0.71444
+   ],
+   "interactable": false,
+   "text": "Featured & Recommended",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.08472,
+    0.13167,
+    0.11522,
+    0.14944
+   ],
+   "interactable": false,
+   "text": "Browse",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.14231,
+    0.13167,
+    0.22076,
+    0.14944
+   ],
+   "interactable": false,
+   "text": "Recommendations",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.22708,
+    0.04778,
+    0.26265,
+    0.07
+   ],
+   "interactable": false,
+   "text": "STORE",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.24784,
+    0.13167,
+    0.29284,
+    0.14944
+   ],
+   "interactable": false,
+   "text": "Categories",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.27237,
+    0.04778,
+    0.34156,
+    0.07
+   ],
+   "interactable": false,
+   "text": "COMMUNITY",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.31992,
+    0.13167,
+    0.36041,
+    0.14944
+   ],
+   "interactable": false,
+   "text": "Hardware",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.35128,
+    0.04778,
+    0.38978,
+    0.07
+   ],
+   "interactable": false,
+   "text": "ABOUT",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.38749,
+    0.13167,
+    0.44145,
+    0.14944
+   ],
+   "interactable": false,
+   "text": "Ways to Play",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.3995,
+    0.04778,
+    0.44998,
+    0.07
+   ],
+   "interactable": false,
+   "text": "SUPPORT",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.46853,
+    0.13167,
+    0.53689,
+    0.14944
+   ],
+   "interactable": false,
+   "text": "Special Sections",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.67917,
+    0.74444,
+    0.74027,
+    0.76889
+   ],
+   "interactable": false,
+   "text": "NBA 2K27",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.67917,
+    0.77667,
+    0.7824,
+    0.79556
+   ],
+   "interactable": false,
+   "text": "Mixed (1,964 Reviews)",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.76865,
+    0.01222,
+    0.81445,
+    0.02778
+   ],
+   "interactable": false,
+   "text": "Install Steam",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.82777,
+    0.01222,
+    0.85105,
+    0.02778
+   ],
+   "interactable": false,
+   "text": "sign in",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.82956,
+    0.68889,
+    0.90972,
+    0.71
+   ],
+   "interactable": false,
+   "text": "Send a Gift Card",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.86796,
+    0.01222,
+    0.90069,
+    0.02778
+   ],
+   "interactable": false,
+   "text": "language",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "icon",
+   "bbox": [
+    0.08333333333333333,
+    0.03333333333333333,
+    0.18368055555555557,
+    0.08222222222222222
+   ],
+   "interactable": true,
+   "caption": "Steam logo, home",
+   "source": "review"
+  },
+  {
+   "id": 40,
+   "type": "icon",
+   "bbox": [
+    0.9013888888888889,
+    0.12222222222222222,
+    0.91875,
+    0.16
+   ],
+   "interactable": true,
+   "caption": "search",
+   "source": "review"
+  },
+  {
+   "id": 41,
+   "type": "button",
+   "bbox": [
+    0.8684027777777777,
+    0.015,
+    0.9097222222222222,
+    0.02722222222222222
+   ],
+   "interactable": true,
+   "text": "language",
+   "source": "review"
+  },
+  {
+   "id": 42,
+   "type": "icon",
+   "bbox": [
+    0.03263888888888889,
+    0.9733333333333334,
+    0.04861111111111111,
+    1.0
+   ],
+   "interactable": true,
+   "caption": "previous",
+   "source": "review"
+  },
+  {
+   "id": 43,
+   "type": "icon",
+   "bbox": [
+    0.9513888888888888,
+    0.9688888888888889,
+    0.9673611111111111,
+    1.0
+   ],
+   "interactable": true,
+   "caption": "next",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.5930555555555556,
+    0.13555555555555557,
+    0.6614583333333334,
+    0.14722222222222223
+   ],
+   "interactable": false,
+   "text": "Search the store",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.14756944444444445,
+    0.3288888888888889,
+    0.8506944444444444,
+    0.43444444444444447
+   ],
+   "interactable": false,
+   "text": "BLACK FRIDAY",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.2454861111111111,
+    0.47555555555555556,
+    0.7545138888888889,
+    0.5033333333333333
+   ],
+   "interactable": false,
+   "text": "CELEBRATE WITH THOUSANDS OF GAMES ON DISCOUNT",
+   "source": "review"
+  }
+ ]
+}

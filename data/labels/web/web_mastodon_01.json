@@ -1,0 +1,941 @@
+{
+ "image": "screens/web/web_mastodon_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Mastodon",
+  "url": "https://mastodon.social/explore",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Labels are well aligned. Image 35 duplicates media link 23; text 62 is the rainbow/Palestine flag emoji, not OCR text. Missing the search placeholder, the admin avatar, and text lines for the 'Mastodon' admin link and the '5h'/'2h' timestamps.",
+   "deleted": 1,
+   "retexted": 1,
+   "added": 5
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.11389,
+    0.02667,
+    0.21515,
+    0.07318
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.10833,
+    0.10873,
+    0.275,
+    0.14922
+   ],
+   "interactable": true,
+   "text": "About",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.10833,
+    0.15144,
+    0.275,
+    0.19193
+   ],
+   "interactable": true,
+   "text": "Explore",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.13056,
+    0.33516,
+    0.17428,
+    0.35293
+   ],
+   "interactable": true,
+   "text": "Mastodon",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.11389,
+    0.37342,
+    0.26944,
+    0.41786
+   ],
+   "interactable": true,
+   "text": "Create an account",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.11389,
+    0.42675,
+    0.26944,
+    0.4712
+   ],
+   "interactable": true,
+   "text": "Log in",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.11389,
+    0.86226,
+    0.13781,
+    0.87892
+   ],
+   "interactable": true,
+   "text": "About",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.14337,
+    0.86226,
+    0.16835,
+    0.87892
+   ],
+   "interactable": true,
+   "text": "Terms",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.1739,
+    0.86226,
+    0.20366,
+    0.87892
+   ],
+   "interactable": true,
+   "text": "Privacy",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.20921,
+    0.86226,
+    0.23456,
+    0.87892
+   ],
+   "interactable": true,
+   "text": "Status",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.11389,
+    0.88403,
+    0.15089,
+    0.90069
+   ],
+   "interactable": true,
+   "text": "Directory",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.11389,
+    0.95601,
+    0.16609,
+    0.97267
+   ],
+   "interactable": true,
+   "text": "Source Code",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.17165,
+    0.95601,
+    0.19234,
+    0.97267
+   ],
+   "interactable": true,
+   "text": "Apps",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.19789,
+    0.95601,
+    0.21641,
+    0.97267
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.22196,
+    0.95601,
+    0.26124,
+    0.97267
+   ],
+   "interactable": true,
+   "text": "Feedback",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "input",
+   "bbox": [
+    0.30347,
+    0.07667,
+    0.69653,
+    0.11688
+   ],
+   "interactable": true,
+   "text": "Search",
+   "source": "dom:input"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.29236,
+    0.12576,
+    0.43079,
+    0.1791
+   ],
+   "interactable": true,
+   "text": "Posts",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.43079,
+    0.12576,
+    0.56922,
+    0.1791
+   ],
+   "interactable": true,
+   "text": "Hashtags",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.56922,
+    0.12576,
+    0.70764,
+    0.1791
+   ],
+   "interactable": true,
+   "text": "News",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "icon",
+   "bbox": [
+    0.30347,
+    0.19354,
+    0.33681,
+    0.23799
+   ],
+   "interactable": true,
+   "caption": "@redsad@ohai.social",
+   "source": "dom:presentation"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.33681,
+    0.19422,
+    0.44478,
+    0.21854
+   ],
+   "interactable": true,
+   "text": "captain acab \ud83c\udff3\ufe0f\u200d\ud83c\udf08\ud83c\uddf5\ud83c\uddf8",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.4562,
+    0.19422,
+    0.46854,
+    0.21854
+   ],
+   "interactable": true,
+   "text": "5h",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.33681,
+    0.21854,
+    0.43075,
+    0.23632
+   ],
+   "interactable": true,
+   "text": "@redsad@ohai.social",
+   "source": "dom:presentation"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.33681,
+    0.28009,
+    0.62406,
+    0.90894
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.34236,
+    0.28898,
+    0.37156,
+    0.31613
+   ],
+   "interactable": true,
+   "text": "ALT",
+   "source": "dom:button"
+  },
+  {
+   "id": 25,
+   "type": "button",
+   "bbox": [
+    0.67431,
+    0.28898,
+    0.69097,
+    0.31564
+   ],
+   "interactable": true,
+   "text": "Hide",
+   "source": "dom:button"
+  },
+  {
+   "id": 26,
+   "type": "button",
+   "bbox": [
+    0.33125,
+    0.91786,
+    0.37439,
+    0.95342
+   ],
+   "interactable": true,
+   "text": "49",
+   "source": "dom:button"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.37439,
+    0.91786,
+    0.42383,
+    0.95342
+   ],
+   "interactable": true,
+   "text": "361",
+   "source": "dom:button"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.42383,
+    0.91786,
+    0.47326,
+    0.95342
+   ],
+   "interactable": true,
+   "text": "623",
+   "source": "dom:button"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.62986,
+    0.91786,
+    0.65208,
+    0.95342
+   ],
+   "interactable": true,
+   "text": "Share",
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.65208,
+    0.91786,
+    0.67431,
+    0.95342
+   ],
+   "interactable": true,
+   "text": "Save post",
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.67431,
+    0.91786,
+    0.69653,
+    0.95342
+   ],
+   "interactable": true,
+   "text": "More",
+   "source": "dom:button"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.30347,
+    0.97675,
+    0.33681,
+    1
+   ],
+   "interactable": true,
+   "caption": "@molly0xfff@hachyderm.io",
+   "source": "dom:presentation"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.33681,
+    0.97743,
+    0.39652,
+    1
+   ],
+   "interactable": true,
+   "text": "Molly White",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.40793,
+    0.97743,
+    0.42045,
+    1
+   ],
+   "interactable": true,
+   "text": "2h",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.03,
+    0.21515,
+    0.05222
+   ],
+   "interactable": false,
+   "text": "Mastodon.social",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.05585,
+    0.16113,
+    0.07252
+   ],
+   "interactable": false,
+   "text": "powered by",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.22637,
+    0.2636,
+    0.24526
+   ],
+   "interactable": false,
+   "text": "The original server of Mastodon,",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.24908,
+    0.2649,
+    0.26797
+   ],
+   "interactable": false,
+   "text": "operated by Mastodon GmbH for",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.27179,
+    0.20033,
+    0.29068
+   ],
+   "interactable": false,
+   "text": "the common good.",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.31116,
+    0.18156,
+    0.32783
+   ],
+   "interactable": false,
+   "text": "Administered by:",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.84271,
+    0.18181,
+    0.85938
+   ],
+   "interactable": false,
+   "text": "Mastodon.social",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.86226,
+    0.23456,
+    0.87892
+   ],
+   "interactable": false,
+   "text": "About Terms Privacy Status",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.88403,
+    0.15089,
+    0.90069
+   ],
+   "interactable": false,
+   "text": "Directory",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.91913,
+    0.25007,
+    0.9358
+   ],
+   "interactable": false,
+   "text": "Mastodon v5.0.0-rc.2+pr-41953-",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.93646,
+    0.14587,
+    0.95313
+   ],
+   "interactable": false,
+   "text": "abe1fc8",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.11389,
+    0.95601,
+    0.26124,
+    0.97267
+   ],
+   "interactable": false,
+   "text": "Source Code Apps Help Feedback",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.13333,
+    0.11873,
+    0.16075,
+    0.13762
+   ],
+   "interactable": false,
+   "text": "About",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.13333,
+    0.16144,
+    0.16868,
+    0.18033
+   ],
+   "interactable": false,
+   "text": "Explore",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.14871,
+    0.3854,
+    0.23462,
+    0.40429
+   ],
+   "interactable": false,
+   "text": "Create an account",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.17327,
+    0.05585,
+    0.21322,
+    0.07252
+   ],
+   "interactable": false,
+   "text": "Mastodon",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.17744,
+    0.43873,
+    0.20589,
+    0.45762
+   ],
+   "interactable": false,
+   "text": "Log in",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.19268,
+    0.31116,
+    0.24238,
+    0.32783
+   ],
+   "interactable": false,
+   "text": "Active users",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.19268,
+    0.33405,
+    0.21739,
+    0.35293
+   ],
+   "interactable": false,
+   "text": "267K",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.33681,
+    0.19533,
+    0.40153,
+    0.21644
+   ],
+   "interactable": false,
+   "text": "captain acab",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.33681,
+    0.21854,
+    0.43075,
+    0.23632
+   ],
+   "interactable": false,
+   "text": "@redsad@ohai.social",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.33681,
+    0.24799,
+    0.47371,
+    0.2691
+   ],
+   "interactable": false,
+   "text": "WHERE IS YOUR GOD NOW",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.33681,
+    0.97854,
+    0.39652,
+    0.99965
+   ],
+   "interactable": false,
+   "text": "Molly White",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.34849,
+    0.14243,
+    0.37465,
+    0.16132
+   ],
+   "interactable": false,
+   "text": "Posts",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.35347,
+    0.9254,
+    0.36606,
+    0.94429
+   ],
+   "interactable": false,
+   "text": "49",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.39661,
+    0.9254,
+    0.41549,
+    0.94429
+   ],
+   "interactable": false,
+   "text": "361",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.41839,
+    0.19533,
+    0.44478,
+    0.21644
+   ],
+   "interactable": false,
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.44605,
+    0.9254,
+    0.46493,
+    0.94429
+   ],
+   "interactable": false,
+   "text": "623",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.47733,
+    0.02318,
+    0.52267,
+    0.0454
+   ],
+   "interactable": false,
+   "text": "Explore",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.47769,
+    0.14243,
+    0.52231,
+    0.16132
+   ],
+   "interactable": false,
+   "text": "Hashtags",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.62518,
+    0.14243,
+    0.65167,
+    0.16132
+   ],
+   "interactable": false,
+   "text": "News",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "icon",
+   "bbox": [
+    0.11388888888888889,
+    0.3333333333333333,
+    0.12777777777777777,
+    0.355
+   ],
+   "interactable": false,
+   "caption": "Mastodon account avatar",
+   "source": "review"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.3267361111111111,
+    0.09055555555555556,
+    0.3579861111111111,
+    0.10277777777777777
+   ],
+   "interactable": false,
+   "text": "Search",
+   "source": "review"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.13125,
+    0.33944444444444444,
+    0.17395833333333333,
+    0.35055555555555556
+   ],
+   "interactable": false,
+   "text": "Mastodon",
+   "source": "review"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.45694444444444443,
+    0.2,
+    0.4673611111111111,
+    0.2127777777777778
+   ],
+   "interactable": false,
+   "text": "5h",
+   "source": "review"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.40868055555555555,
+    0.9833333333333333,
+    0.4197916666666667,
+    0.9955555555555555
+   ],
+   "interactable": false,
+   "text": "2h",
+   "source": "review"
+  }
+ ]
+}

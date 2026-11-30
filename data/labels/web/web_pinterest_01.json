@@ -1,0 +1,294 @@
+{
+ "image": "screens/web/web_pinterest_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Pinterest",
+  "url": "https://www.pinterest.com/ideas/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Login modal over dimmed page; the 'Continue with Google' button (iframe) is unlabeled, the Forgot password link box spans the full form width, the show-password eye is typed as a checkbox, and the QR icon is inside its text button.",
+   "deleted": 3,
+   "retexted": 1,
+   "added": 4
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "input",
+   "bbox": [
+    0.36042,
+    0.34314,
+    0.63958,
+    0.41288
+   ],
+   "interactable": true,
+   "text": "Email",
+   "source": "dom:input"
+  },
+  {
+   "id": 1,
+   "type": "input",
+   "bbox": [
+    0.36042,
+    0.42177,
+    0.63958,
+    0.49151
+   ],
+   "interactable": true,
+   "text": "Password",
+   "source": "dom:input"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.36042,
+    0.53995,
+    0.63958,
+    0.59328
+   ],
+   "interactable": true,
+   "text": "Log in",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.36042,
+    0.69328,
+    0.63958,
+    0.74661
+   ],
+   "interactable": true,
+   "text": "Continue with QR code",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.45334,
+    0.77328,
+    0.51489,
+    0.79816
+   ],
+   "interactable": true,
+   "text": "Join for free",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.36042,
+    0.81816,
+    0.4245,
+    0.83372
+   ],
+   "interactable": true,
+   "text": "Terms of Service",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.43009,
+    0.81816,
+    0.48181,
+    0.83372
+   ],
+   "interactable": true,
+   "text": "Privacy Policy",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.4874,
+    0.81816,
+    0.56303,
+    0.83372
+   ],
+   "interactable": true,
+   "text": "Notice at Collection",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "icon",
+   "bbox": [
+    0.37014,
+    0.1796,
+    0.39514,
+    0.2196
+   ],
+   "interactable": false,
+   "caption": "Pinterest",
+   "source": "dom:svg"
+  },
+  {
+   "id": 9,
+   "type": "text",
+   "bbox": [
+    0.36042,
+    0.25293,
+    0.55103,
+    0.28715
+   ],
+   "interactable": false,
+   "text": "Welcome to Pinterest",
+   "source": "dom:text"
+  },
+  {
+   "id": 10,
+   "type": "text",
+   "bbox": [
+    0.36042,
+    0.29271,
+    0.56883,
+    0.31382
+   ],
+   "interactable": false,
+   "text": "Log in to discover more ideas just for you",
+   "source": "dom:text"
+  },
+  {
+   "id": 11,
+   "type": "text",
+   "bbox": [
+    0.36042,
+    0.50151,
+    0.44166,
+    0.51929
+   ],
+   "interactable": false,
+   "text": "Forgot password?",
+   "source": "dom:text"
+  },
+  {
+   "id": 12,
+   "type": "text",
+   "bbox": [
+    0.36042,
+    0.77439,
+    0.51489,
+    0.7955
+   ],
+   "interactable": false,
+   "text": "New to Pinterest? Join for free",
+   "source": "dom:text"
+  },
+  {
+   "id": 13,
+   "type": "text",
+   "bbox": [
+    0.36042,
+    0.81816,
+    0.56303,
+    0.83372
+   ],
+   "interactable": false,
+   "text": "Terms of Service \u00b7 Privacy Policy \u00b7 Notice at Collection",
+   "source": "dom:text"
+  },
+  {
+   "id": 14,
+   "type": "text",
+   "bbox": [
+    0.44015,
+    0.70929,
+    0.55984,
+    0.7304
+   ],
+   "interactable": false,
+   "text": "Continue with QR code",
+   "source": "dom:text"
+  },
+  {
+   "id": 15,
+   "type": "text",
+   "bbox": [
+    0.48464,
+    0.55595,
+    0.51535,
+    0.57707
+   ],
+   "interactable": false,
+   "text": "Log in",
+   "source": "dom:text"
+  },
+  {
+   "id": 16,
+   "type": "text",
+   "bbox": [
+    0.49397,
+    0.60439,
+    0.50603,
+    0.61995
+   ],
+   "interactable": false,
+   "text": "OR",
+   "source": "dom:text"
+  },
+  {
+   "id": 17,
+   "type": "button",
+   "bbox": [
+    0.36041666666666666,
+    0.6316666666666667,
+    0.6395833333333333,
+    0.6833333333333333
+   ],
+   "interactable": true,
+   "text": "Continue with Google",
+   "source": "review"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.4440972222222222,
+    0.65,
+    0.55625,
+    0.6666666666666666
+   ],
+   "interactable": false,
+   "text": "Continue with Google",
+   "source": "review"
+  },
+  {
+   "id": 19,
+   "type": "icon",
+   "bbox": [
+    0.6173611111111111,
+    0.45,
+    0.6284722222222222,
+    0.4633333333333333
+   ],
+   "interactable": true,
+   "caption": "show password",
+   "source": "review"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.3611111111111111,
+    0.5038888888888889,
+    0.44131944444444443,
+    0.5188888888888888
+   ],
+   "interactable": true,
+   "text": "Forgot password?",
+   "source": "review"
+  }
+ ]
+}

@@ -1,0 +1,513 @@
+{
+ "image": "screens/web/web_pandora_01.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Pandora",
+  "url": "https://www.pandora.com/",
+  "scale": 1,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Cookie banner and landing page are well labeled. First cookie-text line misses its last word 'assist' (box too short), and the search placeholder text has no text-line box.",
+   "deleted": 1,
+   "retexted": 0,
+   "added": 2
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.82813,
+    0.0206,
+    0.8662,
+    0.04005
+   ],
+   "interactable": true,
+   "text": "View Plans",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.88287,
+    0.0206,
+    0.9106,
+    0.04005
+   ],
+   "interactable": true,
+   "text": "Sign Up",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.92726,
+    0.0206,
+    0.94896,
+    0.04005
+   ],
+   "interactable": true,
+   "text": "Log In",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "input",
+   "bbox": [
+    0.39844,
+    0.37601,
+    0.60677,
+    0.41305
+   ],
+   "interactable": true,
+   "text": "Find artists, songs, podcasts and more",
+   "source": "dom:input"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.48307,
+    0.72222,
+    0.51693,
+    0.78241
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.23854,
+    0.97593,
+    0.37257,
+    1
+   ],
+   "interactable": true,
+   "text": "Sign Up For Free",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.43298,
+    0.97593,
+    0.56702,
+    1
+   ],
+   "interactable": true,
+   "text": "Get 30 Days Free",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.62743,
+    0.97593,
+    0.76146,
+    1
+   ],
+   "interactable": true,
+   "text": "Get 60 Days Free",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.3759,
+    0.20116,
+    0.41404,
+    0.21412
+   ],
+   "interactable": true,
+   "text": "Privacy Policy",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.35,
+    0.23918,
+    0.42031,
+    0.27614
+   ],
+   "interactable": true,
+   "text": "Cookie Settings",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.50894,
+    0.23918,
+    0.57925,
+    0.27799
+   ],
+   "interactable": true,
+   "text": "Reject Cookies",
+   "source": "dom:button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.58698,
+    0.23918,
+    0.65729,
+    0.27799
+   ],
+   "interactable": true,
+   "text": "Accept Cookies",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "icon",
+   "bbox": [
+    0.64687,
+    0.10185,
+    0.66979,
+    0.14259
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "icon",
+   "bbox": [
+    0.96875,
+    0.01852,
+    0.97917,
+    0.03704
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 14,
+   "type": "text",
+   "bbox": [
+    0.2763,
+    0.98611,
+    0.33481,
+    1
+   ],
+   "interactable": false,
+   "text": "Sign Up For Free",
+   "source": "dom:text"
+  },
+  {
+   "id": 15,
+   "type": "text",
+   "bbox": [
+    0.28274,
+    0.89907,
+    0.32837,
+    0.92593
+   ],
+   "interactable": false,
+   "text": "Pandora",
+   "source": "dom:text"
+  },
+  {
+   "id": 16,
+   "type": "text",
+   "bbox": [
+    0.29328,
+    0.93241,
+    0.31782,
+    0.95926
+   ],
+   "interactable": false,
+   "text": "Free",
+   "source": "dom:text"
+  },
+  {
+   "id": 17,
+   "type": "text",
+   "bbox": [
+    0.35,
+    0.15376,
+    0.64776,
+    0.16672
+   ],
+   "interactable": false,
+   "text": "our marketing efforts. By clicking the \u201cAccept Cookies\u201d button, you also agree to this use and to let us share your",
+   "source": "dom:text"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.35,
+    0.16956,
+    0.64465,
+    0.18252
+   ],
+   "interactable": false,
+   "text": "information with third-party marketing companies. You cannot opt-out of our Strictly Necessary and Functional",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.35,
+    0.18536,
+    0.65396,
+    0.19832
+   ],
+   "interactable": false,
+   "text": "Cookies as they are deployed to ensure the proper functioning of our website. Click here to learn more about these",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.35,
+    0.20116,
+    0.41404,
+    0.21412
+   ],
+   "interactable": false,
+   "text": "cookies: Privacy Policy",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.35,
+    0.25029,
+    0.39752,
+    0.26325
+   ],
+   "interactable": false,
+   "text": "Cookie Settings",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.36855,
+    0.8037,
+    0.63145,
+    0.84352
+   ],
+   "interactable": false,
+   "text": "Choose how you want to listen.",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.39089,
+    0.43157,
+    0.6091,
+    0.44731
+   ],
+   "interactable": false,
+   "text": "Every Pandora station evolves with your tastes. Sit back and enjoy.",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.40868,
+    0.31065,
+    0.59131,
+    0.34954
+   ],
+   "interactable": false,
+   "text": "Start listening for free.",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.46073,
+    0.93241,
+    0.53927,
+    0.95926
+   ],
+   "interactable": false,
+   "text": "$5.99 / month",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.46425,
+    0.89907,
+    0.53575,
+    0.92593
+   ],
+   "interactable": false,
+   "text": "Pandora Plus",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.46953,
+    0.98611,
+    0.53046,
+    1
+   ],
+   "interactable": false,
+   "text": "Get 30 Days Free",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.52166,
+    0.25122,
+    0.56652,
+    0.26418
+   ],
+   "interactable": false,
+   "text": "Reject Cookies",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.59863,
+    0.25122,
+    0.64563,
+    0.26418
+   ],
+   "interactable": false,
+   "text": "Accept Cookies",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.64539,
+    0.89907,
+    0.74349,
+    0.92593
+   ],
+   "interactable": false,
+   "text": "Pandora Premium",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.6536,
+    0.93241,
+    0.73529,
+    0.95926
+   ],
+   "interactable": false,
+   "text": "$11.99 / month",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.66389,
+    0.98611,
+    0.725,
+    1
+   ],
+   "interactable": false,
+   "text": "Get 60 Days Free",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.82813,
+    0.0206,
+    0.8662,
+    0.03727
+   ],
+   "interactable": false,
+   "text": "View Plans",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.88287,
+    0.0206,
+    0.9106,
+    0.03727
+   ],
+   "interactable": false,
+   "text": "Sign Up",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.92726,
+    0.0206,
+    0.94896,
+    0.03727
+   ],
+   "interactable": false,
+   "text": "Log In",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.35,
+    0.1398148148148148,
+    0.6552083333333333,
+    0.15092592592592594
+   ],
+   "interactable": false,
+   "text": "We use cookies on our site to customize and enhance your user experience, monitor for security or fraud, and assist",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.4348958333333333,
+    0.3888888888888889,
+    0.56875,
+    0.40185185185185185
+   ],
+   "interactable": false,
+   "text": "Find artists, songs, podcasts and more",
+   "source": "review"
+  }
+ ]
+}

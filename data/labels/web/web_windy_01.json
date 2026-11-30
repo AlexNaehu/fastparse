@@ -1,0 +1,1548 @@
+{
+ "image": "screens/web/web_windy_01.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Windy",
+  "url": "https://www.windy.com/",
+  "scale": 1,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Map page; UI chrome mostly labeled. Map-control icon-font glyphs were captured as letters ('&','Q','l','t','L','+','-') - replaced with icons; image 32 duplicates the search input; two layer names are visually truncated; Go Premium/Login/hamburger/search controls missing. Canvas map city/temperature labels are unlabeled (left as-is).",
+   "deleted": 8,
+   "retexted": 2,
+   "added": 12
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "checkbox",
+   "bbox": [
+    0.83177,
+    0.85929,
+    0.86599,
+    0.87355
+   ],
+   "interactable": true,
+   "text": "pressure",
+   "source": "dom:checkbox"
+  },
+  {
+   "id": 1,
+   "type": "checkbox",
+   "bbox": [
+    0.8738,
+    0.85929,
+    0.93609,
+    0.87355
+   ],
+   "interactable": true,
+   "text": "particles animation",
+   "source": "dom:checkbox"
+  },
+  {
+   "id": 2,
+   "type": "input",
+   "bbox": [
+    0.01042,
+    0.01019,
+    0.20417,
+    0.04074
+   ],
+   "interactable": true,
+   "text": "Cambridge",
+   "source": "dom:input"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.0599,
+    0.14722,
+    0.20359,
+    0.18462
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "icon",
+   "bbox": [
+    0.01563,
+    0.96481,
+    0.03125,
+    0.99259
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 5,
+   "type": "icon",
+   "bbox": [
+    0.41758,
+    0.98056,
+    0.42227,
+    0.98889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 6,
+   "type": "icon",
+   "bbox": [
+    0.46079,
+    0.98056,
+    0.46548,
+    0.98889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 7,
+   "type": "icon",
+   "bbox": [
+    0.50382,
+    0.98056,
+    0.5085,
+    0.98889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 8,
+   "type": "icon",
+   "bbox": [
+    0.54657,
+    0.98056,
+    0.55125,
+    0.98889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 9,
+   "type": "icon",
+   "bbox": [
+    0.58792,
+    0.98056,
+    0.59261,
+    0.98889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 10,
+   "type": "icon",
+   "bbox": [
+    0.63132,
+    0.98056,
+    0.63601,
+    0.98889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 11,
+   "type": "icon",
+   "bbox": [
+    0.674,
+    0.98056,
+    0.67869,
+    0.98889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 12,
+   "type": "icon",
+   "bbox": [
+    0.71378,
+    0.98056,
+    0.71847,
+    0.98889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 13,
+   "type": "icon",
+   "bbox": [
+    0.7575,
+    0.98056,
+    0.76219,
+    0.98889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 14,
+   "type": "icon",
+   "bbox": [
+    0.80055,
+    0.98056,
+    0.80524,
+    0.98889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 15,
+   "type": "icon",
+   "bbox": [
+    0.46432,
+    0.00926,
+    0.48099,
+    0.03889
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 16,
+   "type": "image",
+   "bbox": [
+    0.48516,
+    0.01413,
+    0.53984,
+    0.03889
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 17,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.10259,
+    0.99271,
+    0.13315
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 18,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.13925,
+    0.99271,
+    0.16981
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 19,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.17591,
+    0.99271,
+    0.20647
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 20,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.21257,
+    0.99271,
+    0.24313
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 21,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.24923,
+    0.99271,
+    0.27979
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 22,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.28589,
+    0.99271,
+    0.31645
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 23,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.32255,
+    0.99271,
+    0.35311
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 24,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.35922,
+    0.99271,
+    0.38977
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 25,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.39588,
+    0.99271,
+    0.42643
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 26,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.43254,
+    0.99271,
+    0.46309
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 27,
+   "type": "icon",
+   "bbox": [
+    0.97552,
+    0.50652,
+    0.99271,
+    0.53708
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 28,
+   "type": "icon",
+   "bbox": [
+    0.94548,
+    0.88281,
+    0.96736,
+    0.90226
+   ],
+   "interactable": false,
+   "caption": "\ue03c",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "icon",
+   "bbox": [
+    0.97396,
+    0.88281,
+    0.99583,
+    0.90226
+   ],
+   "interactable": false,
+   "caption": "\ue03f",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "icon",
+   "bbox": [
+    0.85792,
+    0.91152,
+    0.87833,
+    0.93223
+   ],
+   "interactable": false,
+   "caption": "\ue008",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "icon",
+   "bbox": [
+    0.97656,
+    0.90781,
+    0.99219,
+    0.92726
+   ],
+   "interactable": false,
+   "caption": "\ue02d",
+   "source": "dom:span"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.18802,
+    0.01296,
+    0.20104,
+    0.03981
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 33,
+   "type": "icon",
+   "bbox": [
+    0.01664,
+    0.11412,
+    0.02367,
+    0.12662
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 34,
+   "type": "icon",
+   "bbox": [
+    0.06759,
+    0.06181,
+    0.08166,
+    0.08681
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.10355,
+    0.06181,
+    0.11761,
+    0.08681
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 36,
+   "type": "icon",
+   "bbox": [
+    0.14027,
+    0.06181,
+    0.15433,
+    0.08681
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 37,
+   "type": "icon",
+   "bbox": [
+    0.17725,
+    0.06181,
+    0.19131,
+    0.08681
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 38,
+   "type": "icon",
+   "bbox": [
+    0.13678,
+    0.12037,
+    0.14303,
+    0.13148
+   ],
+   "interactable": false,
+   "caption": "\ue006",
+   "source": "dom:i"
+  },
+  {
+   "id": 39,
+   "type": "icon",
+   "bbox": [
+    0.14137,
+    0.12037,
+    0.14762,
+    0.13148
+   ],
+   "interactable": false,
+   "caption": "\ue006",
+   "source": "dom:i"
+  },
+  {
+   "id": 40,
+   "type": "icon",
+   "bbox": [
+    0.14596,
+    0.12037,
+    0.15221,
+    0.13148
+   ],
+   "interactable": false,
+   "caption": "\ue006",
+   "source": "dom:i"
+  },
+  {
+   "id": 41,
+   "type": "icon",
+   "bbox": [
+    0.15055,
+    0.12037,
+    0.1568,
+    0.13148
+   ],
+   "interactable": false,
+   "caption": "\ue006",
+   "source": "dom:i"
+  },
+  {
+   "id": 42,
+   "type": "image",
+   "bbox": [
+    0.0026,
+    0.14074,
+    0.05469,
+    0.19146
+   ],
+   "interactable": false,
+   "source": "dom:span"
+  },
+  {
+   "id": 43,
+   "type": "icon",
+   "bbox": [
+    0.19896,
+    0.14074,
+    0.20833,
+    0.15741
+   ],
+   "interactable": false,
+   "source": "dom:div"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.00894,
+    0.0419,
+    0.0474,
+    0.11597
+   ],
+   "interactable": false,
+   "text": "47",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.02659,
+    0.11425,
+    0.04003,
+    0.12629
+   ],
+   "interactable": false,
+   "text": "10 kt",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.0474,
+    0.05363,
+    0.05355,
+    0.08696
+   ],
+   "interactable": false,
+   "text": "\u00b0",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.05987,
+    0.98148,
+    0.09559,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Saturday 28",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.0599,
+    0.14722,
+    0.1771,
+    0.16389
+   ],
+   "interactable": false,
+   "text": "New in Windy: Flight dangers,",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.0599,
+    0.16795,
+    0.20359,
+    0.18462
+   ],
+   "interactable": false,
+   "text": "improved air route planner and RRFS",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.06204,
+    0.08843,
+    0.0872,
+    0.10231
+   ],
+   "interactable": false,
+   "text": "43\u00b0 / 52\u00b0",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.07013,
+    0.05,
+    0.07912,
+    0.06019
+   ],
+   "interactable": false,
+   "text": "SAT",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.09794,
+    0.08843,
+    0.12321,
+    0.10231
+   ],
+   "interactable": false,
+   "text": "39\u00b0 / 54\u00b0",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.10235,
+    0.94491,
+    0.12169,
+    0.95972
+   ],
+   "interactable": false,
+   "text": "10 PM",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.10549,
+    0.05,
+    0.11567,
+    0.06019
+   ],
+   "interactable": false,
+   "text": "SUN",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.13506,
+    0.08843,
+    0.15954,
+    0.10231
+   ],
+   "interactable": false,
+   "text": "41\u00b0 / 59\u00b0",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.13966,
+    0.98148,
+    0.17101,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Sunday 29",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.14157,
+    0.05,
+    0.15303,
+    0.06019
+   ],
+   "interactable": false,
+   "text": "MON",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.17165,
+    0.08843,
+    0.19691,
+    0.10231
+   ],
+   "interactable": false,
+   "text": "29\u00b0 / 43\u00b0",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.17953,
+    0.05,
+    0.18901,
+    0.06019
+   ],
+   "interactable": false,
+   "text": "TUE",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.20858,
+    0.98148,
+    0.23101,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Mon 30",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.26366,
+    0.98148,
+    0.27904,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Tue 1",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.31357,
+    0.98148,
+    0.33226,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Wed 2",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.3613,
+    0.98148,
+    0.37827,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Thu 3",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.40533,
+    0.98148,
+    0.41862,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Fri 4",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.4465,
+    0.98148,
+    0.46183,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Sat 5",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.48784,
+    0.98148,
+    0.50486,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Sun 6",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.52948,
+    0.98148,
+    0.54761,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Mon 7",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.57249,
+    0.98148,
+    0.58896,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Tue 8",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.61347,
+    0.98148,
+    0.63236,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Wed 9",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.65516,
+    0.98148,
+    0.67504,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Thu 10",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.69976,
+    0.98148,
+    0.71482,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Fri 11",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.74041,
+    0.98148,
+    0.75854,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Sat 12",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.78174,
+    0.98148,
+    0.8016,
+    0.99537
+   ],
+   "interactable": false,
+   "text": "Sun 13",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.83381,
+    0.94482,
+    0.8571,
+    0.95871
+   ],
+   "interactable": false,
+   "text": "ECMWF",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.83675,
+    0.97222,
+    0.84242,
+    0.98611
+   ],
+   "interactable": false,
+   "text": "kt",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.8422,
+    0.8604,
+    0.86599,
+    0.87244
+   ],
+   "interactable": false,
+   "text": "pressure",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.85814,
+    0.94945,
+    0.86619,
+    0.95778
+   ],
+   "interactable": false,
+   "text": "9km",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.85845,
+    0.97222,
+    0.86239,
+    0.98611
+   ],
+   "interactable": false,
+   "text": "0",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.87931,
+    0.97222,
+    0.88318,
+    0.98611
+   ],
+   "interactable": false,
+   "text": "5",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.87987,
+    0.94482,
+    0.89211,
+    0.95871
+   ],
+   "interactable": false,
+   "text": "GFS",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.88423,
+    0.8604,
+    0.93609,
+    0.87244
+   ],
+   "interactable": false,
+   "text": "particles animation",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.89315,
+    0.94945,
+    0.90345,
+    0.95778
+   ],
+   "interactable": false,
+   "text": "22km",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.89341,
+    0.88466,
+    0.90312,
+    0.90041
+   ],
+   "interactable": false,
+   "text": "3D",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.89867,
+    0.97222,
+    0.9055,
+    0.98611
+   ],
+   "interactable": false,
+   "text": "10",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.90189,
+    0.01759,
+    0.9401,
+    0.03148
+   ],
+   "interactable": false,
+   "text": "Go Premium",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.9137,
+    0.2933,
+    0.97336,
+    0.30904
+   ],
+   "interactable": false,
+   "text": "Hurricane track...",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.9137,
+    0.40328,
+    0.97631,
+    0.41902
+   ],
+   "interactable": false,
+   "text": "Rain accumulat...",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.91669,
+    0.98889,
+    0.99479,
+    1
+   ],
+   "interactable": false,
+   "text": "\u00a9 OpenStreetMap contributors",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.91906,
+    0.97222,
+    0.92677,
+    0.98611
+   ],
+   "interactable": false,
+   "text": "20",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.92008,
+    0.94482,
+    0.93569,
+    0.95871
+   ],
+   "interactable": false,
+   "text": "ICON",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.92013,
+    0.43995,
+    0.97254,
+    0.45569
+   ],
+   "interactable": false,
+   "text": "Thunderstorms",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.92377,
+    0.11,
+    0.97254,
+    0.12574
+   ],
+   "interactable": false,
+   "text": "Weather radar",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.92681,
+    0.21998,
+    0.97254,
+    0.23572
+   ],
+   "interactable": false,
+   "text": "Rain, thunder",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.92903,
+    0.25664,
+    0.97254,
+    0.27238
+   ],
+   "interactable": false,
+   "text": "Temperature",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.93673,
+    0.94945,
+    0.94659,
+    0.95778
+   ],
+   "interactable": false,
+   "text": "13km",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.93982,
+    0.97222,
+    0.94768,
+    0.98611
+   ],
+   "interactable": false,
+   "text": "30",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.94149,
+    0.47185,
+    0.9875,
+    0.48759
+   ],
+   "interactable": false,
+   "text": "More layers...",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.94349,
+    0.06019,
+    0.96883,
+    0.08148
+   ],
+   "interactable": false,
+   "text": "Menu",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.94508,
+    0.14666,
+    0.97254,
+    0.1624
+   ],
+   "interactable": false,
+   "text": "Satellite",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.94594,
+    0.51393,
+    0.97254,
+    0.52967
+   ],
+   "interactable": false,
+   "text": "Altitude",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.94865,
+    0.32996,
+    0.97254,
+    0.3457
+   ],
+   "interactable": false,
+   "text": "Clouds",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.95014,
+    0.36662,
+    0.97254,
+    0.38236
+   ],
+   "interactable": false,
+   "text": "Waves",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.95493,
+    0.18332,
+    0.97254,
+    0.19906
+   ],
+   "interactable": false,
+   "text": "Wind",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.9606,
+    0.97222,
+    0.96856,
+    0.98611
+   ],
+   "interactable": false,
+   "text": "40",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.96188,
+    0.94482,
+    0.98812,
+    0.95871
+   ],
+   "interactable": false,
+   "text": "3 more...",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.96823,
+    0.01759,
+    0.98542,
+    0.03148
+   ],
+   "interactable": false,
+   "text": "Login",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.98145,
+    0.97222,
+    0.98937,
+    0.98611
+   ],
+   "interactable": false,
+   "text": "60",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "button",
+   "bbox": [
+    0.8869791666666667,
+    0.014814814814814815,
+    0.9463541666666667,
+    0.03518518518518519
+   ],
+   "interactable": true,
+   "text": "Go Premium",
+   "source": "review"
+  },
+  {
+   "id": 109,
+   "type": "button",
+   "bbox": [
+    0.9526041666666667,
+    0.014814814814814815,
+    0.9916666666666667,
+    0.03518518518518519
+   ],
+   "interactable": true,
+   "text": "Login",
+   "source": "review"
+  },
+  {
+   "id": 110,
+   "type": "icon",
+   "bbox": [
+    0.9729166666666667,
+    0.05277777777777778,
+    0.9947916666666666,
+    0.09074074074074075
+   ],
+   "interactable": true,
+   "caption": "menu",
+   "source": "review"
+  },
+  {
+   "id": 111,
+   "type": "icon",
+   "bbox": [
+    0.8369791666666667,
+    0.8870370370370371,
+    0.8432291666666667,
+    0.8972222222222223
+   ],
+   "interactable": true,
+   "caption": "zoom in",
+   "source": "review"
+  },
+  {
+   "id": 112,
+   "type": "icon",
+   "bbox": [
+    0.865625,
+    0.8916666666666667,
+    0.8713541666666667,
+    0.8935185185185185
+   ],
+   "interactable": true,
+   "caption": "zoom out",
+   "source": "review"
+  },
+  {
+   "id": 113,
+   "type": "icon",
+   "bbox": [
+    0.9244791666666666,
+    0.8861111111111111,
+    0.93125,
+    0.899074074074074
+   ],
+   "interactable": true,
+   "caption": "info",
+   "source": "review"
+  },
+  {
+   "id": 114,
+   "type": "icon",
+   "bbox": [
+    0.8354166666666667,
+    0.9157407407407407,
+    0.8432291666666667,
+    0.9287037037037037
+   ],
+   "interactable": true,
+   "caption": "weather",
+   "source": "review"
+  },
+  {
+   "id": 115,
+   "type": "icon",
+   "bbox": [
+    0.89375,
+    0.9166666666666666,
+    0.9,
+    0.9268518518518518
+   ],
+   "interactable": true,
+   "caption": "airplane",
+   "source": "review"
+  },
+  {
+   "id": 116,
+   "type": "icon",
+   "bbox": [
+    0.921875,
+    0.9175925925925926,
+    0.9296875,
+    0.9268518518518518
+   ],
+   "interactable": true,
+   "caption": "webcams",
+   "source": "review"
+  },
+  {
+   "id": 117,
+   "type": "icon",
+   "bbox": [
+    0.9442708333333333,
+    0.9120370370370371,
+    0.9645833333333333,
+    0.9324074074074075
+   ],
+   "interactable": true,
+   "caption": "close",
+   "source": "review"
+  },
+  {
+   "id": 118,
+   "type": "icon",
+   "bbox": [
+    0.014583333333333334,
+    0.017592592592592594,
+    0.023958333333333335,
+    0.03425925925925926
+   ],
+   "interactable": false,
+   "caption": "search",
+   "source": "review"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.027604166666666666,
+    0.018518518518518517,
+    0.0734375,
+    0.03518518518518519
+   ],
+   "interactable": false,
+   "text": "Cambridge",
+   "source": "review"
+  }
+ ]
+}

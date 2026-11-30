@@ -1,0 +1,969 @@
+{
+ "image": "screens/web/web_bootstrap_examples_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Bootstrap Examples",
+  "url": "https://getbootstrap.com/docs/5.3/examples/dashboard/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Labels are accurate; only the floating theme toggle is an icon-only control mislabeled as a text button ('Toggle theme' is not visible).",
+   "deleted": 1,
+   "retexted": 0,
+   "added": 1
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0,
+    0,
+    0.16667,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "Company name",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.07222,
+    0.16597,
+    0.11333
+   ],
+   "interactable": true,
+   "text": "Dashboard",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.11333,
+    0.16597,
+    0.15444
+   ],
+   "interactable": true,
+   "text": "Orders",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.15444,
+    0.16597,
+    0.19556
+   ],
+   "interactable": true,
+   "text": "Products",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.19556,
+    0.16597,
+    0.23667
+   ],
+   "interactable": true,
+   "text": "Customers",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.23667,
+    0.16597,
+    0.27778
+   ],
+   "interactable": true,
+   "text": "Reports",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.27778,
+    0.16597,
+    0.31889
+   ],
+   "interactable": true,
+   "text": "Integrations",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "icon",
+   "bbox": [
+    0.14375,
+    0.34556,
+    0.15486,
+    0.36543
+   ],
+   "interactable": true,
+   "caption": "Add a new report",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.36988,
+    0.16597,
+    0.41099
+   ],
+   "interactable": true,
+   "text": "Current month",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.41099,
+    0.16597,
+    0.4521
+   ],
+   "interactable": true,
+   "text": "Last quarter",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.4521,
+    0.16597,
+    0.49321
+   ],
+   "interactable": true,
+   "text": "Social engagement",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.49321,
+    0.16597,
+    0.53432
+   ],
+   "interactable": true,
+   "text": "Year-end sale",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.57099,
+    0.16597,
+    0.6121
+   ],
+   "interactable": true,
+   "text": "Settings",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.00069,
+    0.6121,
+    0.16597,
+    0.65321
+   ],
+   "interactable": true,
+   "text": "Sign out",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.81622,
+    0.07965,
+    0.8546,
+    0.1141
+   ],
+   "interactable": true,
+   "text": "Share",
+   "source": "dom:button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.85391,
+    0.07965,
+    0.89568,
+    0.1141
+   ],
+   "interactable": true,
+   "text": "Export",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.90124,
+    0.07965,
+    0.98333,
+    0.1141
+   ],
+   "interactable": true,
+   "text": "This week",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "image",
+   "bbox": [
+    0.18333,
+    0.15932,
+    0.98333,
+    0.69932
+   ],
+   "interactable": false,
+   "source": "dom:canvas"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.01111,
+    0.01667,
+    0.08966,
+    0.03667
+   ],
+   "interactable": false,
+   "text": "Company name",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.01181,
+    0.34639,
+    0.08045,
+    0.36306
+   ],
+   "interactable": false,
+   "text": "SAVED REPORTS",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.08333,
+    0.07848,
+    0.10222
+   ],
+   "interactable": false,
+   "text": "Dashboard",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.12444,
+    0.05988,
+    0.14333
+   ],
+   "interactable": false,
+   "text": "Orders",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.16556,
+    0.06988,
+    0.18444
+   ],
+   "interactable": false,
+   "text": "Products",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.20667,
+    0.07836,
+    0.22556
+   ],
+   "interactable": false,
+   "text": "Customers",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.24778,
+    0.06444,
+    0.26667
+   ],
+   "interactable": false,
+   "text": "Reports",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.28889,
+    0.08357,
+    0.30778
+   ],
+   "interactable": false,
+   "text": "Integrations",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.38099,
+    0.09537,
+    0.39988
+   ],
+   "interactable": false,
+   "text": "Current month",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.4221,
+    0.08435,
+    0.44099
+   ],
+   "interactable": false,
+   "text": "Last quarter",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.46321,
+    0.11617,
+    0.4821
+   ],
+   "interactable": false,
+   "text": "Social engagement",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.50432,
+    0.09128,
+    0.52321
+   ],
+   "interactable": false,
+   "text": "Year-end sale",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.5821,
+    0.06662,
+    0.60099
+   ],
+   "interactable": false,
+   "text": "Settings",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.02847,
+    0.62321,
+    0.06635,
+    0.6421
+   ],
+   "interactable": false,
+   "text": "Sign out",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.18333,
+    0.07111,
+    0.29123,
+    0.11333
+   ],
+   "interactable": false,
+   "text": "Dashboard",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.18333,
+    0.72599,
+    0.29979,
+    0.76821
+   ],
+   "interactable": false,
+   "text": "Section title",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.18611,
+    0.7842,
+    0.19253,
+    0.80309
+   ],
+   "interactable": false,
+   "text": "#",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.18611,
+    0.81753,
+    0.20913,
+    0.83642
+   ],
+   "interactable": false,
+   "text": "1,001",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.18611,
+    0.85087,
+    0.21049,
+    0.86976
+   ],
+   "interactable": false,
+   "text": "1,002",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.18611,
+    0.8842,
+    0.21072,
+    0.90309
+   ],
+   "interactable": false,
+   "text": "1,003",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.18611,
+    0.91753,
+    0.21072,
+    0.93642
+   ],
+   "interactable": false,
+   "text": "1,003",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.18611,
+    0.95087,
+    0.21087,
+    0.96976
+   ],
+   "interactable": false,
+   "text": "1,004",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.18611,
+    0.9842,
+    0.21063,
+    1
+   ],
+   "interactable": false,
+   "text": "1,005",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.27813,
+    0.7842,
+    0.31311,
+    0.80309
+   ],
+   "interactable": false,
+   "text": "Header",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.27813,
+    0.81753,
+    0.31242,
+    0.83642
+   ],
+   "interactable": false,
+   "text": "random",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.27813,
+    0.85087,
+    0.33088,
+    0.86976
+   ],
+   "interactable": false,
+   "text": "placeholder",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.27813,
+    0.8842,
+    0.29795,
+    0.90309
+   ],
+   "interactable": false,
+   "text": "data",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.27813,
+    0.91753,
+    0.32908,
+    0.93642
+   ],
+   "interactable": false,
+   "text": "information",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.27813,
+    0.95087,
+    0.29517,
+    0.96976
+   ],
+   "interactable": false,
+   "text": "text",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.27813,
+    0.9842,
+    0.32594,
+    1
+   ],
+   "interactable": false,
+   "text": "dashboard",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.45511,
+    0.7842,
+    0.49009,
+    0.80309
+   ],
+   "interactable": false,
+   "text": "Header",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.45511,
+    0.81753,
+    0.47493,
+    0.83642
+   ],
+   "interactable": false,
+   "text": "data",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.45511,
+    0.85087,
+    0.49695,
+    0.86976
+   ],
+   "interactable": false,
+   "text": "irrelevant",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.45511,
+    0.8842,
+    0.47196,
+    0.90309
+   ],
+   "interactable": false,
+   "text": "rich",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.45511,
+    0.91753,
+    0.50787,
+    0.93642
+   ],
+   "interactable": false,
+   "text": "placeholder",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.45511,
+    0.95087,
+    0.48941,
+    0.96976
+   ],
+   "interactable": false,
+   "text": "random",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.45511,
+    0.9842,
+    0.49695,
+    1
+   ],
+   "interactable": false,
+   "text": "irrelevant",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.6321,
+    0.7842,
+    0.66708,
+    0.80309
+   ],
+   "interactable": false,
+   "text": "Header",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.6321,
+    0.81753,
+    0.68485,
+    0.83642
+   ],
+   "interactable": false,
+   "text": "placeholder",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.6321,
+    0.85087,
+    0.65774,
+    0.86976
+   ],
+   "interactable": false,
+   "text": "visual",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.6321,
+    0.8842,
+    0.67992,
+    0.90309
+   ],
+   "interactable": false,
+   "text": "dashboard",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.6321,
+    0.91753,
+    0.67805,
+    0.93642
+   ],
+   "interactable": false,
+   "text": "illustrative",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.6321,
+    0.95087,
+    0.65915,
+    0.96976
+   ],
+   "interactable": false,
+   "text": "layout",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.6321,
+    0.9842,
+    0.64914,
+    1
+   ],
+   "interactable": false,
+   "text": "text",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.80908,
+    0.7842,
+    0.84406,
+    0.80309
+   ],
+   "interactable": false,
+   "text": "Header",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.80908,
+    0.81753,
+    0.82613,
+    0.83642
+   ],
+   "interactable": false,
+   "text": "text",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.80908,
+    0.85087,
+    0.83613,
+    0.86976
+   ],
+   "interactable": false,
+   "text": "layout",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.80908,
+    0.8842,
+    0.84042,
+    0.90309
+   ],
+   "interactable": false,
+   "text": "tabular",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.80908,
+    0.91753,
+    0.82891,
+    0.93642
+   ],
+   "interactable": false,
+   "text": "data",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.80908,
+    0.95087,
+    0.8569,
+    0.96976
+   ],
+   "interactable": false,
+   "text": "dashboard",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.80908,
+    0.9842,
+    0.86184,
+    1
+   ],
+   "interactable": false,
+   "text": "placeholder",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.82247,
+    0.08743,
+    0.84835,
+    0.10632
+   ],
+   "interactable": false,
+   "text": "Share",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.86016,
+    0.08743,
+    0.88943,
+    0.10632
+   ],
+   "interactable": false,
+   "text": "Export",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.92138,
+    0.08743,
+    0.96628,
+    0.10632
+   ],
+   "interactable": false,
+   "text": "This week",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "icon",
+   "bbox": [
+    0.9513888888888888,
+    0.9355555555555556,
+    0.9888888888888889,
+    0.9822222222222222
+   ],
+   "interactable": true,
+   "caption": "toggle theme",
+   "source": "review"
+  }
+ ]
+}

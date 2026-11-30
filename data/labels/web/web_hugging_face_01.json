@@ -1,0 +1,2824 @@
+{
+ "image": "screens/web/web_hugging_face_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Hugging Face",
+  "url": "https://huggingface.co/models",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Hugging Face models list; DOM labels align well and are near-complete. Only a blank (unrendered) avatar icon box is removed and non-rendered names on the More menu icon and the two slider handles are blanked.",
+   "deleted": 1,
+   "retexted": 3,
+   "added": 0
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.02,
+    0.16495,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Hugging Face",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.18162,
+    0.01556,
+    0.43187,
+    0.05556
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.44854,
+    0.02,
+    0.50819,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Models",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.51097,
+    0.02,
+    0.57712,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Datasets",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.57989,
+    0.02,
+    0.63883,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Spaces",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.64161,
+    0.02,
+    0.70465,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Buckets",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.70743,
+    0.02,
+    0.7564,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Docs",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.75918,
+    0.02,
+    0.80265,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Pricing",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.80543,
+    0.02444,
+    0.83043,
+    0.04667
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.83737,
+    0.02,
+    0.8766,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Log In",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.87937,
+    0.01889,
+    0.93333,
+    0.05222
+   ],
+   "interactable": true,
+   "text": "Sign Up",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.06667,
+    0.11444,
+    0.09746,
+    0.13667
+   ],
+   "interactable": true,
+   "text": "Main",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.10024,
+    0.11444,
+    0.13371,
+    0.13667
+   ],
+   "interactable": true,
+   "text": "Tasks",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.13649,
+    0.11444,
+    0.1828,
+    0.13667
+   ],
+   "interactable": true,
+   "text": "Libraries",
+   "source": "dom:button"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.18558,
+    0.11444,
+    0.24039,
+    0.13667
+   ],
+   "interactable": true,
+   "text": "Languages",
+   "source": "dom:button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.24316,
+    0.11444,
+    0.28874,
+    0.13667
+   ],
+   "interactable": true,
+   "text": "Licenses",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.29151,
+    0.11444,
+    0.32586,
+    0.13667
+   ],
+   "interactable": true,
+   "text": "Other",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.20778,
+    0.16518,
+    0.23889
+   ],
+   "interactable": true,
+   "text": "Text Generation",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.16935,
+    0.20778,
+    0.24864,
+    0.23889
+   ],
+   "interactable": true,
+   "text": "Any-to-Any",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.24556,
+    0.17615,
+    0.27667
+   ],
+   "interactable": true,
+   "text": "Image-Text-to-Text",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.18032,
+    0.24556,
+    0.27077,
+    0.27667
+   ],
+   "interactable": true,
+   "text": "Image-to-Text",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.28333,
+    0.16597,
+    0.31444
+   ],
+   "interactable": true,
+   "text": "Image-to-Image",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.17014,
+    0.28333,
+    0.2607,
+    0.31444
+   ],
+   "interactable": true,
+   "text": "Text-to-Image",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.32111,
+    0.15483,
+    0.35222
+   ],
+   "interactable": true,
+   "text": "Text-to-Video",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.159,
+    0.32111,
+    0.25424,
+    0.35222
+   ],
+   "interactable": true,
+   "text": "Text-to-Speech",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "button",
+   "bbox": [
+    0.25841,
+    0.32111,
+    0.28736,
+    0.35222
+   ],
+   "interactable": true,
+   "text": "+ 44",
+   "source": "dom:button"
+  },
+  {
+   "id": 26,
+   "type": "button",
+   "bbox": [
+    0.11145,
+    0.42,
+    0.12605,
+    0.44222
+   ],
+   "interactable": true,
+   "text": "6B",
+   "source": "dom:button"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.16146,
+    0.42,
+    0.1802,
+    0.44222
+   ],
+   "interactable": true,
+   "text": "12B",
+   "source": "dom:button"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.21355,
+    0.42,
+    0.23229,
+    0.44222
+   ],
+   "interactable": true,
+   "text": "32B",
+   "source": "dom:button"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.26356,
+    0.42,
+    0.28644,
+    0.44222
+   ],
+   "interactable": true,
+   "text": "128B",
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.06667,
+    0.44222,
+    0.08611,
+    0.47333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.30764,
+    0.44222,
+    0.32708,
+    0.47333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.53667,
+    0.12714,
+    0.56778
+   ],
+   "interactable": true,
+   "text": "PyTorch",
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.1313,
+    0.53667,
+    0.20601,
+    0.56778
+   ],
+   "interactable": true,
+   "text": "TensorFlow",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.21018,
+    0.53667,
+    0.26004,
+    0.56778
+   ],
+   "interactable": true,
+   "text": "JAX",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.57444,
+    0.14832,
+    0.60556
+   ],
+   "interactable": true,
+   "text": "Transformers",
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.15248,
+    0.57444,
+    0.21584,
+    0.60556
+   ],
+   "interactable": true,
+   "text": "Diffusers",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.22001,
+    0.57444,
+    0.27087,
+    0.60556
+   ],
+   "interactable": true,
+   "text": "GGUF",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "button",
+   "bbox": [
+    0.27503,
+    0.57444,
+    0.30398,
+    0.60556
+   ],
+   "interactable": true,
+   "text": "+ 49",
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.67667,
+    0.11551,
+    0.70778
+   ],
+   "interactable": true,
+   "text": "vLLM",
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.11967,
+    0.67667,
+    0.18781,
+    0.70778
+   ],
+   "interactable": true,
+   "text": "llama.cpp",
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.19198,
+    0.67667,
+    0.25028,
+    0.70778
+   ],
+   "interactable": true,
+   "text": "MLX LM",
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.25445,
+    0.67667,
+    0.32256,
+    0.70778
+   ],
+   "interactable": true,
+   "text": "LM Studio",
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.71444,
+    0.12372,
+    0.74556
+   ],
+   "interactable": true,
+   "text": "Ollama",
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "link",
+   "bbox": [
+    0.12789,
+    0.71444,
+    0.17055,
+    0.74556
+   ],
+   "interactable": true,
+   "text": "Jan",
+   "source": "dom:a"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.17472,
+    0.71444,
+    0.22756,
+    0.74556
+   ],
+   "interactable": true,
+   "text": "Llama",
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "button",
+   "bbox": [
+    0.23173,
+    0.71444,
+    0.26068,
+    0.74556
+   ],
+   "interactable": true,
+   "text": "+ 11",
+   "source": "dom:button"
+  },
+  {
+   "id": 47,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.81667,
+    0.13422,
+    0.84778
+   ],
+   "interactable": true,
+   "text": "DeepInfra",
+   "source": "dom:a"
+  },
+  {
+   "id": 48,
+   "type": "link",
+   "bbox": [
+    0.13839,
+    0.81667,
+    0.19888,
+    0.84778
+   ],
+   "interactable": true,
+   "text": "Baseten",
+   "source": "dom:a"
+  },
+  {
+   "id": 49,
+   "type": "link",
+   "bbox": [
+    0.20305,
+    0.81667,
+    0.2668,
+    0.84778
+   ],
+   "interactable": true,
+   "text": "Cerebras",
+   "source": "dom:a"
+  },
+  {
+   "id": 50,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.85444,
+    0.15058,
+    0.88556
+   ],
+   "interactable": true,
+   "text": "Featherless AI",
+   "source": "dom:a"
+  },
+  {
+   "id": 51,
+   "type": "link",
+   "bbox": [
+    0.15474,
+    0.85444,
+    0.22234,
+    0.88556
+   ],
+   "interactable": true,
+   "text": "Fireworks",
+   "source": "dom:a"
+  },
+  {
+   "id": 52,
+   "type": "link",
+   "bbox": [
+    0.22651,
+    0.85444,
+    0.26431,
+    0.88556
+   ],
+   "interactable": true,
+   "text": "fal",
+   "source": "dom:a"
+  },
+  {
+   "id": 53,
+   "type": "link",
+   "bbox": [
+    0.26848,
+    0.85444,
+    0.32529,
+    0.88556
+   ],
+   "interactable": true,
+   "text": "Cohere",
+   "source": "dom:a"
+  },
+  {
+   "id": 54,
+   "type": "button",
+   "bbox": [
+    0.06667,
+    0.89222,
+    0.09562,
+    0.92333
+   ],
+   "interactable": true,
+   "text": "+ 12",
+   "source": "dom:button"
+  },
+  {
+   "id": 55,
+   "type": "link",
+   "bbox": [
+    0.06667,
+    0.99444,
+    0.17159,
+    1
+   ],
+   "interactable": true,
+   "text": "Add your hardware",
+   "source": "dom:a"
+  },
+  {
+   "id": 56,
+   "type": "input",
+   "bbox": [
+    0.46799,
+    0.10889,
+    0.62355,
+    0.14
+   ],
+   "interactable": true,
+   "text": "Filter by name",
+   "source": "dom:input"
+  },
+  {
+   "id": 57,
+   "type": "checkbox",
+   "bbox": [
+    0.66746,
+    0.11778,
+    0.68135,
+    0.13111
+   ],
+   "interactable": true,
+   "source": "dom:switch"
+  },
+  {
+   "id": 58,
+   "type": "button",
+   "bbox": [
+    0.73014,
+    0.10778,
+    0.83747,
+    0.14111
+   ],
+   "interactable": true,
+   "text": "Inference Available",
+   "source": "dom:button"
+  },
+  {
+   "id": 59,
+   "type": "button",
+   "bbox": [
+    0.84302,
+    0.10778,
+    0.93333,
+    0.14111
+   ],
+   "interactable": true,
+   "text": "Sort:\u00a0 Trending",
+   "source": "dom:button"
+  },
+  {
+   "id": 60,
+   "type": "link",
+   "bbox": [
+    0.36181,
+    0.16889,
+    0.93264,
+    0.235
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 61,
+   "type": "link",
+   "bbox": [
+    0.36181,
+    0.25944,
+    0.93264,
+    0.32556
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 62,
+   "type": "link",
+   "bbox": [
+    0.36181,
+    0.35,
+    0.93264,
+    0.41611
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 63,
+   "type": "link",
+   "bbox": [
+    0.36181,
+    0.44056,
+    0.93264,
+    0.50667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 64,
+   "type": "link",
+   "bbox": [
+    0.36181,
+    0.53111,
+    0.93264,
+    0.59722
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 65,
+   "type": "link",
+   "bbox": [
+    0.36181,
+    0.62167,
+    0.93264,
+    0.68778
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 66,
+   "type": "link",
+   "bbox": [
+    0.36181,
+    0.71222,
+    0.93264,
+    0.77833
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 67,
+   "type": "link",
+   "bbox": [
+    0.36181,
+    0.80278,
+    0.93264,
+    0.86889
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 68,
+   "type": "link",
+   "bbox": [
+    0.36181,
+    0.89333,
+    0.93264,
+    0.95944
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 69,
+   "type": "link",
+   "bbox": [
+    0.36181,
+    0.98389,
+    0.93264,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 70,
+   "type": "icon",
+   "bbox": [
+    0.19065,
+    0.02667,
+    0.20176,
+    0.04444
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 71,
+   "type": "icon",
+   "bbox": [
+    0.47355,
+    0.11556,
+    0.48466,
+    0.13333
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 72,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.18333,
+    0.37708,
+    0.19889
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 73,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.20927,
+    0.37625,
+    0.22349
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 74,
+   "type": "icon",
+   "bbox": [
+    0.46578,
+    0.20972,
+    0.47411,
+    0.22306
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 75,
+   "type": "icon",
+   "bbox": [
+    0.59459,
+    0.20861,
+    0.60292,
+    0.22417
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 76,
+   "type": "icon",
+   "bbox": [
+    0.63353,
+    0.20861,
+    0.64325,
+    0.22417
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 77,
+   "type": "icon",
+   "bbox": [
+    0.65316,
+    0.20861,
+    0.66149,
+    0.22417
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 78,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.27389,
+    0.37708,
+    0.28944
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 79,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.29983,
+    0.37625,
+    0.31405
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 80,
+   "type": "icon",
+   "bbox": [
+    0.46578,
+    0.30028,
+    0.47411,
+    0.31361
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 81,
+   "type": "icon",
+   "bbox": [
+    0.59459,
+    0.29917,
+    0.60292,
+    0.31472
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 82,
+   "type": "icon",
+   "bbox": [
+    0.63959,
+    0.29917,
+    0.64793,
+    0.31472
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 83,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.36444,
+    0.37708,
+    0.38
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 84,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.39038,
+    0.37625,
+    0.4046
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 85,
+   "type": "icon",
+   "bbox": [
+    0.45481,
+    0.39083,
+    0.46314,
+    0.40417
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 86,
+   "type": "icon",
+   "bbox": [
+    0.58362,
+    0.38972,
+    0.59195,
+    0.40528
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 87,
+   "type": "icon",
+   "bbox": [
+    0.62395,
+    0.38972,
+    0.63228,
+    0.40528
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 88,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.455,
+    0.37708,
+    0.47056
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 89,
+   "type": "icon",
+   "bbox": [
+    0.45838,
+    0.48028,
+    0.46671,
+    0.49583
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 90,
+   "type": "icon",
+   "bbox": [
+    0.49871,
+    0.48028,
+    0.50704,
+    0.49583
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 91,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.54556,
+    0.37708,
+    0.56111
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 92,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.57149,
+    0.37625,
+    0.58571
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 93,
+   "type": "icon",
+   "bbox": [
+    0.46578,
+    0.57194,
+    0.47411,
+    0.58528
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 94,
+   "type": "icon",
+   "bbox": [
+    0.62096,
+    0.57083,
+    0.6293,
+    0.58639
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 95,
+   "type": "icon",
+   "bbox": [
+    0.66114,
+    0.57083,
+    0.66948,
+    0.58639
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 96,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.66205,
+    0.37625,
+    0.67627
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 97,
+   "type": "icon",
+   "bbox": [
+    0.54905,
+    0.66139,
+    0.55738,
+    0.67694
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 98,
+   "type": "icon",
+   "bbox": [
+    0.5918,
+    0.66139,
+    0.60013,
+    0.67694
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 99,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.72667,
+    0.37708,
+    0.74222
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 100,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.7526,
+    0.37625,
+    0.76682
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 101,
+   "type": "icon",
+   "bbox": [
+    0.5449,
+    0.75194,
+    0.55323,
+    0.7675
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 102,
+   "type": "icon",
+   "bbox": [
+    0.58991,
+    0.75194,
+    0.59824,
+    0.7675
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 103,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.81722,
+    0.37708,
+    0.83278
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 104,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.84316,
+    0.37625,
+    0.85738
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 105,
+   "type": "icon",
+   "bbox": [
+    0.53439,
+    0.8425,
+    0.54272,
+    0.85806
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 106,
+   "type": "icon",
+   "bbox": [
+    0.57714,
+    0.8425,
+    0.58547,
+    0.85806
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 107,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.90778,
+    0.37708,
+    0.92333
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 108,
+   "type": "icon",
+   "bbox": [
+    0.36736,
+    0.93372,
+    0.37625,
+    0.94793
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 109,
+   "type": "icon",
+   "bbox": [
+    0.45481,
+    0.93417,
+    0.46314,
+    0.9475
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 110,
+   "type": "icon",
+   "bbox": [
+    0.58362,
+    0.93306,
+    0.59195,
+    0.94861
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 111,
+   "type": "icon",
+   "bbox": [
+    0.62637,
+    0.93306,
+    0.6347,
+    0.94861
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.16889,
+    0.08903,
+    0.18889
+   ],
+   "interactable": false,
+   "text": "Tasks",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.38222,
+    0.11286,
+    0.40222
+   ],
+   "interactable": false,
+   "text": "Parameters",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.49778,
+    0.10187,
+    0.51778
+   ],
+   "interactable": false,
+   "text": "Libraries",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.63778,
+    0.08683,
+    0.65778
+   ],
+   "interactable": false,
+   "text": "Apps",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.77778,
+    0.1451,
+    0.79778
+   ],
+   "interactable": false,
+   "text": "Inference Providers",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.06667,
+    0.95556,
+    0.10647,
+    0.97556
+   ],
+   "interactable": false,
+   "text": "Hardware",
+   "source": "dom:text"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.07014,
+    0.42333,
+    0.08499,
+    0.44
+   ],
+   "interactable": false,
+   "text": "< 1B",
+   "source": "dom:text"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.07222,
+    0.11556,
+    0.09191,
+    0.13556
+   ],
+   "interactable": false,
+   "text": "Main",
+   "source": "dom:text"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.07292,
+    0.89778,
+    0.08937,
+    0.91778
+   ],
+   "interactable": false,
+   "text": "+ 12",
+   "source": "dom:text"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.08819,
+    0.54222,
+    0.12089,
+    0.56222
+   ],
+   "interactable": false,
+   "text": "PyTorch",
+   "source": "dom:text"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.08819,
+    0.58,
+    0.14207,
+    0.6
+   ],
+   "interactable": false,
+   "text": "Transformers",
+   "source": "dom:text"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.08819,
+    0.68222,
+    0.10926,
+    0.70222
+   ],
+   "interactable": false,
+   "text": "vLLM",
+   "source": "dom:text"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.08819,
+    0.72,
+    0.11747,
+    0.74
+   ],
+   "interactable": false,
+   "text": "Ollama",
+   "source": "dom:text"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.08819,
+    0.82222,
+    0.12797,
+    0.84222
+   ],
+   "interactable": false,
+   "text": "DeepInfra",
+   "source": "dom:text"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.08819,
+    0.86,
+    0.14433,
+    0.88
+   ],
+   "interactable": false,
+   "text": "Featherless AI",
+   "source": "dom:text"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.09167,
+    0.02222,
+    0.16495,
+    0.04778
+   ],
+   "interactable": false,
+   "text": "Hugging Face",
+   "source": "dom:text"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.09514,
+    0.21333,
+    0.15893,
+    0.23333
+   ],
+   "interactable": false,
+   "text": "Text Generation",
+   "source": "dom:text"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.09514,
+    0.25111,
+    0.1699,
+    0.27111
+   ],
+   "interactable": false,
+   "text": "Image-Text-to-Text",
+   "source": "dom:text"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.09514,
+    0.28889,
+    0.15972,
+    0.30889
+   ],
+   "interactable": false,
+   "text": "Image-to-Image",
+   "source": "dom:text"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.09514,
+    0.32667,
+    0.14858,
+    0.34667
+   ],
+   "interactable": false,
+   "text": "Text-to-Video",
+   "source": "dom:text"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.10579,
+    0.11556,
+    0.12816,
+    0.13556
+   ],
+   "interactable": false,
+   "text": "Tasks",
+   "source": "dom:text"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.11423,
+    0.42222,
+    0.12327,
+    0.43889
+   ],
+   "interactable": false,
+   "text": "6B",
+   "source": "dom:text"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.1412,
+    0.68222,
+    0.18156,
+    0.70222
+   ],
+   "interactable": false,
+   "text": "llama.cpp",
+   "source": "dom:text"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.14205,
+    0.11556,
+    0.17725,
+    0.13556
+   ],
+   "interactable": false,
+   "text": "Libraries",
+   "source": "dom:text"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.14941,
+    0.72,
+    0.1643,
+    0.74
+   ],
+   "interactable": false,
+   "text": "Jan",
+   "source": "dom:text"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.15283,
+    0.54222,
+    0.19976,
+    0.56222
+   ],
+   "interactable": false,
+   "text": "TensorFlow",
+   "source": "dom:text"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.15992,
+    0.82222,
+    0.19263,
+    0.84222
+   ],
+   "interactable": false,
+   "text": "Baseten",
+   "source": "dom:text"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.16424,
+    0.42222,
+    0.17743,
+    0.43889
+   ],
+   "interactable": false,
+   "text": "12B",
+   "source": "dom:text"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.17401,
+    0.58,
+    0.20959,
+    0.6
+   ],
+   "interactable": false,
+   "text": "Diffusers",
+   "source": "dom:text"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.17627,
+    0.86,
+    0.21609,
+    0.88
+   ],
+   "interactable": false,
+   "text": "Fireworks",
+   "source": "dom:text"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.18747,
+    0.32667,
+    0.24799,
+    0.34667
+   ],
+   "interactable": false,
+   "text": "Text-to-Speech",
+   "source": "dom:text"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.19113,
+    0.11556,
+    0.23483,
+    0.13556
+   ],
+   "interactable": false,
+   "text": "Languages",
+   "source": "dom:text"
+  },
+  {
+   "id": 144,
+   "type": "text",
+   "bbox": [
+    0.19625,
+    0.72,
+    0.22131,
+    0.74
+   ],
+   "interactable": false,
+   "text": "Llama",
+   "source": "dom:text"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.19782,
+    0.21333,
+    0.24239,
+    0.23333
+   ],
+   "interactable": false,
+   "text": "Any-to-Any",
+   "source": "dom:text"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.19861,
+    0.28889,
+    0.25445,
+    0.30889
+   ],
+   "interactable": false,
+   "text": "Text-to-Image",
+   "source": "dom:text"
+  },
+  {
+   "id": 147,
+   "type": "text",
+   "bbox": [
+    0.20731,
+    0.02444,
+    0.35773,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Search models, datasets, users...",
+   "source": "dom:text"
+  },
+  {
+   "id": 148,
+   "type": "text",
+   "bbox": [
+    0.20879,
+    0.25111,
+    0.26452,
+    0.27111
+   ],
+   "interactable": false,
+   "text": "Image-to-Text",
+   "source": "dom:text"
+  },
+  {
+   "id": 149,
+   "type": "text",
+   "bbox": [
+    0.21351,
+    0.68222,
+    0.24403,
+    0.70222
+   ],
+   "interactable": false,
+   "text": "MLX LM",
+   "source": "dom:text"
+  },
+  {
+   "id": 150,
+   "type": "text",
+   "bbox": [
+    0.21632,
+    0.42222,
+    0.22951,
+    0.43889
+   ],
+   "interactable": false,
+   "text": "32B",
+   "source": "dom:text"
+  },
+  {
+   "id": 151,
+   "type": "text",
+   "bbox": [
+    0.22458,
+    0.82222,
+    0.26055,
+    0.84222
+   ],
+   "interactable": false,
+   "text": "Cerebras",
+   "source": "dom:text"
+  },
+  {
+   "id": 152,
+   "type": "text",
+   "bbox": [
+    0.23798,
+    0.72,
+    0.25443,
+    0.74
+   ],
+   "interactable": false,
+   "text": "+ 11",
+   "source": "dom:text"
+  },
+  {
+   "id": 153,
+   "type": "text",
+   "bbox": [
+    0.2388,
+    0.54222,
+    0.25379,
+    0.56222
+   ],
+   "interactable": false,
+   "text": "JAX",
+   "source": "dom:text"
+  },
+  {
+   "id": 154,
+   "type": "text",
+   "bbox": [
+    0.24154,
+    0.58,
+    0.26462,
+    0.6
+   ],
+   "interactable": false,
+   "text": "GGUF",
+   "source": "dom:text"
+  },
+  {
+   "id": 155,
+   "type": "text",
+   "bbox": [
+    0.24804,
+    0.86,
+    0.25806,
+    0.88
+   ],
+   "interactable": false,
+   "text": "fal",
+   "source": "dom:text"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.24872,
+    0.11556,
+    0.28318,
+    0.13556
+   ],
+   "interactable": false,
+   "text": "Licenses",
+   "source": "dom:text"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.26466,
+    0.32667,
+    0.28111,
+    0.34667
+   ],
+   "interactable": false,
+   "text": "+ 44",
+   "source": "dom:text"
+  },
+  {
+   "id": 158,
+   "type": "text",
+   "bbox": [
+    0.26634,
+    0.42222,
+    0.28366,
+    0.43889
+   ],
+   "interactable": false,
+   "text": "128B",
+   "source": "dom:text"
+  },
+  {
+   "id": 159,
+   "type": "text",
+   "bbox": [
+    0.27598,
+    0.68222,
+    0.31631,
+    0.70222
+   ],
+   "interactable": false,
+   "text": "LM Studio",
+   "source": "dom:text"
+  },
+  {
+   "id": 160,
+   "type": "text",
+   "bbox": [
+    0.28128,
+    0.58,
+    0.29773,
+    0.6
+   ],
+   "interactable": false,
+   "text": "+ 49",
+   "source": "dom:text"
+  },
+  {
+   "id": 161,
+   "type": "text",
+   "bbox": [
+    0.29001,
+    0.86,
+    0.31904,
+    0.88
+   ],
+   "interactable": false,
+   "text": "Cohere",
+   "source": "dom:text"
+  },
+  {
+   "id": 162,
+   "type": "text",
+   "bbox": [
+    0.29707,
+    0.11556,
+    0.3203,
+    0.13556
+   ],
+   "interactable": false,
+   "text": "Other",
+   "source": "dom:text"
+  },
+  {
+   "id": 163,
+   "type": "text",
+   "bbox": [
+    0.30048,
+    0.42333,
+    0.32361,
+    0.44
+   ],
+   "interactable": false,
+   "text": "> 500B",
+   "source": "dom:text"
+  },
+  {
+   "id": 164,
+   "type": "text",
+   "bbox": [
+    0.36111,
+    0.11111,
+    0.4566,
+    0.13667
+   ],
+   "interactable": false,
+   "text": "Models 3,278,483",
+   "source": "dom:text"
+  },
+  {
+   "id": 165,
+   "type": "text",
+   "bbox": [
+    0.36736,
+    0.47833,
+    0.45421,
+    0.49722
+   ],
+   "interactable": false,
+   "text": "Updated 8 days ago \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 166,
+   "type": "text",
+   "bbox": [
+    0.38041,
+    0.20667,
+    0.4623,
+    0.22556
+   ],
+   "interactable": false,
+   "text": "Image-Text-to-Text \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 167,
+   "type": "text",
+   "bbox": [
+    0.38041,
+    0.29722,
+    0.4623,
+    0.31611
+   ],
+   "interactable": false,
+   "text": "Image-Text-to-Text \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 168,
+   "type": "text",
+   "bbox": [
+    0.38041,
+    0.38778,
+    0.45133,
+    0.40667
+   ],
+   "interactable": false,
+   "text": "Text Generation \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 169,
+   "type": "text",
+   "bbox": [
+    0.38041,
+    0.56889,
+    0.4623,
+    0.58778
+   ],
+   "interactable": false,
+   "text": "Image-Text-to-Text \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 170,
+   "type": "text",
+   "bbox": [
+    0.38041,
+    0.65944,
+    0.54488,
+    0.67833
+   ],
+   "interactable": false,
+   "text": "Audio-to-Audio \u2022 Updated 15 days ago \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 171,
+   "type": "text",
+   "bbox": [
+    0.38041,
+    0.75,
+    0.54073,
+    0.76889
+   ],
+   "interactable": false,
+   "text": "Image-to-Video \u2022 Updated 3 days ago \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 172,
+   "type": "text",
+   "bbox": [
+    0.38041,
+    0.84056,
+    0.53022,
+    0.85944
+   ],
+   "interactable": false,
+   "text": "Image-to-Text \u2022 Updated 1 day ago \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 173,
+   "type": "text",
+   "bbox": [
+    0.38041,
+    0.93111,
+    0.45133,
+    0.95
+   ],
+   "interactable": false,
+   "text": "Text Generation \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 174,
+   "type": "text",
+   "bbox": [
+    0.38125,
+    0.18,
+    0.57552,
+    0.20111
+   ],
+   "interactable": false,
+   "text": "thinkingmachines/Inkling-2-Mini",
+   "source": "dom:text"
+  },
+  {
+   "id": 175,
+   "type": "text",
+   "bbox": [
+    0.38125,
+    0.27056,
+    0.55046,
+    0.29167
+   ],
+   "interactable": false,
+   "text": "unsloth/Inkling-2-Mini-GGUF",
+   "source": "dom:text"
+  },
+  {
+   "id": 176,
+   "type": "text",
+   "bbox": [
+    0.38125,
+    0.36111,
+    0.60686,
+    0.38222
+   ],
+   "interactable": false,
+   "text": "prism-ml/Ternary-Bonsai-2.5-27B-GGUF",
+   "source": "dom:text"
+  },
+  {
+   "id": 177,
+   "type": "text",
+   "bbox": [
+    0.38125,
+    0.45167,
+    0.50033,
+    0.47278
+   ],
+   "interactable": false,
+   "text": "SulphurAI/Sulphur-3",
+   "source": "dom:text"
+  },
+  {
+   "id": 178,
+   "type": "text",
+   "bbox": [
+    0.38125,
+    0.54222,
+    0.63818,
+    0.56333
+   ],
+   "interactable": false,
+   "text": "AtomicChat/Inkling-2-Mini-Uncensored-GGUF",
+   "source": "dom:text"
+  },
+  {
+   "id": 179,
+   "type": "text",
+   "bbox": [
+    0.38125,
+    0.63278,
+    0.51912,
+    0.65389
+   ],
+   "interactable": false,
+   "text": "inworld/voice-isolator",
+   "source": "dom:text"
+  },
+  {
+   "id": 180,
+   "type": "text",
+   "bbox": [
+    0.38125,
+    0.72333,
+    0.49405,
+    0.74444
+   ],
+   "interactable": false,
+   "text": "Lightricks/LTX-2.5",
+   "source": "dom:text"
+  },
+  {
+   "id": 181,
+   "type": "text",
+   "bbox": [
+    0.38125,
+    0.81389,
+    0.52539,
+    0.835
+   ],
+   "interactable": false,
+   "text": "llamaindex/OCRia-nano-1",
+   "source": "dom:text"
+  },
+  {
+   "id": 182,
+   "type": "text",
+   "bbox": [
+    0.38125,
+    0.90444,
+    0.62565,
+    0.92556
+   ],
+   "interactable": false,
+   "text": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+   "source": "dom:text"
+  },
+  {
+   "id": 183,
+   "type": "text",
+   "bbox": [
+    0.38125,
+    0.995,
+    0.59433,
+    1
+   ],
+   "interactable": false,
+   "text": "nvidia/Nemotron-Labs-Image-30B-A3B",
+   "source": "dom:text"
+  },
+  {
+   "id": 184,
+   "type": "text",
+   "bbox": [
+    0.40865,
+    0.02667,
+    0.41867,
+    0.04333
+   ],
+   "interactable": false,
+   "text": "\u2318K",
+   "source": "dom:text"
+  },
+  {
+   "id": 185,
+   "type": "text",
+   "bbox": [
+    0.46592,
+    0.38778,
+    0.57945,
+    0.40667
+   ],
+   "interactable": false,
+   "text": "27B \u2022 Updated 4 days ago \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 186,
+   "type": "text",
+   "bbox": [
+    0.46592,
+    0.93111,
+    0.57945,
+    0.95
+   ],
+   "interactable": false,
+   "text": "26B \u2022 Updated 2 days ago \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 187,
+   "type": "text",
+   "bbox": [
+    0.4681,
+    0.47833,
+    0.49454,
+    0.49722
+   ],
+   "interactable": false,
+   "text": "760k \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 188,
+   "type": "text",
+   "bbox": [
+    0.46937,
+    0.02444,
+    0.50264,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Models",
+   "source": "dom:text"
+  },
+  {
+   "id": 189,
+   "type": "text",
+   "bbox": [
+    0.47689,
+    0.20667,
+    0.59042,
+    0.22556
+   ],
+   "interactable": false,
+   "text": "26B \u2022 Updated 4 days ago \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 190,
+   "type": "text",
+   "bbox": [
+    0.47689,
+    0.29722,
+    0.59042,
+    0.31611
+   ],
+   "interactable": false,
+   "text": "26B \u2022 Updated 5 days ago \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 191,
+   "type": "text",
+   "bbox": [
+    0.47689,
+    0.56889,
+    0.6168,
+    0.58778
+   ],
+   "interactable": false,
+   "text": "26B \u2022 Updated about 1 hour ago \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 192,
+   "type": "text",
+   "bbox": [
+    0.50982,
+    0.47833,
+    0.53155,
+    0.49722
+   ],
+   "interactable": false,
+   "text": "1.46k",
+   "source": "dom:text"
+  },
+  {
+   "id": 193,
+   "type": "text",
+   "bbox": [
+    0.5318,
+    0.02444,
+    0.57156,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Datasets",
+   "source": "dom:text"
+  },
+  {
+   "id": 194,
+   "type": "text",
+   "bbox": [
+    0.54411,
+    0.84056,
+    0.57297,
+    0.85944
+   ],
+   "interactable": false,
+   "text": "9.98k \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 195,
+   "type": "text",
+   "bbox": [
+    0.55462,
+    0.75,
+    0.58574,
+    0.76889
+   ],
+   "interactable": false,
+   "text": "3.09M \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 196,
+   "type": "text",
+   "bbox": [
+    0.55877,
+    0.65944,
+    0.58763,
+    0.67833
+   ],
+   "interactable": false,
+   "text": "22.8k \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 197,
+   "type": "text",
+   "bbox": [
+    0.58825,
+    0.84056,
+    0.60275,
+    0.85944
+   ],
+   "interactable": false,
+   "text": "412",
+   "source": "dom:text"
+  },
+  {
+   "id": 198,
+   "type": "text",
+   "bbox": [
+    0.59334,
+    0.38778,
+    0.61978,
+    0.40667
+   ],
+   "interactable": false,
+   "text": "474k \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 199,
+   "type": "text",
+   "bbox": [
+    0.59334,
+    0.93111,
+    0.6222,
+    0.95
+   ],
+   "interactable": false,
+   "text": "97.9k \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 200,
+   "type": "text",
+   "bbox": [
+    0.60073,
+    0.02444,
+    0.63328,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Spaces",
+   "source": "dom:text"
+  },
+  {
+   "id": 201,
+   "type": "text",
+   "bbox": [
+    0.60102,
+    0.75,
+    0.62275,
+    0.76889
+   ],
+   "interactable": false,
+   "text": "13.9k",
+   "source": "dom:text"
+  },
+  {
+   "id": 202,
+   "type": "text",
+   "bbox": [
+    0.60291,
+    0.65944,
+    0.62464,
+    0.67833
+   ],
+   "interactable": false,
+   "text": "1.06k",
+   "source": "dom:text"
+  },
+  {
+   "id": 203,
+   "type": "text",
+   "bbox": [
+    0.60431,
+    0.20667,
+    0.63075,
+    0.22556
+   ],
+   "interactable": false,
+   "text": "177k \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 204,
+   "type": "text",
+   "bbox": [
+    0.60431,
+    0.29722,
+    0.63543,
+    0.31611
+   ],
+   "interactable": false,
+   "text": "3.62M \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 205,
+   "type": "text",
+   "bbox": [
+    0.63069,
+    0.56889,
+    0.65698,
+    0.58778
+   ],
+   "interactable": false,
+   "text": "1.3M \u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 206,
+   "type": "text",
+   "bbox": [
+    0.63506,
+    0.38778,
+    0.64956,
+    0.40667
+   ],
+   "interactable": false,
+   "text": "743",
+   "source": "dom:text"
+  },
+  {
+   "id": 207,
+   "type": "text",
+   "bbox": [
+    0.63748,
+    0.93111,
+    0.65197,
+    0.95
+   ],
+   "interactable": false,
+   "text": "370",
+   "source": "dom:text"
+  },
+  {
+   "id": 208,
+   "type": "text",
+   "bbox": [
+    0.64603,
+    0.20667,
+    0.64899,
+    0.22556
+   ],
+   "interactable": false,
+   "text": "\u2022",
+   "source": "dom:text"
+  },
+  {
+   "id": 209,
+   "type": "text",
+   "bbox": [
+    0.65071,
+    0.29722,
+    0.67244,
+    0.31611
+   ],
+   "interactable": false,
+   "text": "1.69k",
+   "source": "dom:text"
+  },
+  {
+   "id": 210,
+   "type": "text",
+   "bbox": [
+    0.66245,
+    0.02444,
+    0.6991,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Buckets",
+   "source": "dom:text"
+  },
+  {
+   "id": 211,
+   "type": "text",
+   "bbox": [
+    0.66427,
+    0.20667,
+    0.686,
+    0.22556
+   ],
+   "interactable": false,
+   "text": "6.63k",
+   "source": "dom:text"
+  },
+  {
+   "id": 212,
+   "type": "text",
+   "bbox": [
+    0.67225,
+    0.56889,
+    0.69399,
+    0.58778
+   ],
+   "interactable": false,
+   "text": "1.11k",
+   "source": "dom:text"
+  },
+  {
+   "id": 213,
+   "type": "text",
+   "bbox": [
+    0.68551,
+    0.11444,
+    0.72459,
+    0.13444
+   ],
+   "interactable": false,
+   "text": "Base only",
+   "source": "dom:text"
+  },
+  {
+   "id": 214,
+   "type": "text",
+   "bbox": [
+    0.72827,
+    0.02444,
+    0.75085,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Docs",
+   "source": "dom:text"
+  },
+  {
+   "id": 215,
+   "type": "text",
+   "bbox": [
+    0.75167,
+    0.11444,
+    0.82844,
+    0.13444
+   ],
+   "interactable": false,
+   "text": "Inference Available",
+   "source": "dom:text"
+  },
+  {
+   "id": 216,
+   "type": "text",
+   "bbox": [
+    0.76474,
+    0.02444,
+    0.79709,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Pricing",
+   "source": "dom:text"
+  },
+  {
+   "id": 217,
+   "type": "text",
+   "bbox": [
+    0.84293,
+    0.02444,
+    0.87104,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Log In",
+   "source": "dom:text"
+  },
+  {
+   "id": 218,
+   "type": "text",
+   "bbox": [
+    0.86455,
+    0.11444,
+    0.92431,
+    0.13444
+   ],
+   "interactable": false,
+   "text": "Sort: Trending",
+   "source": "dom:text"
+  },
+  {
+   "id": 219,
+   "type": "text",
+   "bbox": [
+    0.8884,
+    0.02444,
+    0.92431,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Sign Up",
+   "source": "dom:text"
+  }
+ ]
+}

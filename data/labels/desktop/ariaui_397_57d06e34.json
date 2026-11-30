@@ -1,0 +1,778 @@
+{
+ "image": "screens/desktop/ariaui_397_57d06e34.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Firefox",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "Aria-UI/Aria-UI_Data",
+  "file": "397_57d06e34-9ff5-4fe1-917b-5de76e738415.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "Firefox Responsive Design Mode with the throttling dropdown open. Hidden-terminal leak again (ids 0-5, 16-18 incl. stray 'Home'); invisible hover-only tile context buttons and menu/link duplicates on the tiny tiles; 'UA:' text box spans the whole input. RDM settings gear, UA placeholder, tab, back/forward, Activities, clock are missing.",
+   "deleted": 21,
+   "retexted": 0,
+   "added": 13
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "menu",
+   "bbox": [
+    0.475,
+    0.16111111111111112,
+    0.5557291666666667,
+    0.18425925925925926
+   ],
+   "interactable": true,
+   "text": "No Throttling",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 1,
+   "type": "menu",
+   "bbox": [
+    0.475,
+    0.1925925925925926,
+    0.5557291666666667,
+    0.21574074074074073
+   ],
+   "interactable": true,
+   "text": "GPRS",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 2,
+   "type": "menu",
+   "bbox": [
+    0.475,
+    0.21574074074074073,
+    0.5557291666666667,
+    0.2388888888888889
+   ],
+   "interactable": true,
+   "text": "Regular 2G",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 3,
+   "type": "menu",
+   "bbox": [
+    0.475,
+    0.2388888888888889,
+    0.5557291666666667,
+    0.262037037037037
+   ],
+   "interactable": true,
+   "text": "Good 2G",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 4,
+   "type": "menu",
+   "bbox": [
+    0.475,
+    0.262037037037037,
+    0.5557291666666667,
+    0.2851851851851852
+   ],
+   "interactable": true,
+   "text": "Regular 3G",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 5,
+   "type": "menu",
+   "bbox": [
+    0.475,
+    0.2851851851851852,
+    0.5557291666666667,
+    0.30833333333333335
+   ],
+   "interactable": true,
+   "text": "Good 3G",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 6,
+   "type": "menu",
+   "bbox": [
+    0.475,
+    0.30833333333333335,
+    0.5557291666666667,
+    0.3314814814814815
+   ],
+   "interactable": true,
+   "text": "Regular 4G / LTE",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 7,
+   "type": "menu",
+   "bbox": [
+    0.475,
+    0.3314814814814815,
+    0.5557291666666667,
+    0.35462962962962963
+   ],
+   "interactable": true,
+   "text": "DSL",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 8,
+   "type": "menu",
+   "bbox": [
+    0.475,
+    0.35462962962962963,
+    0.5557291666666667,
+    0.37777777777777777
+   ],
+   "interactable": true,
+   "text": "Wi-Fi",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 9,
+   "type": "menu",
+   "bbox": [
+    0.475,
+    0.37777777777777777,
+    0.5557291666666667,
+    0.4009259259259259
+   ],
+   "interactable": true,
+   "text": "Offline",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.025,
+    0.020833333333333332,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Firefox View",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.140625,
+    0.025,
+    0.16145833333333334,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Open a new tab (Ctrl+T)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.9052083333333333,
+    0.025,
+    0.9260416666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "List all tabs",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.946875,
+    0.025,
+    0.9645833333333333,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Minimize",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.9645833333333333,
+    0.025,
+    0.9822916666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Restore Down",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.9822916666666667,
+    0.025,
+    1.0,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.040625,
+    0.06574074074074074,
+    0.059375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Reload",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 17,
+   "type": "button",
+   "bbox": [
+    0.12135416666666667,
+    0.0712962962962963,
+    0.1421875,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "View site information",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 18,
+   "type": "input",
+   "bbox": [
+    0.14427083333333332,
+    0.0712962962962963,
+    0.8598958333333333,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "Search with Google or enter address",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 19,
+   "type": "button",
+   "bbox": [
+    0.921875,
+    0.06574074074074074,
+    0.940625,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Save to Pocket",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 20,
+   "type": "button",
+   "bbox": [
+    0.940625,
+    0.06574074074074074,
+    0.959375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Account",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 21,
+   "type": "button",
+   "bbox": [
+    0.959375,
+    0.06574074074074074,
+    0.978125,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Extensions",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 22,
+   "type": "button",
+   "bbox": [
+    0.978125,
+    0.06574074074074074,
+    1.0,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Firefox",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.004166666666666667,
+    0.10462962962962963,
+    0.09010416666666667,
+    0.12777777777777777
+   ],
+   "interactable": true,
+   "caption": "Import bookmarks\u2026",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.0921875,
+    0.10462962962962963,
+    0.1609375,
+    0.12777777777777777
+   ],
+   "interactable": true,
+   "caption": "Getting Started",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 25,
+   "type": "button",
+   "bbox": [
+    0.328125,
+    0.13148148148148148,
+    0.36666666666666664,
+    0.15555555555555556
+   ],
+   "interactable": true,
+   "caption": "Responsive",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 26,
+   "type": "input",
+   "bbox": [
+    0.371875,
+    0.13333333333333333,
+    0.390625,
+    0.1537037037037037
+   ],
+   "interactable": true,
+   "caption": "320",
+   "source": "atspi:spin-button"
+  },
+  {
+   "id": 27,
+   "type": "input",
+   "bbox": [
+    0.39739583333333334,
+    0.13333333333333333,
+    0.4161458333333333,
+    0.1537037037037037
+   ],
+   "interactable": true,
+   "caption": "480",
+   "source": "atspi:spin-button"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.41875,
+    0.13148148148148148,
+    0.4322916666666667,
+    0.15555555555555556
+   ],
+   "interactable": true,
+   "caption": "Rotate viewport",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.43697916666666664,
+    0.13148148148148148,
+    0.4671875,
+    0.15555555555555556
+   ],
+   "interactable": true,
+   "caption": "DPR: 1",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.471875,
+    0.13148148148148148,
+    0.5166666666666667,
+    0.15555555555555556
+   ],
+   "interactable": true,
+   "caption": "No Throttling",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 31,
+   "type": "input",
+   "bbox": [
+    0.5338541666666666,
+    0.13333333333333333,
+    0.675,
+    0.1537037037037037
+   ],
+   "interactable": true,
+   "caption": "UA:",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 32,
+   "type": "button",
+   "bbox": [
+    0.68125,
+    0.13148148148148148,
+    0.6947916666666667,
+    0.15555555555555556
+   ],
+   "interactable": true,
+   "caption": "Enable touch simulation",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 33,
+   "type": "button",
+   "bbox": [
+    0.9546875,
+    0.13148148148148148,
+    0.9682291666666667,
+    0.15555555555555556
+   ],
+   "interactable": true,
+   "caption": "Take a screenshot of the viewport",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 34,
+   "type": "button",
+   "bbox": [
+    0.9854166666666667,
+    0.13148148148148148,
+    0.9989583333333333,
+    0.15555555555555556
+   ],
+   "interactable": true,
+   "caption": "Close Responsive Design Mode",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 35,
+   "type": "button",
+   "bbox": [
+    0.5770833333333333,
+    0.19814814814814816,
+    0.5822916666666667,
+    0.2074074074074074
+   ],
+   "interactable": true,
+   "caption": "Personalize new tab",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 36,
+   "type": "button",
+   "bbox": [
+    0.45208333333333334,
+    0.39351851851851855,
+    0.5541666666666667,
+    0.40925925925925927
+   ],
+   "interactable": true,
+   "caption": "Search with Google or enter address",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.44166666666666665,
+    0.42407407407407405,
+    0.4625,
+    0.4675925925925926
+   ],
+   "interactable": true,
+   "text": "YouTube",
+   "source": "atspi:link"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.4625,
+    0.42407407407407405,
+    0.4828125,
+    0.4675925925925926
+   ],
+   "interactable": true,
+   "text": "Facebook",
+   "source": "atspi:link"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.4828125,
+    0.42407407407407405,
+    0.503125,
+    0.4675925925925926
+   ],
+   "interactable": true,
+   "text": "Wikipedia",
+   "source": "atspi:link"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.503125,
+    0.42407407407407405,
+    0.5234375,
+    0.4675925925925926
+   ],
+   "interactable": true,
+   "text": "Reddit",
+   "source": "atspi:link"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.5234375,
+    0.42407407407407405,
+    0.54375,
+    0.4675925925925926
+   ],
+   "interactable": true,
+   "text": "Twitter",
+   "source": "atspi:link"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.54375,
+    0.42407407407407405,
+    0.5645833333333333,
+    0.4675925925925926
+   ],
+   "interactable": true,
+   "text": "Add Shortcut",
+   "source": "atspi:link"
+  },
+  {
+   "id": 43,
+   "type": "menu",
+   "bbox": [
+    0.0515625,
+    0.0,
+    0.15364583333333334,
+    0.025
+   ],
+   "interactable": true,
+   "text": "Firefox Web Browser",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 44,
+   "type": "menu",
+   "bbox": [
+    0.9447916666666667,
+    0.0,
+    1.0,
+    0.025
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 45,
+   "type": "icon",
+   "bbox": [
+    0.971875,
+    0.13703703703703704,
+    0.9802083333333333,
+    0.15185185185185185
+   ],
+   "interactable": true,
+   "caption": "settings",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "button",
+   "bbox": [
+    0.024479166666666666,
+    0.028703703703703703,
+    0.13958333333333334,
+    0.062037037037037036
+   ],
+   "interactable": true,
+   "text": "New Tab",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "icon",
+   "bbox": [
+    0.12916666666666668,
+    0.041666666666666664,
+    0.13333333333333333,
+    0.049074074074074076
+   ],
+   "interactable": true,
+   "caption": "close tab",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "icon",
+   "bbox": [
+    0.008854166666666666,
+    0.0787037037037037,
+    0.016145833333333335,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "back",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "icon",
+   "bbox": [
+    0.027604166666666666,
+    0.0787037037037037,
+    0.034895833333333334,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "forward",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "button",
+   "bbox": [
+    0.009375,
+    0.007407407407407408,
+    0.041666666666666664,
+    0.017592592592592594
+   ],
+   "interactable": true,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "button",
+   "bbox": [
+    0.47760416666666666,
+    0.004629629629629629,
+    0.5390625,
+    0.019444444444444445
+   ],
+   "interactable": true,
+   "text": "Nov 15 02:58",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.5223958333333333,
+    0.1398148148148148,
+    0.5322916666666667,
+    0.14814814814814814
+   ],
+   "interactable": false,
+   "text": "UA:",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.5354166666666667,
+    0.1398148148148148,
+    0.590625,
+    0.15
+   ],
+   "interactable": false,
+   "text": "Custom User Agent",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.04010416666666667,
+    0.03981481481481482,
+    0.06979166666666667,
+    0.05092592592592592
+   ],
+   "interactable": false,
+   "text": "New Tab",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.14479166666666668,
+    0.0787037037037037,
+    0.2760416666666667,
+    0.09259259259259259
+   ],
+   "interactable": false,
+   "text": "Search with Google or enter address",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.009375,
+    0.007407407407407408,
+    0.041666666666666664,
+    0.017592592592592594
+   ],
+   "interactable": false,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.47760416666666666,
+    0.004629629629629629,
+    0.5390625,
+    0.019444444444444445
+   ],
+   "interactable": false,
+   "text": "Nov 15 02:58",
+   "source": "review"
+  }
+ ]
+}

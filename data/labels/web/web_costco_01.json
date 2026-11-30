@@ -1,0 +1,1285 @@
+{
+ "image": "screens/web/web_costco_01.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Costco",
+  "url": "https://www.costco.com/",
+  "scale": 1,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Header, nav, location bar and email popup are well labeled. Each category nav link has an invisible 8px 'icon' (hidden dropdown toggle) on its right edge - deleted; logo and Black Friday banner have duplicate image boxes; one text drops the 'I'; input placeholders and banner headline text lack text lines.",
+   "deleted": 13,
+   "retexted": 1,
+   "added": 6
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0,
+    0,
+    1,
+    0.02907
+   ],
+   "interactable": true,
+   "text": "Shop Savings On Gaming and Restaurant Gift Cards",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.24206,
+    0.04767,
+    0.30706,
+    0.0697
+   ],
+   "interactable": true,
+   "text": "While Supplies Last",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.32372,
+    0.04767,
+    0.36421,
+    0.0697
+   ],
+   "interactable": true,
+   "text": "Online-Only",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.38088,
+    0.04767,
+    0.42795,
+    0.0697
+   ],
+   "interactable": true,
+   "text": "Treasure Hunt",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.44462,
+    0.04767,
+    0.48351,
+    0.0697
+   ],
+   "interactable": true,
+   "text": "What's New",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.50018,
+    0.04767,
+    0.56046,
+    0.0697
+   ],
+   "interactable": true,
+   "text": "Member Favorites",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.57712,
+    0.04767,
+    0.66475,
+    0.0697
+   ],
+   "interactable": true,
+   "text": "Recommendations for You",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.68142,
+    0.04767,
+    0.73655,
+    0.0697
+   ],
+   "interactable": true,
+   "text": "Get Email Offers",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.75321,
+    0.04767,
+    0.8125,
+    0.0697
+   ],
+   "interactable": true,
+   "text": "Customer Service",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.82917,
+    0.04018,
+    0.8625,
+    0.07721
+   ],
+   "interactable": true,
+   "text": "US",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.1375,
+    0.08462,
+    0.22604,
+    0.13092
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "input",
+   "bbox": [
+    0.23854,
+    0.09295,
+    0.5946,
+    0.12999
+   ],
+   "interactable": true,
+   "text": "Search Costco",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 12,
+   "type": "icon",
+   "bbox": [
+    0.61803,
+    0.09295,
+    0.64147,
+    0.12999
+   ],
+   "interactable": true,
+   "caption": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.65397,
+    0.09295,
+    0.71774,
+    0.12999
+   ],
+   "interactable": true,
+   "text": "Sign In / Register",
+   "source": "dom:button"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.73493,
+    0.09295,
+    0.80061,
+    0.12999
+   ],
+   "interactable": true,
+   "text": "Orders & Returns",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.8178,
+    0.09758,
+    0.85417,
+    0.12536
+   ],
+   "interactable": true,
+   "text": "Cart",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.1375,
+    0.15777,
+    0.1771,
+    0.19666
+   ],
+   "interactable": true,
+   "text": "Shop",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.18908,
+    0.15684,
+    0.23831,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Black Friday",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.25186,
+    0.15684,
+    0.28655,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Grocery",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.30009,
+    0.15684,
+    0.34111,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Same Day",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.35465,
+    0.15684,
+    0.38745,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Savings",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.40099,
+    0.15684,
+    0.47111,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Business Delivery",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.48465,
+    0.15684,
+    0.51598,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Optical",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.52952,
+    0.15684,
+    0.57039,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Pharmacy",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.58393,
+    0.15684,
+    0.61973,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Services",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.63327,
+    0.15684,
+    0.6577,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Photo",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.66707,
+    0.15684,
+    0.69377,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Travel",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.70731,
+    0.15684,
+    0.75852,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Membership",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.77206,
+    0.15684,
+    0.81271,
+    0.19758
+   ],
+   "interactable": true,
+   "text": "Locations",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.15,
+    0.22536,
+    0.19023,
+    0.24481
+   ],
+   "interactable": true,
+   "text": "Everett MA",
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.29252,
+    0.22536,
+    0.31326,
+    0.24758
+   ],
+   "interactable": true,
+   "text": "02139",
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "link",
+   "bbox": [
+    0.80495,
+    0.2087,
+    0.82058,
+    0.22814
+   ],
+   "interactable": true,
+   "text": "Lists",
+   "source": "dom:a"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.82944,
+    0.2087,
+    0.8625,
+    0.22814
+   ],
+   "interactable": true,
+   "text": "Buy Again",
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.13542,
+    0.30407,
+    0.86458,
+    0.61238
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.13542,
+    0.63461,
+    0.86458,
+    0.96609
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.97292,
+    0.69261,
+    0.99167,
+    0.72594
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "dom:button"
+  },
+  {
+   "id": 36,
+   "type": "input",
+   "bbox": [
+    0.76042,
+    0.8089,
+    0.89999,
+    0.84501
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 37,
+   "type": "input",
+   "bbox": [
+    0.76042,
+    0.86723,
+    0.89999,
+    0.90334
+   ],
+   "interactable": true,
+   "source": "dom:input"
+  },
+  {
+   "id": 38,
+   "type": "button",
+   "bbox": [
+    0.76042,
+    0.90705,
+    0.88276,
+    0.94408
+   ],
+   "interactable": true,
+   "text": "Where can I find my membership number?",
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "button",
+   "bbox": [
+    0.91874,
+    0.8089,
+    0.99165,
+    0.84593
+   ],
+   "interactable": true,
+   "text": "Sign Up",
+   "source": "dom:button"
+  },
+  {
+   "id": 40,
+   "type": "button",
+   "bbox": [
+    0.91874,
+    0.87186,
+    0.99165,
+    0.9089
+   ],
+   "interactable": true,
+   "text": "No Thanks",
+   "source": "dom:button"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.78767,
+    0.96816,
+    0.82704,
+    0.98205
+   ],
+   "interactable": true,
+   "text": "Privacy Policy",
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.98594,
+    0.3624,
+    1,
+    0.46678
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "icon",
+   "bbox": [
+    0.1375,
+    0.22536,
+    0.14792,
+    0.24388
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 44,
+   "type": "icon",
+   "bbox": [
+    0.27794,
+    0.22536,
+    0.29044,
+    0.24758
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 45,
+   "type": "image",
+   "bbox": [
+    0.13542,
+    0.36128,
+    0.86458,
+    0.56962
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 46,
+   "type": "icon",
+   "bbox": [
+    0.99062,
+    0.44456,
+    0.99531,
+    0.45289
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.1375,
+    0.20962,
+    0.18011,
+    0.22351
+   ],
+   "interactable": false,
+   "text": "My Warehouse",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.14792,
+    0.24573,
+    0.25699,
+    0.25962
+   ],
+   "interactable": false,
+   "text": "Executive Member hours start at 9AM",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.14792,
+    0.2624,
+    0.26544,
+    0.27629
+   ],
+   "interactable": false,
+   "text": "Gold Star & Business hours start at 10AM",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.15,
+    0.16888,
+    0.17085,
+    0.1874
+   ],
+   "interactable": false,
+   "text": "Shop",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.15,
+    0.22629,
+    0.19023,
+    0.24295
+   ],
+   "interactable": false,
+   "text": "Everett MA",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.19064,
+    0.16795,
+    0.23623,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Black Friday",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.24206,
+    0.04952,
+    0.30706,
+    0.06619
+   ],
+   "interactable": false,
+   "text": "While Supplies Last",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.25342,
+    0.16795,
+    0.28446,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Grocery",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.27794,
+    0.20962,
+    0.32861,
+    0.22351
+   ],
+   "interactable": false,
+   "text": "Delivery Location",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.29252,
+    0.22768,
+    0.31326,
+    0.24434
+   ],
+   "interactable": false,
+   "text": "02139",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.30165,
+    0.16795,
+    0.33903,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Same Day",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.32372,
+    0.04952,
+    0.36421,
+    0.06619
+   ],
+   "interactable": false,
+   "text": "Online-Only",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.35622,
+    0.16795,
+    0.38537,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Savings",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.38088,
+    0.04952,
+    0.42795,
+    0.06619
+   ],
+   "interactable": false,
+   "text": "Treasure Hunt",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.39094,
+    0.0037,
+    0.60905,
+    0.025
+   ],
+   "interactable": false,
+   "text": "Shop Savings On Gaming and Restaurant Gift Cards",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.39923,
+    0.31703,
+    0.60077,
+    0.34758
+   ],
+   "interactable": false,
+   "text": "Holiday Viewing With LG OLED",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.40256,
+    0.16795,
+    0.46903,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Business Delivery",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.44462,
+    0.04952,
+    0.48351,
+    0.06619
+   ],
+   "interactable": false,
+   "text": "What's New",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.46489,
+    0.58258,
+    0.53511,
+    0.59925
+   ],
+   "interactable": false,
+   "text": "While Supplies Last",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.48621,
+    0.16795,
+    0.5139,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Optical",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.50018,
+    0.04952,
+    0.56046,
+    0.06619
+   ],
+   "interactable": false,
+   "text": "Member Favorites",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.53109,
+    0.16795,
+    0.5683,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Pharmacy",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.57712,
+    0.04952,
+    0.66475,
+    0.06619
+   ],
+   "interactable": false,
+   "text": "Recommendations for You",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.58549,
+    0.16795,
+    0.61764,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Services",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.63483,
+    0.16795,
+    0.6577,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Photo",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.65397,
+    0.10221,
+    0.71774,
+    0.12073
+   ],
+   "interactable": false,
+   "text": "Sign In / Register",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.66864,
+    0.16795,
+    0.69168,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Travel",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.68142,
+    0.04952,
+    0.73655,
+    0.06619
+   ],
+   "interactable": false,
+   "text": "Get Email Offers",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.70887,
+    0.16795,
+    0.75644,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Membership",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.73493,
+    0.10221,
+    0.80061,
+    0.12073
+   ],
+   "interactable": false,
+   "text": "Orders & Returns",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.74792,
+    0.69538,
+    0.96112,
+    0.72131
+   ],
+   "interactable": false,
+   "text": "Be the first to know - subscribe to receive",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.74792,
+    0.71576,
+    0.82228,
+    0.74168
+   ],
+   "interactable": false,
+   "text": "Costco emails!",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.74792,
+    0.75557,
+    0.97136,
+    0.77224
+   ],
+   "interactable": false,
+   "text": "Early access to member-only and online-only promotions, plus new,",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.74792,
+    0.7776,
+    0.91099,
+    0.79427
+   ],
+   "interactable": false,
+   "text": "unique and limited-quantity items. Sign up today!",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.75321,
+    0.04952,
+    0.8125,
+    0.06619
+   ],
+   "interactable": false,
+   "text": "Customer Service",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.76042,
+    0.96816,
+    0.82704,
+    0.98205
+   ],
+   "interactable": false,
+   "text": "View our Privacy Policy",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.7625,
+    0.91816,
+    0.88276,
+    0.93205
+   ],
+   "interactable": false,
+   "text": "Where can I find my membership number?",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.77362,
+    0.16795,
+    0.81063,
+    0.18647
+   ],
+   "interactable": false,
+   "text": "Locations",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.80495,
+    0.20962,
+    0.82058,
+    0.22629
+   ],
+   "interactable": false,
+   "text": "Lists",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.82944,
+    0.20962,
+    0.8625,
+    0.22629
+   ],
+   "interactable": false,
+   "text": "Buy Again",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.83488,
+    0.05036,
+    0.84428,
+    0.06703
+   ],
+   "interactable": false,
+   "text": "US",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.83759,
+    0.10221,
+    0.85417,
+    0.12073
+   ],
+   "interactable": false,
+   "text": "Cart",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.93521,
+    0.88112,
+    0.97518,
+    0.89964
+   ],
+   "interactable": false,
+   "text": "No Thanks",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.94049,
+    0.81816,
+    0.96989,
+    0.83668
+   ],
+   "interactable": false,
+   "text": "Sign Up",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.98802,
+    0.37629,
+    0.99792,
+    0.43808
+   ],
+   "interactable": false,
+   "text": "Feedback",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.24375,
+    0.10555555555555556,
+    0.29739583333333336,
+    0.11666666666666667
+   ],
+   "interactable": false,
+   "text": "Search Costco",
+   "source": "review"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.7619791666666667,
+    0.8222222222222222,
+    0.8145833333333333,
+    0.8333333333333334
+   ],
+   "interactable": false,
+   "text": "Email Address",
+   "source": "review"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.7619791666666667,
+    0.8805555555555555,
+    0.8802083333333334,
+    0.8944444444444445
+   ],
+   "interactable": false,
+   "text": "Membership Number (optional)",
+   "source": "review"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.24427083333333333,
+    0.38425925925925924,
+    0.44583333333333336,
+    0.4074074074074074
+   ],
+   "interactable": false,
+   "text": "Celebrate the season with",
+   "source": "review"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.24375,
+    0.4185185185185185,
+    0.43072916666666666,
+    0.44814814814814813
+   ],
+   "interactable": false,
+   "text": "stunning picture quality",
+   "source": "review"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.2630208333333333,
+    0.4740740740740741,
+    0.31875,
+    0.4935185185185185
+   ],
+   "interactable": false,
+   "text": "Starting at",
+   "source": "review"
+  }
+ ]
+}

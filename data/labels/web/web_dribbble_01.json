@@ -1,0 +1,1418 @@
+{
+ "image": "screens/web/web_dribbble_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Dribbble",
+  "url": "https://dribbble.com/shots/popular",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Labels are accurate overall; shot-card links carry hidden 'View ...' accessible names, the logo has a duplicate image box, the search input lacks its placeholder text, and one designer name is visibly truncated.",
+   "deleted": 1,
+   "retexted": 14,
+   "added": 1
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.02778,
+    0.03611,
+    0.08958,
+    0.06389
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "input",
+   "bbox": [
+    0.11806,
+    0.02111,
+    0.3879,
+    0.08111
+   ],
+   "interactable": true,
+   "text": "What are you looking for?",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.39623,
+    0.02889,
+    0.43611,
+    0.07333
+   ],
+   "interactable": true,
+   "text": "Shots",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "icon",
+   "bbox": [
+    0.44444,
+    0.02889,
+    0.47222,
+    0.07333
+   ],
+   "interactable": true,
+   "caption": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.49514,
+    0.03444,
+    0.56309,
+    0.06778
+   ],
+   "interactable": true,
+   "text": "Explore",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.56309,
+    0.03444,
+    0.64524,
+    0.06778
+   ],
+   "interactable": true,
+   "text": "Hire Talent",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.64524,
+    0.03444,
+    0.72272,
+    0.06778
+   ],
+   "interactable": true,
+   "text": "Get Hired",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.72272,
+    0.03444,
+    0.81089,
+    0.06778
+   ],
+   "interactable": true,
+   "text": "Community",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.86401,
+    0.04167,
+    0.89916,
+    0.06056
+   ],
+   "interactable": true,
+   "text": "Sign up",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.91028,
+    0.02444,
+    0.97222,
+    0.07778
+   ],
+   "interactable": true,
+   "text": "Log in",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.71171,
+    0.11889,
+    0.78238,
+    0.15444
+   ],
+   "interactable": true,
+   "text": "Get Started",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "icon",
+   "bbox": [
+    0.93889,
+    0.11944,
+    0.96042,
+    0.15389
+   ],
+   "interactable": true,
+   "caption": "close",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "icon",
+   "bbox": [
+    0.02778,
+    0.19778,
+    0.05208,
+    0.23667
+   ],
+   "interactable": true,
+   "caption": "Open filter options",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.05764,
+    0.19778,
+    0.13137,
+    0.23667
+   ],
+   "interactable": true,
+   "text": "Category",
+   "source": "dom:button"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.13692,
+    0.19778,
+    0.19285,
+    0.23667
+   ],
+   "interactable": true,
+   "text": "Tags",
+   "source": "dom:button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.1984,
+    0.19778,
+    0.25737,
+    0.23667
+   ],
+   "interactable": true,
+   "text": "Color",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.26292,
+    0.19778,
+    0.34348,
+    0.23667
+   ],
+   "interactable": true,
+   "text": "Timeframe",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "button",
+   "bbox": [
+    0.90385,
+    0.19778,
+    0.97222,
+    0.23667
+   ],
+   "interactable": true,
+   "text": "Popular",
+   "source": "dom:button"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.02778,
+    0.27222,
+    0.24514,
+    0.53306
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.08191,
+    0.54417,
+    0.10969,
+    0.56639
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "icon",
+   "bbox": [
+    0.17998,
+    0.54639,
+    0.19109,
+    0.56417
+   ],
+   "interactable": true,
+   "caption": "Like shot",
+   "source": "dom:button"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.27014,
+    0.27222,
+    0.4875,
+    0.53306
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.37547,
+    0.54417,
+    0.40324,
+    0.56639
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "icon",
+   "bbox": [
+    0.42104,
+    0.54639,
+    0.43215,
+    0.56417
+   ],
+   "interactable": true,
+   "caption": "Like shot",
+   "source": "dom:button"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.5125,
+    0.27222,
+    0.72986,
+    0.53306
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.61292,
+    0.54417,
+    0.6407,
+    0.56639
+   ],
+   "interactable": true,
+   "text": "PRO",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "icon",
+   "bbox": [
+    0.67128,
+    0.54639,
+    0.68239,
+    0.56417
+   ],
+   "interactable": true,
+   "caption": "Like shot",
+   "source": "dom:button"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.75486,
+    0.27222,
+    0.97222,
+    0.53306
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.82872,
+    0.54417,
+    0.8565,
+    0.56639
+   ],
+   "interactable": true,
+   "text": "PRO",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "icon",
+   "bbox": [
+    0.90558,
+    0.54639,
+    0.91669,
+    0.56417
+   ],
+   "interactable": true,
+   "caption": "Like shot",
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.02778,
+    0.60861,
+    0.24514,
+    0.86944
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "link",
+   "bbox": [
+    0.1436,
+    0.88056,
+    0.17138,
+    0.90278
+   ],
+   "interactable": true,
+   "text": "PRO",
+   "source": "dom:a"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.17881,
+    0.88278,
+    0.18992,
+    0.90056
+   ],
+   "interactable": true,
+   "caption": "Like shot",
+   "source": "dom:button"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.27014,
+    0.60861,
+    0.4875,
+    0.86944
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.38487,
+    0.88056,
+    0.41265,
+    0.90278
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.41821,
+    0.88278,
+    0.42932,
+    0.90056
+   ],
+   "interactable": true,
+   "caption": "Like shot",
+   "source": "dom:button"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.5125,
+    0.60861,
+    0.72986,
+    0.86944
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.62314,
+    0.88056,
+    0.65092,
+    0.90278
+   ],
+   "interactable": true,
+   "text": "PRO",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "icon",
+   "bbox": [
+    0.66414,
+    0.88278,
+    0.67525,
+    0.90056
+   ],
+   "interactable": true,
+   "caption": "Like shot",
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.75486,
+    0.60861,
+    0.97222,
+    0.86944
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.87008,
+    0.88056,
+    0.89786,
+    0.90278
+   ],
+   "interactable": true,
+   "text": "PRO",
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "icon",
+   "bbox": [
+    0.90873,
+    0.88278,
+    0.91985,
+    0.90056
+   ],
+   "interactable": true,
+   "caption": "Like shot",
+   "source": "dom:button"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.02778,
+    0.945,
+    0.24514,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.27014,
+    0.945,
+    0.4875,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "link",
+   "bbox": [
+    0.5125,
+    0.945,
+    0.72986,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.75486,
+    0.945,
+    0.97222,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "icon",
+   "bbox": [
+    0.19401,
+    0.12222,
+    0.21207,
+    0.15111
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 47,
+   "type": "icon",
+   "bbox": [
+    0.02778,
+    0.54194,
+    0.04444,
+    0.56861
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 48,
+   "type": "icon",
+   "bbox": [
+    0.21283,
+    0.54639,
+    0.22394,
+    0.56417
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 49,
+   "type": "icon",
+   "bbox": [
+    0.27014,
+    0.54194,
+    0.28681,
+    0.56861
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 50,
+   "type": "icon",
+   "bbox": [
+    0.45321,
+    0.54639,
+    0.46432,
+    0.56417
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 51,
+   "type": "icon",
+   "bbox": [
+    0.5125,
+    0.54194,
+    0.52917,
+    0.56861
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 52,
+   "type": "icon",
+   "bbox": [
+    0.70091,
+    0.54639,
+    0.71202,
+    0.56417
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 53,
+   "type": "icon",
+   "bbox": [
+    0.75486,
+    0.54194,
+    0.77153,
+    0.56861
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 54,
+   "type": "icon",
+   "bbox": [
+    0.93849,
+    0.54639,
+    0.9496,
+    0.56417
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 55,
+   "type": "icon",
+   "bbox": [
+    0.02778,
+    0.87833,
+    0.04444,
+    0.905
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 56,
+   "type": "icon",
+   "bbox": [
+    0.21098,
+    0.88278,
+    0.22209,
+    0.90056
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 57,
+   "type": "icon",
+   "bbox": [
+    0.27014,
+    0.87833,
+    0.28681,
+    0.905
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 58,
+   "type": "icon",
+   "bbox": [
+    0.45231,
+    0.88278,
+    0.46342,
+    0.90056
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 59,
+   "type": "icon",
+   "bbox": [
+    0.5125,
+    0.87833,
+    0.52917,
+    0.905
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 60,
+   "type": "icon",
+   "bbox": [
+    0.69723,
+    0.88278,
+    0.70834,
+    0.90056
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 61,
+   "type": "icon",
+   "bbox": [
+    0.75486,
+    0.87833,
+    0.77153,
+    0.905
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 62,
+   "type": "icon",
+   "bbox": [
+    0.94137,
+    0.88278,
+    0.95248,
+    0.90056
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.54583,
+    0.07705,
+    0.56472
+   ],
+   "interactable": false,
+   "text": "Nixtio",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.88222,
+    0.13874,
+    0.90111
+   ],
+   "interactable": false,
+   "text": "Samuel Oktavianus",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.06806,
+    0.20833,
+    0.10429,
+    0.225
+   ],
+   "interactable": false,
+   "text": "Category",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.08659,
+    0.54639,
+    0.10571,
+    0.56306
+   ],
+   "interactable": false,
+   "text": "PRO+",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.14734,
+    0.20833,
+    0.16577,
+    0.225
+   ],
+   "interactable": false,
+   "text": "Tags",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.15054,
+    0.885,
+    0.16442,
+    0.89722
+   ],
+   "interactable": false,
+   "text": "PRO",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.1927,
+    0.88278,
+    0.20543,
+    0.89944
+   ],
+   "interactable": false,
+   "text": "174",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.19387,
+    0.54639,
+    0.20727,
+    0.56306
+   ],
+   "interactable": false,
+   "text": "150",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.20882,
+    0.20833,
+    0.23028,
+    0.225
+   ],
+   "interactable": false,
+   "text": "Color",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.21762,
+    0.12689,
+    0.70337,
+    0.14578
+   ],
+   "interactable": false,
+   "text": "Get 20% off your first payment for design and development services on Dribbble. Use code WELCOME20 \ud83c\udf89",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.22487,
+    0.88278,
+    0.24514,
+    0.89944
+   ],
+   "interactable": false,
+   "text": "14.3k",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.22671,
+    0.54639,
+    0.24514,
+    0.56306
+   ],
+   "interactable": false,
+   "text": "11.7k",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.27334,
+    0.20833,
+    0.3164,
+    0.225
+   ],
+   "interactable": false,
+   "text": "Timeframe",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.29236,
+    0.54583,
+    0.37061,
+    0.56472
+   ],
+   "interactable": false,
+   "text": "144p brandworks",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.29236,
+    0.88222,
+    0.36776,
+    0.90111
+   ],
+   "interactable": false,
+   "text": "Ronas IT | UI/UX ...",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.38014,
+    0.54639,
+    0.39926,
+    0.56306
+   ],
+   "interactable": false,
+   "text": "PRO+",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.38955,
+    0.88278,
+    0.40867,
+    0.89944
+   ],
+   "interactable": false,
+   "text": "PRO+",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.39623,
+    0.04111,
+    0.42326,
+    0.06
+   ],
+   "interactable": false,
+   "text": "Shots",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.4321,
+    0.88278,
+    0.44676,
+    0.89944
+   ],
+   "interactable": false,
+   "text": "203",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.43493,
+    0.54639,
+    0.44766,
+    0.56306
+   ],
+   "interactable": false,
+   "text": "174",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.4662,
+    0.88278,
+    0.4875,
+    0.89944
+   ],
+   "interactable": false,
+   "text": "28.2k",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.4671,
+    0.54639,
+    0.4875,
+    0.56306
+   ],
+   "interactable": false,
+   "text": "14.5k",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.50625,
+    0.04111,
+    0.54156,
+    0.06
+   ],
+   "interactable": false,
+   "text": "Explore",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.53472,
+    0.54583,
+    0.60806,
+    0.56472
+   ],
+   "interactable": false,
+   "text": "Fahema Yesmin",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.53472,
+    0.88222,
+    0.61828,
+    0.90111
+   ],
+   "interactable": false,
+   "text": "Visumind Creative",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.5742,
+    0.04111,
+    0.62371,
+    0.06
+   ],
+   "interactable": false,
+   "text": "Hire Talent",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.61987,
+    0.54861,
+    0.63375,
+    0.56083
+   ],
+   "interactable": false,
+   "text": "PRO",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.63009,
+    0.885,
+    0.64397,
+    0.89722
+   ],
+   "interactable": false,
+   "text": "PRO",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.65635,
+    0.04111,
+    0.70119,
+    0.06
+   ],
+   "interactable": false,
+   "text": "Get Hired",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.67803,
+    0.88278,
+    0.69168,
+    0.89944
+   ],
+   "interactable": false,
+   "text": "104",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.68517,
+    0.54639,
+    0.69536,
+    0.56306
+   ],
+   "interactable": false,
+   "text": "111",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.71112,
+    0.88278,
+    0.72986,
+    0.89944
+   ],
+   "interactable": false,
+   "text": "11.4k",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.7148,
+    0.54639,
+    0.72986,
+    0.56306
+   ],
+   "interactable": false,
+   "text": "6.1k",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.72351,
+    0.12778,
+    0.77057,
+    0.14444
+   ],
+   "interactable": false,
+   "text": "Get Started",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.73383,
+    0.04111,
+    0.78937,
+    0.06
+   ],
+   "interactable": false,
+   "text": "Community",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.77708,
+    0.54583,
+    0.82386,
+    0.56472
+   ],
+   "interactable": false,
+   "text": "Zikospace",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.77708,
+    0.88222,
+    0.86522,
+    0.90111
+   ],
+   "interactable": false,
+   "text": "QuickFrame Digital",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.83567,
+    0.54861,
+    0.84954,
+    0.56083
+   ],
+   "interactable": false,
+   "text": "PRO",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.86401,
+    0.04167,
+    0.89916,
+    0.06056
+   ],
+   "interactable": false,
+   "text": "Sign up",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.87703,
+    0.885,
+    0.89091,
+    0.89722
+   ],
+   "interactable": false,
+   "text": "PRO",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.91427,
+    0.20833,
+    0.94514,
+    0.225
+   ],
+   "interactable": false,
+   "text": "Popular",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.91947,
+    0.54639,
+    0.93293,
+    0.56306
+   ],
+   "interactable": false,
+   "text": "165",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.92262,
+    0.88278,
+    0.93582,
+    0.89944
+   ],
+   "interactable": false,
+   "text": "129",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.92764,
+    0.04111,
+    0.95486,
+    0.06
+   ],
+   "interactable": false,
+   "text": "Log in",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.95238,
+    0.54639,
+    0.97222,
+    0.56306
+   ],
+   "interactable": false,
+   "text": "16.2k",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.95526,
+    0.88278,
+    0.97222,
+    0.89944
+   ],
+   "interactable": false,
+   "text": "9.4k",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.13472222222222222,
+    0.04611111111111111,
+    0.24722222222222223,
+    0.06055555555555556
+   ],
+   "interactable": false,
+   "text": "What are you looking for?",
+   "source": "review"
+  }
+ ]
+}

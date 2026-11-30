@@ -107,7 +107,11 @@ def detector_metrics(items: list[tuple[ParseResult, Detections, Detections, floa
             ev.params.maxDets = [10, 100, 1000]  # busy screens have hundreds of elements
             ev.evaluate(); ev.accumulate(); ev.summarize()
         s = ev.stats
-        out.update({"mAP@0.5:0.95": float(s[0]), "mAP@0.5": float(s[1]), "AP_small": float(s[3]),
+        # pycocotools' stats[0] always uses maxDets=100 whatever params.maxDets says, which understates
+        # mAP@0.5:0.95 on screens with > 100 elements. Read it at maxDets=1000 from the precision table instead
+        # (IoU x recall x class x area x maxDets; area index 0 = "all", maxDets index 2 = 1000).
+        p = ev.eval["precision"][:, :, :, 0, 2]
+        out.update({"mAP@0.5:0.95": float(p[p > -1].mean()), "mAP@0.5": float(s[1]), "AP_small": float(s[3]),
                     "AR_small@1000": float(s[9])})
     return out
 
@@ -146,6 +150,64 @@ def ocr_metrics(pairs: list[tuple[ParseResult, ParseResult]]) -> dict:
             total += 1
     return {"text_elements": total, "chars": chars, "CER": edits / max(chars, 1),
             "CER_case_insensitive": edits_ci / max(chars, 1), "text_recall": found / max(total, 1)}
+
+
+def cer_aligned(pairs: list[tuple[str, str | None]]) -> dict:
+    """CER over (reference, reading) pairs that are already matched one to one.
+
+    For a reader given the labels' own text boxes: each box is scored only against its own reading.
+    ocr_metrics' center rule would merge readings of overlapping or duplicated label boxes.
+    A box the reader returned nothing for (None) counts as all deletions.
+    """
+    from rapidfuzz.distance import Levenshtein
+
+    edits = edits_ci = chars = 0
+    for ref, hyp in pairs:
+        ref, hyp = _norm(ref), _norm(hyp or "")
+        edits += Levenshtein.distance(ref, hyp)
+        edits_ci += Levenshtein.distance(ref.lower(), hyp.lower())
+        chars += len(ref)
+    return {"text_elements": len(pairs), "chars": chars, "CER": edits / max(chars, 1),
+            "CER_case_insensitive": edits_ci / max(chars, 1),
+            "read_rate": sum(h is not None for _, h in pairs) / max(len(pairs), 1)}
+
+
+def _centers_inside(centers: np.ndarray, boxes: np.ndarray) -> np.ndarray:
+    """(N, M) bool: center n lies inside box m."""
+    if len(centers) == 0 or len(boxes) == 0:
+        return np.zeros((len(centers), len(boxes)), dtype=bool)
+    c = centers[:, None, :]
+    return ((c[..., 0] >= boxes[None, :, 0]) & (c[..., 0] <= boxes[None, :, 2]) &
+            (c[..., 1] >= boxes[None, :, 1]) & (c[..., 1] <= boxes[None, :, 3]))
+
+
+def finder_metrics(items: list[tuple[ParseResult, np.ndarray, np.ndarray | None]]) -> dict:
+    """Text finder only, before any reading. items: (label, found boxes, reference boxes or None).
+
+    Boxes are normalized xyxy. Against the labels, a GT text element counts as found when a box center
+    lies inside it (the rule ocr_metrics uses), and a found box counts as on-text when its center lies in
+    some GT text element. Labels can miss minor text, so on-text precision is a lower bound.
+    Against a reference finder (the baseline's CRAFT boxes), recall/precision at IoU 0.5 measure how
+    faithfully a compressed finder reproduces the original.
+    """
+    found = n_gt = on_text = n_pred = 0
+    ref_tp = ref_n = ref_pred = 0
+    for label, pred, ref in items:
+        gt = np.array([e.bbox for e in label.elements if e.text and _norm(e.text)], dtype=np.float64).reshape(-1, 4)
+        pred = np.asarray(pred, dtype=np.float64).reshape(-1, 4)
+        centers = np.stack([(pred[:, 0] + pred[:, 2]) / 2, (pred[:, 1] + pred[:, 3]) / 2], 1)
+        inside = _centers_inside(centers, gt)
+        found += int(inside.any(0).sum()); n_gt += len(gt)
+        on_text += int(inside.any(1).sum()); n_pred += len(pred)
+        if ref is not None:
+            ref = np.asarray(ref, dtype=np.float64).reshape(-1, 4)
+            m = greedy_match(ref, pred, None)
+            ref_tp += int((m >= 0).sum()); ref_n += len(ref); ref_pred += len(pred)
+    out = {"images": len(items), "gt_text_elements": n_gt, "boxes": n_pred,
+           "text_recall": found / max(n_gt, 1), "on_text_precision": on_text / max(n_pred, 1)}
+    if ref_n or ref_pred:
+        out.update({"ref_recall@0.5": ref_tp / max(ref_n, 1), "ref_precision@0.5": ref_tp / max(ref_pred, 1)})
+    return out
 
 
 # --------------------------------------------------------------------------- icons

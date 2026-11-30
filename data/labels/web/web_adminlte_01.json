@@ -1,0 +1,1777 @@
+{
+ "image": "screens/web/web_adminlte_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "AdminLTE",
+  "url": "https://adminlte.io/themes/v3/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Labels are accurate except the map zoom +/- buttons, which are labeled as text '+'/'\u2212' rather than interactable icons. Chart axis tick labels (Sales chart and Sales Graph) are unlabeled; added. Also added the visible search-field placeholder/value text.",
+   "deleted": 2,
+   "retexted": 0,
+   "added": 21
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "icon",
+   "bbox": [
+    0.17917,
+    0.00889,
+    0.21111,
+    0.05333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.21111,
+    0.00889,
+    0.26133,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "Home",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.26133,
+    0.00889,
+    0.31984,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "Contact",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "icon",
+   "bbox": [
+    0.82917,
+    0.00889,
+    0.8625,
+    0.05333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.8625,
+    0.00889,
+    0.89722,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "3",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.89722,
+    0.00889,
+    0.92917,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "15",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "icon",
+   "bbox": [
+    0.92917,
+    0.00889,
+    0.96111,
+    0.05333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "icon",
+   "bbox": [
+    0.96111,
+    0.00889,
+    0.99444,
+    0.05333
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0,
+    0,
+    0.17361,
+    0.06333
+   ],
+   "interactable": true,
+   "text": "AdminLTE 3",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.04472,
+    0.08667,
+    0.12193,
+    0.11333
+   ],
+   "interactable": true,
+   "text": "Alexander Pierce",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "input",
+   "bbox": [
+    0.00556,
+    0.15556,
+    0.13681,
+    0.19778
+   ],
+   "interactable": true,
+   "text": "Search",
+   "source": "dom:input"
+  },
+  {
+   "id": 11,
+   "type": "icon",
+   "bbox": [
+    0.13611,
+    0.15556,
+    0.16806,
+    0.19778
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.20667,
+    0.16806,
+    0.25111
+   ],
+   "interactable": true,
+   "text": "Dashboard",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.25465,
+    0.16806,
+    0.2991
+   ],
+   "interactable": true,
+   "text": "Dashboard v1",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.30264,
+    0.16806,
+    0.34708
+   ],
+   "interactable": true,
+   "text": "Dashboard v2",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.35063,
+    0.16806,
+    0.39507
+   ],
+   "interactable": true,
+   "text": "Dashboard v3",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.39861,
+    0.16806,
+    0.44306
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.4466,
+    0.16806,
+    0.49104
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.49458,
+    0.16806,
+    0.53903
+   ],
+   "interactable": true,
+   "text": "Charts",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.54257,
+    0.16806,
+    0.58701
+   ],
+   "interactable": true,
+   "text": "UI Elements",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.59056,
+    0.16806,
+    0.635
+   ],
+   "interactable": true,
+   "text": "Forms",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.63854,
+    0.16806,
+    0.68299
+   ],
+   "interactable": true,
+   "text": "Tables",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.72832,
+    0.16806,
+    0.77276
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.7763,
+    0.16806,
+    0.82075
+   ],
+   "interactable": true,
+   "text": "Gallery",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.82429,
+    0.16806,
+    0.86873
+   ],
+   "interactable": true,
+   "text": "Kanban Board",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.87227,
+    0.16806,
+    0.91672
+   ],
+   "interactable": true,
+   "text": "Mailbox",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.92026,
+    0.16806,
+    0.9647
+   ],
+   "interactable": true,
+   "text": "Pages",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.00556,
+    0.96825,
+    0.16806,
+    1
+   ],
+   "interactable": true,
+   "text": "Extras",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.88264,
+    0.08444,
+    0.91063,
+    0.10667
+   ],
+   "interactable": true,
+   "text": "Home",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.18438,
+    0.26865,
+    0.37778,
+    0.30198
+   ],
+   "interactable": true,
+   "text": "More info",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.38819,
+    0.26865,
+    0.5816,
+    0.30198
+   ],
+   "interactable": true,
+   "text": "More info",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "link",
+   "bbox": [
+    0.59201,
+    0.26865,
+    0.78542,
+    0.30198
+   ],
+   "interactable": true,
+   "text": "More info",
+   "source": "dom:a"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.79583,
+    0.26865,
+    0.98924,
+    0.30198
+   ],
+   "interactable": true,
+   "text": "More info",
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.54865,
+    0.3322,
+    0.59162,
+    0.37665
+   ],
+   "interactable": true,
+   "text": "Area",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.59162,
+    0.3322,
+    0.64259,
+    0.37665
+   ],
+   "interactable": true,
+   "text": "Donut",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.57451,
+    0.79311,
+    0.59552,
+    0.82755
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 36,
+   "type": "icon",
+   "bbox": [
+    0.59774,
+    0.79311,
+    0.62118,
+    0.82755
+   ],
+   "interactable": true,
+   "caption": "Contacts",
+   "source": "dom:button"
+  },
+  {
+   "id": 37,
+   "type": "icon",
+   "bbox": [
+    0.6234,
+    0.79311,
+    0.64259,
+    0.82755
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 38,
+   "type": "icon",
+   "bbox": [
+    0.93804,
+    0.33753,
+    0.95905,
+    0.37198
+   ],
+   "interactable": true,
+   "caption": "Date range",
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "icon",
+   "bbox": [
+    0.96127,
+    0.33753,
+    0.98228,
+    0.37198
+   ],
+   "interactable": true,
+   "caption": "Collapse",
+   "source": "dom:button"
+  },
+  {
+   "id": 40,
+   "type": "icon",
+   "bbox": [
+    0.93987,
+    0.8542,
+    0.96087,
+    0.88865
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 41,
+   "type": "icon",
+   "bbox": [
+    0.9631,
+    0.8542,
+    0.98228,
+    0.88865
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 42,
+   "type": "icon",
+   "bbox": [
+    0.01444,
+    0.08111,
+    0.03777,
+    0.11844
+   ],
+   "interactable": false,
+   "caption": "User Image",
+   "source": "dom:img"
+  },
+  {
+   "id": 43,
+   "type": "image",
+   "bbox": [
+    0.32483,
+    0.16616,
+    0.36736,
+    0.24394
+   ],
+   "interactable": false,
+   "source": "dom:i"
+  },
+  {
+   "id": 44,
+   "type": "image",
+   "bbox": [
+    0.53776,
+    0.16616,
+    0.57118,
+    0.24394
+   ],
+   "interactable": false,
+   "source": "dom:i"
+  },
+  {
+   "id": 45,
+   "type": "image",
+   "bbox": [
+    0.73247,
+    0.16616,
+    0.775,
+    0.24394
+   ],
+   "interactable": false,
+   "source": "dom:i"
+  },
+  {
+   "id": 46,
+   "type": "image",
+   "bbox": [
+    0.93628,
+    0.16616,
+    0.97882,
+    0.24394
+   ],
+   "interactable": false,
+   "source": "dom:i"
+  },
+  {
+   "id": 47,
+   "type": "icon",
+   "bbox": [
+    0.19826,
+    0.33865,
+    0.21125,
+    0.35819
+   ],
+   "interactable": false,
+   "source": "dom:i"
+  },
+  {
+   "id": 48,
+   "type": "image",
+   "bbox": [
+    0.19826,
+    0.40799,
+    0.63564,
+    0.74132
+   ],
+   "interactable": false,
+   "source": "dom:canvas"
+  },
+  {
+   "id": 49,
+   "type": "icon",
+   "bbox": [
+    0.19132,
+    0.87243,
+    0.2191,
+    0.91687
+   ],
+   "interactable": false,
+   "caption": "message user image",
+   "source": "dom:img"
+  },
+  {
+   "id": 50,
+   "type": "icon",
+   "bbox": [
+    0.61481,
+    0.95354,
+    0.64259,
+    0.99799
+   ],
+   "interactable": false,
+   "caption": "message user image",
+   "source": "dom:img"
+  },
+  {
+   "id": 51,
+   "type": "icon",
+   "bbox": [
+    0.67384,
+    0.33865,
+    0.68301,
+    0.35819
+   ],
+   "interactable": false,
+   "source": "dom:i"
+  },
+  {
+   "id": 52,
+   "type": "image",
+   "bbox": [
+    0.67384,
+    0.40753,
+    0.97533,
+    0.68531
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 53,
+   "type": "image",
+   "bbox": [
+    0.69283,
+    0.72087,
+    0.74838,
+    0.77642
+   ],
+   "interactable": false,
+   "source": "dom:canvas"
+  },
+  {
+   "id": 54,
+   "type": "image",
+   "bbox": [
+    0.79679,
+    0.72087,
+    0.85234,
+    0.77642
+   ],
+   "interactable": false,
+   "source": "dom:canvas"
+  },
+  {
+   "id": 55,
+   "type": "image",
+   "bbox": [
+    0.90075,
+    0.72087,
+    0.9563,
+    0.77642
+   ],
+   "interactable": false,
+   "source": "dom:canvas"
+  },
+  {
+   "id": 56,
+   "type": "icon",
+   "bbox": [
+    0.67384,
+    0.85531,
+    0.68607,
+    0.87486
+   ],
+   "interactable": false,
+   "source": "dom:i"
+  },
+  {
+   "id": 57,
+   "type": "image",
+   "bbox": [
+    0.67384,
+    0.9242,
+    0.97523,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:canvas"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.01389,
+    0.69653,
+    0.05816,
+    0.71653
+   ],
+   "interactable": false,
+   "text": "EXAMPLES",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.21778,
+    0.09009,
+    0.24
+   ],
+   "interactable": false,
+   "text": "Dashboard",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.26576,
+    0.10303,
+    0.28799
+   ],
+   "interactable": false,
+   "text": "Dashboard v1",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.31375,
+    0.10303,
+    0.33597
+   ],
+   "interactable": false,
+   "text": "Dashboard v2",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.36174,
+    0.10303,
+    0.38396
+   ],
+   "interactable": false,
+   "text": "Dashboard v3",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.40972,
+    0.07622,
+    0.43194
+   ],
+   "interactable": false,
+   "text": "Widgets",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.45771,
+    0.11022,
+    0.47993
+   ],
+   "interactable": false,
+   "text": "Layout Options",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.50569,
+    0.06959,
+    0.52792
+   ],
+   "interactable": false,
+   "text": "Charts",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.55368,
+    0.09505,
+    0.5759
+   ],
+   "interactable": false,
+   "text": "UI Elements",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.60167,
+    0.06851,
+    0.62389
+   ],
+   "interactable": false,
+   "text": "Forms",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.64965,
+    0.06933,
+    0.67188
+   ],
+   "interactable": false,
+   "text": "Tables",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.73943,
+    0.08142,
+    0.76165
+   ],
+   "interactable": false,
+   "text": "Calendar",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.78741,
+    0.0724,
+    0.80964
+   ],
+   "interactable": false,
+   "text": "Gallery",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.8354,
+    0.10535,
+    0.85762
+   ],
+   "interactable": false,
+   "text": "Kanban Board",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.88339,
+    0.07562,
+    0.90561
+   ],
+   "interactable": false,
+   "text": "Mailbox",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.93137,
+    0.06646,
+    0.95359
+   ],
+   "interactable": false,
+   "text": "Pages",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.03943,
+    0.97936,
+    0.06724,
+    1
+   ],
+   "interactable": false,
+   "text": "Extras",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.04291,
+    0.01667,
+    0.10831,
+    0.04444
+   ],
+   "interactable": false,
+   "text": "AdminLTE 3",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.04472,
+    0.08889,
+    0.12193,
+    0.11111
+   ],
+   "interactable": false,
+   "text": "Alexander Pierce",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.13588,
+    0.46014,
+    0.14029,
+    0.47681
+   ],
+   "interactable": false,
+   "text": "6",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.13734,
+    0.41215,
+    0.15361,
+    0.42882
+   ],
+   "interactable": false,
+   "text": "New",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.14921,
+    0.74186,
+    0.15361,
+    0.75852
+   ],
+   "interactable": false,
+   "text": "2",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.18438,
+    0.07889,
+    0.27556,
+    0.11889
+   ],
+   "interactable": false,
+   "text": "Dashboard",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.19132,
+    0.15283,
+    0.23005,
+    0.20283
+   ],
+   "interactable": false,
+   "text": "150",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.19132,
+    0.21531,
+    0.24555,
+    0.23753
+   ],
+   "interactable": false,
+   "text": "New Orders",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.19132,
+    0.84799,
+    0.26315,
+    0.86799
+   ],
+   "interactable": false,
+   "text": "Alexander Pierce",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.19132,
+    0.9291,
+    0.25208,
+    0.9491
+   ],
+   "interactable": false,
+   "text": "23 Jan 2:05 pm",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.19826,
+    0.79354,
+    0.25475,
+    0.81799
+   ],
+   "interactable": false,
+   "text": "Direct Chat",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.19896,
+    0.96576,
+    0.29372,
+    0.98799
+   ],
+   "interactable": false,
+   "text": "You better believe it!",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.21647,
+    0.33642,
+    0.24347,
+    0.36087
+   ],
+   "interactable": false,
+   "text": "Sales",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.22222,
+    0.02,
+    0.25022,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Home",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.23368,
+    0.88465,
+    0.46868,
+    0.90687
+   ],
+   "interactable": false,
+   "text": "Is this template really for free? That's unbelievable!",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.25264,
+    0.2742,
+    0.29619,
+    0.29642
+   ],
+   "interactable": false,
+   "text": "More info",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.27244,
+    0.02,
+    0.30872,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Contact",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.39514,
+    0.15283,
+    0.42095,
+    0.20283
+   ],
+   "interactable": false,
+   "text": "53",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.39514,
+    0.21531,
+    0.45322,
+    0.23753
+   ],
+   "interactable": false,
+   "text": "Bounce Rate",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.42095,
+    0.15839,
+    0.43286,
+    0.18616
+   ],
+   "interactable": false,
+   "text": "%",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.45646,
+    0.2742,
+    0.50001,
+    0.29642
+   ],
+   "interactable": false,
+   "text": "More info",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.55977,
+    0.34332,
+    0.58051,
+    0.36554
+   ],
+   "interactable": false,
+   "text": "Area",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.56455,
+    0.80132,
+    0.56896,
+    0.81799
+   ],
+   "interactable": false,
+   "text": "3",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.58183,
+    0.84799,
+    0.64259,
+    0.86799
+   ],
+   "interactable": false,
+   "text": "23 Jan 2:00 pm",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.5836,
+    0.9291,
+    0.64259,
+    0.9491
+   ],
+   "interactable": false,
+   "text": "Sarah Bullock",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.59896,
+    0.15283,
+    0.62477,
+    0.20283
+   ],
+   "interactable": false,
+   "text": "44",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.59896,
+    0.21531,
+    0.68274,
+    0.23753
+   ],
+   "interactable": false,
+   "text": "User Registrations",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.60273,
+    0.34332,
+    0.63148,
+    0.36554
+   ],
+   "interactable": false,
+   "text": "Donut",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.66028,
+    0.2742,
+    0.70383,
+    0.29642
+   ],
+   "interactable": false,
+   "text": "More info",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.68823,
+    0.33642,
+    0.72556,
+    0.36087
+   ],
+   "interactable": false,
+   "text": "Visitors",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.69129,
+    0.85309,
+    0.75181,
+    0.87753
+   ],
+   "interactable": false,
+   "text": "Sales Graph",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.70363,
+    0.78531,
+    0.73758,
+    0.80753
+   ],
+   "interactable": false,
+   "text": "Visitors",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.80278,
+    0.15283,
+    0.82859,
+    0.20283
+   ],
+   "interactable": false,
+   "text": "65",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.80278,
+    0.21531,
+    0.87263,
+    0.23753
+   ],
+   "interactable": false,
+   "text": "Unique Visitors",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.80926,
+    0.78531,
+    0.83988,
+    0.80753
+   ],
+   "interactable": false,
+   "text": "Online",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.8641,
+    0.2742,
+    0.90765,
+    0.29642
+   ],
+   "interactable": false,
+   "text": "More info",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.88264,
+    0.08444,
+    0.91063,
+    0.10667
+   ],
+   "interactable": false,
+   "text": "Home",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.88777,
+    0.01889,
+    0.89097,
+    0.03222
+   ],
+   "interactable": false,
+   "text": "3",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.91627,
+    0.78531,
+    0.9408,
+    0.80753
+   ],
+   "interactable": false,
+   "text": "Sales",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.91653,
+    0.01889,
+    0.92292,
+    0.03222
+   ],
+   "interactable": false,
+   "text": "15",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.92564,
+    0.08444,
+    0.98924,
+    0.10667
+   ],
+   "interactable": false,
+   "text": "Dashboard v1",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "icon",
+   "bbox": [
+    0.6805555555555556,
+    0.41888888888888887,
+    0.6909722222222222,
+    0.43555555555555553
+   ],
+   "interactable": true,
+   "caption": "zoom in",
+   "source": "review"
+  },
+  {
+   "id": 117,
+   "type": "icon",
+   "bbox": [
+    0.6805555555555556,
+    0.4411111111111111,
+    0.6909722222222222,
+    0.4577777777777778
+   ],
+   "interactable": true,
+   "caption": "zoom out",
+   "source": "review"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.014930555555555556,
+    0.17055555555555554,
+    0.04583333333333333,
+    0.18388888888888888
+   ],
+   "interactable": false,
+   "text": "Search",
+   "source": "review"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.20277777777777778,
+    0.41,
+    0.21180555555555555,
+    0.42055555555555557
+   ],
+   "interactable": false,
+   "text": "90",
+   "source": "review"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.20277777777777778,
+    0.44666666666666666,
+    0.21180555555555555,
+    0.4572222222222222
+   ],
+   "interactable": false,
+   "text": "80",
+   "source": "review"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.20277777777777778,
+    0.48277777777777775,
+    0.21180555555555555,
+    0.49333333333333335
+   ],
+   "interactable": false,
+   "text": "70",
+   "source": "review"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.20277777777777778,
+    0.5194444444444445,
+    0.21180555555555555,
+    0.53
+   ],
+   "interactable": false,
+   "text": "60",
+   "source": "review"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.20277777777777778,
+    0.5561111111111111,
+    0.21180555555555555,
+    0.5666666666666667
+   ],
+   "interactable": false,
+   "text": "50",
+   "source": "review"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.20277777777777778,
+    0.5922222222222222,
+    0.21180555555555555,
+    0.6027777777777777
+   ],
+   "interactable": false,
+   "text": "40",
+   "source": "review"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.20277777777777778,
+    0.6288888888888889,
+    0.21180555555555555,
+    0.6394444444444445
+   ],
+   "interactable": false,
+   "text": "30",
+   "source": "review"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.20277777777777778,
+    0.6655555555555556,
+    0.21180555555555555,
+    0.6761111111111111
+   ],
+   "interactable": false,
+   "text": "20",
+   "source": "review"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.203125,
+    0.7016666666666667,
+    0.21180555555555555,
+    0.7122222222222222
+   ],
+   "interactable": false,
+   "text": "10",
+   "source": "review"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.20416666666666666,
+    0.7211111111111111,
+    0.23368055555555556,
+    0.7338888888888889
+   ],
+   "interactable": false,
+   "text": "January",
+   "source": "review"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.2708333333333333,
+    0.7211111111111111,
+    0.3034722222222222,
+    0.7338888888888889
+   ],
+   "interactable": false,
+   "text": "February",
+   "source": "review"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.3434027777777778,
+    0.7211111111111111,
+    0.3659722222222222,
+    0.7316666666666667
+   ],
+   "interactable": false,
+   "text": "March",
+   "source": "review"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.41388888888888886,
+    0.7211111111111111,
+    0.4305555555555556,
+    0.7338888888888889
+   ],
+   "interactable": false,
+   "text": "April",
+   "source": "review"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.48333333333333334,
+    0.7211111111111111,
+    0.4986111111111111,
+    0.7338888888888889
+   ],
+   "interactable": false,
+   "text": "May",
+   "source": "review"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.5496527777777778,
+    0.7211111111111111,
+    0.5673611111111111,
+    0.7316666666666667
+   ],
+   "interactable": false,
+   "text": "June",
+   "source": "review"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.6190972222222222,
+    0.7211111111111111,
+    0.6340277777777777,
+    0.7338888888888889
+   ],
+   "interactable": false,
+   "text": "July",
+   "source": "review"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.6777777777777778,
+    0.9266666666666666,
+    0.7020833333333333,
+    0.9372222222222222
+   ],
+   "interactable": false,
+   "text": "20000",
+   "source": "review"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.678125,
+    0.9833333333333333,
+    0.7020833333333333,
+    0.9938888888888889
+   ],
+   "interactable": false,
+   "text": "15000",
+   "source": "review"
+  }
+ ]
+}

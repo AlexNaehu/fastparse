@@ -1,0 +1,1901 @@
+{
+ "image": "screens/web/web_tumblr_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Tumblr",
+  "url": "https://www.tumblr.com/explore",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Controls are well covered; image elements duplicate the post/ad button boxes and the logo link, two trending-blog lines are truncated on screen, and trending card titles, rank numbers, timestamps and the Tumblr Premium ad text are missing.",
+   "deleted": 5,
+   "retexted": 2,
+   "added": 25
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.12535,
+    0.02667,
+    0.1934,
+    0.04889
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.07604,
+    0.07556,
+    0.24271,
+    0.12111
+   ],
+   "interactable": true,
+   "text": "Explore",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.07604,
+    0.12111,
+    0.24271,
+    0.16667
+   ],
+   "interactable": true,
+   "text": "Communities",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.07604,
+    0.16667,
+    0.24271,
+    0.21222
+   ],
+   "interactable": true,
+   "text": "Change palette",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.08438,
+    0.22556,
+    0.23438,
+    0.27
+   ],
+   "interactable": true,
+   "text": "Sign up",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.08438,
+    0.27889,
+    0.23438,
+    0.32333
+   ],
+   "interactable": true,
+   "text": "Log in",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.28232,
+    0.93778,
+    0.49444,
+    0.98222
+   ],
+   "interactable": true,
+   "text": "Sign up",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.50556,
+    0.93778,
+    0.71766,
+    0.98222
+   ],
+   "interactable": true,
+   "text": "Log in",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.24271,
+    0,
+    0.31627,
+    0.05776
+   ],
+   "interactable": true,
+   "text": "Trending",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.31627,
+    0,
+    0.40087,
+    0.05776
+   ],
+   "interactable": true,
+   "text": "Staff Picks",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.40087,
+    0,
+    0.46292,
+    0.05776
+   ],
+   "interactable": true,
+   "text": "Videos",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.46292,
+    0,
+    0.53204,
+    0.05776
+   ],
+   "interactable": true,
+   "text": "More",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "icon",
+   "bbox": [
+    0.64965,
+    0.01389,
+    0.66632,
+    0.04389
+   ],
+   "interactable": true,
+   "caption": "View in masonry",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "icon",
+   "bbox": [
+    0.67396,
+    0.01444,
+    0.68993,
+    0.04333
+   ],
+   "interactable": true,
+   "caption": "View in list",
+   "source": "dom:button"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.2566,
+    0.07667,
+    0.46493,
+    0.17444
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.2566,
+    0.19667,
+    0.46493,
+    0.31889
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.29132,
+    0.27222,
+    0.36762,
+    0.29222
+   ],
+   "interactable": true,
+   "text": "#sidney crosby",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.29132,
+    0.29111,
+    0.36798,
+    0.31222
+   ],
+   "interactable": true,
+   "text": "#evgeni malkin",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.47882,
+    0.07667,
+    0.68715,
+    0.17667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.51354,
+    0.12333,
+    0.60152,
+    0.14333
+   ],
+   "interactable": true,
+   "text": "#hudson williams",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.51354,
+    0.14222,
+    0.59159,
+    0.16333
+   ],
+   "interactable": true,
+   "text": "#connor storrie",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.47882,
+    0.19889,
+    0.68715,
+    0.29667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.51354,
+    0.24556,
+    0.55043,
+    0.26556
+   ],
+   "interactable": true,
+   "text": "#oc art",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.2566,
+    0.34556,
+    0.46493,
+    0.42111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "icon",
+   "bbox": [
+    0.26632,
+    0.36111,
+    0.2941,
+    0.40556
+   ],
+   "interactable": true,
+   "caption": "Avatar",
+   "source": "dom:link"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.30243,
+    0.36111,
+    0.33949,
+    0.38222
+   ],
+   "interactable": true,
+   "text": "lelouch",
+   "source": "dom:link"
+  },
+  {
+   "id": 26,
+   "type": "icon",
+   "bbox": [
+    0.42882,
+    0.36111,
+    0.4566,
+    0.40556
+   ],
+   "interactable": true,
+   "caption": "More options",
+   "source": "dom:button"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.26215,
+    0.42111,
+    0.45937,
+    0.57479
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.26215,
+    0.60146,
+    0.29589,
+    0.63257
+   ],
+   "interactable": true,
+   "text": "42",
+   "source": "dom:button"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.32141,
+    0.60146,
+    0.35928,
+    0.63257
+   ],
+   "interactable": true,
+   "text": "19K",
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.38066,
+    0.60146,
+    0.42055,
+    0.63257
+   ],
+   "interactable": true,
+   "text": "30K",
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "icon",
+   "bbox": [
+    0.43993,
+    0.60146,
+    0.45937,
+    0.63257
+   ],
+   "interactable": true,
+   "caption": "Share",
+   "source": "dom:button"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.2566,
+    0.66368,
+    0.46493,
+    0.73924
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "icon",
+   "bbox": [
+    0.26632,
+    0.67924,
+    0.2941,
+    0.72368
+   ],
+   "interactable": true,
+   "caption": "Avatar",
+   "source": "dom:link"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.30243,
+    0.67924,
+    0.33148,
+    0.70035
+   ],
+   "interactable": true,
+   "text": "feefal",
+   "source": "dom:link"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.42882,
+    0.67924,
+    0.4566,
+    0.72368
+   ],
+   "interactable": true,
+   "caption": "More options",
+   "source": "dom:button"
+  },
+  {
+   "id": 36,
+   "type": "button",
+   "bbox": [
+    0.26215,
+    0.73924,
+    0.45937,
+    0.98043
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.47882,
+    0.34556,
+    0.68715,
+    0.42111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "icon",
+   "bbox": [
+    0.48854,
+    0.36111,
+    0.51632,
+    0.40556
+   ],
+   "interactable": true,
+   "caption": "Avatar",
+   "source": "dom:link"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.52465,
+    0.36111,
+    0.59442,
+    0.38222
+   ],
+   "interactable": true,
+   "text": "maxknightley",
+   "source": "dom:link"
+  },
+  {
+   "id": 40,
+   "type": "icon",
+   "bbox": [
+    0.65104,
+    0.36111,
+    0.67882,
+    0.40556
+   ],
+   "interactable": true,
+   "caption": "More options",
+   "source": "dom:button"
+  },
+  {
+   "id": 41,
+   "type": "button",
+   "bbox": [
+    0.48438,
+    0.64667,
+    0.52275,
+    0.67778
+   ],
+   "interactable": true,
+   "text": "223",
+   "source": "dom:button"
+  },
+  {
+   "id": 42,
+   "type": "button",
+   "bbox": [
+    0.54363,
+    0.64667,
+    0.58114,
+    0.67778
+   ],
+   "interactable": true,
+   "text": "21K",
+   "source": "dom:button"
+  },
+  {
+   "id": 43,
+   "type": "button",
+   "bbox": [
+    0.60289,
+    0.64667,
+    0.64248,
+    0.67778
+   ],
+   "interactable": true,
+   "text": "38K",
+   "source": "dom:button"
+  },
+  {
+   "id": 44,
+   "type": "icon",
+   "bbox": [
+    0.66215,
+    0.64667,
+    0.6816,
+    0.67778
+   ],
+   "interactable": true,
+   "caption": "Share",
+   "source": "dom:button"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.47882,
+    0.70889,
+    0.68715,
+    0.78444
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "icon",
+   "bbox": [
+    0.48854,
+    0.72444,
+    0.51632,
+    0.76889
+   ],
+   "interactable": true,
+   "caption": "Avatar",
+   "source": "dom:link"
+  },
+  {
+   "id": 47,
+   "type": "icon",
+   "bbox": [
+    0.50521,
+    0.74889,
+    0.5191,
+    0.77111
+   ],
+   "interactable": true,
+   "caption": "Avatar",
+   "source": "dom:link"
+  },
+  {
+   "id": 48,
+   "type": "link",
+   "bbox": [
+    0.52465,
+    0.72444,
+    0.56175,
+    0.74556
+   ],
+   "interactable": true,
+   "text": "polito0",
+   "source": "dom:link"
+  },
+  {
+   "id": 49,
+   "type": "link",
+   "bbox": [
+    0.5384,
+    0.75111,
+    0.58787,
+    0.76889
+   ],
+   "interactable": true,
+   "text": "perromago",
+   "source": "dom:link"
+  },
+  {
+   "id": 50,
+   "type": "icon",
+   "bbox": [
+    0.65104,
+    0.72444,
+    0.67882,
+    0.76889
+   ],
+   "interactable": true,
+   "caption": "More options",
+   "source": "dom:button"
+  },
+  {
+   "id": 51,
+   "type": "button",
+   "bbox": [
+    0.48438,
+    0.78444,
+    0.6816,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 52,
+   "type": "input",
+   "bbox": [
+    0.73507,
+    0.00889,
+    0.9184,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "Search Tumblr",
+   "source": "dom:input"
+  },
+  {
+   "id": 53,
+   "type": "link",
+   "bbox": [
+    0.70521,
+    0.15111,
+    0.85382,
+    0.21667
+   ],
+   "interactable": true,
+   "source": "dom:link"
+  },
+  {
+   "id": 54,
+   "type": "button",
+   "bbox": [
+    0.85382,
+    0.17278,
+    0.89896,
+    0.19498
+   ],
+   "interactable": true,
+   "text": "Follow",
+   "source": "dom:button"
+  },
+  {
+   "id": 55,
+   "type": "icon",
+   "bbox": [
+    0.89896,
+    0.175,
+    0.90938,
+    0.19278
+   ],
+   "interactable": true,
+   "caption": "Dismiss Recommendation",
+   "source": "dom:button"
+  },
+  {
+   "id": 56,
+   "type": "link",
+   "bbox": [
+    0.70521,
+    0.21667,
+    0.85382,
+    0.28222
+   ],
+   "interactable": true,
+   "source": "dom:link"
+  },
+  {
+   "id": 57,
+   "type": "button",
+   "bbox": [
+    0.85382,
+    0.23833,
+    0.89896,
+    0.26054
+   ],
+   "interactable": true,
+   "text": "Follow",
+   "source": "dom:button"
+  },
+  {
+   "id": 58,
+   "type": "icon",
+   "bbox": [
+    0.89896,
+    0.24056,
+    0.90938,
+    0.25833
+   ],
+   "interactable": true,
+   "caption": "Dismiss Recommendation",
+   "source": "dom:button"
+  },
+  {
+   "id": 59,
+   "type": "link",
+   "bbox": [
+    0.70521,
+    0.28222,
+    0.85382,
+    0.34778
+   ],
+   "interactable": true,
+   "source": "dom:link"
+  },
+  {
+   "id": 60,
+   "type": "button",
+   "bbox": [
+    0.85382,
+    0.30389,
+    0.89896,
+    0.32609
+   ],
+   "interactable": true,
+   "text": "Follow",
+   "source": "dom:button"
+  },
+  {
+   "id": 61,
+   "type": "icon",
+   "bbox": [
+    0.89896,
+    0.30611,
+    0.90938,
+    0.32389
+   ],
+   "interactable": true,
+   "caption": "Dismiss Recommendation",
+   "source": "dom:button"
+  },
+  {
+   "id": 62,
+   "type": "link",
+   "bbox": [
+    0.70521,
+    0.34778,
+    0.85382,
+    0.41333
+   ],
+   "interactable": true,
+   "source": "dom:link"
+  },
+  {
+   "id": 63,
+   "type": "button",
+   "bbox": [
+    0.85382,
+    0.36944,
+    0.89896,
+    0.39165
+   ],
+   "interactable": true,
+   "text": "Follow",
+   "source": "dom:button"
+  },
+  {
+   "id": 64,
+   "type": "icon",
+   "bbox": [
+    0.89896,
+    0.37167,
+    0.90938,
+    0.38944
+   ],
+   "interactable": true,
+   "caption": "Dismiss Recommendation",
+   "source": "dom:button"
+  },
+  {
+   "id": 65,
+   "type": "button",
+   "bbox": [
+    0.70174,
+    0.42222,
+    0.92396,
+    0.48556
+   ],
+   "interactable": true,
+   "text": "Show more blogs",
+   "source": "dom:button"
+  },
+  {
+   "id": 66,
+   "type": "icon",
+   "bbox": [
+    0.89618,
+    0.48556,
+    0.92118,
+    0.52556
+   ],
+   "interactable": true,
+   "caption": "More options",
+   "source": "dom:button"
+  },
+  {
+   "id": 67,
+   "type": "link",
+   "bbox": [
+    0.70729,
+    0.53444,
+    0.91563,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 68,
+   "type": "icon",
+   "bbox": [
+    0.34296,
+    0.36444,
+    0.35268,
+    0.38
+   ],
+   "interactable": false,
+   "caption": "Badge image.",
+   "source": "dom:img"
+  },
+  {
+   "id": 69,
+   "type": "icon",
+   "bbox": [
+    0.35407,
+    0.36444,
+    0.36379,
+    0.38
+   ],
+   "interactable": false,
+   "caption": "Badge image.",
+   "source": "dom:img"
+  },
+  {
+   "id": 70,
+   "type": "icon",
+   "bbox": [
+    0.71562,
+    0.02,
+    0.72951,
+    0.04222
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.1066,
+    0.08722,
+    0.1448,
+    0.10833
+   ],
+   "interactable": false,
+   "text": "Explore",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.1066,
+    0.13278,
+    0.17422,
+    0.15389
+   ],
+   "interactable": false,
+   "text": "Communities",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.1066,
+    0.17833,
+    0.18274,
+    0.19944
+   ],
+   "interactable": false,
+   "text": "Change palette",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.14237,
+    0.23889,
+    0.17638,
+    0.25667
+   ],
+   "interactable": false,
+   "text": "Sign up",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.14535,
+    0.29222,
+    0.1734,
+    0.31
+   ],
+   "interactable": false,
+   "text": "Log in",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.25382,
+    0.01667,
+    0.30515,
+    0.04
+   ],
+   "interactable": false,
+   "text": "Trending",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.28232,
+    0.89556,
+    0.71766,
+    0.91667
+   ],
+   "interactable": false,
+   "text": "Join over 100 million people using Tumblr to find their communities and make friends.",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.28299,
+    0.60924,
+    0.29311,
+    0.62479
+   ],
+   "interactable": false,
+   "text": "42",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.29132,
+    0.27222,
+    0.36762,
+    0.29222
+   ],
+   "interactable": false,
+   "text": "#sidney crosby",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.29132,
+    0.29111,
+    0.36798,
+    0.31222
+   ],
+   "interactable": false,
+   "text": "#evgeni malkin",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.30243,
+    0.36111,
+    0.33949,
+    0.38222
+   ],
+   "interactable": false,
+   "text": "lelouch",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.30243,
+    0.67924,
+    0.33148,
+    0.70035
+   ],
+   "interactable": false,
+   "text": "feefal",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.32738,
+    0.01667,
+    0.38976,
+    0.04
+   ],
+   "interactable": false,
+   "text": "Staff Picks",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.34224,
+    0.60924,
+    0.3565,
+    0.62479
+   ],
+   "interactable": false,
+   "text": "19K",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.37138,
+    0.95111,
+    0.40538,
+    0.96889
+   ],
+   "interactable": false,
+   "text": "Sign up",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.4015,
+    0.60924,
+    0.41777,
+    0.62479
+   ],
+   "interactable": false,
+   "text": "30K",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.41198,
+    0.01667,
+    0.45181,
+    0.04
+   ],
+   "interactable": false,
+   "text": "Videos",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.47403,
+    0.01667,
+    0.50426,
+    0.04
+   ],
+   "interactable": false,
+   "text": "More",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.48993,
+    0.43222,
+    0.6738,
+    0.45333
+   ],
+   "interactable": false,
+   "text": "what annoys me about Thanksgiving",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.48993,
+    0.45889,
+    0.66198,
+    0.48
+   ],
+   "interactable": false,
+   "text": "is that I do think \"harvest festivals\"",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.48993,
+    0.48556,
+    0.66791,
+    0.50667
+   ],
+   "interactable": false,
+   "text": "and \"deliberately thinking about the",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.48993,
+    0.51222,
+    0.65193,
+    0.53333
+   ],
+   "interactable": false,
+   "text": "good things in your life\" are both",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.48993,
+    0.53889,
+    0.666,
+    0.56
+   ],
+   "interactable": false,
+   "text": "great activities, they just happen to",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.48993,
+    0.56556,
+    0.66608,
+    0.58667
+   ],
+   "interactable": false,
+   "text": "be tied to a bunch of fuckin bullshit",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.48993,
+    0.59222,
+    0.54189,
+    0.61333
+   ],
+   "interactable": false,
+   "text": "that sucks",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.50521,
+    0.65444,
+    0.51998,
+    0.67
+   ],
+   "interactable": false,
+   "text": "223",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.51354,
+    0.12333,
+    0.60152,
+    0.14333
+   ],
+   "interactable": false,
+   "text": "#hudson williams",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.51354,
+    0.14222,
+    0.59159,
+    0.16333
+   ],
+   "interactable": false,
+   "text": "#connor storrie",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.51354,
+    0.24556,
+    0.55043,
+    0.26556
+   ],
+   "interactable": false,
+   "text": "#oc art",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.52465,
+    0.36111,
+    0.59442,
+    0.38222
+   ],
+   "interactable": false,
+   "text": "maxknightley",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.52465,
+    0.72444,
+    0.56175,
+    0.74556
+   ],
+   "interactable": false,
+   "text": "polito0",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.5384,
+    0.75111,
+    0.58787,
+    0.76889
+   ],
+   "interactable": false,
+   "text": "perromago",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.56446,
+    0.65444,
+    0.57836,
+    0.67
+   ],
+   "interactable": false,
+   "text": "21K",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.59758,
+    0.95111,
+    0.62564,
+    0.96889
+   ],
+   "interactable": false,
+   "text": "Log in",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.62372,
+    0.65444,
+    0.6397,
+    0.67
+   ],
+   "interactable": false,
+   "text": "38K",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.70729,
+    0.48556,
+    0.77998,
+    0.51333
+   ],
+   "interactable": false,
+   "text": "Sponsored",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.71215,
+    0.09778,
+    0.79897,
+    0.12111
+   ],
+   "interactable": false,
+   "text": "Trending Blogs",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.7441,
+    0.1628,
+    0.80072,
+    0.18057
+   ],
+   "interactable": false,
+   "text": "gummygunk",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.7441,
+    0.185,
+    0.79541,
+    0.20278
+   ],
+   "interactable": false,
+   "text": "oozey mess",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.7441,
+    0.22835,
+    0.81469,
+    0.24613
+   ],
+   "interactable": false,
+   "text": "actordougjones",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.7441,
+    0.25056,
+    0.79666,
+    0.26833
+   ],
+   "interactable": false,
+   "text": "Doug Jones",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.7441,
+    0.29391,
+    0.84695,
+    0.31168
+   ],
+   "interactable": false,
+   "text": "allamericanrejectso...",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.7441,
+    0.31611,
+    0.81747,
+    0.33389
+   ],
+   "interactable": false,
+   "text": "ALL-AMERICAN...",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.7441,
+    0.35946,
+    0.82058,
+    0.37724
+   ],
+   "interactable": false,
+   "text": "todaysdocument",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.7441,
+    0.38167,
+    0.82544,
+    0.39944
+   ],
+   "interactable": false,
+   "text": "Today's Document",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.76855,
+    0.44333,
+    0.85714,
+    0.46444
+   ],
+   "interactable": false,
+   "text": "Show more blogs",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.85984,
+    0.17389,
+    0.88946,
+    0.19167
+   ],
+   "interactable": false,
+   "text": "Follow",
+   "source": "dom:text"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.85984,
+    0.23944,
+    0.88946,
+    0.25722
+   ],
+   "interactable": false,
+   "text": "Follow",
+   "source": "dom:text"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.85984,
+    0.305,
+    0.88946,
+    0.32278
+   ],
+   "interactable": false,
+   "text": "Follow",
+   "source": "dom:text"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.85984,
+    0.37056,
+    0.88946,
+    0.38833
+   ],
+   "interactable": false,
+   "text": "Follow",
+   "source": "dom:text"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.2916666666666667,
+    0.095,
+    0.3784722222222222,
+    0.11388888888888889
+   ],
+   "interactable": false,
+   "text": "san jose sharks",
+   "source": "review"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.5142361111111111,
+    0.095,
+    0.5930555555555556,
+    0.11444444444444445
+   ],
+   "interactable": false,
+   "text": "heated rivalry",
+   "source": "review"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.2920138888888889,
+    0.215,
+    0.35104166666666664,
+    0.23444444444444446
+   ],
+   "interactable": false,
+   "text": "pittsburgh",
+   "source": "review"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.2920138888888889,
+    0.24388888888888888,
+    0.3440972222222222,
+    0.2633333333333333
+   ],
+   "interactable": false,
+   "text": "penguins",
+   "source": "review"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.5138888888888888,
+    0.22166666666666668,
+    0.5270833333333333,
+    0.23277777777777778
+   ],
+   "interactable": false,
+   "text": "oc",
+   "source": "review"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.2673611111111111,
+    0.09333333333333334,
+    0.27534722222222224,
+    0.11444444444444445
+   ],
+   "interactable": false,
+   "text": "1",
+   "source": "review"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.2673611111111111,
+    0.21722222222222223,
+    0.28055555555555556,
+    0.2388888888888889
+   ],
+   "interactable": false,
+   "text": "2",
+   "source": "review"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.4895833333333333,
+    0.09333333333333334,
+    0.49895833333333334,
+    0.11444444444444445
+   ],
+   "interactable": false,
+   "text": "3",
+   "source": "review"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.4895833333333333,
+    0.21944444444444444,
+    0.5020833333333333,
+    0.2388888888888889
+   ],
+   "interactable": false,
+   "text": "4",
+   "source": "review"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.30277777777777776,
+    0.39055555555555554,
+    0.31319444444444444,
+    0.4027777777777778
+   ],
+   "interactable": false,
+   "text": "2d",
+   "source": "review"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.525,
+    0.39055555555555554,
+    0.5354166666666667,
+    0.4027777777777778
+   ],
+   "interactable": false,
+   "text": "2d",
+   "source": "review"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.30277777777777776,
+    0.7088888888888889,
+    0.3111111111111111,
+    0.7205555555555555
+   ],
+   "interactable": false,
+   "text": "1d",
+   "source": "review"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.5253472222222222,
+    0.7544444444444445,
+    0.5357638888888889,
+    0.7688888888888888
+   ],
+   "interactable": false,
+   "text": "By",
+   "source": "review"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.590625,
+    0.7544444444444445,
+    0.6034722222222222,
+    0.7661111111111111
+   ],
+   "interactable": false,
+   "text": "\u00b7 1d",
+   "source": "review"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.725,
+    0.67,
+    0.8975694444444444,
+    0.6977777777777778
+   ],
+   "interactable": false,
+   "text": "Tumblr Premium",
+   "source": "review"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.7510416666666667,
+    0.7538888888888889,
+    0.7815972222222223,
+    0.7661111111111111
+   ],
+   "interactable": false,
+   "text": "No ads",
+   "source": "review"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.7506944444444444,
+    0.8072222222222222,
+    0.8958333333333334,
+    0.8227777777777778
+   ],
+   "interactable": false,
+   "text": "Scroll all your feeds at once with",
+   "source": "review"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.7506944444444444,
+    0.8294444444444444,
+    0.8086805555555555,
+    0.8422222222222222
+   ],
+   "interactable": false,
+   "text": "Tumblr Patio",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.29583333333333334,
+    0.43333333333333335,
+    0.3715277777777778,
+    0.4477777777777778
+   ],
+   "interactable": false,
+   "text": "jennyfromthebloc",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.29583333333333334,
+    0.4533333333333333,
+    0.346875,
+    0.46555555555555556
+   ],
+   "interactable": false,
+   "text": "@notfoxroyale",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.4107638888888889,
+    0.44277777777777777,
+    0.43680555555555556,
+    0.45611111111111113
+   ],
+   "interactable": false,
+   "text": "Seguir",
+   "source": "review"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.2777777777777778,
+    0.4861111111111111,
+    0.34479166666666666,
+    0.4961111111111111
+   ],
+   "interactable": false,
+   "text": "Mostrar traducci\u00f3n",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.2673611111111111,
+    0.5111111111111111,
+    0.42777777777777776,
+    0.5261111111111111
+   ],
+   "interactable": false,
+   "text": "Baby shoes for sale. Hot black friday",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "text",
+   "bbox": [
+    0.2670138888888889,
+    0.5288888888888889,
+    0.39375,
+    0.5416666666666666
+   ],
+   "interactable": false,
+   "text": "deals. Use Code: DEADBABY",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.2670138888888889,
+    0.5572222222222222,
+    0.44166666666666665,
+    0.5705555555555556
+   ],
+   "interactable": false,
+   "text": "8:10 p.m. \u2022 25 nov 26 \u2022 637K visualizaciones",
+   "source": "review"
+  }
+ ]
+}

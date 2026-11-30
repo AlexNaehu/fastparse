@@ -1,0 +1,540 @@
+{
+ "image": "screens/web/web_asana_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Asana",
+  "url": "https://asana.com/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Nav and signup form are labeled, but the Google and Microsoft sign-in buttons have only inner icon/text boxes, the language globe is a button with hidden text, the logo has a duplicate image box, and the hero illustration's text cards are unlabeled.",
+   "deleted": 4,
+   "retexted": 0,
+   "added": 12
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.04444,
+    0.01333,
+    0.13889,
+    0.06222
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.16111,
+    0.01333,
+    0.24438,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Products",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.24438,
+    0.01333,
+    0.32899,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Solutions",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.32899,
+    0.01333,
+    0.45703,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Learning & support",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.45703,
+    0.01333,
+    0.50482,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Pricing",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.7444,
+    0.01333,
+    0.78825,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Log in",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.7938,
+    0.01333,
+    0.87739,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Contact sales",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.88294,
+    0.01333,
+    0.95556,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Get started",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "input",
+   "bbox": [
+    0.31337,
+    0.72974,
+    0.58249,
+    0.7853
+   ],
+   "interactable": true,
+   "text": "name@company.com",
+   "source": "dom:input"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.5936,
+    0.72974,
+    0.68662,
+    0.7853
+   ],
+   "interactable": true,
+   "text": "Continue",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.45087,
+    0.8053,
+    0.51746,
+    0.82196
+   ],
+   "interactable": true,
+   "text": "Terms of Service",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.61197,
+    0.8053,
+    0.68436,
+    0.82196
+   ],
+   "interactable": true,
+   "text": "Privacy Statement",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "text",
+   "bbox": [
+    0.17778,
+    0.02889,
+    0.21799,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Products",
+   "source": "dom:text"
+  },
+  {
+   "id": 13,
+   "type": "text",
+   "bbox": [
+    0.23058,
+    0.25064,
+    0.76941,
+    0.3762
+   ],
+   "interactable": false,
+   "text": "Supercharge your",
+   "source": "dom:text"
+  },
+  {
+   "id": 14,
+   "type": "text",
+   "bbox": [
+    0.25603,
+    0.50019,
+    0.74397,
+    0.53241
+   ],
+   "interactable": false,
+   "text": "AI that understands your work, keeps projects moving, and",
+   "source": "dom:text"
+  },
+  {
+   "id": 15,
+   "type": "text",
+   "bbox": [
+    0.26105,
+    0.02889,
+    0.3026,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Solutions",
+   "source": "dom:text"
+  },
+  {
+   "id": 16,
+   "type": "text",
+   "bbox": [
+    0.30201,
+    0.35264,
+    0.69797,
+    0.47819
+   ],
+   "interactable": false,
+   "text": "teams with AI",
+   "source": "dom:text"
+  },
+  {
+   "id": 17,
+   "type": "text",
+   "bbox": [
+    0.31337,
+    0.8053,
+    0.68662,
+    0.82196
+   ],
+   "interactable": false,
+   "text": "By signing up, I agree to Asana's Terms of Service and acknowledge the Privacy Statement.",
+   "source": "dom:text"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.34566,
+    0.02889,
+    0.43064,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Learning & support",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.4014,
+    0.61918,
+    0.43903,
+    0.63918
+   ],
+   "interactable": false,
+   "text": "Google",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.40678,
+    0.53774,
+    0.59321,
+    0.56997
+   ],
+   "interactable": false,
+   "text": "gets smarter over time",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.46536,
+    0.02833,
+    0.49648,
+    0.04611
+   ],
+   "interactable": false,
+   "text": "Pricing",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.49468,
+    0.68863,
+    0.50531,
+    0.70863
+   ],
+   "interactable": false,
+   "text": "or",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.58515,
+    0.61918,
+    0.63409,
+    0.63918
+   ],
+   "interactable": false,
+   "text": "Microsoft",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.61651,
+    0.74752,
+    0.6637,
+    0.76752
+   ],
+   "interactable": false,
+   "text": "Continue",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.75273,
+    0.02833,
+    0.77992,
+    0.04611
+   ],
+   "interactable": false,
+   "text": "Log in",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.80492,
+    0.02833,
+    0.86628,
+    0.04611
+   ],
+   "interactable": false,
+   "text": "Contact sales",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.89405,
+    0.02833,
+    0.94444,
+    0.04611
+   ],
+   "interactable": false,
+   "text": "Get started",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.31319444444444444,
+    0.5911111111111111,
+    0.49722222222222223,
+    0.6677777777777778
+   ],
+   "interactable": true,
+   "text": "Google",
+   "source": "review"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.5027777777777778,
+    0.5911111111111111,
+    0.6868055555555556,
+    0.6677777777777778
+   ],
+   "interactable": true,
+   "text": "Microsoft",
+   "source": "review"
+  },
+  {
+   "id": 30,
+   "type": "icon",
+   "bbox": [
+    0.7170138888888888,
+    0.028333333333333332,
+    0.7302083333333333,
+    0.049444444444444444
+   ],
+   "interactable": true,
+   "caption": "choose language",
+   "source": "review"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.02638888888888889,
+    0.17222222222222222,
+    0.153125,
+    0.20944444444444443
+   ],
+   "interactable": false,
+   "text": "Launch product",
+   "source": "review"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.026041666666666668,
+    0.20444444444444446,
+    0.10902777777777778,
+    0.235
+   ],
+   "interactable": false,
+   "text": "in 4 weeks",
+   "source": "review"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.171875,
+    0.24722222222222223,
+    0.2503472222222222,
+    0.26166666666666666
+   ],
+   "interactable": false,
+   "text": "Launch Planner",
+   "source": "review"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.8440972222222223,
+    0.2544444444444444,
+    0.90625,
+    0.2772222222222222
+   ],
+   "interactable": false,
+   "text": "Pricing Strategist",
+   "source": "review"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.8420138888888888,
+    0.27666666666666667,
+    0.9496527777777778,
+    0.29888888888888887
+   ],
+   "interactable": false,
+   "text": "Sales and launch readiness",
+   "source": "review"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.06805555555555555,
+    0.7627777777777778,
+    0.1673611111111111,
+    0.7866666666666666
+   ],
+   "interactable": false,
+   "text": "Enablement",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.834375,
+    0.795,
+    0.9659722222222222,
+    0.8255555555555556
+   ],
+   "interactable": false,
+   "text": "Product launched!",
+   "source": "review"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.5979166666666667,
+    0.8927777777777778,
+    0.6802083333333333,
+    0.9122222222222223
+   ],
+   "interactable": false,
+   "text": "Approve edits",
+   "source": "review"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.20381944444444444,
+    0.9233333333333333,
+    0.26631944444444444,
+    0.9355555555555556
+   ],
+   "interactable": false,
+   "text": "Campaign Planner",
+   "source": "review"
+  }
+ ]
+}

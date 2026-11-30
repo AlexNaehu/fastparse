@@ -1,0 +1,775 @@
+{
+ "image": "screens/web/web_gumroad_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Gumroad",
+  "url": "https://gumroad.com/discover",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Hidden 'Gumroad' text is boxed on a corner of the logo, the search icon has no caption, a creator link has empty text, and product titles, descriptions, rating and search placeholder text are missing.",
+   "deleted": 2,
+   "retexted": 1,
+   "added": 9
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.04444,
+    0.03618,
+    0.21458,
+    0.08825
+   ],
+   "interactable": true,
+   "text": "Gumroad",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "input",
+   "bbox": [
+    0.24583,
+    0.03667,
+    0.79306,
+    0.08778
+   ],
+   "interactable": true,
+   "text": "Search products",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.80486,
+    0.03556,
+    0.85999,
+    0.08889
+   ],
+   "interactable": true,
+   "text": "Log in",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.8711,
+    0.03556,
+    0.95556,
+    0.08889
+   ],
+   "interactable": true,
+   "text": "Start selling",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.04444,
+    0.11,
+    0.07567,
+    0.15444
+   ],
+   "interactable": true,
+   "text": "All",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.07567,
+    0.10667,
+    0.19048,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "Drawing & Painting",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.19048,
+    0.10667,
+    0.22299,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "3D",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.22299,
+    0.10667,
+    0.35465,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "Music & Sound Design",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.35465,
+    0.10667,
+    0.40776,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "Design",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.40776,
+    0.10667,
+    0.51633,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "Self Improvement",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.51633,
+    0.10667,
+    0.57416,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "Gaming",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.57416,
+    0.10667,
+    0.61982,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "Films",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.61982,
+    0.10667,
+    0.68949,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "Education",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.68949,
+    0.10667,
+    0.82398,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "Software Development",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.82398,
+    0.10667,
+    0.88799,
+    0.15111
+   ],
+   "interactable": true,
+   "text": "More",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 15,
+   "type": "icon",
+   "bbox": [
+    0.89093,
+    0.31333,
+    0.9076,
+    0.34
+   ],
+   "interactable": true,
+   "caption": "Previous product",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "icon",
+   "bbox": [
+    0.93889,
+    0.31333,
+    0.95556,
+    0.34
+   ],
+   "interactable": true,
+   "caption": "Next product",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.32431,
+    0.37778,
+    0.51597,
+    0.40667
+   ],
+   "interactable": true,
+   "text": "Patronage Program",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.32431,
+    0.49396,
+    0.51597,
+    0.5184
+   ],
+   "interactable": true,
+   "text": "Imperium Press",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.82986,
+    0.37778,
+    0.95556,
+    0.40667
+   ],
+   "interactable": true,
+   "text": "GeoImgr Pro Subscription",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.82986,
+    0.55458,
+    0.95556,
+    0.57903
+   ],
+   "interactable": true,
+   "text": "GeoImgr",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "menu",
+   "bbox": [
+    0.72649,
+    0.85667,
+    0.78932,
+    0.90111
+   ],
+   "interactable": true,
+   "text": "Trending",
+   "source": "dom:tab"
+  },
+  {
+   "id": 22,
+   "type": "menu",
+   "bbox": [
+    0.79766,
+    0.85667,
+    0.87529,
+    0.90111
+   ],
+   "interactable": true,
+   "text": "Best Sellers",
+   "source": "dom:tab"
+  },
+  {
+   "id": 23,
+   "type": "menu",
+   "bbox": [
+    0.88363,
+    0.85667,
+    0.95556,
+    0.90111
+   ],
+   "interactable": true,
+   "text": "Hot & New",
+   "source": "dom:tab"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.04444,
+    0.17667,
+    0.37512,
+    0.20333
+   ],
+   "interactable": false,
+   "text": "Discover digital products from independent creators",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.04444,
+    0.31333,
+    0.16164,
+    0.34
+   ],
+   "interactable": false,
+   "text": "Featured products",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.04444,
+    0.85778,
+    0.13526,
+    0.88444
+   ],
+   "interactable": false,
+   "text": "On the market",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.05347,
+    0.12111,
+    0.06664,
+    0.14222
+   ],
+   "interactable": false,
+   "text": "All",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.05625,
+    0.93889,
+    0.08814,
+    0.96
+   ],
+   "interactable": false,
+   "text": "Filters",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.0847,
+    0.11778,
+    0.18146,
+    0.13889
+   ],
+   "interactable": false,
+   "text": "Drawing & Painting",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.19951,
+    0.11778,
+    0.21396,
+    0.13889
+   ],
+   "interactable": false,
+   "text": "3D",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.23202,
+    0.11778,
+    0.34563,
+    0.13889
+   ],
+   "interactable": false,
+   "text": "Music & Sound Design",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.33056,
+    0.73333,
+    0.38825,
+    0.75444
+   ],
+   "interactable": false,
+   "text": "$7 a month",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.34375,
+    0.49507,
+    0.42339,
+    0.51618
+   ],
+   "interactable": false,
+   "text": "Imperium Press",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.36368,
+    0.11778,
+    0.39873,
+    0.13889
+   ],
+   "interactable": false,
+   "text": "Design",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.41679,
+    0.11778,
+    0.5073,
+    0.13889
+   ],
+   "interactable": false,
+   "text": "Self Improvement",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.52536,
+    0.11778,
+    0.56514,
+    0.13889
+   ],
+   "interactable": false,
+   "text": "Gaming",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.58319,
+    0.11778,
+    0.6108,
+    0.13889
+   ],
+   "interactable": false,
+   "text": "Films",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.62885,
+    0.11778,
+    0.68046,
+    0.13889
+   ],
+   "interactable": false,
+   "text": "Education",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.69851,
+    0.11778,
+    0.81495,
+    0.13889
+   ],
+   "interactable": false,
+   "text": "Software Development",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.73551,
+    0.86778,
+    0.7803,
+    0.88889
+   ],
+   "interactable": false,
+   "text": "Trending",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.80668,
+    0.86778,
+    0.86627,
+    0.88889
+   ],
+   "interactable": false,
+   "text": "Best Sellers",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.81667,
+    0.05111,
+    0.84819,
+    0.07222
+   ],
+   "interactable": false,
+   "text": "Log in",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.83301,
+    0.11778,
+    0.85952,
+    0.13889
+   ],
+   "interactable": false,
+   "text": "More",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.83611,
+    0.73333,
+    0.91545,
+    0.75444
+   ],
+   "interactable": false,
+   "text": "$12.90 a month",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.84931,
+    0.55569,
+    0.89354,
+    0.57681
+   ],
+   "interactable": false,
+   "text": "GeoImgr",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.88291,
+    0.05111,
+    0.94375,
+    0.07222
+   ],
+   "interactable": false,
+   "text": "Start selling",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.89265,
+    0.86778,
+    0.94653,
+    0.88889
+   ],
+   "interactable": false,
+   "text": "Hot & New",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.91315,
+    0.31556,
+    0.93333,
+    0.33667
+   ],
+   "interactable": false,
+   "text": "1 / 8",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "icon",
+   "bbox": [
+    0.23854166666666668,
+    0.05277777777777778,
+    0.25,
+    0.07111111111111111
+   ],
+   "interactable": false,
+   "caption": "search",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "icon",
+   "bbox": [
+    0.46076388888888886,
+    0.735,
+    0.47256944444444443,
+    0.7538888888888889
+   ],
+   "interactable": false,
+   "caption": "star rating",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.25729166666666664,
+    0.055,
+    0.33993055555555557,
+    0.07166666666666667
+   ],
+   "interactable": false,
+   "text": "Search products",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.32534722222222223,
+    0.3844444444444444,
+    0.44722222222222224,
+    0.405
+   ],
+   "interactable": false,
+   "text": "Patronage Program",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.8305555555555556,
+    0.3838888888888889,
+    0.9555555555555556,
+    0.405
+   ],
+   "interactable": false,
+   "text": "GeoImgr Pro Subscr",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.3246527777777778,
+    0.42333333333333334,
+    0.5045138888888889,
+    0.43666666666666665
+   ],
+   "interactable": false,
+   "text": "Get access to hardcover books, exclusive",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.325,
+    0.44333333333333336,
+    0.4913194444444444,
+    0.4577777777777778
+   ],
+   "interactable": false,
+   "text": "podcasts, and special Imperium Press",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.325,
+    0.4633333333333333,
+    0.37395833333333334,
+    0.4777777777777778
+   ],
+   "interactable": false,
+   "text": "products \u2192",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.47638888888888886,
+    0.735,
+    0.515625,
+    0.7527777777777778
+   ],
+   "interactable": false,
+   "text": "5.0 (76)",
+   "source": "review"
+  }
+ ]
+}

@@ -1,0 +1,1646 @@
+{
+ "image": "screens/web/web_spotify_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Spotify",
+  "url": "https://open.spotify.com/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Good coverage; artist-line texts drop the visible commas, and the 'Artist' subtitles, explicit 'E' badges and search placeholder are missing.",
+   "deleted": 0,
+   "retexted": 4,
+   "added": 9
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "icon",
+   "bbox": [
+    0.01944,
+    0.01778,
+    0.04167,
+    0.05333
+   ],
+   "interactable": true,
+   "caption": "Spotify",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "icon",
+   "bbox": [
+    0.06111,
+    0.00889,
+    0.09444,
+    0.06222
+   ],
+   "interactable": true,
+   "caption": "Home",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "icon",
+   "bbox": [
+    0.1,
+    0.00889,
+    0.13333,
+    0.06222
+   ],
+   "interactable": true,
+   "caption": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "input",
+   "bbox": [
+    0.1,
+    0.00889,
+    0.42917,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "What do you want to play?",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 4,
+   "type": "icon",
+   "bbox": [
+    0.40139,
+    0.0228,
+    0.41806,
+    0.04947
+   ],
+   "interactable": true,
+   "caption": "Browse",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.59161,
+    0.00889,
+    0.63815,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Premium",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.64371,
+    0.00889,
+    0.68636,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Support",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.69192,
+    0.00889,
+    0.74517,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Download",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.7792,
+    0.01778,
+    0.86347,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "Install App",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.86902,
+    0.01778,
+    0.91924,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "Sign up",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.91924,
+    0.00889,
+    0.99444,
+    0.06222
+   ],
+   "interactable": true,
+   "text": "Log in",
+   "source": "dom:button"
+  },
+  {
+   "id": 11,
+   "type": "icon",
+   "bbox": [
+    0.2,
+    0.08889,
+    0.22431,
+    0.12778
+   ],
+   "interactable": true,
+   "caption": "Create",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.025,
+    0.26778,
+    0.11222,
+    0.30333
+   ],
+   "interactable": true,
+   "text": "Create playlist",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.025,
+    0.44333,
+    0.12388,
+    0.47889
+   ],
+   "interactable": true,
+   "text": "Browse podcasts",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.69444,
+    0.04288,
+    0.71333
+   ],
+   "interactable": true,
+   "text": "Legal",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.05399,
+    0.69444,
+    0.14192,
+    0.71333
+   ],
+   "interactable": true,
+   "text": "Safety & Privacy Center",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.15303,
+    0.69444,
+    0.20393,
+    0.71333
+   ],
+   "interactable": true,
+   "text": "Privacy Policy",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.72222,
+    0.0528,
+    0.74111
+   ],
+   "interactable": true,
+   "text": "Cookies",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.06391,
+    0.72222,
+    0.10379,
+    0.74111
+   ],
+   "interactable": true,
+   "text": "About Ads",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.1149,
+    0.72222,
+    0.16204,
+    0.74111
+   ],
+   "interactable": true,
+   "text": "Accessibility",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.75,
+    0.09612,
+    0.76889
+   ],
+   "interactable": true,
+   "text": "Notice at Collection",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "button",
+   "bbox": [
+    0.10723,
+    0.75,
+    0.18436,
+    0.76889
+   ],
+   "interactable": true,
+   "text": "Your Privacy Choices",
+   "source": "dom:button"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.77778,
+    0.06391,
+    0.80222
+   ],
+   "interactable": true,
+   "text": "Cookies",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.02222,
+    0.83778,
+    0.09235,
+    0.87333
+   ],
+   "interactable": true,
+   "text": "English",
+   "source": "dom:button"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.87154,
+    0.93,
+    0.97778,
+    0.98333
+   ],
+   "interactable": true,
+   "text": "Sign up free",
+   "source": "dom:button"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.26875,
+    0.09667,
+    0.38133,
+    0.12889
+   ],
+   "interactable": true,
+   "text": "Trending songs",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.8958,
+    0.07667,
+    0.93333,
+    0.13
+   ],
+   "interactable": true,
+   "text": "Show all",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.26042,
+    0.13778,
+    0.39618,
+    0.4167
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.26875,
+    0.35056,
+    0.35839,
+    0.375
+   ],
+   "interactable": true,
+   "text": "OUT OF MY MIND",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.26875,
+    0.38115,
+    0.32108,
+    0.40337
+   ],
+   "interactable": true,
+   "text": "Kanye West",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.32516,
+    0.38115,
+    0.33584,
+    0.40337
+   ],
+   "interactable": true,
+   "text": "Ye",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.39618,
+    0.13778,
+    0.53194,
+    0.4167
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.40451,
+    0.35056,
+    0.44265,
+    0.375
+   ],
+   "interactable": true,
+   "text": "Bichote",
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.41563,
+    0.38115,
+    0.45665,
+    0.40337
+   ],
+   "interactable": true,
+   "text": "Anuel AA",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "button",
+   "bbox": [
+    0.53194,
+    0.13778,
+    0.66771,
+    0.46507
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.54028,
+    0.35056,
+    0.65938,
+    0.39944
+   ],
+   "interactable": true,
+   "text": "Burn This Shit Down (from GTAVI: The Album)",
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.55139,
+    0.40559,
+    0.60104,
+    0.42781
+   ],
+   "interactable": true,
+   "text": "Travis Scott",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.54028,
+    0.40559,
+    0.6573,
+    0.45174
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "button",
+   "bbox": [
+    0.66771,
+    0.13778,
+    0.80347,
+    0.4167
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.67604,
+    0.35056,
+    0.73375,
+    0.375
+   ],
+   "interactable": true,
+   "text": "Subliminals",
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.67604,
+    0.38115,
+    0.68856,
+    0.40337
+   ],
+   "interactable": true,
+   "text": "Pz'",
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.69264,
+    0.38115,
+    0.74174,
+    0.40337
+   ],
+   "interactable": true,
+   "text": "Don Toliver",
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "button",
+   "bbox": [
+    0.80347,
+    0.13778,
+    0.93924,
+    0.44115
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.81181,
+    0.35056,
+    0.9309,
+    0.39944
+   ],
+   "interactable": true,
+   "text": "Moves (with Jhen\u00e9 Aiko)",
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "link",
+   "bbox": [
+    0.82292,
+    0.40559,
+    0.85339,
+    0.42781
+   ],
+   "interactable": true,
+   "text": "6LACK",
+   "source": "dom:a"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.85747,
+    0.40559,
+    0.90642,
+    0.42781
+   ],
+   "interactable": true,
+   "text": "Jhen\u00e9 Aiko",
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "button",
+   "bbox": [
+    0.93924,
+    0.13778,
+    0.96667,
+    0.4167
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 47,
+   "type": "link",
+   "bbox": [
+    0.94757,
+    0.35056,
+    0.96667,
+    0.375
+   ],
+   "interactable": true,
+   "text": "Run Away With Me",
+   "source": "dom:a"
+  },
+  {
+   "id": 48,
+   "type": "link",
+   "bbox": [
+    0.94757,
+    0.38115,
+    0.96667,
+    0.40337
+   ],
+   "interactable": true,
+   "text": "Carly Rae Jepsen",
+   "source": "dom:a"
+  },
+  {
+   "id": 49,
+   "type": "link",
+   "bbox": [
+    0.26875,
+    0.51285,
+    0.37605,
+    0.54507
+   ],
+   "interactable": true,
+   "text": "Popular artists",
+   "source": "dom:a"
+  },
+  {
+   "id": 50,
+   "type": "link",
+   "bbox": [
+    0.8958,
+    0.49285,
+    0.93333,
+    0.54618
+   ],
+   "interactable": true,
+   "text": "Show all",
+   "source": "dom:a"
+  },
+  {
+   "id": 51,
+   "type": "button",
+   "bbox": [
+    0.26042,
+    0.55396,
+    0.39618,
+    0.83118
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 52,
+   "type": "link",
+   "bbox": [
+    0.26875,
+    0.76674,
+    0.34749,
+    0.79118
+   ],
+   "interactable": true,
+   "text": "Kendrick Lamar",
+   "source": "dom:a"
+  },
+  {
+   "id": 53,
+   "type": "button",
+   "bbox": [
+    0.39618,
+    0.55396,
+    0.53194,
+    0.83118
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 54,
+   "type": "link",
+   "bbox": [
+    0.40451,
+    0.76674,
+    0.43465,
+    0.79118
+   ],
+   "interactable": true,
+   "text": "Drake",
+   "source": "dom:a"
+  },
+  {
+   "id": 55,
+   "type": "button",
+   "bbox": [
+    0.53194,
+    0.55396,
+    0.66771,
+    0.83118
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 56,
+   "type": "link",
+   "bbox": [
+    0.54028,
+    0.76674,
+    0.6037,
+    0.79118
+   ],
+   "interactable": true,
+   "text": "The Weeknd",
+   "source": "dom:a"
+  },
+  {
+   "id": 57,
+   "type": "button",
+   "bbox": [
+    0.66771,
+    0.55396,
+    0.80347,
+    0.83118
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 58,
+   "type": "link",
+   "bbox": [
+    0.67604,
+    0.76674,
+    0.75215,
+    0.79118
+   ],
+   "interactable": true,
+   "text": "Morgan Wallen",
+   "source": "dom:a"
+  },
+  {
+   "id": 59,
+   "type": "button",
+   "bbox": [
+    0.80347,
+    0.55396,
+    0.93924,
+    0.83118
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 60,
+   "type": "link",
+   "bbox": [
+    0.81181,
+    0.76674,
+    0.87374,
+    0.79118
+   ],
+   "interactable": true,
+   "text": "Post Malone",
+   "source": "dom:a"
+  },
+  {
+   "id": 61,
+   "type": "button",
+   "bbox": [
+    0.93924,
+    0.55396,
+    0.96667,
+    0.83118
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 62,
+   "type": "link",
+   "bbox": [
+    0.94757,
+    0.76674,
+    0.96667,
+    0.79118
+   ],
+   "interactable": true,
+   "text": "Rihanna",
+   "source": "dom:a"
+  },
+  {
+   "id": 63,
+   "type": "link",
+   "bbox": [
+    0.26875,
+    0.87896,
+    0.46771,
+    0.90889
+   ],
+   "interactable": true,
+   "text": "Popular albums and singles",
+   "source": "dom:a"
+  },
+  {
+   "id": 64,
+   "type": "link",
+   "bbox": [
+    0.8958,
+    0.85896,
+    0.93333,
+    0.90889
+   ],
+   "interactable": true,
+   "text": "Show all",
+   "source": "dom:a"
+  },
+  {
+   "id": 65,
+   "type": "icon",
+   "bbox": [
+    0.975,
+    0.47222,
+    0.99722,
+    0.50778
+   ],
+   "interactable": true,
+   "caption": "Show Now Playing view",
+   "source": "dom:button"
+  },
+  {
+   "id": 66,
+   "type": "icon",
+   "bbox": [
+    0.18436,
+    0.75467,
+    0.20173,
+    0.76556
+   ],
+   "interactable": false,
+   "caption": "California Consumer Privacy Act (CCPA) Opt-Out Icon",
+   "source": "dom:svg"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.01597,
+    0.93111,
+    0.09806,
+    0.95333
+   ],
+   "interactable": false,
+   "text": "Preview of Spotify",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.01597,
+    0.95333,
+    0.45654,
+    0.97778
+   ],
+   "interactable": false,
+   "text": "Sign up to get unlimited songs and podcasts with occasional ads. No credit card needed.",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.09611,
+    0.08202,
+    0.12056
+   ],
+   "interactable": false,
+   "text": "Your Library",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.69444,
+    0.04288,
+    0.71333
+   ],
+   "interactable": false,
+   "text": "Legal",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.72222,
+    0.0528,
+    0.74111
+   ],
+   "interactable": false,
+   "text": "Cookies",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.75,
+    0.09612,
+    0.76889
+   ],
+   "interactable": false,
+   "text": "Notice at Collection",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.78222,
+    0.0528,
+    0.80111
+   ],
+   "interactable": false,
+   "text": "Cookies",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.19,
+    0.14783,
+    0.21444
+   ],
+   "interactable": false,
+   "text": "Create your first playlist",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.22333,
+    0.12268,
+    0.24556
+   ],
+   "interactable": false,
+   "text": "It's easy, we'll help you",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.36556,
+    0.19856,
+    0.39
+   ],
+   "interactable": false,
+   "text": "Let's find some podcasts to follow",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.025,
+    0.39889,
+    0.2047,
+    0.42111
+   ],
+   "interactable": false,
+   "text": "We'll keep you updated on new episodes",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.27444,
+    0.10111,
+    0.29667
+   ],
+   "interactable": false,
+   "text": "Create playlist",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.45,
+    0.11277,
+    0.47222
+   ],
+   "interactable": false,
+   "text": "Browse podcasts",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.04792,
+    0.84444,
+    0.08054,
+    0.86667
+   ],
+   "interactable": false,
+   "text": "English",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.05399,
+    0.69444,
+    0.14192,
+    0.71333
+   ],
+   "interactable": false,
+   "text": "Safety & Privacy Center",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.06391,
+    0.72222,
+    0.10379,
+    0.74111
+   ],
+   "interactable": false,
+   "text": "About Ads",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.10723,
+    0.75,
+    0.18436,
+    0.76889
+   ],
+   "interactable": false,
+   "text": "Your Privacy Choices",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.1149,
+    0.72222,
+    0.16204,
+    0.74111
+   ],
+   "interactable": false,
+   "text": "Accessibility",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.15303,
+    0.69444,
+    0.20393,
+    0.71333
+   ],
+   "interactable": false,
+   "text": "Privacy Policy",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.26875,
+    0.09667,
+    0.38133,
+    0.12889
+   ],
+   "interactable": false,
+   "text": "Trending songs",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.26875,
+    0.35056,
+    0.35839,
+    0.375
+   ],
+   "interactable": false,
+   "text": "OUT OF MY MIND",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.26875,
+    0.38115,
+    0.33584,
+    0.40337
+   ],
+   "interactable": false,
+   "text": "Kanye West, Ye",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.26875,
+    0.51285,
+    0.37605,
+    0.54507
+   ],
+   "interactable": false,
+   "text": "Popular artists",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.26875,
+    0.76674,
+    0.34749,
+    0.79118
+   ],
+   "interactable": false,
+   "text": "Kendrick Lamar",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.26875,
+    0.87896,
+    0.46771,
+    0.90889
+   ],
+   "interactable": false,
+   "text": "Popular albums and singles",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.40451,
+    0.35056,
+    0.44265,
+    0.375
+   ],
+   "interactable": false,
+   "text": "Bichote",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.40451,
+    0.76674,
+    0.43465,
+    0.79118
+   ],
+   "interactable": false,
+   "text": "Drake",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.41563,
+    0.38115,
+    0.45665,
+    0.40337
+   ],
+   "interactable": false,
+   "text": "Anuel AA",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.54028,
+    0.35056,
+    0.6397,
+    0.375
+   ],
+   "interactable": false,
+   "text": "Burn This Shit Down",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.54028,
+    0.375,
+    0.62477,
+    0.39944
+   ],
+   "interactable": false,
+   "text": "(from GTAVI: The",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.54028,
+    0.42951,
+    0.57267,
+    0.45174
+   ],
+   "interactable": false,
+   "text": "Auto VI",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.54028,
+    0.76674,
+    0.6037,
+    0.79118
+   ],
+   "interactable": false,
+   "text": "The Weeknd",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.55139,
+    0.40559,
+    0.6573,
+    0.42781
+   ],
+   "interactable": false,
+   "text": "Travis Scott, Grand Theft",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.59161,
+    0.02333,
+    0.74517,
+    0.04778
+   ],
+   "interactable": false,
+   "text": "Premium Support Download",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.67604,
+    0.35056,
+    0.73375,
+    0.375
+   ],
+   "interactable": false,
+   "text": "Subliminals",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.67604,
+    0.38115,
+    0.74174,
+    0.40337
+   ],
+   "interactable": false,
+   "text": "Pz', Don Toliver",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.67604,
+    0.76674,
+    0.75215,
+    0.79118
+   ],
+   "interactable": false,
+   "text": "Morgan Wallen",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.8042,
+    0.02444,
+    0.85235,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Install App",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.81181,
+    0.35056,
+    0.87278,
+    0.375
+   ],
+   "interactable": false,
+   "text": "Moves (with",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.81181,
+    0.375,
+    0.87084,
+    0.39944
+   ],
+   "interactable": false,
+   "text": "Jhen\u00e9 Aiko)",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.81181,
+    0.76674,
+    0.87374,
+    0.79118
+   ],
+   "interactable": false,
+   "text": "Post Malone",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.82292,
+    0.40559,
+    0.90642,
+    0.42781
+   ],
+   "interactable": false,
+   "text": "6LACK, Jhen\u00e9 Aiko",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.87458,
+    0.02444,
+    0.90813,
+    0.04667
+   ],
+   "interactable": false,
+   "text": "Sign up",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.89376,
+    0.94444,
+    0.95556,
+    0.96889
+   ],
+   "interactable": false,
+   "text": "Sign up free",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.8958,
+    0.10556,
+    0.93333,
+    0.12778
+   ],
+   "interactable": false,
+   "text": "Show all",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.8958,
+    0.52174,
+    0.93333,
+    0.54396
+   ],
+   "interactable": false,
+   "text": "Show all",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.8958,
+    0.88785,
+    0.93333,
+    0.90889
+   ],
+   "interactable": false,
+   "text": "Show all",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.94146,
+    0.02333,
+    0.97222,
+    0.04778
+   ],
+   "interactable": false,
+   "text": "Log in",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.94757,
+    0.35056,
+    0.96667,
+    0.375
+   ],
+   "interactable": false,
+   "text": "Run",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.94757,
+    0.38115,
+    0.96667,
+    0.40337
+   ],
+   "interactable": false,
+   "text": "Carly",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "icon",
+   "bbox": [
+    0.4079861111111111,
+    0.3877777777777778,
+    0.41215277777777776,
+    0.3977777777777778
+   ],
+   "interactable": false,
+   "caption": "explicit",
+   "source": "review"
+  },
+  {
+   "id": 118,
+   "type": "icon",
+   "bbox": [
+    0.54375,
+    0.4122222222222222,
+    0.5479166666666667,
+    0.4222222222222222
+   ],
+   "interactable": false,
+   "caption": "explicit",
+   "source": "review"
+  },
+  {
+   "id": 119,
+   "type": "icon",
+   "bbox": [
+    0.8152777777777778,
+    0.4122222222222222,
+    0.8194444444444444,
+    0.4222222222222222
+   ],
+   "interactable": false,
+   "caption": "explicit",
+   "source": "review"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.13368055555555555,
+    0.028888888888888888,
+    0.26666666666666666,
+    0.04611111111111111
+   ],
+   "interactable": false,
+   "text": "What do you want to play?",
+   "source": "review"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.2690972222222222,
+    0.8022222222222222,
+    0.29305555555555557,
+    0.8138888888888889
+   ],
+   "interactable": false,
+   "text": "Artist",
+   "source": "review"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.4048611111111111,
+    0.8022222222222222,
+    0.4288194444444444,
+    0.8138888888888889
+   ],
+   "interactable": false,
+   "text": "Artist",
+   "source": "review"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.5402777777777777,
+    0.8022222222222222,
+    0.5645833333333333,
+    0.8138888888888889
+   ],
+   "interactable": false,
+   "text": "Artist",
+   "source": "review"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.6763888888888889,
+    0.8022222222222222,
+    0.7003472222222222,
+    0.8138888888888889
+   ],
+   "interactable": false,
+   "text": "Artist",
+   "source": "review"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.8118055555555556,
+    0.8022222222222222,
+    0.8361111111111111,
+    0.8138888888888889
+   ],
+   "interactable": false,
+   "text": "Artist",
+   "source": "review"
+  }
+ ]
+}

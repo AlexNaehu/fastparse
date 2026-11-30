@@ -1,0 +1,853 @@
+{
+ "image": "screens/web/web_bing_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Bing",
+  "url": "https://www.bing.com/search?q=screen+parsing+models",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Labels are accurate; only the globe favicons for the amazon, screentester and screen-spe results are missing (the other two results have them).",
+   "deleted": 0,
+   "retexted": 0,
+   "added": 3
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "icon",
+   "bbox": [
+    0.02153,
+    0.03333,
+    0.04375,
+    0.06889
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "input",
+   "bbox": [
+    0.14444,
+    0.02667,
+    0.65486,
+    0.07556
+   ],
+   "interactable": true,
+   "text": "screen parsing models",
+   "source": "dom:input"
+  },
+  {
+   "id": 2,
+   "type": "icon",
+   "bbox": [
+    0.67569,
+    0.02889,
+    0.70069,
+    0.07333
+   ],
+   "interactable": true,
+   "caption": "Search using an image",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "icon",
+   "bbox": [
+    0.70069,
+    0.03111,
+    0.72569,
+    0.07111
+   ],
+   "interactable": true,
+   "caption": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.86024,
+    0.02444,
+    0.93194,
+    0.08
+   ],
+   "interactable": true,
+   "text": "Rewards",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "icon",
+   "bbox": [
+    0.94306,
+    0.02444,
+    0.97778,
+    0.08
+   ],
+   "interactable": true,
+   "caption": "Profile Picture",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.09333,
+    0.13465,
+    0.12667
+   ],
+   "interactable": true,
+   "text": "All",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.15131,
+    0.09333,
+    0.21391,
+    0.12667
+   ],
+   "interactable": true,
+   "text": "AI Mode",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.23058,
+    0.09333,
+    0.27358,
+    0.12667
+   ],
+   "interactable": true,
+   "text": "Images",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.29025,
+    0.09333,
+    0.33091,
+    0.12667
+   ],
+   "interactable": true,
+   "text": "Videos",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.34758,
+    0.09333,
+    0.38247,
+    0.12667
+   ],
+   "interactable": true,
+   "text": "Maps",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.39913,
+    0.09333,
+    0.43456,
+    0.12667
+   ],
+   "interactable": true,
+   "text": "News",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.45123,
+    0.09333,
+    0.49422,
+    0.12667
+   ],
+   "interactable": true,
+   "text": "More",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.19333,
+    0.282,
+    0.24444
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.24667,
+    0.24389,
+    0.27111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.35333,
+    0.35655,
+    0.40444
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.40667,
+    0.49168,
+    0.43111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.51333,
+    0.37005,
+    0.56444
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.56667,
+    0.42038,
+    0.59111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.67333,
+    0.22853,
+    0.72444
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.72667,
+    0.38774,
+    0.75111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.83333,
+    0.25768,
+    0.88444
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.88667,
+    0.31465,
+    0.91111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.11111,
+    0.99333,
+    0.35655,
+    1
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "icon",
+   "bbox": [
+    0.12083,
+    0.04,
+    0.1375,
+    0.06667
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 25,
+   "type": "icon",
+   "bbox": [
+    0.11528,
+    0.36556,
+    0.12639,
+    0.38333
+   ],
+   "interactable": false,
+   "caption": "Global web icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 26,
+   "type": "icon",
+   "bbox": [
+    0.11528,
+    0.52556,
+    0.12639,
+    0.54333
+   ],
+   "interactable": false,
+   "caption": "Global web icon",
+   "source": "dom:img"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.15667,
+    0.17759,
+    0.17444
+   ],
+   "interactable": false,
+   "text": "332,000 results",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.24667,
+    0.24389,
+    0.27111
+   ],
+   "interactable": false,
+   "text": "Amazon.com: Screen",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.27667,
+    0.55585,
+    0.29444
+   ],
+   "interactable": false,
+   "text": "Explore durable screen solutions for your home and devices. From window screens to display monitors,",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.30111,
+    0.19543,
+    0.31889
+   ],
+   "interactable": false,
+   "text": "find what you need.",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.40667,
+    0.49168,
+    0.43111
+   ],
+   "interactable": false,
+   "text": "Screen mirroring and projecting to your PC or wireless display",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.43667,
+    0.52125,
+    0.45444
+   ],
+   "interactable": false,
+   "text": "On the device you\u2019re projecting from, go to the screen mirroring settings (sometimes called cast",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.46111,
+    0.25864,
+    0.47889
+   ],
+   "interactable": false,
+   "text": "settings), and select your PC to \u2026",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.56667,
+    0.42038,
+    0.59111
+   ],
+   "interactable": false,
+   "text": "SCREEN Definition & Meaning - Merriam-Webster",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.59667,
+    0.53138,
+    0.61444
+   ],
+   "interactable": false,
+   "text": "Nov 22, 2026 \u00b7 The meaning of SCREEN is a protective or ornamental device (such as a movable",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.62111,
+    0.26026,
+    0.63889
+   ],
+   "interactable": false,
+   "text": "partition) shielding an area from \u2026",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.72667,
+    0.38774,
+    0.75111
+   ],
+   "interactable": false,
+   "text": "Online Screen Test \u2014 Monitor & Display Test",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.75667,
+    0.55859,
+    0.77444
+   ],
+   "interactable": false,
+   "text": "Online screen test and display tester for monitors, laptops and phones: 12 full-screen colors to find dead",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.78111,
+    0.21595,
+    0.79889
+   ],
+   "interactable": false,
+   "text": "and stuck pixels, plus \u2026",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.88667,
+    0.31465,
+    0.91111
+   ],
+   "interactable": false,
+   "text": "Home | SCREEN SPE USA , LLC",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.91667,
+    0.55731,
+    0.93444
+   ],
+   "interactable": false,
+   "text": "We are applying a range of surface processing knowhow to make semiconductor manufacturing cleaner",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.11111,
+    0.94111,
+    0.20245,
+    0.95889
+   ],
+   "interactable": false,
+   "text": "and more productive.",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.11667,
+    0.10111,
+    0.12909,
+    0.11889
+   ],
+   "interactable": false,
+   "text": "All",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.19667,
+    0.19178,
+    0.21444
+   ],
+   "interactable": false,
+   "text": "amazon.com",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.21667,
+    0.282,
+    0.23444
+   ],
+   "interactable": false,
+   "text": "https://www.amazon.com \u203a screen",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.35667,
+    0.19661,
+    0.37444
+   ],
+   "interactable": false,
+   "text": "microsoft.com",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.37667,
+    0.35655,
+    0.39444
+   ],
+   "interactable": false,
+   "text": "https://support.microsoft.com \u203a en-us \u203a windows \u203a ...",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.51667,
+    0.22958,
+    0.53444
+   ],
+   "interactable": false,
+   "text": "merriam-webster.com",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.53667,
+    0.37005,
+    0.55444
+   ],
+   "interactable": false,
+   "text": "https://www.merriam-webster.com \u203a dictionary \u203a screen",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.67667,
+    0.19935,
+    0.69444
+   ],
+   "interactable": false,
+   "text": "screentester.io",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.69667,
+    0.22853,
+    0.71444
+   ],
+   "interactable": false,
+   "text": "https://screentester.io",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.83667,
+    0.20527,
+    0.85444
+   ],
+   "interactable": false,
+   "text": "screen-spe.com",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.85667,
+    0.25768,
+    0.87444
+   ],
+   "interactable": false,
+   "text": "https://www.screen-spe.com",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.13611,
+    0.99667,
+    0.19661,
+    1
+   ],
+   "interactable": false,
+   "text": "microsoft.com",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.17215,
+    0.10111,
+    0.20836,
+    0.11889
+   ],
+   "interactable": false,
+   "text": "AI Mode",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.23613,
+    0.10111,
+    0.26802,
+    0.11889
+   ],
+   "interactable": false,
+   "text": "Images",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.2958,
+    0.10111,
+    0.32536,
+    0.11889
+   ],
+   "interactable": false,
+   "text": "Videos",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.35314,
+    0.10111,
+    0.37691,
+    0.11889
+   ],
+   "interactable": false,
+   "text": "Maps",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.40469,
+    0.10111,
+    0.429,
+    0.11889
+   ],
+   "interactable": false,
+   "text": "News",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.45678,
+    0.10111,
+    0.47894,
+    0.11889
+   ],
+   "interactable": false,
+   "text": "More",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.86024,
+    0.04333,
+    0.89861,
+    0.06111
+   ],
+   "interactable": false,
+   "text": "Rewards",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "icon",
+   "bbox": [
+    0.11527777777777778,
+    0.20555555555555555,
+    0.12638888888888888,
+    0.22333333333333333
+   ],
+   "interactable": false,
+   "caption": "website icon",
+   "source": "review"
+  },
+  {
+   "id": 63,
+   "type": "icon",
+   "bbox": [
+    0.11527777777777778,
+    0.6855555555555556,
+    0.12638888888888888,
+    0.7033333333333334
+   ],
+   "interactable": false,
+   "caption": "website icon",
+   "source": "review"
+  },
+  {
+   "id": 64,
+   "type": "icon",
+   "bbox": [
+    0.11527777777777778,
+    0.8455555555555555,
+    0.12638888888888888,
+    0.8633333333333333
+   ],
+   "interactable": false,
+   "caption": "website icon",
+   "source": "review"
+  }
+ ]
+}

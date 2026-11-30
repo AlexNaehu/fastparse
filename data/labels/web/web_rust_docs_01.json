@@ -1,0 +1,1268 @@
+{
+ "image": "screens/web/web_rust_docs_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Rust Docs",
+  "url": "https://doc.rust-lang.org/std/vec/struct.Vec.html",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Labels are accurate; the logo has an offset link box plus a duplicate image box, a full-height image strip marks the invisible sidebar resizer, and the 'Since' prefix of the version line is unlabeled.",
+   "deleted": 3,
+   "retexted": 0,
+   "added": 2
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.03112,
+    0.01556,
+    0.13542,
+    0.05375
+   ],
+   "interactable": true,
+   "text": "std",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0,
+    0.11708,
+    0.13542,
+    0.15653
+   ],
+   "interactable": true,
+   "text": "Vec",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0,
+    0.16896,
+    0.13542,
+    0.20785
+   ],
+   "interactable": true,
+   "text": "Sections",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0,
+    0.20785,
+    0.13542,
+    0.24007
+   ],
+   "interactable": true,
+   "text": "Examples",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0,
+    0.24007,
+    0.13542,
+    0.27229
+   ],
+   "interactable": true,
+   "text": "Indexing",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0,
+    0.27229,
+    0.13542,
+    0.30451
+   ],
+   "interactable": true,
+   "text": "Slicing",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0,
+    0.30451,
+    0.13542,
+    0.33674
+   ],
+   "interactable": true,
+   "text": "Capacity and reallocation",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0,
+    0.33674,
+    0.13542,
+    0.36896
+   ],
+   "interactable": true,
+   "text": "Guarantees",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0,
+    0.40007,
+    0.13542,
+    0.46896
+   ],
+   "interactable": true,
+   "text": "Associated Functions",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0,
+    0.46896,
+    0.13542,
+    0.50118
+   ],
+   "interactable": true,
+   "text": "new",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0,
+    0.50118,
+    0.13542,
+    0.5334
+   ],
+   "interactable": true,
+   "text": "with_capacity",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0,
+    0.5334,
+    0.13542,
+    0.56563
+   ],
+   "interactable": true,
+   "text": "try_with_capacity",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0,
+    0.56563,
+    0.13542,
+    0.59785
+   ],
+   "interactable": true,
+   "text": "from_raw_parts",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0,
+    0.59785,
+    0.13542,
+    0.63007
+   ],
+   "interactable": true,
+   "text": "from_parts",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0,
+    0.63007,
+    0.13542,
+    0.66229
+   ],
+   "interactable": true,
+   "text": "from_fn",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0,
+    0.66229,
+    0.13542,
+    0.69451
+   ],
+   "interactable": true,
+   "text": "with_capacity_in",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0,
+    0.69451,
+    0.13542,
+    0.72674
+   ],
+   "interactable": true,
+   "text": "new_in",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0,
+    0.72674,
+    0.13542,
+    0.75896
+   ],
+   "interactable": true,
+   "text": "try_with_capacity_in",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0,
+    0.75896,
+    0.13542,
+    0.79118
+   ],
+   "interactable": true,
+   "text": "from_raw_parts_in",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0,
+    0.79118,
+    0.13542,
+    0.8234
+   ],
+   "interactable": true,
+   "text": "from_parts_in",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0,
+    0.85451,
+    0.13542,
+    0.8934
+   ],
+   "interactable": true,
+   "text": "Methods",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0,
+    0.8934,
+    0.13542,
+    0.92563
+   ],
+   "interactable": true,
+   "text": "allocator",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0,
+    0.92563,
+    0.13542,
+    0.95785
+   ],
+   "interactable": true,
+   "text": "append",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0,
+    0.95785,
+    0.13542,
+    0.99007
+   ],
+   "interactable": true,
+   "text": "as_mut_ptr",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0,
+    0.99007,
+    0.13542,
+    1
+   ],
+   "interactable": true,
+   "text": "as_mut_slice",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.17014,
+    0.01111,
+    0.18587,
+    0.04556
+   ],
+   "interactable": true,
+   "text": "std",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.19121,
+    0.01111,
+    0.208,
+    0.04556
+   ],
+   "interactable": true,
+   "text": "vec",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.25741,
+    0.03889,
+    0.28033,
+    0.07667
+   ],
+   "interactable": true,
+   "text": "Copy item path",
+   "source": "dom:button"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.61042,
+    0.03889,
+    0.66597,
+    0.10556
+   ],
+   "interactable": true,
+   "text": "Search",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.66875,
+    0.03889,
+    0.72431,
+    0.10556
+   ],
+   "interactable": true,
+   "text": "Settings",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.72708,
+    0.03889,
+    0.77847,
+    0.10556
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.78125,
+    0.03889,
+    0.83681,
+    0.10556
+   ],
+   "interactable": true,
+   "text": "Summary",
+   "source": "dom:button"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.17014,
+    0.08556,
+    0.20764,
+    0.11222
+   ],
+   "interactable": true,
+   "text": "Write",
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.23121,
+    0.12111,
+    0.26571,
+    0.14222
+   ],
+   "interactable": true,
+   "text": "Source",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.32653,
+    0.19,
+    0.36654,
+    0.21222
+   ],
+   "interactable": true,
+   "text": "Global",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.2207,
+    0.23889,
+    0.27321,
+    0.25889
+   ],
+   "interactable": true,
+   "text": "Allocator",
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "button",
+   "bbox": [
+    0.17014,
+    0.32111,
+    0.18125,
+    0.34778
+   ],
+   "interactable": true,
+   "source": "dom:summary"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.20845,
+    0.98611,
+    0.2379,
+    1
+   ],
+   "interactable": true,
+   "text": "vec!",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.07819,
+    0.11679,
+    0.09708
+   ],
+   "interactable": false,
+   "text": "(20ddd0171 2026-11-25)",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.12153,
+    0.04051,
+    0.15153
+   ],
+   "interactable": false,
+   "text": "Vec",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.17563,
+    0.06527,
+    0.20007
+   ],
+   "interactable": false,
+   "text": "Sections",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.21451,
+    0.05863,
+    0.2334
+   ],
+   "interactable": false,
+   "text": "Examples",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.24674,
+    0.05451,
+    0.26563
+   ],
+   "interactable": false,
+   "text": "Indexing",
+   "source": "dom:text"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.27896,
+    0.0457,
+    0.29785
+   ],
+   "interactable": false,
+   "text": "Slicing",
+   "source": "dom:text"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.31118,
+    0.12923,
+    0.33007
+   ],
+   "interactable": false,
+   "text": "Capacity and reallocation",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.3434,
+    0.06695,
+    0.36229
+   ],
+   "interactable": false,
+   "text": "Guarantees",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.40674,
+    0.07844,
+    0.43118
+   ],
+   "interactable": false,
+   "text": "Associated",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.43674,
+    0.07196,
+    0.46118
+   ],
+   "interactable": false,
+   "text": "Functions",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.47563,
+    0.03469,
+    0.49451
+   ],
+   "interactable": false,
+   "text": "new",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.50785,
+    0.07714,
+    0.52674
+   ],
+   "interactable": false,
+   "text": "with_capacity",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.54007,
+    0.09355,
+    0.55896
+   ],
+   "interactable": false,
+   "text": "try_with_capacity",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.57229,
+    0.08614,
+    0.59118
+   ],
+   "interactable": false,
+   "text": "from_raw_parts",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.60451,
+    0.06561,
+    0.6234
+   ],
+   "interactable": false,
+   "text": "from_parts",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.63674,
+    0.05161,
+    0.65563
+   ],
+   "interactable": false,
+   "text": "from_fn",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.66896,
+    0.09005,
+    0.68785
+   ],
+   "interactable": false,
+   "text": "with_capacity_in",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.70118,
+    0.04799,
+    0.72007
+   ],
+   "interactable": false,
+   "text": "new_in",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.7334,
+    0.10647,
+    0.75229
+   ],
+   "interactable": false,
+   "text": "try_with_capacity_in",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.76563,
+    0.09964,
+    0.78451
+   ],
+   "interactable": false,
+   "text": "from_raw_parts_in",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.79785,
+    0.07911,
+    0.81674
+   ],
+   "interactable": false,
+   "text": "from_parts_in",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.86118,
+    0.06612,
+    0.88562
+   ],
+   "interactable": false,
+   "text": "Methods",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.90007,
+    0.05602,
+    0.91896
+   ],
+   "interactable": false,
+   "text": "allocator",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.93229,
+    0.05037,
+    0.95118
+   ],
+   "interactable": false,
+   "text": "append",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.96451,
+    0.06715,
+    0.9834
+   ],
+   "interactable": false,
+   "text": "as_mut_ptr",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.01937,
+    0.07201,
+    0.04938
+   ],
+   "interactable": false,
+   "text": "std",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.05375,
+    0.0795,
+    0.07486
+   ],
+   "interactable": false,
+   "text": "1.100.1",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.17014,
+    0.01667,
+    0.208,
+    0.03778
+   ],
+   "interactable": false,
+   "text": "std::vec",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.17014,
+    0.04333,
+    0.2463,
+    0.07444
+   ],
+   "interactable": false,
+   "text": "Struct Vec",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.17569,
+    0.08778,
+    0.20208,
+    0.10889
+   ],
+   "interactable": false,
+   "text": "Write",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.17986,
+    0.19,
+    0.37321,
+    0.21222
+   ],
+   "interactable": false,
+   "text": "pub struct Vec<T, A = Global>",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.17986,
+    0.21556,
+    0.20903,
+    0.23556
+   ],
+   "interactable": false,
+   "text": "where",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.17986,
+    0.26333,
+    0.33987,
+    0.28556
+   ],
+   "interactable": false,
+   "text": "{ /* private fields */ }",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.18681,
+    0.32222,
+    0.54266,
+    0.34667
+   ],
+   "interactable": false,
+   "text": "A contiguous growable array type, written as Vec<T>, short for \u2018vector\u2019.",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.18681,
+    0.37889,
+    0.25304,
+    0.40889
+   ],
+   "interactable": false,
+   "text": "Examples",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.18681,
+    0.98722,
+    0.47362,
+    1
+   ],
+   "interactable": false,
+   "text": "The vec! macro is provided for convenient initialization:",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.455,
+    0.36321,
+    0.47722
+   ],
+   "interactable": false,
+   "text": "let mut vec = Vec::new();",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.48167,
+    0.27654,
+    0.50389
+   ],
+   "interactable": false,
+   "text": "vec.push(1);",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.50833,
+    0.27654,
+    0.53056
+   ],
+   "interactable": false,
+   "text": "vec.push(2);",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.56167,
+    0.36321,
+    0.58389
+   ],
+   "interactable": false,
+   "text": "assert_eq!(vec.len(), 2);",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.58833,
+    0.34322,
+    0.61056
+   ],
+   "interactable": false,
+   "text": "assert_eq!(vec[0], 1);",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.64167,
+    0.40322,
+    0.66389
+   ],
+   "interactable": false,
+   "text": "assert_eq!(vec.pop(), Some(2));",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.66833,
+    0.36321,
+    0.69056
+   ],
+   "interactable": false,
+   "text": "assert_eq!(vec.len(), 1);",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.72167,
+    0.26989,
+    0.74389
+   ],
+   "interactable": false,
+   "text": "vec[0] = 7;",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.74833,
+    0.34322,
+    0.77056
+   ],
+   "interactable": false,
+   "text": "assert_eq!(vec[0], 7);",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.80167,
+    0.34323,
+    0.82389
+   ],
+   "interactable": false,
+   "text": "vec.extend([1, 2, 3]);",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.855,
+    0.29655,
+    0.87722
+   ],
+   "interactable": false,
+   "text": "for x in &vec {",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.90833,
+    0.2032,
+    0.93056
+   ],
+   "interactable": false,
+   "text": "}",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.19653,
+    0.935,
+    0.39657,
+    0.95722
+   ],
+   "interactable": false,
+   "text": "assert_eq!(vec, [7, 1, 2, 3]);",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.2001,
+    0.12111,
+    0.26571,
+    0.14222
+   ],
+   "interactable": false,
+   "text": "1.0.0 \u00b7 Source",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.2032,
+    0.23889,
+    0.27905,
+    0.25889
+   ],
+   "interactable": false,
+   "text": "A: Allocator,",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.2232,
+    0.88167,
+    0.32988,
+    0.90389
+   ],
+   "interactable": false,
+   "text": "println!(\"{x}\");",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.62108,
+    0.07778,
+    0.6553,
+    0.09889
+   ],
+   "interactable": false,
+   "text": "Search",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.67612,
+    0.07778,
+    0.71693,
+    0.09889
+   ],
+   "interactable": false,
+   "text": "Settings",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.74067,
+    0.07778,
+    0.76419,
+    0.09889
+   ],
+   "interactable": false,
+   "text": "Help",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.78563,
+    0.07778,
+    0.83312,
+    0.09889
+   ],
+   "interactable": false,
+   "text": "Summary",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "icon",
+   "bbox": [
+    0.011111111111111112,
+    0.01888888888888889,
+    0.044444444444444446,
+    0.07222222222222222
+   ],
+   "interactable": true,
+   "caption": "Rust logo",
+   "source": "review"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.1701388888888889,
+    0.12333333333333334,
+    0.196875,
+    0.13833333333333334
+   ],
+   "interactable": false,
+   "text": "Since",
+   "source": "review"
+  }
+ ]
+}

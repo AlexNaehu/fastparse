@@ -1,0 +1,733 @@
+{
+ "image": "screens/web/web_penpot_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Penpot",
+  "url": "https://penpot.app/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Hero, nav links and cookie banner are well labeled, but the Product/Community/Resources dropdown triggers have only text plus separate chevron icons (no control box); image 13 duplicates logo link 0; link 5 text lost a space. Added nav buttons and the text/icons of the app mockup image.",
+   "deleted": 4,
+   "retexted": 1,
+   "added": 21
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.03611,
+    0.01613,
+    0.14045,
+    0.07276
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.43278,
+    0.01778,
+    0.49734,
+    0.07111
+   ],
+   "interactable": true,
+   "text": "Pricing",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.66089,
+    0.01778,
+    0.72166,
+    0.07111
+   ],
+   "interactable": true,
+   "text": "Log In",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.72999,
+    0.01667,
+    0.84359,
+    0.07222
+   ],
+   "interactable": true,
+   "text": "Sign up for free",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.86025,
+    0.01778,
+    0.96389,
+    0.07111
+   ],
+   "interactable": true,
+   "text": "Contact Sales",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.34948,
+    0.16111,
+    0.65052,
+    0.19889
+   ],
+   "interactable": true,
+   "text": "Any agent can design in Penpot. Try our open MCP Server",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.49944,
+    0.17222,
+    0.60074,
+    0.18778
+   ],
+   "interactable": true,
+   "text": "Try our open MCP Server",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.37917,
+    0.56642,
+    0.4952,
+    0.61976
+   ],
+   "interactable": true,
+   "text": "Sign up, it's free",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.50354,
+    0.56531,
+    0.62083,
+    0.62087
+   ],
+   "interactable": true,
+   "text": "Self-host install",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.49256,
+    0.91667,
+    0.56567,
+    0.93778
+   ],
+   "interactable": true,
+   "text": "Cookie Policy",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.61952,
+    0.89056,
+    0.69623,
+    0.93833
+   ],
+   "interactable": true,
+   "text": "Accept all",
+   "source": "dom:button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.7129,
+    0.89056,
+    0.78586,
+    0.93833
+   ],
+   "interactable": true,
+   "text": "Reject all",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.80253,
+    0.89056,
+    0.92708,
+    0.93833
+   ],
+   "interactable": true,
+   "text": "Customize cookies",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "icon",
+   "bbox": [
+    0.62274,
+    0.17111,
+    0.63385,
+    0.18889
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 14,
+   "type": "image",
+   "bbox": [
+    0.06667,
+    0.63865,
+    0.93333,
+    1
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 15,
+   "type": "text",
+   "bbox": [
+    0.07292,
+    0.89,
+    0.59419,
+    0.91111
+   ],
+   "interactable": false,
+   "text": "This website uses first-party and third-party cookies to enhance navigation, analyze traffic, and",
+   "source": "dom:text"
+  },
+  {
+   "id": 16,
+   "type": "text",
+   "bbox": [
+    0.07292,
+    0.91667,
+    0.56863,
+    0.93778
+   ],
+   "interactable": false,
+   "text": "personalize content. You can accept all, reject them, or customize their use. Cookie Policy.",
+   "source": "dom:text"
+  },
+  {
+   "id": 17,
+   "type": "text",
+   "bbox": [
+    0.17101,
+    0.03333,
+    0.21389,
+    0.05444
+   ],
+   "interactable": false,
+   "text": "Product",
+   "source": "dom:text"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.22767,
+    0.21889,
+    0.77232,
+    0.31222
+   ],
+   "interactable": false,
+   "text": "Think and build digital",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.25,
+    0.03333,
+    0.31275,
+    0.05444
+   ],
+   "interactable": false,
+   "text": "Community",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.26419,
+    0.31488,
+    0.73581,
+    0.40821
+   ],
+   "interactable": false,
+   "text": "products. Together.",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.31824,
+    0.45753,
+    0.68176,
+    0.4842
+   ],
+   "interactable": false,
+   "text": "Penpot is the open-source design platform for teams",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.34886,
+    0.03333,
+    0.405,
+    0.05444
+   ],
+   "interactable": false,
+   "text": "Resources",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.36615,
+    0.17222,
+    0.60074,
+    0.18778
+   ],
+   "interactable": false,
+   "text": "Any agent can design in Penpot. Try our open MCP Server",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.38793,
+    0.49087,
+    0.61206,
+    0.51753
+   ],
+   "interactable": false,
+   "text": "that need scalable collaboration.",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.39306,
+    0.58198,
+    0.48132,
+    0.60309
+   ],
+   "interactable": false,
+   "text": "Sign up, it's free",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.44667,
+    0.03333,
+    0.48345,
+    0.05444
+   ],
+   "interactable": false,
+   "text": "Pricing",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.51812,
+    0.58198,
+    0.60625,
+    0.60309
+   ],
+   "interactable": false,
+   "text": "Self-host install",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.63063,
+    0.90389,
+    0.68512,
+    0.925
+   ],
+   "interactable": false,
+   "text": "Accept all",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.67478,
+    0.03333,
+    0.70777,
+    0.05444
+   ],
+   "interactable": false,
+   "text": "Log In",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.72401,
+    0.90389,
+    0.77475,
+    0.925
+   ],
+   "interactable": false,
+   "text": "Reject all",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.74457,
+    0.03333,
+    0.829,
+    0.05444
+   ],
+   "interactable": false,
+   "text": "Sign up for free",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.81364,
+    0.90389,
+    0.91597,
+    0.925
+   ],
+   "interactable": false,
+   "text": "Customize cookies",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.87414,
+    0.03333,
+    0.95,
+    0.05444
+   ],
+   "interactable": false,
+   "text": "Contact Sales",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "button",
+   "bbox": [
+    0.171875,
+    0.03666666666666667,
+    0.22569444444444445,
+    0.050555555555555555
+   ],
+   "interactable": true,
+   "text": "Product",
+   "source": "review"
+  },
+  {
+   "id": 35,
+   "type": "button",
+   "bbox": [
+    0.2503472222222222,
+    0.03666666666666667,
+    0.32430555555555557,
+    0.05388888888888889
+   ],
+   "interactable": true,
+   "text": "Community",
+   "source": "review"
+  },
+  {
+   "id": 36,
+   "type": "button",
+   "bbox": [
+    0.34965277777777776,
+    0.03777777777777778,
+    0.4166666666666667,
+    0.050555555555555555
+   ],
+   "interactable": true,
+   "text": "Resources",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "icon",
+   "bbox": [
+    0.22465277777777778,
+    0.8016666666666666,
+    0.23333333333333334,
+    0.8166666666666667
+   ],
+   "interactable": false,
+   "caption": "library",
+   "source": "review"
+  },
+  {
+   "id": 38,
+   "type": "icon",
+   "bbox": [
+    0.2520833333333333,
+    0.8027777777777778,
+    0.2545138888888889,
+    0.8161111111111111
+   ],
+   "interactable": false,
+   "caption": "more options",
+   "source": "review"
+  },
+  {
+   "id": 39,
+   "type": "icon",
+   "bbox": [
+    0.4496527777777778,
+    0.7916666666666666,
+    0.4722222222222222,
+    0.8277777777777777
+   ],
+   "interactable": false,
+   "caption": "more options",
+   "source": "review"
+  },
+  {
+   "id": 40,
+   "type": "icon",
+   "bbox": [
+    0.81875,
+    0.785,
+    0.8274305555555556,
+    0.7988888888888889
+   ],
+   "interactable": false,
+   "caption": "comments",
+   "source": "review"
+  },
+  {
+   "id": 41,
+   "type": "icon",
+   "bbox": [
+    0.8420138888888888,
+    0.7855555555555556,
+    0.8513888888888889,
+    0.8
+   ],
+   "interactable": false,
+   "caption": "history",
+   "source": "review"
+  },
+  {
+   "id": 42,
+   "type": "icon",
+   "bbox": [
+    0.86875,
+    0.785,
+    0.8756944444444444,
+    0.8
+   ],
+   "interactable": false,
+   "caption": "play prototype",
+   "source": "review"
+  },
+  {
+   "id": 43,
+   "type": "icon",
+   "bbox": [
+    0.1111111111111111,
+    0.9761111111111112,
+    0.11701388888888889,
+    0.9877777777777778
+   ],
+   "interactable": false,
+   "caption": "page",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.1361111111111111,
+    0.795,
+    0.1996527777777778,
+    0.8044444444444444
+   ],
+   "interactable": false,
+   "text": "DESIGN SYSTEM",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.1361111111111111,
+    0.8144444444444444,
+    0.18229166666666666,
+    0.8288888888888889
+   ],
+   "interactable": false,
+   "text": "Music App",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.3326388888888889,
+    0.7994444444444444,
+    0.39131944444444444,
+    0.8172222222222222
+   ],
+   "interactable": false,
+   "text": "Discover",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.5065972222222223,
+    0.7944444444444444,
+    0.6097222222222223,
+    0.8122222222222222
+   ],
+   "interactable": false,
+   "text": "Recommended",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.5059027777777778,
+    0.8216666666666667,
+    0.5972222222222222,
+    0.8427777777777777
+   ],
+   "interactable": false,
+   "text": "for you today",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.7288194444444445,
+    0.7888888888888889,
+    0.7375,
+    0.7966666666666666
+   ],
+   "interactable": false,
+   "text": "JD",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.7663194444444444,
+    0.7866666666666666,
+    0.7864583333333334,
+    0.7961111111111111
+   ],
+   "interactable": false,
+   "text": "100%",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.7295138888888889,
+    0.85,
+    0.7590277777777777,
+    0.8594444444444445
+   ],
+   "interactable": false,
+   "text": "DESIGN",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.7840277777777778,
+    0.8494444444444444,
+    0.8298611111111112,
+    0.8588888888888889
+   ],
+   "interactable": false,
+   "text": "PROTOTYPE",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.8430555555555556,
+    0.85,
+    0.8763888888888889,
+    0.8594444444444445
+   ],
+   "interactable": false,
+   "text": "INSPECT",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.12395833333333334,
+    0.9777777777777777,
+    0.14131944444444444,
+    0.9877777777777778
+   ],
+   "interactable": false,
+   "text": "Page",
+   "source": "review"
+  }
+ ]
+}

@@ -1,0 +1,1908 @@
+{
+ "image": "screens/web/web_vue_docs_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Vue Docs",
+  "url": "https://vuejs.org/guide/introduction.html",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Page body and nav are well labeled, but the top Black Friday banner (button, countdown, close icon and text) is entirely unlabeled; icon-only header controls (translations, GitHub, X, Discord) are typed as text-less button/links with hidden names.",
+   "deleted": 4,
+   "retexted": 0,
+   "added": 17
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.05333,
+    0.07818,
+    0.11444
+   ],
+   "interactable": true,
+   "text": "Vue.js",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.08929,
+    0.05333,
+    0.17959,
+    0.11444
+   ],
+   "interactable": true,
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.50868,
+    0.05333,
+    0.5599,
+    0.11444
+   ],
+   "interactable": true,
+   "text": "Docs",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.5599,
+    0.05333,
+    0.62684,
+    0.11444
+   ],
+   "interactable": true,
+   "text": "Playground",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.62684,
+    0.05333,
+    0.70334,
+    0.11444
+   ],
+   "interactable": true,
+   "text": "Ecosystem",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.70334,
+    0.05333,
+    0.75845,
+    0.11444
+   ],
+   "interactable": true,
+   "text": "About",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.75845,
+    0.05333,
+    0.82222,
+    0.11444
+   ],
+   "interactable": true,
+   "text": "Support",
+   "source": "dom:button"
+  },
+  {
+   "id": 7,
+   "type": "icon",
+   "bbox": [
+    0.87361,
+    0.07167,
+    0.90139,
+    0.09611
+   ],
+   "interactable": true,
+   "caption": "Toggle dark mode",
+   "source": "dom:switch"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.07083,
+    0.14356,
+    0.09306,
+    0.16311
+   ],
+   "interactable": true,
+   "source": "dom:switch"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.15743,
+    0.14556,
+    0.16715,
+    0.16111
+   ],
+   "interactable": true,
+   "text": "?",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.09309,
+    0.35125,
+    0.13985,
+    0.36792
+   ],
+   "interactable": true,
+   "text": "Learn more",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.15235,
+    0.34681,
+    0.18472,
+    0.37257
+   ],
+   "interactable": true,
+   "text": "Got it",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.39,
+    0.18819,
+    0.42111
+   ],
+   "interactable": true,
+   "text": "Template Syntax",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.42111,
+    0.18819,
+    0.45222
+   ],
+   "interactable": true,
+   "text": "Reactivity Fundamentals",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.45222,
+    0.18819,
+    0.48333
+   ],
+   "interactable": true,
+   "text": "Computed Properties",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.48333,
+    0.18819,
+    0.51444
+   ],
+   "interactable": true,
+   "text": "Class and Style Bindings",
+   "source": "dom:a"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.51444,
+    0.18819,
+    0.54556
+   ],
+   "interactable": true,
+   "text": "Conditional Rendering",
+   "source": "dom:a"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.54556,
+    0.18819,
+    0.57667
+   ],
+   "interactable": true,
+   "text": "List Rendering",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.57667,
+    0.18819,
+    0.60778
+   ],
+   "interactable": true,
+   "text": "Event Handling",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.60778,
+    0.18819,
+    0.63889
+   ],
+   "interactable": true,
+   "text": "Form Input Bindings",
+   "source": "dom:a"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.63889,
+    0.18819,
+    0.67
+   ],
+   "interactable": true,
+   "text": "Watchers",
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.67,
+    0.18819,
+    0.70111
+   ],
+   "interactable": true,
+   "text": "Template Refs",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.70111,
+    0.18819,
+    0.73222
+   ],
+   "interactable": true,
+   "text": "Components Basics",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.73222,
+    0.18819,
+    0.76333
+   ],
+   "interactable": true,
+   "text": "Lifecycle Hooks",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.81222,
+    0.18819,
+    0.84333
+   ],
+   "interactable": true,
+   "text": "Registration",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.84333,
+    0.18819,
+    0.87444
+   ],
+   "interactable": true,
+   "text": "Props",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.87444,
+    0.18819,
+    0.90556
+   ],
+   "interactable": true,
+   "text": "Events",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.90556,
+    0.18819,
+    0.93667
+   ],
+   "interactable": true,
+   "text": "Component v-model",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.93667,
+    0.18819,
+    0.96778
+   ],
+   "interactable": true,
+   "text": "Fallthrough Attributes",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.96778,
+    0.18819,
+    0.99889
+   ],
+   "interactable": true,
+   "text": "Slots",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.15556,
+    0.97778,
+    0.18667
+   ],
+   "interactable": true,
+   "text": "What is Vue?",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.18667,
+    0.97778,
+    0.21778
+   ],
+   "interactable": true,
+   "text": "The Progressive Framework",
+   "source": "dom:a"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.21778,
+    0.97778,
+    0.24889
+   ],
+   "interactable": true,
+   "text": "Single-File Components",
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.24889,
+    0.97778,
+    0.28
+   ],
+   "interactable": true,
+   "text": "API Styles",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.28,
+    0.97778,
+    0.31111
+   ],
+   "interactable": true,
+   "text": "Still Got Questions?",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.31111,
+    0.97778,
+    0.34222
+   ],
+   "interactable": true,
+   "text": "Pick Your Learning Path",
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.37889,
+    0.97778,
+    0.40556
+   ],
+   "interactable": true,
+   "text": "SPONSORS",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.41889,
+    0.97778,
+    0.48556
+   ],
+   "interactable": true,
+   "text": "Inquire about Special Sponsorship",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.48778,
+    0.89931,
+    0.54333
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.90035,
+    0.48778,
+    0.97743,
+    0.54333
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.54556,
+    0.89931,
+    0.60111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.90035,
+    0.54556,
+    0.97743,
+    0.60111
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.60333,
+    0.89931,
+    0.65889
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.90035,
+    0.60333,
+    0.97743,
+    0.65889
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.66111,
+    0.89931,
+    0.71667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 45,
+   "type": "link",
+   "bbox": [
+    0.90035,
+    0.66111,
+    0.97743,
+    0.71667
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 46,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.71889,
+    0.89931,
+    0.77444
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 47,
+   "type": "link",
+   "bbox": [
+    0.90035,
+    0.71889,
+    0.97743,
+    0.77444
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 48,
+   "type": "link",
+   "bbox": [
+    0.82222,
+    0.77667,
+    0.89931,
+    0.83222
+   ],
+   "interactable": true,
+   "text": "Become a Sponsor",
+   "source": "dom:a"
+  },
+  {
+   "id": 49,
+   "type": "link",
+   "bbox": [
+    0.83889,
+    0.88667,
+    0.96111,
+    0.99778
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 50,
+   "type": "link",
+   "bbox": [
+    0.61408,
+    0.29688,
+    0.66378,
+    0.31576
+   ],
+   "interactable": true,
+   "text": "Vue 2 EOL",
+   "source": "dom:a"
+  },
+  {
+   "id": 51,
+   "type": "link",
+   "bbox": [
+    0.50375,
+    0.32286,
+    0.57977,
+    0.34175
+   ],
+   "interactable": true,
+   "text": "Migration Guide",
+   "source": "dom:a"
+  },
+  {
+   "id": 52,
+   "type": "link",
+   "bbox": [
+    0.28333,
+    0.40863,
+    0.74444,
+    0.47085
+   ],
+   "interactable": true,
+   "text": "Learn Vue with video tutorials on VueMastery.com",
+   "source": "dom:a"
+  },
+  {
+   "id": 53,
+   "type": "image",
+   "bbox": [
+    0.83021,
+    0.50707,
+    0.89125,
+    0.52405
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 54,
+   "type": "image",
+   "bbox": [
+    0.90833,
+    0.50333,
+    0.96944,
+    0.52778
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 55,
+   "type": "image",
+   "bbox": [
+    0.83021,
+    0.56089,
+    0.89128,
+    0.58578
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 56,
+   "type": "image",
+   "bbox": [
+    0.90833,
+    0.56286,
+    0.9694,
+    0.5838
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 57,
+   "type": "image",
+   "bbox": [
+    0.90833,
+    0.61866,
+    0.96944,
+    0.64356
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 58,
+   "type": "image",
+   "bbox": [
+    0.83021,
+    0.68132,
+    0.89128,
+    0.69644
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 59,
+   "type": "image",
+   "bbox": [
+    0.90833,
+    0.67868,
+    0.96944,
+    0.6991
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 60,
+   "type": "image",
+   "bbox": [
+    0.83021,
+    0.73036,
+    0.89131,
+    0.76295
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 61,
+   "type": "image",
+   "bbox": [
+    0.90833,
+    0.73479,
+    0.9694,
+    0.75852
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 62,
+   "type": "image",
+   "bbox": [
+    0.85486,
+    0.88667,
+    0.94514,
+    0.99778
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 63,
+   "type": "image",
+   "bbox": [
+    0.28333,
+    0.40863,
+    0.35,
+    0.47085
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 64,
+   "type": "icon",
+   "bbox": [
+    0.7191,
+    0.43219,
+    0.73646,
+    0.44729
+   ],
+   "interactable": false,
+   "caption": "Vue Mastery Logo",
+   "source": "dom:img"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.39667,
+    0.09621,
+    0.41444
+   ],
+   "interactable": false,
+   "text": "Template Syntax",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.42778,
+    0.13124,
+    0.44556
+   ],
+   "interactable": false,
+   "text": "Reactivity Fundamentals",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.45889,
+    0.11685,
+    0.47667
+   ],
+   "interactable": false,
+   "text": "Computed Properties",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.49,
+    0.13192,
+    0.50778
+   ],
+   "interactable": false,
+   "text": "Class and Style Bindings",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.52111,
+    0.12074,
+    0.53889
+   ],
+   "interactable": false,
+   "text": "Conditional Rendering",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.55222,
+    0.08609,
+    0.57
+   ],
+   "interactable": false,
+   "text": "List Rendering",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.58333,
+    0.08927,
+    0.60111
+   ],
+   "interactable": false,
+   "text": "Event Handling",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.61444,
+    0.1111,
+    0.63222
+   ],
+   "interactable": false,
+   "text": "Form Input Bindings",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.64556,
+    0.06432,
+    0.66333
+   ],
+   "interactable": false,
+   "text": "Watchers",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.67667,
+    0.08534,
+    0.69444
+   ],
+   "interactable": false,
+   "text": "Template Refs",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.70778,
+    0.11041,
+    0.72556
+   ],
+   "interactable": false,
+   "text": "Components Basics",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.73889,
+    0.09297,
+    0.75667
+   ],
+   "interactable": false,
+   "text": "Lifecycle Hooks",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.78778,
+    0.12145,
+    0.80556
+   ],
+   "interactable": false,
+   "text": "Components In-Depth",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.81889,
+    0.07552,
+    0.83667
+   ],
+   "interactable": false,
+   "text": "Registration",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.85,
+    0.04794,
+    0.86778
+   ],
+   "interactable": false,
+   "text": "Props",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.88111,
+    0.05211,
+    0.89889
+   ],
+   "interactable": false,
+   "text": "Events",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.91222,
+    0.11299,
+    0.93
+   ],
+   "interactable": false,
+   "text": "Component v-model",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.94333,
+    0.11866,
+    0.96111
+   ],
+   "interactable": false,
+   "text": "Fallthrough Attributes",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.97444,
+    0.04434,
+    0.99222
+   ],
+   "interactable": false,
+   "text": "Slots",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.03333,
+    0.14444,
+    0.06579,
+    0.16111
+   ],
+   "interactable": false,
+   "text": "Options",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.04444,
+    0.07333,
+    0.07818,
+    0.09556
+   ],
+   "interactable": false,
+   "text": "Vue.js",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.05903,
+    0.19667,
+    0.16111,
+    0.21333
+   ],
+   "interactable": false,
+   "text": "API style now defaults to",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.05903,
+    0.21799,
+    0.12984,
+    0.23465
+   ],
+   "interactable": false,
+   "text": "Composition API.",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.05903,
+    0.24819,
+    0.1801,
+    0.26486
+   ],
+   "interactable": false,
+   "text": "Some pages contain different",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.05903,
+    0.26951,
+    0.16242,
+    0.28618
+   ],
+   "interactable": false,
+   "text": "content based on the API",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.05903,
+    0.29083,
+    0.17901,
+    0.3075
+   ],
+   "interactable": false,
+   "text": "style chosen. Use this switch",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.05903,
+    0.31215,
+    0.18391,
+    0.32882
+   ],
+   "interactable": false,
+   "text": "to toggle between APIs styles.",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.09309,
+    0.35125,
+    0.13985,
+    0.36792
+   ],
+   "interactable": false,
+   "text": "Learn more",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.09931,
+    0.14444,
+    0.15188,
+    0.16111
+   ],
+   "interactable": false,
+   "text": "Composition",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.11221,
+    0.075,
+    0.14252,
+    0.09278
+   ],
+   "interactable": false,
+   "text": "Search",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.15433,
+    0.075,
+    0.16917,
+    0.09167
+   ],
+   "interactable": false,
+   "text": "\u2318 K",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.15791,
+    0.35125,
+    0.17917,
+    0.36792
+   ],
+   "interactable": false,
+   "text": "Got it",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.16015,
+    0.14556,
+    0.16444,
+    0.16111
+   ],
+   "interactable": false,
+   "text": "?",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.27778,
+    0.12778,
+    0.41712,
+    0.17889
+   ],
+   "interactable": false,
+   "text": "Introduction",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.27778,
+    0.58729,
+    0.37637,
+    0.61951
+   ],
+   "interactable": false,
+   "text": "What is Vue?",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.27778,
+    0.65929,
+    0.7494,
+    0.68151
+   ],
+   "interactable": false,
+   "text": "Vue (pronounced /vju\u02d0/, like view) is a JavaScript framework for building user interfaces.",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.27778,
+    0.6895,
+    0.71906,
+    0.71172
+   ],
+   "interactable": false,
+   "text": "It builds on top of standard HTML, CSS, and JavaScript and provides a declarative,",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.27778,
+    0.7197,
+    0.74908,
+    0.74193
+   ],
+   "interactable": false,
+   "text": "component-based programming model that helps you efficiently develop user interfaces",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.27778,
+    0.74991,
+    0.37523,
+    0.77214
+   ],
+   "interactable": false,
+   "text": "of any complexity.",
+   "source": "dom:text"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.27778,
+    0.80144,
+    0.42035,
+    0.82366
+   ],
+   "interactable": false,
+   "text": "Here is a minimal example:",
+   "source": "dom:text"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.29444,
+    0.8772,
+    0.51018,
+    0.89498
+   ],
+   "interactable": false,
+   "text": "import { createApp, ref } from 'vue'",
+   "source": "dom:text"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.29444,
+    0.92387,
+    0.36037,
+    0.94165
+   ],
+   "interactable": false,
+   "text": "createApp({",
+   "source": "dom:text"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.30642,
+    0.9472,
+    0.36036,
+    0.96498
+   ],
+   "interactable": false,
+   "text": "setup() {",
+   "source": "dom:text"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.30694,
+    0.26132,
+    0.53832,
+    0.28243
+   ],
+   "interactable": false,
+   "text": "You are reading the documentation for Vue 3!",
+   "source": "dom:text"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.3184,
+    0.97054,
+    0.36636,
+    0.98832
+   ],
+   "interactable": false,
+   "text": "return {",
+   "source": "dom:text"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.32083,
+    0.29688,
+    0.66687,
+    0.31576
+   ],
+   "interactable": false,
+   "text": "Vue 2 support has ended on Dec 31, 2023. Learn more about Vue 2 EOL.",
+   "source": "dom:text"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.32083,
+    0.32286,
+    0.58287,
+    0.34175
+   ],
+   "interactable": false,
+   "text": "Upgrading from Vue 2? Check out the Migration Guide.",
+   "source": "dom:text"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.33039,
+    0.99387,
+    0.36635,
+    1
+   ],
+   "interactable": false,
+   "text": "count:",
+   "source": "dom:text"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.36111,
+    0.42974,
+    0.60227,
+    0.44863
+   ],
+   "interactable": false,
+   "text": "Learn Vue with video tutorials on VueMastery.com",
+   "source": "dom:text"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.37235,
+    0.99387,
+    0.40833,
+    1
+   ],
+   "interactable": false,
+   "text": "ref(0)",
+   "source": "dom:text"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.51701,
+    0.07444,
+    0.53906,
+    0.09222
+   ],
+   "interactable": false,
+   "text": "Docs",
+   "source": "dom:text"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.56823,
+    0.07444,
+    0.61851,
+    0.09222
+   ],
+   "interactable": false,
+   "text": "Playground",
+   "source": "dom:text"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.63518,
+    0.07444,
+    0.68251,
+    0.09222
+   ],
+   "interactable": false,
+   "text": "Ecosystem",
+   "source": "dom:text"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.71168,
+    0.07444,
+    0.73762,
+    0.09222
+   ],
+   "interactable": false,
+   "text": "About",
+   "source": "dom:text"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.76679,
+    0.07444,
+    0.80139,
+    0.09222
+   ],
+   "interactable": false,
+   "text": "Support",
+   "source": "dom:text"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.82222,
+    0.13,
+    0.87892,
+    0.14556
+   ],
+   "interactable": false,
+   "text": "ON THIS PAGE",
+   "source": "dom:text"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.82222,
+    0.16222,
+    0.88041,
+    0.18
+   ],
+   "interactable": false,
+   "text": "What is Vue?",
+   "source": "dom:text"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.82222,
+    0.19333,
+    0.94653,
+    0.21111
+   ],
+   "interactable": false,
+   "text": "The Progressive Framework",
+   "source": "dom:text"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.82222,
+    0.22444,
+    0.92887,
+    0.24222
+   ],
+   "interactable": false,
+   "text": "Single-File Components",
+   "source": "dom:text"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.82222,
+    0.25556,
+    0.86743,
+    0.27333
+   ],
+   "interactable": false,
+   "text": "API Styles",
+   "source": "dom:text"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.82222,
+    0.28667,
+    0.9092,
+    0.30444
+   ],
+   "interactable": false,
+   "text": "Still Got Questions?",
+   "source": "dom:text"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.82222,
+    0.31778,
+    0.92818,
+    0.33556
+   ],
+   "interactable": false,
+   "text": "Pick Your Learning Path",
+   "source": "dom:text"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.82222,
+    0.38444,
+    0.86701,
+    0.4
+   ],
+   "interactable": false,
+   "text": "SPONSORS",
+   "source": "dom:text"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.8255,
+    0.79667,
+    0.89602,
+    0.81222
+   ],
+   "interactable": false,
+   "text": "Become a Sponsor",
+   "source": "dom:text"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.83598,
+    0.44444,
+    0.96401,
+    0.46
+   ],
+   "interactable": false,
+   "text": "Inquire about Special Sponsorship",
+   "source": "dom:text"
+  },
+  {
+   "id": 130,
+   "type": "button",
+   "bbox": [
+    0.5805555555555556,
+    0.008888888888888889,
+    0.6770833333333334,
+    0.044444444444444446
+   ],
+   "interactable": true,
+   "text": "Get Certified",
+   "source": "review"
+  },
+  {
+   "id": 131,
+   "type": "icon",
+   "bbox": [
+    0.98125,
+    0.021666666666666667,
+    0.9892361111111111,
+    0.034444444444444444
+   ],
+   "interactable": true,
+   "caption": "close banner",
+   "source": "review"
+  },
+  {
+   "id": 132,
+   "type": "icon",
+   "bbox": [
+    0.8399305555555555,
+    0.07666666666666666,
+    0.8503472222222223,
+    0.09222222222222222
+   ],
+   "interactable": true,
+   "caption": "translations",
+   "source": "review"
+  },
+  {
+   "id": 133,
+   "type": "icon",
+   "bbox": [
+    0.9152777777777777,
+    0.07333333333333333,
+    0.9291666666666667,
+    0.09555555555555556
+   ],
+   "interactable": true,
+   "caption": "GitHub",
+   "source": "review"
+  },
+  {
+   "id": 134,
+   "type": "icon",
+   "bbox": [
+    0.9409722222222222,
+    0.075,
+    0.9534722222222223,
+    0.09388888888888888
+   ],
+   "interactable": true,
+   "caption": "X (Twitter)",
+   "source": "review"
+  },
+  {
+   "id": 135,
+   "type": "icon",
+   "bbox": [
+    0.9659722222222222,
+    0.07333333333333333,
+    0.9784722222222222,
+    0.09555555555555556
+   ],
+   "interactable": true,
+   "caption": "Discord",
+   "source": "review"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.5993055555555555,
+    0.02,
+    0.6583333333333333,
+    0.03277777777777778
+   ],
+   "interactable": false,
+   "text": "Get Certified",
+   "source": "review"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.3107638888888889,
+    0.008333333333333333,
+    0.5611111111111111,
+    0.02722222222222222
+   ],
+   "interactable": false,
+   "text": "Official Vue.js Certification UP TO 60% OFF",
+   "source": "review"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.3458333333333333,
+    0.03277777777777778,
+    0.5263888888888889,
+    0.04666666666666667
+   ],
+   "interactable": false,
+   "text": "+ FREE VIP AI Harness Engineering workshop",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.221875,
+    0.012222222222222223,
+    0.290625,
+    0.02388888888888889
+   ],
+   "interactable": false,
+   "text": "BLACK FRIDAY",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.2298611111111111,
+    0.028888888888888888,
+    0.2826388888888889,
+    0.04055555555555555
+   ],
+   "interactable": false,
+   "text": "EXCLUSIVE",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.696875,
+    0.02277777777777778,
+    0.7375,
+    0.03111111111111111
+   ],
+   "interactable": false,
+   "text": "EXTENDED",
+   "source": "review"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.7552083333333334,
+    0.020555555555555556,
+    0.8079861111111111,
+    0.03277777777777778
+   ],
+   "interactable": false,
+   "text": "06 H : 52 M",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "icon",
+   "bbox": [
+    0.18194444444444444,
+    0.01,
+    0.20173611111111112,
+    0.042222222222222223
+   ],
+   "interactable": false,
+   "caption": "Vue logo",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "icon",
+   "bbox": [
+    0.043055555555555555,
+    0.19555555555555557,
+    0.05277777777777778,
+    0.21055555555555555
+   ],
+   "interactable": false,
+   "caption": "info",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "icon",
+   "bbox": [
+    0.28958333333333336,
+    0.2633333333333333,
+    0.3,
+    0.27944444444444444
+   ],
+   "interactable": false,
+   "caption": "info",
+   "source": "review"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.7416666666666667,
+    0.8688888888888889,
+    0.7482638888888888,
+    0.8816666666666667
+   ],
+   "interactable": false,
+   "text": "js",
+   "source": "review"
+  }
+ ]
+}

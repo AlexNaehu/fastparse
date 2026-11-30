@@ -1,0 +1,370 @@
+{
+ "image": "screens/web/web_cdc_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "CDC",
+  "url": "https://www.cdc.gov/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Header, nav, hero and carousel tab links are accurate. The carousel control 11 is an icon-only button showing a play glyph (labeled as a text button 'Pause carousel'), and the US flag icon 12 has no caption.",
+   "deleted": 2,
+   "retexted": 0,
+   "added": 2
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.28186,
+    0.01,
+    0.37679,
+    0.02889
+   ],
+   "interactable": true,
+   "text": "Here's how you know",
+   "source": "dom:button"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.91361,
+    0.01,
+    0.94583,
+    0.02889
+   ],
+   "interactable": true,
+   "text": "Espa\u00f1ol",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.05104,
+    0.05122,
+    0.21201,
+    0.12372
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.5696,
+    0.07191,
+    0.67627,
+    0.13413
+   ],
+   "interactable": true,
+   "text": "HEALTH TOPICS",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.68321,
+    0.07191,
+    0.76695,
+    0.13413
+   ],
+   "interactable": true,
+   "text": "OUTBREAKS",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.77389,
+    0.07191,
+    0.86127,
+    0.13413
+   ],
+   "interactable": true,
+   "text": "ABOUT CDC",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.86822,
+    0.07191,
+    0.94896,
+    0.13413
+   ],
+   "interactable": true,
+   "text": "SEARCH",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.58576,
+    0.43802,
+    0.67979,
+    0.48531
+   ],
+   "interactable": true,
+   "text": "Learn More",
+   "source": "dom:a"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.10893,
+    0.79097,
+    0.29846,
+    0.82512
+   ],
+   "interactable": true,
+   "text": "Ebola Situation Summary",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.42296,
+    0.79097,
+    0.57702,
+    0.82512
+   ],
+   "interactable": true,
+   "text": "Steps to Food Safety",
+   "source": "dom:a"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.68827,
+    0.79097,
+    0.90431,
+    0.82512
+   ],
+   "interactable": true,
+   "text": "What To Do If You Get the Flu",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "image",
+   "bbox": [
+    0.05104,
+    0.05747,
+    0.21201,
+    0.11747
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 12,
+   "type": "text",
+   "bbox": [
+    0.06757,
+    0.01,
+    0.36723,
+    0.02889
+   ],
+   "interactable": false,
+   "text": "An official website of the United States government. Here's how you know",
+   "source": "dom:text"
+  },
+  {
+   "id": 13,
+   "type": "text",
+   "bbox": [
+    0.10893,
+    0.78986,
+    0.29846,
+    0.82431
+   ],
+   "interactable": false,
+   "text": "Ebola Situation Summary",
+   "source": "dom:text"
+  },
+  {
+   "id": 14,
+   "type": "text",
+   "bbox": [
+    0.11007,
+    0.94917,
+    0.30212,
+    1
+   ],
+   "interactable": false,
+   "text": "Featured Topics",
+   "source": "dom:text"
+  },
+  {
+   "id": 15,
+   "type": "text",
+   "bbox": [
+    0.42296,
+    0.78986,
+    0.57702,
+    0.82431
+   ],
+   "interactable": false,
+   "text": "Steps to Food Safety",
+   "source": "dom:text"
+  },
+  {
+   "id": 16,
+   "type": "text",
+   "bbox": [
+    0.57585,
+    0.09024,
+    0.67002,
+    0.11802
+   ],
+   "interactable": false,
+   "text": "HEALTH TOPICS",
+   "source": "dom:text"
+  },
+  {
+   "id": 17,
+   "type": "text",
+   "bbox": [
+    0.58576,
+    0.26524,
+    0.82956,
+    0.33969
+   ],
+   "interactable": false,
+   "text": "Ebola Situation",
+   "source": "dom:text"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.58576,
+    0.34524,
+    0.74666,
+    0.41969
+   ],
+   "interactable": false,
+   "text": "Summary",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.59965,
+    0.44885,
+    0.65609,
+    0.4733
+   ],
+   "interactable": false,
+   "text": "Learn More",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.68827,
+    0.78986,
+    0.90431,
+    0.82431
+   ],
+   "interactable": false,
+   "text": "What To Do If You Get the Flu",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.68946,
+    0.09024,
+    0.7607,
+    0.11802
+   ],
+   "interactable": false,
+   "text": "OUTBREAKS",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.78014,
+    0.09024,
+    0.85502,
+    0.11802
+   ],
+   "interactable": false,
+   "text": "ABOUT CDC",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.89357,
+    0.09024,
+    0.94271,
+    0.11802
+   ],
+   "interactable": false,
+   "text": "SEARCH",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.91361,
+    0.01,
+    0.94583,
+    0.02889
+   ],
+   "interactable": false,
+   "text": "Espa\u00f1ol",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "icon",
+   "bbox": [
+    0.9114583333333334,
+    0.7094444444444444,
+    0.9288194444444444,
+    0.7366666666666667
+   ],
+   "interactable": true,
+   "caption": "play carousel",
+   "source": "review"
+  },
+  {
+   "id": 26,
+   "type": "icon",
+   "bbox": [
+    0.05416666666666667,
+    0.014444444444444444,
+    0.06527777777777778,
+    0.02666666666666667
+   ],
+   "interactable": false,
+   "caption": "US flag",
+   "source": "review"
+  }
+ ]
+}

@@ -21,6 +21,7 @@ import datetime as dt
 import json
 import os
 import platform
+import re
 import subprocess
 import sys
 from collections import defaultdict
@@ -99,6 +100,9 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--annotate", action="store_true", help="also time OmniParser's set-of-marks overlay")
     ap.add_argument("--out", type=Path, default=paths.RESULTS)
     ap.add_argument("--save-parses", action="store_true", help="write every parse to <run>/parses/")
+    ap.add_argument("--finder", default=None, help="swap the pipeline's OCR for SplitOCR with this text finder "
+                    "(fastparse/components/ocr_parts.py), e.g. craft:canvas_size=1280")
+    ap.add_argument("--reader", default=None, help="text reader for SplitOCR, e.g. easyocr:qnnpack=True")
     args = ap.parse_args(argv)
 
     import torch
@@ -116,13 +120,21 @@ def main(argv: list[str] | None = None) -> None:
         sys.exit(f"no screenshots in split {args.split!r} of {args.manifest}")
     print(f"[eval] {args.pipeline} on {args.device}: {len(samples)} screenshots ({args.split}), tasks={sorted(tasks)}")
     pipe = build_pipeline(args.pipeline, device=args.device, annotate=args.annotate)
+    if args.finder or args.reader:  # unset half defaults to the baseline's
+        from fastparse.components.ocr_parts import SplitOCR, build_finder, build_reader
+
+        pipe.ocr = SplitOCR(build_finder(args.finder or "craft", args.device),
+                            build_reader(args.reader or "easyocr", args.device))
+        print(f"[eval] OCR replaced with {pipe.ocr.name}")
 
     repeats = args.repeats if "speed" in tasks else 1
     first = samples[0].load_image()
     for _ in range(args.warmup if "speed" in tasks else 0):
         pipe.parse(first)
 
-    run_name = f"{args.pipeline}_{args.device}_{dt.datetime.now():%Y%m%d-%H%M%S}"
+    tag = args.pipeline + (f"+ocr={re.sub(r'[^A-Za-z0-9_.=+-]+', '_', pipe.ocr.name)}"
+                           if args.finder or args.reader else "")
+    run_name = f"{tag}_{args.device}_{dt.datetime.now():%Y%m%d-%H%M%S}"
     per_image, parses = [], {}
     for i, s in enumerate(samples):
         img = s.load_image()

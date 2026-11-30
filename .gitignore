@@ -13,6 +13,9 @@ data/screens/*
 !data/screens/omniparser_samples/
 data/sequences/
 results/**/parses/
+results/ocr_cache/
 *.log
 .ipynb_checkpoints/
 .env
+# huggingface_hub download metadata (scripts/fetch_weights.py --screens)
+/.cache/

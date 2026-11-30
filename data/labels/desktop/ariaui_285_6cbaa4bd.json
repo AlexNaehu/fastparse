@@ -1,0 +1,1090 @@
+{
+ "image": "screens/desktop/ariaui_285_6cbaa4bd.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Firefox",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "Aria-UI/Aria-UI_Data",
+  "file": "285_6cbaa4bd-9417-421d-a680-efc6cbb328fc.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "Firefox new tab with the app menu open. Same hidden-terminal leak (ids 0-5, 27-29 incl. stray 'Home'); 'Personalize new tab' is covered by the menu, hover-only tile '...' buttons are invisible, menu/link tile pairs are duplicates, 'Zoom' text box is 4x too wide, and the search field is labeled a button. App-menu item text lines, shortcuts, tab, back/forward, Activities, clock are missing.",
+   "deleted": 23,
+   "retexted": 0,
+   "added": 39
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.9546875,
+    0.10740740740740741,
+    0.9869791666666666,
+    0.13148148148148148
+   ],
+   "interactable": true,
+   "caption": "Sign In",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 1,
+   "type": "text",
+   "bbox": [
+    0.9609375,
+    0.11296296296296296,
+    0.9807291666666667,
+    0.1259259259259259
+   ],
+   "interactable": false,
+   "text": "Sign In",
+   "source": "atspi:label"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.14166666666666666,
+    0.9911458333333333,
+    0.17222222222222222
+   ],
+   "interactable": true,
+   "caption": "New tab",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.17222222222222222,
+    0.9911458333333333,
+    0.20277777777777778
+   ],
+   "interactable": true,
+   "caption": "New window",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.20277777777777778,
+    0.9911458333333333,
+    0.23333333333333334
+   ],
+   "interactable": true,
+   "caption": "New private window",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.24166666666666667,
+    0.9911458333333333,
+    0.2722222222222222
+   ],
+   "interactable": true,
+   "caption": "Bookmarks",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.2722222222222222,
+    0.9911458333333333,
+    0.30277777777777776
+   ],
+   "interactable": true,
+   "caption": "History",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.30277777777777776,
+    0.9911458333333333,
+    0.3333333333333333
+   ],
+   "interactable": true,
+   "caption": "Downloads",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.3333333333333333,
+    0.9911458333333333,
+    0.3638888888888889
+   ],
+   "interactable": true,
+   "caption": "Passwords",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.3638888888888889,
+    0.9911458333333333,
+    0.39444444444444443
+   ],
+   "interactable": true,
+   "caption": "Add-ons and themes",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.4027777777777778,
+    0.9911458333333333,
+    0.43333333333333335
+   ],
+   "interactable": true,
+   "caption": "Print\u2026",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.43333333333333335,
+    0.9911458333333333,
+    0.4638888888888889
+   ],
+   "interactable": true,
+   "caption": "Save page as\u2026",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.4638888888888889,
+    0.9911458333333333,
+    0.49444444444444446
+   ],
+   "interactable": true,
+   "caption": "Find in page\u2026",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.9208333333333333,
+    0.5296296296296297,
+    0.9333333333333333,
+    0.5518518518518518
+   ],
+   "interactable": true,
+   "caption": "Zoom out",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.9609375,
+    0.5296296296296297,
+    0.9734375,
+    0.5518518518518518
+   ],
+   "interactable": true,
+   "caption": "Zoom in",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.9744791666666667,
+    0.5296296296296297,
+    0.9869791666666666,
+    0.5518518518518518
+   ],
+   "interactable": true,
+   "caption": "Full screen",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.5638888888888889,
+    0.9911458333333333,
+    0.5944444444444444
+   ],
+   "interactable": true,
+   "caption": "Settings",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 17,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.5944444444444444,
+    0.9911458333333333,
+    0.625
+   ],
+   "interactable": true,
+   "caption": "More tools",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 18,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.6555555555555556,
+    0.9911458333333333,
+    0.6861111111111111
+   ],
+   "interactable": true,
+   "caption": "Help",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 19,
+   "type": "button",
+   "bbox": [
+    0.8276041666666667,
+    0.6944444444444444,
+    0.9911458333333333,
+    0.725
+   ],
+   "interactable": true,
+   "caption": "Quit",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 20,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.025,
+    0.020833333333333332,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Firefox View",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 21,
+   "type": "button",
+   "bbox": [
+    0.140625,
+    0.025,
+    0.16145833333333334,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Open a new tab (Ctrl+T)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 22,
+   "type": "button",
+   "bbox": [
+    0.9052083333333333,
+    0.025,
+    0.9260416666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "List all tabs",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.946875,
+    0.025,
+    0.9645833333333333,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Minimize",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.9645833333333333,
+    0.025,
+    0.9822916666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Restore Down",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 25,
+   "type": "button",
+   "bbox": [
+    0.9822916666666667,
+    0.025,
+    1.0,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 26,
+   "type": "button",
+   "bbox": [
+    0.040625,
+    0.06574074074074074,
+    0.059375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Reload",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.12135416666666667,
+    0.0712962962962963,
+    0.1421875,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "View site information",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 28,
+   "type": "input",
+   "bbox": [
+    0.14427083333333332,
+    0.0712962962962963,
+    0.8598958333333333,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "Search with Google or enter address",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.921875,
+    0.06574074074074074,
+    0.940625,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Save to Pocket",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.940625,
+    0.06574074074074074,
+    0.959375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Account",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.959375,
+    0.06574074074074074,
+    0.978125,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Extensions",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 32,
+   "type": "button",
+   "bbox": [
+    0.978125,
+    0.06574074074074074,
+    1.0,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Firefox",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 33,
+   "type": "button",
+   "bbox": [
+    0.004166666666666667,
+    0.10462962962962963,
+    0.09010416666666667,
+    0.12777777777777777
+   ],
+   "interactable": true,
+   "caption": "Import bookmarks\u2026",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 34,
+   "type": "button",
+   "bbox": [
+    0.0921875,
+    0.10462962962962963,
+    0.1609375,
+    0.12777777777777777
+   ],
+   "interactable": true,
+   "caption": "Getting Started",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.25,
+    0.5981481481481481,
+    0.3125,
+    0.7324074074074074
+   ],
+   "interactable": true,
+   "text": "YouTube",
+   "source": "atspi:link"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.3125,
+    0.5981481481481481,
+    0.375,
+    0.7324074074074074
+   ],
+   "interactable": true,
+   "text": "Facebook",
+   "source": "atspi:link"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.375,
+    0.5981481481481481,
+    0.4375,
+    0.7324074074074074
+   ],
+   "interactable": true,
+   "text": "Wikipedia",
+   "source": "atspi:link"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.4375,
+    0.5981481481481481,
+    0.5,
+    0.7324074074074074
+   ],
+   "interactable": true,
+   "text": "Reddit",
+   "source": "atspi:link"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.5,
+    0.5981481481481481,
+    0.5625,
+    0.7324074074074074
+   ],
+   "interactable": true,
+   "text": "Twitter",
+   "source": "atspi:link"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.5625,
+    0.5981481481481481,
+    0.625,
+    0.7324074074074074
+   ],
+   "interactable": true,
+   "text": "Add Shortcut",
+   "source": "atspi:link"
+  },
+  {
+   "id": 41,
+   "type": "menu",
+   "bbox": [
+    0.0515625,
+    0.0,
+    0.15364583333333334,
+    0.025
+   ],
+   "interactable": true,
+   "text": "Firefox Web Browser",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 42,
+   "type": "menu",
+   "bbox": [
+    0.9447916666666667,
+    0.0,
+    1.0,
+    0.025
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 43,
+   "type": "button",
+   "bbox": [
+    0.024479166666666666,
+    0.028703703703703703,
+    0.13958333333333334,
+    0.062037037037037036
+   ],
+   "interactable": true,
+   "text": "New Tab",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "icon",
+   "bbox": [
+    0.12916666666666668,
+    0.041666666666666664,
+    0.13333333333333333,
+    0.049074074074074076
+   ],
+   "interactable": true,
+   "caption": "close tab",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "icon",
+   "bbox": [
+    0.008854166666666666,
+    0.0787037037037037,
+    0.016145833333333335,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "back",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "icon",
+   "bbox": [
+    0.027604166666666666,
+    0.0787037037037037,
+    0.034895833333333334,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "forward",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "input",
+   "bbox": [
+    0.31354166666666666,
+    0.5212962962962963,
+    0.6864583333333333,
+    0.5537037037037037
+   ],
+   "interactable": true,
+   "text": "Search with Google or enter address",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "button",
+   "bbox": [
+    0.009375,
+    0.007407407407407408,
+    0.041666666666666664,
+    0.017592592592592594
+   ],
+   "interactable": true,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "button",
+   "bbox": [
+    0.47760416666666666,
+    0.004629629629629629,
+    0.5390625,
+    0.019444444444444445
+   ],
+   "interactable": true,
+   "text": "Nov 15 02:43",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.8317708333333333,
+    0.11388888888888889,
+    0.9,
+    0.12777777777777777
+   ],
+   "interactable": false,
+   "text": "Sync and save data",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.15092592592592594,
+    0.8609375,
+    0.16203703703703703
+   ],
+   "interactable": false,
+   "text": "New tab",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.1814814814814815,
+    0.8765625,
+    0.1925925925925926
+   ],
+   "interactable": false,
+   "text": "New window",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.21203703703703702,
+    0.903125,
+    0.22592592592592592
+   ],
+   "interactable": false,
+   "text": "New private window",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.25092592592592594,
+    0.8708333333333333,
+    0.262037037037037
+   ],
+   "interactable": false,
+   "text": "Bookmarks",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.2824074074074074,
+    0.8572916666666667,
+    0.2953703703703704
+   ],
+   "interactable": false,
+   "text": "History",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.31203703703703706,
+    0.8703125,
+    0.32314814814814813
+   ],
+   "interactable": false,
+   "text": "Downloads",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.3425925925925926,
+    0.8682291666666667,
+    0.3537037037037037
+   ],
+   "interactable": false,
+   "text": "Passwords",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.8317708333333333,
+    0.3731481481481482,
+    0.9026041666666667,
+    0.38425925925925924
+   ],
+   "interactable": false,
+   "text": "Add-ons and themes",
+   "source": "review"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.412962962962963,
+    0.85625,
+    0.42314814814814816
+   ],
+   "interactable": false,
+   "text": "Print\u2026",
+   "source": "review"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.8317708333333333,
+    0.4444444444444444,
+    0.8828125,
+    0.4564814814814815
+   ],
+   "interactable": false,
+   "text": "Save page as\u2026",
+   "source": "review"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.47314814814814815,
+    0.8807291666666667,
+    0.48703703703703705
+   ],
+   "interactable": false,
+   "text": "Find in page\u2026",
+   "source": "review"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.8317708333333333,
+    0.5037037037037037,
+    0.8901041666666667,
+    0.5175925925925926
+   ],
+   "interactable": false,
+   "text": "Translate page\u2026",
+   "source": "review"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.8317708333333333,
+    0.5361111111111111,
+    0.8515625,
+    0.5453703703703704
+   ],
+   "interactable": false,
+   "text": "Zoom",
+   "source": "review"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.9380208333333333,
+    0.5361111111111111,
+    0.9567708333333333,
+    0.5453703703703704
+   ],
+   "interactable": false,
+   "text": "100%",
+   "source": "review"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.8317708333333333,
+    0.5740740740740741,
+    0.8604166666666667,
+    0.587037037037037
+   ],
+   "interactable": false,
+   "text": "Settings",
+   "source": "review"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.8317708333333333,
+    0.6037037037037037,
+    0.8692708333333333,
+    0.6148148148148148
+   ],
+   "interactable": false,
+   "text": "More tools",
+   "source": "review"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.6342592592592593,
+    0.8963541666666667,
+    0.6481481481481481
+   ],
+   "interactable": false,
+   "text": "Report broken site",
+   "source": "review"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.8322916666666667,
+    0.6648148148148149,
+    0.8479166666666667,
+    0.6787037037037037
+   ],
+   "interactable": false,
+   "text": "Help",
+   "source": "review"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.8317708333333333,
+    0.7046296296296296,
+    0.8473958333333333,
+    0.7175925925925926
+   ],
+   "interactable": false,
+   "text": "Quit",
+   "source": "review"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.26614583333333336,
+    0.7,
+    0.29635416666666664,
+    0.7111111111111111
+   ],
+   "interactable": false,
+   "text": "YouTube",
+   "source": "review"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.32760416666666664,
+    0.7,
+    0.36041666666666666,
+    0.7111111111111111
+   ],
+   "interactable": false,
+   "text": "Facebook",
+   "source": "review"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.3890625,
+    0.7,
+    0.42291666666666666,
+    0.7138888888888889
+   ],
+   "interactable": false,
+   "text": "Wikipedia",
+   "source": "review"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.4578125,
+    0.7,
+    0.48020833333333335,
+    0.7111111111111111
+   ],
+   "interactable": false,
+   "text": "Reddit",
+   "source": "review"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.51875,
+    0.700925925925926,
+    0.54375,
+    0.7111111111111111
+   ],
+   "interactable": false,
+   "text": "Twitter",
+   "source": "review"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.5708333333333333,
+    0.7,
+    0.6166666666666667,
+    0.7111111111111111
+   ],
+   "interactable": false,
+   "text": "Add Shortcut",
+   "source": "review"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.965625,
+    0.15092592592592594,
+    0.9869791666666666,
+    0.16203703703703703
+   ],
+   "interactable": false,
+   "text": "Ctrl+T",
+   "source": "review"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.9645833333333333,
+    0.1814814814814815,
+    0.9864583333333333,
+    0.1925925925925926
+   ],
+   "interactable": false,
+   "text": "Ctrl+N",
+   "source": "review"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.9447916666666667,
+    0.21203703703703702,
+    0.9869791666666666,
+    0.22314814814814815
+   ],
+   "interactable": false,
+   "text": "Ctrl+Shift+P",
+   "source": "review"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.9447916666666667,
+    0.31203703703703706,
+    0.9869791666666666,
+    0.32314814814814813
+   ],
+   "interactable": false,
+   "text": "Ctrl+Shift+Y",
+   "source": "review"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.9442708333333333,
+    0.3731481481481482,
+    0.9869791666666666,
+    0.38425925925925924
+   ],
+   "interactable": false,
+   "text": "Ctrl+Shift+A",
+   "source": "review"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.9640625,
+    0.7037037037037037,
+    0.9869791666666666,
+    0.7175925925925926
+   ],
+   "interactable": false,
+   "text": "Ctrl+Q",
+   "source": "review"
+  }
+ ]
+}

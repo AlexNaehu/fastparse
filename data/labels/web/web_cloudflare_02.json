@@ -1,0 +1,1254 @@
+{
+ "image": "screens/web/web_cloudflare_02.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "Cloudflare",
+  "url": "https://developers.cloudflare.com/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Mostly accurate. The 'Select your preferred CLI' caption is labeled as an image, image 45 duplicates the Wrangler toggle button (which has no text), and the 'CF' toggle option is labeled as an icon instead of a text button; search button lacks text.",
+   "deleted": 3,
+   "retexted": 2,
+   "added": 4
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.01667,
+    0.02,
+    0.18819,
+    0.04222
+   ],
+   "interactable": true,
+   "text": "DOCS",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.21944,
+    0.01583,
+    0.27044,
+    0.04639
+   ],
+   "interactable": true,
+   "text": "Directory",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.27322,
+    0.01583,
+    0.29899,
+    0.04639
+   ],
+   "interactable": true,
+   "text": "API",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.30177,
+    0.01583,
+    0.33631,
+    0.04639
+   ],
+   "interactable": true,
+   "text": "SDKs",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.33908,
+    0.01583,
+    0.39703,
+    0.04639
+   ],
+   "interactable": true,
+   "text": "Changelog",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.75403,
+    0.01111,
+    0.85991,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "icon",
+   "bbox": [
+    0.86546,
+    0.01111,
+    0.89046,
+    0.05111
+   ],
+   "interactable": true,
+   "caption": "GitHub",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "icon",
+   "bbox": [
+    0.89602,
+    0.01333,
+    0.91824,
+    0.04889
+   ],
+   "interactable": true,
+   "caption": "Theme: system. Activate to switch to light.",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.93838,
+    0.01111,
+    0.98333,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Log in",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "input",
+   "bbox": [
+    0.01111,
+    0.08556,
+    0.19653,
+    0.12333
+   ],
+   "interactable": true,
+   "text": "Filter sidebar",
+   "source": "dom:input"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.01111,
+    0.18556,
+    0.19653,
+    0.22111
+   ],
+   "interactable": true,
+   "text": "Overview",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.01111,
+    0.22333,
+    0.19653,
+    0.25889
+   ],
+   "interactable": true,
+   "text": "API",
+   "source": "dom:a"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.01111,
+    0.26111,
+    0.19653,
+    0.29667
+   ],
+   "interactable": true,
+   "text": "Agent Setup",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.01111,
+    0.29889,
+    0.19653,
+    0.33444
+   ],
+   "interactable": true,
+   "text": "Directory",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.01111,
+    0.33667,
+    0.19653,
+    0.37222
+   ],
+   "interactable": true,
+   "text": "Changelog",
+   "source": "dom:a"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.37444,
+    0.19653,
+    0.41
+   ],
+   "interactable": true,
+   "text": "Resources",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.41222,
+    0.19653,
+    0.44778
+   ],
+   "interactable": true,
+   "text": "API & IaC",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.01111,
+    0.45,
+    0.19653,
+    0.48556
+   ],
+   "interactable": true,
+   "text": "Support",
+   "source": "dom:a"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.01111,
+    0.54111,
+    0.19653,
+    0.57667
+   ],
+   "interactable": true,
+   "text": "Cloudflare CLI",
+   "source": "dom:a"
+  },
+  {
+   "id": 19,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.63222,
+    0.19653,
+    0.66778
+   ],
+   "interactable": true,
+   "text": "Compute",
+   "source": "dom:button"
+  },
+  {
+   "id": 20,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.67,
+    0.19653,
+    0.70556
+   ],
+   "interactable": true,
+   "text": "AI",
+   "source": "dom:button"
+  },
+  {
+   "id": 21,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.70778,
+    0.19653,
+    0.74333
+   ],
+   "interactable": true,
+   "text": "Storage & Database",
+   "source": "dom:button"
+  },
+  {
+   "id": 22,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.74556,
+    0.19653,
+    0.78111
+   ],
+   "interactable": true,
+   "text": "Media",
+   "source": "dom:button"
+  },
+  {
+   "id": 23,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.83667,
+    0.19653,
+    0.87222
+   ],
+   "interactable": true,
+   "text": "Application Security",
+   "source": "dom:button"
+  },
+  {
+   "id": 24,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.87444,
+    0.19653,
+    0.91
+   ],
+   "interactable": true,
+   "text": "Cloudflare One",
+   "source": "dom:button"
+  },
+  {
+   "id": 25,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.91222,
+    0.19653,
+    0.94778
+   ],
+   "interactable": true,
+   "text": "Domains & DNS",
+   "source": "dom:button"
+  },
+  {
+   "id": 26,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.95,
+    0.19653,
+    0.98556
+   ],
+   "interactable": true,
+   "text": "Networking",
+   "source": "dom:button"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.01111,
+    0.98778,
+    0.19653,
+    1
+   ],
+   "interactable": true,
+   "text": "Monetize",
+   "source": "dom:button"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.24833,
+    0.34076,
+    0.3224,
+    0.38521
+   ],
+   "interactable": true,
+   "text": "Get started",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "button",
+   "bbox": [
+    0.33073,
+    0.34076,
+    0.49077,
+    0.38521
+   ],
+   "interactable": true,
+   "text": "Copy prompt",
+   "source": "dom:button"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.87788,
+    0.52076,
+    0.92537,
+    0.54521
+   ],
+   "interactable": true,
+   "text": "Wrangler",
+   "source": "dom:button"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.24902,
+    0.59299,
+    0.31924,
+    0.64187
+   ],
+   "interactable": true,
+   "text": "Compute",
+   "source": "dom:tab"
+  },
+  {
+   "id": 32,
+   "type": "button",
+   "bbox": [
+    0.31924,
+    0.59299,
+    0.35706,
+    0.64187
+   ],
+   "interactable": true,
+   "text": "AI",
+   "source": "dom:tab"
+  },
+  {
+   "id": 33,
+   "type": "button",
+   "bbox": [
+    0.35706,
+    0.59299,
+    0.48078,
+    0.64187
+   ],
+   "interactable": true,
+   "text": "Storage & Databases",
+   "source": "dom:tab"
+  },
+  {
+   "id": 34,
+   "type": "button",
+   "bbox": [
+    0.48078,
+    0.59299,
+    0.53664,
+    0.64187
+   ],
+   "interactable": true,
+   "text": "Media",
+   "source": "dom:tab"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.715,
+    0.81743,
+    0.74277,
+    0.86854
+   ],
+   "interactable": true,
+   "caption": "Copy to clipboard",
+   "source": "dom:button"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.27125,
+    0.89632,
+    0.41224,
+    0.93632
+   ],
+   "interactable": true,
+   "text": "Create your first Worker",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.42891,
+    0.90632,
+    0.46722,
+    0.92854
+   ],
+   "interactable": true,
+   "text": "Workers",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.47836,
+    0.90632,
+    0.52829,
+    0.92854
+   ],
+   "interactable": true,
+   "text": "Containers",
+   "source": "dom:a"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.53943,
+    0.90632,
+    0.61322,
+    0.92854
+   ],
+   "interactable": true,
+   "text": "Durable Objects",
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.62436,
+    0.90632,
+    0.65977,
+    0.92854
+   ],
+   "interactable": true,
+   "text": "Queues",
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.67091,
+    0.90632,
+    0.70961,
+    0.92854
+   ],
+   "interactable": true,
+   "text": "Flagship",
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "image",
+   "bbox": [
+    0.05278,
+    0.025,
+    0.14587,
+    0.03722
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 43,
+   "type": "icon",
+   "bbox": [
+    0.2768,
+    0.68743,
+    0.28791,
+    0.70521
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.15528,
+    0.07568,
+    0.17083
+   ],
+   "interactable": false,
+   "text": "GET STARTED",
+   "source": "dom:text"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.19361,
+    0.06104,
+    0.21139
+   ],
+   "interactable": false,
+   "text": "Overview",
+   "source": "dom:text"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.23139,
+    0.0341,
+    0.24917
+   ],
+   "interactable": false,
+   "text": "API",
+   "source": "dom:text"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.26917,
+    0.0728,
+    0.28694
+   ],
+   "interactable": false,
+   "text": "Agent Setup",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.30694,
+    0.05933,
+    0.32472
+   ],
+   "interactable": false,
+   "text": "Directory",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.34472,
+    0.06628,
+    0.3625
+   ],
+   "interactable": false,
+   "text": "Changelog",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.3825,
+    0.06492,
+    0.40028
+   ],
+   "interactable": false,
+   "text": "Resources",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.42028,
+    0.05903,
+    0.43806
+   ],
+   "interactable": false,
+   "text": "API & IaC",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.45806,
+    0.05405,
+    0.47583
+   ],
+   "interactable": false,
+   "text": "Support",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.51083,
+    0.09749,
+    0.52639
+   ],
+   "interactable": false,
+   "text": "DEVELOPER TOOLS",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.60194,
+    0.04395,
+    0.6175
+   ],
+   "interactable": false,
+   "text": "BUILD",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.01944,
+    0.80639,
+    0.10888,
+    0.82194
+   ],
+   "interactable": false,
+   "text": "PROTECT & CONNECT",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.54917,
+    0.09752,
+    0.56694
+   ],
+   "interactable": false,
+   "text": "Cloudflare CLI",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.64028,
+    0.07551,
+    0.65806
+   ],
+   "interactable": false,
+   "text": "Compute",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.67806,
+    0.04498,
+    0.69583
+   ],
+   "interactable": false,
+   "text": "AI",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.71583,
+    0.12141,
+    0.73361
+   ],
+   "interactable": false,
+   "text": "Storage & Database",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.75361,
+    0.06264,
+    0.77139
+   ],
+   "interactable": false,
+   "text": "Media",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.84472,
+    0.12334,
+    0.8625
+   ],
+   "interactable": false,
+   "text": "Application Security",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.8825,
+    0.10099,
+    0.90028
+   ],
+   "interactable": false,
+   "text": "Cloudflare One",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.92028,
+    0.10368,
+    0.93806
+   ],
+   "interactable": false,
+   "text": "Domains & DNS",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.95806,
+    0.08623,
+    0.97583
+   ],
+   "interactable": false,
+   "text": "Networking",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.03611,
+    0.99583,
+    0.07609,
+    1
+   ],
+   "interactable": false,
+   "text": "Monetize",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.15628,
+    0.02278,
+    0.18072,
+    0.03833
+   ],
+   "interactable": false,
+   "text": "DOCS",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.225,
+    0.02139,
+    0.26489,
+    0.03917
+   ],
+   "interactable": false,
+   "text": "Directory",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.24833,
+    0.14955,
+    0.72256,
+    0.2251
+   ],
+   "interactable": false,
+   "text": "Cloudflare Developer Docs",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.24833,
+    0.24465,
+    0.5263,
+    0.26799
+   ],
+   "interactable": false,
+   "text": "Explore guides and tutorials to start building on",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.24833,
+    0.27715,
+    0.37225,
+    0.30049
+   ],
+   "interactable": false,
+   "text": "Cloudflare's platform",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.24833,
+    0.51687,
+    0.67017,
+    0.55688
+   ],
+   "interactable": false,
+   "text": "Powerful primitives, seamlessly integrated",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.25944,
+    0.35299,
+    0.31128,
+    0.37188
+   ],
+   "interactable": false,
+   "text": "Get started",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.26291,
+    0.60743,
+    0.30465,
+    0.62632
+   ],
+   "interactable": false,
+   "text": "Compute",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.27125,
+    0.73521,
+    0.90564,
+    0.75743
+   ],
+   "interactable": false,
+   "text": "Build and deploy serverless functions and full-stack apps on Cloudflare's global network. No servers to manage. No cold",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.27125,
+    0.7641,
+    0.41425,
+    0.78632
+   ],
+   "interactable": false,
+   "text": "starts or region complexity.",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.27878,
+    0.02139,
+    0.29344,
+    0.03917
+   ],
+   "interactable": false,
+   "text": "API",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.27958,
+    0.90632,
+    0.39141,
+    0.92521
+   ],
+   "interactable": false,
+   "text": "Create your first Worker",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.28027,
+    0.83299,
+    0.48444,
+    0.85299
+   ],
+   "interactable": false,
+   "text": "npm create cloudflare@latest my-app",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.3018,
+    0.68368,
+    0.46056,
+    0.70701
+   ],
+   "interactable": false,
+   "text": "Deploy with one command",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.30732,
+    0.02139,
+    0.33075,
+    0.03917
+   ],
+   "interactable": false,
+   "text": "SDKs",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.33313,
+    0.60743,
+    0.34248,
+    0.62632
+   ],
+   "interactable": false,
+   "text": "AI",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.34464,
+    0.02139,
+    0.39147,
+    0.03917
+   ],
+   "interactable": false,
+   "text": "Changelog",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.37095,
+    0.60743,
+    0.4662,
+    0.62632
+   ],
+   "interactable": false,
+   "text": "Storage & Databases",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.41059,
+    0.35187,
+    0.47965,
+    0.3741
+   ],
+   "interactable": false,
+   "text": "Copy prompt",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.42891,
+    0.90743,
+    0.70961,
+    0.92632
+   ],
+   "interactable": false,
+   "text": "Workers \u00b7 Containers \u00b7 Durable Objects \u00b7 Queues \u00b7 Flagship",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.49467,
+    0.60743,
+    0.52275,
+    0.62632
+   ],
+   "interactable": false,
+   "text": "Media",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.77972,
+    0.02167,
+    0.81199,
+    0.04056
+   ],
+   "interactable": false,
+   "text": "Search",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.82775,
+    0.02306,
+    0.83235,
+    0.03861
+   ],
+   "interactable": false,
+   "text": "\u2318",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.84302,
+    0.02306,
+    0.84761,
+    0.03861
+   ],
+   "interactable": false,
+   "text": "K",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.94671,
+    0.02111,
+    0.975,
+    0.04
+   ],
+   "interactable": false,
+   "text": "Log in",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "button",
+   "bbox": [
+    0.93125,
+    0.5277777777777778,
+    0.9416666666666667,
+    0.5377777777777778
+   ],
+   "interactable": true,
+   "text": "CF",
+   "source": "review"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.93125,
+    0.5277777777777778,
+    0.9416666666666667,
+    0.5377777777777778
+   ],
+   "interactable": false,
+   "text": "CF",
+   "source": "review"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.8836805555555556,
+    0.5277777777777778,
+    0.9197916666666667,
+    0.5411111111111111
+   ],
+   "interactable": false,
+   "text": "Wrangler",
+   "source": "review"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.7715277777777778,
+    0.5272222222222223,
+    0.8704861111111111,
+    0.5405555555555556
+   ],
+   "interactable": false,
+   "text": "Select your preferred CLI",
+   "source": "review"
+  }
+ ]
+}

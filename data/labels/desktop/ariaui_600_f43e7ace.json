@@ -1,0 +1,1272 @@
+{
+ "image": "screens/desktop/ariaui_600_f43e7ace.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "LibreOffice",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "Aria-UI/Aria-UI_Data",
+  "file": "600_f43e7ace-b38a-4ee8-8cba-d9d3724e2566.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "Data menu dropdown and menu bar are correct, but both toolbar rows and the formula-bar buttons are shifted ~30px up, menus are duplicated, status-bar texts and the horizontal scrollbar sit ~30px too high, and title/Home labels are stale. Deleted misplaced boxes and re-added toolbar icons at correct positions (toolbar items hidden under the dropdown not re-added).",
+   "deleted": 81,
+   "retexted": 0,
+   "added": 60
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "menu",
+   "bbox": [
+    0.0515625,
+    0.0,
+    0.1375,
+    0.025
+   ],
+   "interactable": true,
+   "text": "LibreOffice Calc",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 1,
+   "type": "menu",
+   "bbox": [
+    0.9447916666666667,
+    0.0,
+    1.0,
+    0.025
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 2,
+   "type": "menu",
+   "bbox": [
+    0.0,
+    0.05925925925925926,
+    0.020833333333333332,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "File",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 3,
+   "type": "menu",
+   "bbox": [
+    0.020833333333333332,
+    0.05925925925925926,
+    0.043229166666666666,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Edit",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 4,
+   "type": "menu",
+   "bbox": [
+    0.043229166666666666,
+    0.05925925925925926,
+    0.06875,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "View",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 5,
+   "type": "menu",
+   "bbox": [
+    0.06875,
+    0.05925925925925926,
+    0.09739583333333333,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Insert",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 6,
+   "type": "menu",
+   "bbox": [
+    0.09739583333333333,
+    0.05925925925925926,
+    0.13177083333333334,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Format",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 7,
+   "type": "menu",
+   "bbox": [
+    0.13177083333333334,
+    0.05925925925925926,
+    0.1609375,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Styles",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 8,
+   "type": "menu",
+   "bbox": [
+    0.1609375,
+    0.05925925925925926,
+    0.1890625,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Sheet",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 9,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.05925925925925926,
+    0.2140625,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Data",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 10,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.0824074074074074,
+    0.34010416666666665,
+    0.10555555555555556
+   ],
+   "interactable": true,
+   "text": "Sort...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 11,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.10555555555555556,
+    0.34010416666666665,
+    0.1287037037037037
+   ],
+   "interactable": true,
+   "text": "Sort Ascending",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 12,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.1287037037037037,
+    0.34010416666666665,
+    0.15185185185185185
+   ],
+   "interactable": true,
+   "text": "Sort Descending",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 13,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.1527777777777778,
+    0.34010416666666665,
+    0.17592592592592593
+   ],
+   "interactable": true,
+   "text": "AutoFilter",
+   "source": "atspi:check-menu-item"
+  },
+  {
+   "id": 14,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.17592592592592593,
+    0.34010416666666665,
+    0.19907407407407407
+   ],
+   "interactable": true,
+   "text": "More Filters",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 15,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.2,
+    0.34010416666666665,
+    0.22314814814814815
+   ],
+   "interactable": true,
+   "text": "Define Range...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 16,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.22314814814814815,
+    0.34010416666666665,
+    0.2462962962962963
+   ],
+   "interactable": true,
+   "text": "Select Range...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 17,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.27037037037037037,
+    0.34010416666666665,
+    0.2935185185185185
+   ],
+   "interactable": true,
+   "text": "Pivot Table",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 18,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.29444444444444445,
+    0.34010416666666665,
+    0.3175925925925926
+   ],
+   "interactable": true,
+   "text": "Calculate",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 19,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.3175925925925926,
+    0.34010416666666665,
+    0.34074074074074073
+   ],
+   "interactable": true,
+   "text": "Validity...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 20,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.34074074074074073,
+    0.34010416666666665,
+    0.3638888888888889
+   ],
+   "interactable": true,
+   "text": "Subtotals...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 21,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.3638888888888889,
+    0.34010416666666665,
+    0.387037037037037
+   ],
+   "interactable": true,
+   "text": "Form...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 22,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.4111111111111111,
+    0.34010416666666665,
+    0.43425925925925923
+   ],
+   "interactable": true,
+   "text": "XML Source...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 23,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.48148148148148145,
+    0.34010416666666665,
+    0.5046296296296297
+   ],
+   "interactable": true,
+   "text": "Consolidate...",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 24,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.5046296296296297,
+    0.34010416666666665,
+    0.5277777777777778
+   ],
+   "interactable": true,
+   "text": "Group and Outline",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 25,
+   "type": "menu",
+   "bbox": [
+    0.1890625,
+    0.5277777777777778,
+    0.34010416666666665,
+    0.5509259259259259
+   ],
+   "interactable": true,
+   "text": "Statistics",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 26,
+   "type": "menu",
+   "bbox": [
+    0.2140625,
+    0.05925925925925926,
+    0.24114583333333334,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Tools",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 27,
+   "type": "menu",
+   "bbox": [
+    0.24114583333333334,
+    0.05925925925925926,
+    0.27760416666666665,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Window",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 28,
+   "type": "menu",
+   "bbox": [
+    0.27760416666666665,
+    0.05925925925925926,
+    0.3020833333333333,
+    0.0824074074074074
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 29,
+   "type": "other",
+   "bbox": [
+    0.9697916666666667,
+    0.20925925925925926,
+    0.9760416666666667,
+    0.9231481481481482
+   ],
+   "interactable": true,
+   "caption": "Vertical scroll bar",
+   "source": "atspi:scroll-bar"
+  },
+  {
+   "id": 30,
+   "type": "button",
+   "bbox": [
+    0.058333333333333334,
+    0.9574074074074074,
+    0.07135416666666666,
+    0.9805555555555555
+   ],
+   "interactable": true,
+   "caption": "Add",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 31,
+   "type": "button",
+   "bbox": [
+    0.9760416666666667,
+    0.15833333333333333,
+    0.9947916666666666,
+    0.18981481481481483
+   ],
+   "interactable": true,
+   "caption": "Menu",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 32,
+   "type": "input",
+   "bbox": [
+    0.0020833333333333333,
+    0.15648148148148147,
+    0.0734375,
+    0.18796296296296297
+   ],
+   "interactable": true,
+   "caption": "A1",
+   "source": "atspi:text"
+  },
+  {
+   "id": 33,
+   "type": "button",
+   "bbox": [
+    0.9,
+    0.1935185185185185,
+    0.9609375,
+    0.225
+   ],
+   "interactable": true,
+   "caption": "Get involved",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 34,
+   "type": "input",
+   "bbox": [
+    0.0020833333333333333,
+    0.12037037037037036,
+    0.0984375,
+    0.15185185185185185
+   ],
+   "interactable": true,
+   "caption": "Liberation Sans",
+   "source": "atspi:text"
+  },
+  {
+   "id": 35,
+   "type": "input",
+   "bbox": [
+    0.12135416666666667,
+    0.12037037037037036,
+    0.15520833333333334,
+    0.15185185185185185
+   ],
+   "interactable": true,
+   "caption": "10 pt",
+   "source": "atspi:text"
+  },
+  {
+   "id": 36,
+   "type": "icon",
+   "bbox": [
+    0.005729166666666666,
+    0.09074074074074075,
+    0.0234375,
+    0.10925925925925926
+   ],
+   "interactable": true,
+   "caption": "new",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "icon",
+   "bbox": [
+    0.028125,
+    0.09259259259259259,
+    0.04635416666666667,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "open",
+   "source": "review"
+  },
+  {
+   "id": 38,
+   "type": "icon",
+   "bbox": [
+    0.05260416666666667,
+    0.09259259259259259,
+    0.06927083333333334,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "save",
+   "source": "review"
+  },
+  {
+   "id": 39,
+   "type": "icon",
+   "bbox": [
+    0.0796875,
+    0.09166666666666666,
+    0.08802083333333334,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "export directly as pdf",
+   "source": "review"
+  },
+  {
+   "id": 40,
+   "type": "icon",
+   "bbox": [
+    0.09635416666666667,
+    0.09166666666666666,
+    0.10572916666666667,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "print",
+   "source": "review"
+  },
+  {
+   "id": 41,
+   "type": "icon",
+   "bbox": [
+    0.11354166666666667,
+    0.09166666666666666,
+    0.12447916666666667,
+    0.1111111111111111
+   ],
+   "interactable": true,
+   "caption": "print preview",
+   "source": "review"
+  },
+  {
+   "id": 42,
+   "type": "icon",
+   "bbox": [
+    0.1359375,
+    0.09259259259259259,
+    0.14270833333333333,
+    0.10740740740740741
+   ],
+   "interactable": true,
+   "caption": "cut",
+   "source": "review"
+  },
+  {
+   "id": 43,
+   "type": "icon",
+   "bbox": [
+    0.15208333333333332,
+    0.09166666666666666,
+    0.1609375,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "copy",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "icon",
+   "bbox": [
+    0.16822916666666668,
+    0.09074074074074075,
+    0.18645833333333334,
+    0.10925925925925926
+   ],
+   "interactable": true,
+   "caption": "paste",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "icon",
+   "bbox": [
+    0.3453125,
+    0.09166666666666666,
+    0.36354166666666665,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "column",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "icon",
+   "bbox": [
+    0.37447916666666664,
+    0.09259259259259259,
+    0.38177083333333334,
+    0.10740740740740741
+   ],
+   "interactable": true,
+   "caption": "sort",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "icon",
+   "bbox": [
+    0.39010416666666664,
+    0.09166666666666666,
+    0.4,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "sort ascending",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "icon",
+   "bbox": [
+    0.4083333333333333,
+    0.09166666666666666,
+    0.4171875,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "sort descending",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "icon",
+   "bbox": [
+    0.42552083333333335,
+    0.09166666666666666,
+    0.4359375,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "autofilter",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "icon",
+   "bbox": [
+    0.44583333333333336,
+    0.09166666666666666,
+    0.45625,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "image",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "icon",
+   "bbox": [
+    0.4630208333333333,
+    0.09166666666666666,
+    0.4734375,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "chart",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "icon",
+   "bbox": [
+    0.48072916666666665,
+    0.09166666666666666,
+    0.4895833333333333,
+    0.10740740740740741
+   ],
+   "interactable": true,
+   "caption": "pivot table",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "icon",
+   "bbox": [
+    0.5010416666666667,
+    0.09166666666666666,
+    0.5192708333333333,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "symbol",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "icon",
+   "bbox": [
+    0.525,
+    0.09166666666666666,
+    0.534375,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "hyperlink",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "icon",
+   "bbox": [
+    0.5421875,
+    0.09259259259259259,
+    0.5515625,
+    0.10740740740740741
+   ],
+   "interactable": true,
+   "caption": "comment",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "icon",
+   "bbox": [
+    0.559375,
+    0.09166666666666666,
+    0.56875,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "headers and footers",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "icon",
+   "bbox": [
+    0.5796875,
+    0.08981481481481482,
+    0.5916666666666667,
+    0.1111111111111111
+   ],
+   "interactable": true,
+   "caption": "print area",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "icon",
+   "bbox": [
+    0.596875,
+    0.09166666666666666,
+    0.6151041666666667,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "freeze rows and columns",
+   "source": "review"
+  },
+  {
+   "id": 59,
+   "type": "icon",
+   "bbox": [
+    0.6203125,
+    0.09166666666666666,
+    0.6307291666666667,
+    0.10925925925925926
+   ],
+   "interactable": true,
+   "caption": "split window",
+   "source": "review"
+  },
+  {
+   "id": 60,
+   "type": "icon",
+   "bbox": [
+    0.6421875,
+    0.09166666666666666,
+    0.6515625,
+    0.10833333333333334
+   ],
+   "interactable": true,
+   "caption": "draw functions",
+   "source": "review"
+  },
+  {
+   "id": 61,
+   "type": "icon",
+   "bbox": [
+    0.3489583333333333,
+    0.12777777777777777,
+    0.359375,
+    0.14351851851851852
+   ],
+   "interactable": true,
+   "caption": "align top",
+   "source": "review"
+  },
+  {
+   "id": 62,
+   "type": "icon",
+   "bbox": [
+    0.36614583333333334,
+    0.12685185185185185,
+    0.3765625,
+    0.14537037037037037
+   ],
+   "interactable": true,
+   "caption": "center vertically",
+   "source": "review"
+  },
+  {
+   "id": 63,
+   "type": "icon",
+   "bbox": [
+    0.38333333333333336,
+    0.1287037037037037,
+    0.39375,
+    0.14351851851851852
+   ],
+   "interactable": true,
+   "caption": "align bottom",
+   "source": "review"
+  },
+  {
+   "id": 64,
+   "type": "icon",
+   "bbox": [
+    0.40520833333333334,
+    0.12777777777777777,
+    0.41458333333333336,
+    0.14444444444444443
+   ],
+   "interactable": true,
+   "caption": "wrap text",
+   "source": "review"
+  },
+  {
+   "id": 65,
+   "type": "icon",
+   "bbox": [
+    0.4265625,
+    0.12777777777777777,
+    0.4359375,
+    0.14444444444444443
+   ],
+   "interactable": true,
+   "caption": "merge and center cells",
+   "source": "review"
+  },
+  {
+   "id": 66,
+   "type": "icon",
+   "bbox": [
+    0.44375,
+    0.12777777777777777,
+    0.453125,
+    0.14444444444444443
+   ],
+   "interactable": true,
+   "caption": "merge cells",
+   "source": "review"
+  },
+  {
+   "id": 67,
+   "type": "icon",
+   "bbox": [
+    0.4609375,
+    0.12777777777777777,
+    0.4703125,
+    0.14444444444444443
+   ],
+   "interactable": true,
+   "caption": "unmerge cells",
+   "source": "review"
+  },
+  {
+   "id": 68,
+   "type": "icon",
+   "bbox": [
+    0.48125,
+    0.13055555555555556,
+    0.49947916666666664,
+    0.14166666666666666
+   ],
+   "interactable": true,
+   "caption": "currency",
+   "source": "review"
+  },
+  {
+   "id": 69,
+   "type": "icon",
+   "bbox": [
+    0.5052083333333334,
+    0.12777777777777777,
+    0.5145833333333333,
+    0.14444444444444443
+   ],
+   "interactable": true,
+   "caption": "percent",
+   "source": "review"
+  },
+  {
+   "id": 70,
+   "type": "icon",
+   "bbox": [
+    0.5223958333333333,
+    0.12777777777777777,
+    0.5317708333333333,
+    0.14444444444444443
+   ],
+   "interactable": true,
+   "caption": "number",
+   "source": "review"
+  },
+  {
+   "id": 71,
+   "type": "icon",
+   "bbox": [
+    0.5395833333333333,
+    0.12777777777777777,
+    0.5489583333333333,
+    0.14444444444444443
+   ],
+   "interactable": true,
+   "caption": "date",
+   "source": "review"
+  },
+  {
+   "id": 72,
+   "type": "icon",
+   "bbox": [
+    0.5609375,
+    0.13148148148148148,
+    0.571875,
+    0.14444444444444443
+   ],
+   "interactable": true,
+   "caption": "add decimal place",
+   "source": "review"
+  },
+  {
+   "id": 73,
+   "type": "icon",
+   "bbox": [
+    0.578125,
+    0.13148148148148148,
+    0.5890625,
+    0.14444444444444443
+   ],
+   "interactable": true,
+   "caption": "delete decimal place",
+   "source": "review"
+  },
+  {
+   "id": 74,
+   "type": "icon",
+   "bbox": [
+    0.5994791666666667,
+    0.12962962962962962,
+    0.6088541666666667,
+    0.1425925925925926
+   ],
+   "interactable": true,
+   "caption": "increase",
+   "source": "review"
+  },
+  {
+   "id": 75,
+   "type": "icon",
+   "bbox": [
+    0.6166666666666667,
+    0.12962962962962962,
+    0.6260416666666667,
+    0.1425925925925926
+   ],
+   "interactable": true,
+   "caption": "decrease",
+   "source": "review"
+  },
+  {
+   "id": 76,
+   "type": "icon",
+   "bbox": [
+    0.6364583333333333,
+    0.12685185185185185,
+    0.6552083333333333,
+    0.14537037037037037
+   ],
+   "interactable": true,
+   "caption": "borders (shift to overwrite)",
+   "source": "review"
+  },
+  {
+   "id": 77,
+   "type": "icon",
+   "bbox": [
+    0.659375,
+    0.12685185185185185,
+    0.678125,
+    0.14722222222222223
+   ],
+   "interactable": true,
+   "caption": "border style",
+   "source": "review"
+  },
+  {
+   "id": 78,
+   "type": "icon",
+   "bbox": [
+    0.68125,
+    0.12685185185185185,
+    0.7010416666666667,
+    0.14722222222222223
+   ],
+   "interactable": true,
+   "caption": "border color",
+   "source": "review"
+  },
+  {
+   "id": 79,
+   "type": "icon",
+   "bbox": [
+    0.7098958333333333,
+    0.12777777777777777,
+    0.728125,
+    0.14444444444444443
+   ],
+   "interactable": true,
+   "caption": "conditional",
+   "source": "review"
+  },
+  {
+   "id": 80,
+   "type": "icon",
+   "bbox": [
+    0.10052083333333334,
+    0.16574074074074074,
+    0.10625,
+    0.17685185185185184
+   ],
+   "interactable": true,
+   "caption": "function wizard",
+   "source": "review"
+  },
+  {
+   "id": 81,
+   "type": "icon",
+   "bbox": [
+    0.11197916666666667,
+    0.16574074074074074,
+    0.1265625,
+    0.17685185185185184
+   ],
+   "interactable": true,
+   "caption": "select function",
+   "source": "review"
+  },
+  {
+   "id": 82,
+   "type": "icon",
+   "bbox": [
+    0.13177083333333334,
+    0.1675925925925926,
+    0.13802083333333334,
+    0.17407407407407408
+   ],
+   "interactable": true,
+   "caption": "formula",
+   "source": "review"
+  },
+  {
+   "id": 83,
+   "type": "icon",
+   "bbox": [
+    0.953125,
+    0.04351851851851852,
+    0.9572916666666667,
+    0.044444444444444446
+   ],
+   "interactable": true,
+   "caption": "minimize window",
+   "source": "review"
+  },
+  {
+   "id": 84,
+   "type": "icon",
+   "bbox": [
+    0.9708333333333333,
+    0.03796296296296296,
+    0.975,
+    0.04537037037037037
+   ],
+   "interactable": true,
+   "caption": "restore window",
+   "source": "review"
+  },
+  {
+   "id": 85,
+   "type": "icon",
+   "bbox": [
+    0.9885416666666667,
+    0.03796296296296296,
+    0.9927083333333333,
+    0.04537037037037037
+   ],
+   "interactable": true,
+   "caption": "close window",
+   "source": "review"
+  },
+  {
+   "id": 86,
+   "type": "icon",
+   "bbox": [
+    0.9645833333333333,
+    0.20185185185185187,
+    0.9729166666666667,
+    0.21666666666666667
+   ],
+   "interactable": true,
+   "caption": "close infobar",
+   "source": "review"
+  },
+  {
+   "id": 87,
+   "type": "icon",
+   "bbox": [
+    0.9807291666666667,
+    0.19722222222222222,
+    0.9947916666666666,
+    0.23055555555555557
+   ],
+   "interactable": true,
+   "caption": "properties",
+   "source": "review"
+  },
+  {
+   "id": 88,
+   "type": "icon",
+   "bbox": [
+    0.9807291666666667,
+    0.2388888888888889,
+    0.990625,
+    0.2611111111111111
+   ],
+   "interactable": true,
+   "caption": "styles",
+   "source": "review"
+  },
+  {
+   "id": 89,
+   "type": "icon",
+   "bbox": [
+    0.9807291666666667,
+    0.28055555555555556,
+    0.990625,
+    0.30277777777777776
+   ],
+   "interactable": true,
+   "caption": "gallery",
+   "source": "review"
+  },
+  {
+   "id": 90,
+   "type": "icon",
+   "bbox": [
+    0.9807291666666667,
+    0.3194444444444444,
+    0.990625,
+    0.3416666666666667
+   ],
+   "interactable": true,
+   "caption": "navigator",
+   "source": "review"
+  },
+  {
+   "id": 91,
+   "type": "icon",
+   "bbox": [
+    0.9807291666666667,
+    0.35648148148148145,
+    0.9901041666666667,
+    0.3787037037037037
+   ],
+   "interactable": true,
+   "caption": "functions",
+   "source": "review"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.021875,
+    0.20277777777777778,
+    0.15208333333333332,
+    0.21666666666666667
+   ],
+   "interactable": false,
+   "text": "Help us make LibreOffice even better!",
+   "source": "review"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.005208333333333333,
+    0.9861111111111112,
+    0.0390625,
+    0.9953703703703703
+   ],
+   "interactable": false,
+   "text": "Sheet 1 of 1",
+   "source": "review"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.3260416666666667,
+    0.9851851851851852,
+    0.34791666666666665,
+    0.9953703703703703
+   ],
+   "interactable": false,
+   "text": "Default",
+   "source": "review"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.5390625,
+    0.9851851851851852,
+    0.5765625,
+    0.9981481481481481
+   ],
+   "interactable": false,
+   "text": "English (USA)",
+   "source": "review"
+  }
+ ]
+}

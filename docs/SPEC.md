@@ -143,5 +143,21 @@ the app name), so test apps are unseen in training.
   at 5 fps + input events (key presses logged without key identity) for
   incremental parsing. Kinds: typing, scrolling, menus, dialogs, mixed.
 
+**The test split (150 screenshots, all labeled, `source` per screenshot in the manifest):**
+
+| Source | Screens | How it was made |
+|---|---|---|
+| `web` | 94 | 59 sites/apps in headless Chromium (`tools/capture_web.py`, page lists `data/web_pages*.tsv`), 1440×900 @2x and 1920×1080 @1x; labels from the DOM |
+| `os-atlas-data` | 26 | Ubuntu LibreOffice (Calc, Writer, Draw, Impress) at 2560×1440, AT-SPI labels (OS-Atlas, Apache-2.0) |
+| `aria-ui_data` | 17 | Ubuntu Firefox / LibreOffice / desktop at 1920×1080, AT-SPI labels (Aria-UI, Apache-2.0) |
+| `gui-360` | 13 | Windows 11 Word at 1040×736, UI Automation labels (GUI-360, MIT) |
+
+Desktop screens come from `scripts/import_desktop_datasets.py`. Every draft was then checked by eye
+against an overlay (`tools/draw_labels.py`); the corrections (deleted, retexted and added elements,
+with a reason per screenshot) are in `data/labels/review.json` and were applied with
+`tools/apply_label_fixes.py`. Each label's `meta.review` says what changed. These are reviewed drafts,
+not hand-drawn gold: desktop screens can still miss some low-priority text lines, and accessible names
+of icons are stored as `caption` (map them with `--label-map` for icon accuracy).
+
 Complexity buckets: simple < 60 elements ≤ medium < 150 ≤ busy (baseline
 element count without captioning, fixed once per screenshot).

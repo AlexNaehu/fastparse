@@ -1,0 +1,908 @@
+{
+ "image": "screens/desktop/ariaui_259_cb5e5490.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Firefox",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "Aria-UI/Aria-UI_Data",
+  "file": "259_cb5e5490-ab41-41c9-a28d-d91a76657433.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "Firefox Add-ons Manager with the tools (gear) menu open; same stray boxes as other ariaui Firefox shots (phantom 'Home', terminal title, misplaced window controls, 'Menu'), menu+link duplicates for the footer links, a 4-line paragraph as one box, and an info-bar Close button hidden under the popup. Left category nav, the tab, and several text lines are missing.",
+   "deleted": 13,
+   "retexted": 0,
+   "added": 25
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.025,
+    0.020833333333333332,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Firefox View",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.140625,
+    0.025,
+    0.16145833333333334,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Open a new tab (Ctrl+T)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.9052083333333333,
+    0.025,
+    0.9260416666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "List all tabs",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.946875,
+    0.025,
+    0.9645833333333333,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Minimize",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.9645833333333333,
+    0.025,
+    0.9822916666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Restore Down",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.9822916666666667,
+    0.025,
+    1.0,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.06574074074074074,
+    0.021875,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Back",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.040625,
+    0.06574074074074074,
+    0.059375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Reload",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.12135416666666667,
+    0.0712962962962963,
+    0.165625,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "View site information",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 9,
+   "type": "text",
+   "bbox": [
+    0.13385416666666666,
+    0.07592592592592592,
+    0.16145833333333334,
+    0.09259259259259259
+   ],
+   "interactable": false,
+   "text": "Firefox",
+   "source": "atspi:label"
+  },
+  {
+   "id": 10,
+   "type": "input",
+   "bbox": [
+    0.16979166666666667,
+    0.0712962962962963,
+    0.8453125,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "about:addons",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.8453125,
+    0.0712962962962963,
+    0.8598958333333333,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "Bookmark this page (Ctrl+D)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.921875,
+    0.06574074074074074,
+    0.940625,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Save to Pocket",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.940625,
+    0.06574074074074074,
+    0.959375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Account",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.959375,
+    0.06574074074074074,
+    0.978125,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Extensions",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.978125,
+    0.06574074074074074,
+    1.0,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Firefox",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.017708333333333333,
+    0.8962962962962963,
+    0.14583333333333334,
+    0.9314814814814815
+   ],
+   "interactable": true,
+   "text": "Firefox Settings",
+   "source": "atspi:link"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.017708333333333333,
+    0.9314814814814815,
+    0.14583333333333334,
+    0.9666666666666667
+   ],
+   "interactable": true,
+   "text": "Add-ons Support",
+   "source": "atspi:link"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.28020833333333334,
+    0.12962962962962962,
+    0.3458333333333333,
+    0.14537037037037037
+   ],
+   "interactable": false,
+   "text": "Find more add-ons",
+   "source": "atspi:label"
+  },
+  {
+   "id": 19,
+   "type": "input",
+   "bbox": [
+    0.3546875,
+    0.125,
+    0.4942708333333333,
+    0.14814814814814814
+   ],
+   "interactable": true,
+   "caption": "Search addons.mozilla.org",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.17962962962962964,
+    0.29375,
+    0.20925925925925926
+   ],
+   "interactable": false,
+   "text": "Personalize Your Firefox",
+   "source": "atspi:heading"
+  },
+  {
+   "id": 21,
+   "type": "button",
+   "bbox": [
+    0.4895833333333333,
+    0.17962962962962964,
+    0.50625,
+    0.20925925925925926
+   ],
+   "interactable": true,
+   "caption": "Tools for all add-ons",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 22,
+   "type": "menu",
+   "bbox": [
+    0.4901041666666667,
+    0.21574074074074073,
+    0.6583333333333333,
+    0.2388888888888889
+   ],
+   "interactable": true,
+   "text": "Check for Updates",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.5067708333333333,
+    0.21944444444444444,
+    0.5703125,
+    0.2351851851851852
+   ],
+   "interactable": false,
+   "text": "Check for Updates",
+   "source": "atspi:label"
+  },
+  {
+   "id": 24,
+   "type": "menu",
+   "bbox": [
+    0.4901041666666667,
+    0.2388888888888889,
+    0.6583333333333333,
+    0.262037037037037
+   ],
+   "interactable": true,
+   "text": "View Recent Updates",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.5067708333333333,
+    0.24259259259259258,
+    0.5807291666666666,
+    0.25833333333333336
+   ],
+   "interactable": false,
+   "text": "View Recent Updates",
+   "source": "atspi:label"
+  },
+  {
+   "id": 26,
+   "type": "menu",
+   "bbox": [
+    0.4901041666666667,
+    0.2740740740740741,
+    0.6583333333333333,
+    0.2972222222222222
+   ],
+   "interactable": true,
+   "text": "Install Add-on From File\u2026",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.5067708333333333,
+    0.2777777777777778,
+    0.5963541666666666,
+    0.2935185185185185
+   ],
+   "interactable": false,
+   "text": "Install Add-on From File\u2026",
+   "source": "atspi:label"
+  },
+  {
+   "id": 28,
+   "type": "menu",
+   "bbox": [
+    0.4901041666666667,
+    0.2972222222222222,
+    0.6583333333333333,
+    0.32037037037037036
+   ],
+   "interactable": true,
+   "text": "Debug Add-ons",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.5067708333333333,
+    0.30092592592592593,
+    0.5598958333333334,
+    0.31666666666666665
+   ],
+   "interactable": false,
+   "text": "Debug Add-ons",
+   "source": "atspi:label"
+  },
+  {
+   "id": 30,
+   "type": "menu",
+   "bbox": [
+    0.4901041666666667,
+    0.33240740740740743,
+    0.6583333333333333,
+    0.35555555555555557
+   ],
+   "interactable": true,
+   "text": "Update Add-ons Automatically",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.5067708333333333,
+    0.33611111111111114,
+    0.6125,
+    0.35185185185185186
+   ],
+   "interactable": false,
+   "text": "Update Add-ons Automatically",
+   "source": "atspi:label"
+  },
+  {
+   "id": 32,
+   "type": "menu",
+   "bbox": [
+    0.4901041666666667,
+    0.35555555555555557,
+    0.6583333333333333,
+    0.3787037037037037
+   ],
+   "interactable": true,
+   "text": "Reset All Add-ons to Update Automatically",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.5067708333333333,
+    0.3592592592592593,
+    0.6541666666666667,
+    0.375
+   ],
+   "interactable": false,
+   "text": "Reset All Add-ons to Update Automatically",
+   "source": "atspi:label"
+  },
+  {
+   "id": 34,
+   "type": "menu",
+   "bbox": [
+    0.4901041666666667,
+    0.3907407407407407,
+    0.6583333333333333,
+    0.41388888888888886
+   ],
+   "interactable": true,
+   "text": "Manage Extension Shortcuts",
+   "source": "atspi:menu-item"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.5067708333333333,
+    0.39444444444444443,
+    0.6057291666666667,
+    0.4101851851851852
+   ],
+   "interactable": false,
+   "text": "Manage Extension Shortcuts",
+   "source": "atspi:label"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.16041666666666668,
+    0.2851851851851852,
+    0.20625,
+    0.30092592592592593
+   ],
+   "interactable": true,
+   "text": "recommends",
+   "source": "atspi:link"
+  },
+  {
+   "id": 37,
+   "type": "image",
+   "bbox": [
+    0.16927083333333334,
+    0.3388888888888889,
+    0.17760416666666667,
+    0.3537037037037037
+   ],
+   "interactable": false,
+   "caption": "Info",
+   "source": "atspi:image"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.428125,
+    0.3592592592592593,
+    0.46822916666666664,
+    0.375
+   ],
+   "interactable": true,
+   "text": "Learn more",
+   "source": "atspi:link"
+  },
+  {
+   "id": 39,
+   "type": "button",
+   "bbox": [
+    0.290625,
+    0.4222222222222222,
+    0.37604166666666666,
+    0.45185185185185184
+   ],
+   "interactable": true,
+   "caption": "Find more add-ons",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.3125,
+    0.4842592592592593,
+    0.3541666666666667,
+    0.49907407407407406
+   ],
+   "interactable": true,
+   "text": "Privacy Policy",
+   "source": "atspi:link"
+  },
+  {
+   "id": 41,
+   "type": "menu",
+   "bbox": [
+    0.0515625,
+    0.0,
+    0.15364583333333334,
+    0.025
+   ],
+   "interactable": true,
+   "text": "Firefox Web Browser",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 42,
+   "type": "menu",
+   "bbox": [
+    0.9447916666666667,
+    0.0,
+    1.0,
+    0.025
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 43,
+   "type": "menu",
+   "bbox": [
+    0.024479166666666666,
+    0.1824074074074074,
+    0.11197916666666667,
+    0.2037037037037037
+   ],
+   "interactable": true,
+   "text": "Recommendations",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "menu",
+   "bbox": [
+    0.025,
+    0.22592592592592592,
+    0.08229166666666667,
+    0.24814814814814815
+   ],
+   "interactable": true,
+   "text": "Extensions",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "menu",
+   "bbox": [
+    0.025520833333333333,
+    0.27037037037037037,
+    0.07083333333333333,
+    0.29259259259259257
+   ],
+   "interactable": true,
+   "text": "Themes",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "menu",
+   "bbox": [
+    0.024479166666666666,
+    0.31574074074074077,
+    0.06875,
+    0.3351851851851852
+   ],
+   "interactable": true,
+   "text": "Plugins",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "menu",
+   "bbox": [
+    0.023958333333333335,
+    0.3592592592592593,
+    0.08177083333333333,
+    0.3814814814814815
+   ],
+   "interactable": true,
+   "text": "Languages",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "button",
+   "bbox": [
+    0.023958333333333335,
+    0.027777777777777776,
+    0.13958333333333334,
+    0.06296296296296296
+   ],
+   "interactable": true,
+   "text": "Add-ons Manager",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "icon",
+   "bbox": [
+    0.12916666666666668,
+    0.041666666666666664,
+    0.13333333333333333,
+    0.049074074074074076
+   ],
+   "interactable": true,
+   "caption": "close tab",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "icon",
+   "bbox": [
+    0.027604166666666666,
+    0.0787037037037037,
+    0.034895833333333334,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "forward",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "button",
+   "bbox": [
+    0.009375,
+    0.007407407407407408,
+    0.041666666666666664,
+    0.017592592592592594
+   ],
+   "interactable": true,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.041666666666666664,
+    0.18518518518518517,
+    0.11197916666666667,
+    0.19722222222222222
+   ],
+   "interactable": false,
+   "text": "Recommendations",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.041666666666666664,
+    0.22962962962962963,
+    0.08229166666666667,
+    0.24166666666666667
+   ],
+   "interactable": false,
+   "text": "Extensions",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.040625,
+    0.2740740740740741,
+    0.07083333333333333,
+    0.2861111111111111
+   ],
+   "interactable": false,
+   "text": "Themes",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.041666666666666664,
+    0.3175925925925926,
+    0.06875,
+    0.3333333333333333
+   ],
+   "interactable": false,
+   "text": "Plugins",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.041666666666666664,
+    0.3638888888888889,
+    0.08177083333333333,
+    0.37777777777777777
+   ],
+   "interactable": false,
+   "text": "Languages",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.1609375,
+    0.23981481481481481,
+    0.4786458333333333,
+    0.2537037037037037
+   ],
+   "interactable": false,
+   "text": "Extensions and themes are like apps for your browser, and they let you protect passwords,",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.25277777777777777,
+    0.490625,
+    0.26944444444444443
+   ],
+   "interactable": false,
+   "text": "download videos, find deals, block annoying ads, change how your browser looks, and much m",
+   "source": "review"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.15989583333333332,
+    0.26944444444444443,
+    0.4901041666666667,
+    0.2851851851851852
+   ],
+   "interactable": false,
+   "text": "These small software programs are often developed by a third party. Here\u2019s a selection Firefo",
+   "source": "review"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.16041666666666668,
+    0.28703703703703703,
+    0.40677083333333336,
+    0.30092592592592593
+   ],
+   "interactable": false,
+   "text": "recommends for exceptional security, performance, and functionality.",
+   "source": "review"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.18177083333333333,
+    0.34074074074074073,
+    0.4484375,
+    0.35462962962962963
+   ],
+   "interactable": false,
+   "text": "Some of these recommendations are personalized. They are based on other",
+   "source": "review"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.18177083333333333,
+    0.3611111111111111,
+    0.46822916666666664,
+    0.375
+   ],
+   "interactable": false,
+   "text": "extensions you\u2019ve installed, profile preferences, and usage statistics. Learn more",
+   "source": "review"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.2994791666666667,
+    0.4305555555555556,
+    0.36770833333333336,
+    0.44166666666666665
+   ],
+   "interactable": false,
+   "text": "Find more add-ons",
+   "source": "review"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.040625,
+    0.9092592592592592,
+    0.09114583333333333,
+    0.9203703703703704
+   ],
+   "interactable": false,
+   "text": "Firefox Settings",
+   "source": "review"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.040625,
+    0.9435185185185185,
+    0.09427083333333333,
+    0.9555555555555556
+   ],
+   "interactable": false,
+   "text": "Add-ons Support",
+   "source": "review"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.04010416666666667,
+    0.03981481481481482,
+    0.10104166666666667,
+    0.053703703703703705
+   ],
+   "interactable": false,
+   "text": "Add-ons Manager",
+   "source": "review"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.4796875,
+    0.007407407407407408,
+    0.5197916666666667,
+    0.016666666666666666
+   ],
+   "interactable": false,
+   "text": "Nov 4  04:40",
+   "source": "review"
+  }
+ ]
+}

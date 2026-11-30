@@ -1,0 +1,1447 @@
+{
+ "image": "screens/web/web_usps_02.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "USPS",
+  "url": "https://tools.usps.com/zip-code-lookup.htm",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Text and links are accurate, but the six footer social icons are shifted down by about half their height, the header search is an icon-only control typed as a link, and the English link has empty text.",
+   "deleted": 7,
+   "retexted": 1,
+   "added": 7
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.58797,
+    0,
+    0.65308,
+    0.04056
+   ],
+   "interactable": true,
+   "text": "English",
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.65501,
+    0,
+    0.72656,
+    0.04056
+   ],
+   "interactable": true,
+   "text": "Locations",
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "link",
+   "bbox": [
+    0.72849,
+    0,
+    0.79389,
+    0.04056
+   ],
+   "interactable": true,
+   "text": "Support",
+   "source": "dom:a"
+  },
+  {
+   "id": 3,
+   "type": "link",
+   "bbox": [
+    0.79582,
+    0,
+    0.89321,
+    0.04056
+   ],
+   "interactable": true,
+   "text": "Informed Delivery",
+   "source": "dom:a"
+  },
+  {
+   "id": 4,
+   "type": "link",
+   "bbox": [
+    0.89514,
+    0.00667,
+    0.97724,
+    0.04056
+   ],
+   "interactable": true,
+   "text": "Register / Sign In",
+   "source": "dom:a"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.02083,
+    0.05021,
+    0.19333,
+    0.08799
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.19526,
+    0.04056,
+    0.31025,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Quick Tools",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.31219,
+    0.04056,
+    0.39652,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Send",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.39845,
+    0.04056,
+    0.48278,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Receive",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.48471,
+    0.04056,
+    0.58437,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Shop",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.58631,
+    0.04056,
+    0.7013,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Business",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.70323,
+    0.04056,
+    0.82589,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "International",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.82782,
+    0.04056,
+    0.91981,
+    0.08799
+   ],
+   "interactable": true,
+   "text": "Help",
+   "source": "dom:menuitem"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.8642,
+    0.13465,
+    0.90278,
+    0.16021
+   ],
+   "interactable": true,
+   "text": "FAQs",
+   "source": "dom:a"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.19465,
+    0.25354,
+    0.27757,
+    0.28354
+   ],
+   "interactable": true,
+   "text": "By Address",
+   "source": "dom:button"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.17083,
+    0.42354,
+    0.30139,
+    0.47243
+   ],
+   "interactable": true,
+   "text": "Find by Address",
+   "source": "dom:button"
+  },
+  {
+   "id": 16,
+   "type": "link",
+   "bbox": [
+    0.4373,
+    0.25354,
+    0.56268,
+    0.28354
+   ],
+   "interactable": true,
+   "text": "By City and State",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.43276,
+    0.42354,
+    0.56724,
+    0.47243
+   ],
+   "interactable": true,
+   "text": "Find by City & State",
+   "source": "dom:button"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.69069,
+    0.25354,
+    0.83708,
+    0.28354
+   ],
+   "interactable": true,
+   "text": "Cities by ZIP Code\u2122",
+   "source": "dom:button"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.69861,
+    0.42354,
+    0.82917,
+    0.47243
+   ],
+   "interactable": true,
+   "text": "Find Cities by ZIP",
+   "source": "dom:button"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.06944,
+    0.57465,
+    0.22292,
+    0.60465
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.06944,
+    0.66576,
+    0.10906,
+    0.68021
+   ],
+   "interactable": true,
+   "text": "Contact Us",
+   "source": "dom:a"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.06944,
+    0.68799,
+    0.10468,
+    0.70243
+   ],
+   "interactable": true,
+   "text": "Site Index",
+   "source": "dom:a"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.06944,
+    0.71021,
+    0.08842,
+    0.72465
+   ],
+   "interactable": true,
+   "text": "FAQs",
+   "source": "dom:a"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.06944,
+    0.77132,
+    0.09691,
+    0.78576
+   ],
+   "interactable": true,
+   "text": "Careers",
+   "source": "dom:a"
+  },
+  {
+   "id": 25,
+   "type": "link",
+   "bbox": [
+    0.28148,
+    0.66576,
+    0.3484,
+    0.68021
+   ],
+   "interactable": true,
+   "text": "About USPS Home",
+   "source": "dom:a"
+  },
+  {
+   "id": 26,
+   "type": "link",
+   "bbox": [
+    0.28148,
+    0.68799,
+    0.31941,
+    0.70243
+   ],
+   "interactable": true,
+   "text": "Newsroom",
+   "source": "dom:a"
+  },
+  {
+   "id": 27,
+   "type": "link",
+   "bbox": [
+    0.28148,
+    0.71021,
+    0.36228,
+    0.72465
+   ],
+   "interactable": true,
+   "text": "USPS Service Updates",
+   "source": "dom:a"
+  },
+  {
+   "id": 28,
+   "type": "link",
+   "bbox": [
+    0.28148,
+    0.73243,
+    0.35663,
+    0.74687
+   ],
+   "interactable": true,
+   "text": "Forms & Publications",
+   "source": "dom:a"
+  },
+  {
+   "id": 29,
+   "type": "link",
+   "bbox": [
+    0.28148,
+    0.75465,
+    0.35734,
+    0.7691
+   ],
+   "interactable": true,
+   "text": "Government Services",
+   "source": "dom:a"
+  },
+  {
+   "id": 30,
+   "type": "link",
+   "bbox": [
+    0.28148,
+    0.77687,
+    0.35649,
+    0.79132
+   ],
+   "interactable": true,
+   "text": "Rights & Permissions",
+   "source": "dom:a"
+  },
+  {
+   "id": 31,
+   "type": "link",
+   "bbox": [
+    0.49351,
+    0.66576,
+    0.5954,
+    0.68021
+   ],
+   "interactable": true,
+   "text": "Business Customer Gateway",
+   "source": "dom:a"
+  },
+  {
+   "id": 32,
+   "type": "link",
+   "bbox": [
+    0.49351,
+    0.68799,
+    0.55522,
+    0.70243
+   ],
+   "interactable": true,
+   "text": "Postal Inspectors",
+   "source": "dom:a"
+  },
+  {
+   "id": 33,
+   "type": "link",
+   "bbox": [
+    0.49351,
+    0.71021,
+    0.55649,
+    0.72465
+   ],
+   "interactable": true,
+   "text": "Inspector General",
+   "source": "dom:a"
+  },
+  {
+   "id": 34,
+   "type": "link",
+   "bbox": [
+    0.49351,
+    0.73243,
+    0.5473,
+    0.74687
+   ],
+   "interactable": true,
+   "text": "Postal Explorer",
+   "source": "dom:a"
+  },
+  {
+   "id": 35,
+   "type": "link",
+   "bbox": [
+    0.49351,
+    0.75465,
+    0.57956,
+    0.7691
+   ],
+   "interactable": true,
+   "text": "National Postal Museum",
+   "source": "dom:a"
+  },
+  {
+   "id": 36,
+   "type": "link",
+   "bbox": [
+    0.49351,
+    0.77687,
+    0.58482,
+    0.79132
+   ],
+   "interactable": true,
+   "text": "Resources for Developers",
+   "source": "dom:a"
+  },
+  {
+   "id": 37,
+   "type": "link",
+   "bbox": [
+    0.49351,
+    0.7991,
+    0.52792,
+    0.81354
+   ],
+   "interactable": true,
+   "text": "PostalPro",
+   "source": "dom:a"
+  },
+  {
+   "id": 38,
+   "type": "link",
+   "bbox": [
+    0.70554,
+    0.66576,
+    0.75524,
+    0.68021
+   ],
+   "interactable": true,
+   "text": "Privacy Policy",
+   "source": "dom:a"
+  },
+  {
+   "id": 39,
+   "type": "link",
+   "bbox": [
+    0.70554,
+    0.68799,
+    0.75169,
+    0.70243
+   ],
+   "interactable": true,
+   "text": "Terms of Use",
+   "source": "dom:a"
+  },
+  {
+   "id": 40,
+   "type": "link",
+   "bbox": [
+    0.70554,
+    0.71021,
+    0.7231,
+    0.72465
+   ],
+   "interactable": true,
+   "text": "FOIA",
+   "source": "dom:a"
+  },
+  {
+   "id": 41,
+   "type": "link",
+   "bbox": [
+    0.70554,
+    0.73243,
+    0.80377,
+    0.74687
+   ],
+   "interactable": true,
+   "text": "No FEAR Act/EEO Contacts",
+   "source": "dom:a"
+  },
+  {
+   "id": 42,
+   "type": "link",
+   "bbox": [
+    0.70554,
+    0.75465,
+    0.76201,
+    0.7691
+   ],
+   "interactable": true,
+   "text": "Fair Chance Act",
+   "source": "dom:a"
+  },
+  {
+   "id": 43,
+   "type": "link",
+   "bbox": [
+    0.70554,
+    0.77687,
+    0.78834,
+    0.79132
+   ],
+   "interactable": true,
+   "text": "Accessibility Statement",
+   "source": "dom:a"
+  },
+  {
+   "id": 44,
+   "type": "button",
+   "bbox": [
+    0.97431,
+    0.35,
+    1,
+    0.65
+   ],
+   "interactable": true,
+   "text": "Feedback",
+   "source": "dom:button"
+  },
+  {
+   "id": 45,
+   "type": "image",
+   "bbox": [
+    0.02083,
+    0.05021,
+    0.17607,
+    0.08014
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 46,
+   "type": "image",
+   "bbox": [
+    0.06944,
+    0.57465,
+    0.22292,
+    0.60465
+   ],
+   "interactable": false,
+   "source": "dom:a"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.06944,
+    0.64354,
+    0.12945,
+    0.65799
+   ],
+   "interactable": false,
+   "text": "HELPFUL LINKS",
+   "source": "dom:text"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.06944,
+    0.66576,
+    0.10906,
+    0.68021
+   ],
+   "interactable": false,
+   "text": "Contact Us",
+   "source": "dom:text"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.06944,
+    0.68799,
+    0.10468,
+    0.70243
+   ],
+   "interactable": false,
+   "text": "Site Index",
+   "source": "dom:text"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.06944,
+    0.71021,
+    0.08842,
+    0.72465
+   ],
+   "interactable": false,
+   "text": "FAQs",
+   "source": "dom:text"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.06944,
+    0.7491,
+    0.11277,
+    0.76354
+   ],
+   "interactable": false,
+   "text": "USPS JOBS",
+   "source": "dom:text"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.06944,
+    0.77132,
+    0.09691,
+    0.78576
+   ],
+   "interactable": false,
+   "text": "Careers",
+   "source": "dom:text"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.06944,
+    0.85688,
+    0.22581,
+    0.87132
+   ],
+   "interactable": false,
+   "text": "Copyright \u00a9 2026 USPS. All Rights Reserved.",
+   "source": "dom:text"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.10417,
+    0.13243,
+    0.30363,
+    0.17354
+   ],
+   "interactable": false,
+   "text": "Look Up a ZIP Code",
+   "source": "dom:text"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.12096,
+    0.32132,
+    0.35125,
+    0.34243
+   ],
+   "interactable": false,
+   "text": "Enter a corporate or residential street address,",
+   "source": "dom:text"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.12887,
+    0.34132,
+    0.34334,
+    0.36465
+   ],
+   "interactable": false,
+   "text": "city, and state to see a specific ZIP Code \u2122 .",
+   "source": "dom:text"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.19351,
+    0.43576,
+    0.2787,
+    0.45687
+   ],
+   "interactable": false,
+   "text": "Find by Address",
+   "source": "dom:text"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.19465,
+    0.25354,
+    0.27757,
+    0.28354
+   ],
+   "interactable": false,
+   "text": "By Address",
+   "source": "dom:text"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.22358,
+    0.05389,
+    0.27776,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Quick Tools",
+   "source": "dom:text"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.28148,
+    0.64354,
+    0.36469,
+    0.65799
+   ],
+   "interactable": false,
+   "text": "ON ABOUT.USPS.COM",
+   "source": "dom:text"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.28148,
+    0.66576,
+    0.3484,
+    0.68021
+   ],
+   "interactable": false,
+   "text": "About USPS Home",
+   "source": "dom:text"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.28148,
+    0.68799,
+    0.31941,
+    0.70243
+   ],
+   "interactable": false,
+   "text": "Newsroom",
+   "source": "dom:text"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.28148,
+    0.71021,
+    0.36228,
+    0.72465
+   ],
+   "interactable": false,
+   "text": "USPS Service Updates",
+   "source": "dom:text"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.28148,
+    0.73243,
+    0.35663,
+    0.74687
+   ],
+   "interactable": false,
+   "text": "Forms & Publications",
+   "source": "dom:text"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.28148,
+    0.75465,
+    0.35734,
+    0.7691
+   ],
+   "interactable": false,
+   "text": "Government Services",
+   "source": "dom:text"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.28148,
+    0.77687,
+    0.35649,
+    0.79132
+   ],
+   "interactable": false,
+   "text": "Rights & Permissions",
+   "source": "dom:text"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.30363,
+    0.12882,
+    0.31926,
+    0.15882
+   ],
+   "interactable": false,
+   "text": "\u2122",
+   "source": "dom:text"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.34255,
+    0.05389,
+    0.36615,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Send",
+   "source": "dom:text"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.37867,
+    0.3191,
+    0.62132,
+    0.34243
+   ],
+   "interactable": false,
+   "text": "Enter city and state to see all the ZIP Codes \u2122 for",
+   "source": "dom:text"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.42216,
+    0.05389,
+    0.45907,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Receive",
+   "source": "dom:text"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.4373,
+    0.25354,
+    0.56268,
+    0.28354
+   ],
+   "interactable": false,
+   "text": "By City and State",
+   "source": "dom:text"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.44804,
+    0.43576,
+    0.55196,
+    0.45687
+   ],
+   "interactable": false,
+   "text": "Find by City & State",
+   "source": "dom:text"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.479,
+    0.34354,
+    0.521,
+    0.36465
+   ],
+   "interactable": false,
+   "text": "that city.",
+   "source": "dom:text"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.49351,
+    0.64354,
+    0.56696,
+    0.65799
+   ],
+   "interactable": false,
+   "text": "OTHER USPS SITES",
+   "source": "dom:text"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.49351,
+    0.66576,
+    0.5954,
+    0.68021
+   ],
+   "interactable": false,
+   "text": "Business Customer Gateway",
+   "source": "dom:text"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.49351,
+    0.68799,
+    0.55522,
+    0.70243
+   ],
+   "interactable": false,
+   "text": "Postal Inspectors",
+   "source": "dom:text"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.49351,
+    0.71021,
+    0.55649,
+    0.72465
+   ],
+   "interactable": false,
+   "text": "Inspector General",
+   "source": "dom:text"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.49351,
+    0.73243,
+    0.5473,
+    0.74687
+   ],
+   "interactable": false,
+   "text": "Postal Explorer",
+   "source": "dom:text"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.49351,
+    0.75465,
+    0.57956,
+    0.7691
+   ],
+   "interactable": false,
+   "text": "National Postal Museum",
+   "source": "dom:text"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.49351,
+    0.77687,
+    0.58482,
+    0.79132
+   ],
+   "interactable": false,
+   "text": "Resources for Developers",
+   "source": "dom:text"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.49351,
+    0.7991,
+    0.52792,
+    0.81354
+   ],
+   "interactable": false,
+   "text": "PostalPro",
+   "source": "dom:text"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.52256,
+    0.05389,
+    0.54652,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Shop",
+   "source": "dom:text"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.61629,
+    0.01667,
+    0.64058,
+    0.03
+   ],
+   "interactable": false,
+   "text": "English",
+   "source": "dom:text"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.62273,
+    0.05389,
+    0.66487,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Business",
+   "source": "dom:text"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.65233,
+    0.3191,
+    0.87544,
+    0.34243
+   ],
+   "interactable": false,
+   "text": "Enter a ZIP Code \u2122 to see the cities it covers.",
+   "source": "dom:text"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.6814,
+    0.01667,
+    0.71406,
+    0.03
+   ],
+   "interactable": false,
+   "text": "Locations",
+   "source": "dom:text"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.69069,
+    0.25104,
+    0.83708,
+    0.28354
+   ],
+   "interactable": false,
+   "text": "Cities by ZIP Code \u2122",
+   "source": "dom:text"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.70554,
+    0.64354,
+    0.78674,
+    0.65799
+   ],
+   "interactable": false,
+   "text": "LEGAL INFORMATION",
+   "source": "dom:text"
+  },
+  {
+   "id": 89,
+   "type": "text",
+   "bbox": [
+    0.70554,
+    0.66576,
+    0.75524,
+    0.68021
+   ],
+   "interactable": false,
+   "text": "Privacy Policy",
+   "source": "dom:text"
+  },
+  {
+   "id": 90,
+   "type": "text",
+   "bbox": [
+    0.70554,
+    0.68799,
+    0.75169,
+    0.70243
+   ],
+   "interactable": false,
+   "text": "Terms of Use",
+   "source": "dom:text"
+  },
+  {
+   "id": 91,
+   "type": "text",
+   "bbox": [
+    0.70554,
+    0.71021,
+    0.7231,
+    0.72465
+   ],
+   "interactable": false,
+   "text": "FOIA",
+   "source": "dom:text"
+  },
+  {
+   "id": 92,
+   "type": "text",
+   "bbox": [
+    0.70554,
+    0.73243,
+    0.80377,
+    0.74687
+   ],
+   "interactable": false,
+   "text": "No FEAR Act/EEO Contacts",
+   "source": "dom:text"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.70554,
+    0.75465,
+    0.76201,
+    0.7691
+   ],
+   "interactable": false,
+   "text": "Fair Chance Act",
+   "source": "dom:text"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.70554,
+    0.77687,
+    0.78834,
+    0.79132
+   ],
+   "interactable": false,
+   "text": "Accessibility Statement",
+   "source": "dom:text"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.7175,
+    0.43576,
+    0.81028,
+    0.45687
+   ],
+   "interactable": false,
+   "text": "Find Cities by ZIP",
+   "source": "dom:text"
+  },
+  {
+   "id": 96,
+   "type": "text",
+   "bbox": [
+    0.73522,
+    0.05389,
+    0.79389,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "International",
+   "source": "dom:text"
+  },
+  {
+   "id": 97,
+   "type": "text",
+   "bbox": [
+    0.75488,
+    0.01667,
+    0.78139,
+    0.03
+   ],
+   "interactable": false,
+   "text": "Support",
+   "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.82221,
+    0.01667,
+    0.88071,
+    0.03
+   ],
+   "interactable": false,
+   "text": "Informed Delivery",
+   "source": "dom:text"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.86319,
+    0.05389,
+    0.88443,
+    0.07278
+   ],
+   "interactable": false,
+   "text": "Help",
+   "source": "dom:text"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.8642,
+    0.14132,
+    0.88889,
+    0.16021
+   ],
+   "interactable": false,
+   "text": "FAQs",
+   "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.90764,
+    0.01667,
+    0.96474,
+    0.03
+   ],
+   "interactable": false,
+   "text": "Register / Sign In",
+   "source": "dom:text"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.98125,
+    0.46356,
+    0.99306,
+    0.53644
+   ],
+   "interactable": false,
+   "text": "Feedback",
+   "source": "dom:text"
+  },
+  {
+   "id": 103,
+   "type": "icon",
+   "bbox": [
+    0.9315972222222222,
+    0.05333333333333334,
+    0.9458333333333333,
+    0.07555555555555556
+   ],
+   "interactable": true,
+   "caption": "search",
+   "source": "review"
+  },
+  {
+   "id": 104,
+   "type": "icon",
+   "bbox": [
+    0.06944444444444445,
+    0.93,
+    0.08263888888888889,
+    0.9511111111111111
+   ],
+   "interactable": true,
+   "caption": "Facebook",
+   "source": "review"
+  },
+  {
+   "id": 105,
+   "type": "icon",
+   "bbox": [
+    0.10138888888888889,
+    0.93,
+    0.11458333333333333,
+    0.9511111111111111
+   ],
+   "interactable": true,
+   "caption": "Instagram",
+   "source": "review"
+  },
+  {
+   "id": 106,
+   "type": "icon",
+   "bbox": [
+    0.13333333333333333,
+    0.93,
+    0.14652777777777778,
+    0.9511111111111111
+   ],
+   "interactable": true,
+   "caption": "Pinterest",
+   "source": "review"
+  },
+  {
+   "id": 107,
+   "type": "icon",
+   "bbox": [
+    0.16458333333333333,
+    0.9277777777777778,
+    0.17777777777777778,
+    0.9522222222222222
+   ],
+   "interactable": true,
+   "caption": "Threads",
+   "source": "review"
+  },
+  {
+   "id": 108,
+   "type": "icon",
+   "bbox": [
+    0.19652777777777777,
+    0.9288888888888889,
+    0.20972222222222223,
+    0.9511111111111111
+   ],
+   "interactable": true,
+   "caption": "X",
+   "source": "review"
+  },
+  {
+   "id": 109,
+   "type": "icon",
+   "bbox": [
+    0.22847222222222222,
+    0.9344444444444444,
+    0.24166666666666667,
+    0.9488888888888889
+   ],
+   "interactable": true,
+   "caption": "YouTube",
+   "source": "review"
+  }
+ ]
+}

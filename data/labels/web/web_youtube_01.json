@@ -1,0 +1,630 @@
+{
+ "image": "screens/web/web_youtube_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "YouTube",
+  "url": "https://www.youtube.com/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Nav labels and header controls are accurate. Missing the main-panel heading and subtitle text plus the 'Sign in' text lines inside both Sign in buttons. Also added the visible search-field placeholder/value text.",
+   "deleted": 0,
+   "retexted": 0,
+   "added": 5
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "icon",
+   "bbox": [
+    0.01667,
+    0.01778,
+    0.03333,
+    0.04444
+   ],
+   "interactable": true,
+   "caption": "Guide",
+   "source": "dom:button"
+  },
+  {
+   "id": 1,
+   "type": "link",
+   "bbox": [
+    0.03889,
+    0,
+    0.12431,
+    0.06222
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 2,
+   "type": "input",
+   "bbox": [
+    0.29097,
+    0.01778,
+    0.64861,
+    0.04444
+   ],
+   "interactable": true,
+   "text": "Search",
+   "source": "dom:combobox"
+  },
+  {
+   "id": 3,
+   "type": "icon",
+   "bbox": [
+    0.65139,
+    0.00889,
+    0.69583,
+    0.05333
+   ],
+   "interactable": true,
+   "caption": "Search",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "icon",
+   "bbox": [
+    0.70694,
+    0.00889,
+    0.73472,
+    0.05333
+   ],
+   "interactable": true,
+   "caption": "Search with your voice",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "icon",
+   "bbox": [
+    0.88845,
+    0.01778,
+    0.90512,
+    0.04444
+   ],
+   "interactable": true,
+   "caption": "Settings",
+   "source": "dom:button"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.91623,
+    0.00889,
+    0.98889,
+    0.05333
+   ],
+   "interactable": true,
+   "text": "Sign in",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.07556,
+    0.15,
+    0.12
+   ],
+   "interactable": true,
+   "text": "Home",
+   "source": "dom:link"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.12,
+    0.15,
+    0.16444
+   ],
+   "interactable": true,
+   "text": "Shorts",
+   "source": "dom:link"
+  },
+  {
+   "id": 9,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.16444,
+    0.15,
+    0.20889
+   ],
+   "interactable": true,
+   "text": "Subscriptions",
+   "source": "dom:link"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.20889,
+    0.15,
+    0.25333
+   ],
+   "interactable": true,
+   "text": "You",
+   "source": "dom:link"
+  },
+  {
+   "id": 11,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.25333,
+    0.15,
+    0.29778
+   ],
+   "interactable": true,
+   "text": "History",
+   "source": "dom:link"
+  },
+  {
+   "id": 12,
+   "type": "link",
+   "bbox": [
+    0.02222,
+    0.38778,
+    0.09488,
+    0.43222
+   ],
+   "interactable": true,
+   "text": "Sign in",
+   "source": "dom:a"
+  },
+  {
+   "id": 13,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.5,
+    0.15,
+    0.54444
+   ],
+   "interactable": true,
+   "text": "Music",
+   "source": "dom:link"
+  },
+  {
+   "id": 14,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.54444,
+    0.15,
+    0.58889
+   ],
+   "interactable": true,
+   "text": "Movies & TV",
+   "source": "dom:link"
+  },
+  {
+   "id": 15,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.58889,
+    0.15,
+    0.63333
+   ],
+   "interactable": true,
+   "text": "Live",
+   "source": "dom:link"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.00833,
+    0.63333,
+    0.15,
+    0.67778
+   ],
+   "interactable": true,
+   "text": "Show more",
+   "source": "dom:button"
+  },
+  {
+   "id": 17,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.74111,
+    0.15,
+    0.78556
+   ],
+   "interactable": true,
+   "text": "Try Premium for $0",
+   "source": "dom:link"
+  },
+  {
+   "id": 18,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.78556,
+    0.15,
+    0.83
+   ],
+   "interactable": true,
+   "text": "YouTube TV",
+   "source": "dom:link"
+  },
+  {
+   "id": 19,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.83,
+    0.15,
+    0.87444
+   ],
+   "interactable": true,
+   "text": "YouTube Music",
+   "source": "dom:link"
+  },
+  {
+   "id": 20,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.87444,
+    0.15,
+    0.91889
+   ],
+   "interactable": true,
+   "text": "YouTube Kids",
+   "source": "dom:link"
+  },
+  {
+   "id": 21,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.91889,
+    0.15,
+    0.96333
+   ],
+   "interactable": true,
+   "text": "YouTube Labs",
+   "source": "dom:link"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.00833,
+    0.99111,
+    0.15,
+    1
+   ],
+   "interactable": true,
+   "text": "Report history",
+   "source": "dom:link"
+  },
+  {
+   "id": 23,
+   "type": "image",
+   "bbox": [
+    0.05,
+    0.02,
+    0.11458,
+    0.04222
+   ],
+   "interactable": false,
+   "source": "dom:svg"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.47222,
+    0.0537,
+    0.49333
+   ],
+   "interactable": false,
+   "text": "Explore",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.01667,
+    0.71333,
+    0.11529,
+    0.73444
+   ],
+   "interactable": false,
+   "text": "More from YouTube",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.33222,
+    0.11211,
+    0.35
+   ],
+   "interactable": false,
+   "text": "Sign in to like videos,",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.02222,
+    0.35444,
+    0.13127,
+    0.37222
+   ],
+   "interactable": false,
+   "text": "comment, and subscribe.",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.08889,
+    0.0761,
+    0.10667
+   ],
+   "interactable": false,
+   "text": "Home",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.13333,
+    0.07841,
+    0.15111
+   ],
+   "interactable": false,
+   "text": "Shorts",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.17778,
+    0.1093,
+    0.19556
+   ],
+   "interactable": false,
+   "text": "Subscriptions",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.22222,
+    0.06644,
+    0.24
+   ],
+   "interactable": false,
+   "text": "You",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.26667,
+    0.08094,
+    0.28444
+   ],
+   "interactable": false,
+   "text": "History",
+   "source": "dom:text"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.51333,
+    0.07632,
+    0.53111
+   ],
+   "interactable": false,
+   "text": "Music",
+   "source": "dom:text"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.55778,
+    0.10396,
+    0.57556
+   ],
+   "interactable": false,
+   "text": "Movies & TV",
+   "source": "dom:text"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.60222,
+    0.0674,
+    0.62
+   ],
+   "interactable": false,
+   "text": "Live",
+   "source": "dom:text"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.64667,
+    0.09883,
+    0.66444
+   ],
+   "interactable": false,
+   "text": "Show more",
+   "source": "dom:text"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.75444,
+    0.13308,
+    0.77222
+   ],
+   "interactable": false,
+   "text": "Try Premium for $0",
+   "source": "dom:text"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.79889,
+    0.10205,
+    0.81667
+   ],
+   "interactable": false,
+   "text": "YouTube TV",
+   "source": "dom:text"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.84333,
+    0.11649,
+    0.86111
+   ],
+   "interactable": false,
+   "text": "YouTube Music",
+   "source": "dom:text"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.88778,
+    0.10914,
+    0.90556
+   ],
+   "interactable": false,
+   "text": "YouTube Kids",
+   "source": "dom:text"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.05,
+    0.93222,
+    0.11118,
+    0.95
+   ],
+   "interactable": false,
+   "text": "YouTube Labs",
+   "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.29131944444444446,
+    0.023333333333333334,
+    0.3246527777777778,
+    0.03722222222222222
+   ],
+   "interactable": false,
+   "text": "Search",
+   "source": "review"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.9482638888888889,
+    0.025,
+    0.9774305555555556,
+    0.04
+   ],
+   "interactable": false,
+   "text": "Sign in",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.05451388888888889,
+    0.4038888888888889,
+    0.08333333333333333,
+    0.41888888888888887
+   ],
+   "interactable": false,
+   "text": "Sign in",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.4798611111111111,
+    0.12166666666666667,
+    0.6864583333333333,
+    0.14777777777777779
+   ],
+   "interactable": false,
+   "text": "Try searching to get started",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.44375,
+    0.1688888888888889,
+    0.7225694444444445,
+    0.18444444444444444
+   ],
+   "interactable": false,
+   "text": "Start watching videos to help us build a feed of videos you'll love.",
+   "source": "review"
+  }
+ ]
+}

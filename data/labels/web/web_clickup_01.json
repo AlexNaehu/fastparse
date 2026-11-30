@@ -1,0 +1,928 @@
+{
+ "image": "screens/web/web_clickup_01.png",
+ "width": 2880,
+ "height": 1800,
+ "meta": {
+  "app": "ClickUp",
+  "url": "https://clickup.com/",
+  "scale": 2,
+  "label_source": "web",
+  "review": {
+   "verdict": "fix",
+   "reason": "Hero, nav and CTA labels are accurate, but the large product-UI mockup below the hero (sidebar, task list, chat panel) is unlabeled except its search bar; the headline text lost its spaces and the logo image 13 duplicates logo link 0.",
+   "deleted": 1,
+   "retexted": 1,
+   "added": 38
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "link",
+   "bbox": [
+    0.125,
+    0.01667,
+    0.19444,
+    0.05
+   ],
+   "interactable": true,
+   "source": "dom:a"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.20833,
+    0.01556,
+    0.28714,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Intelligence",
+   "source": "dom:button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.2927,
+    0.01556,
+    0.35483,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Product",
+   "source": "dom:button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.36038,
+    0.01556,
+    0.429,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Solutions",
+   "source": "dom:button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.43456,
+    0.01556,
+    0.48699,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Learn",
+   "source": "dom:button"
+  },
+  {
+   "id": 5,
+   "type": "link",
+   "bbox": [
+    0.49255,
+    0.01556,
+    0.53816,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Pricing",
+   "source": "dom:a"
+  },
+  {
+   "id": 6,
+   "type": "link",
+   "bbox": [
+    0.54372,
+    0.01556,
+    0.60433,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Enterprise",
+   "source": "dom:a"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.69937,
+    0.01556,
+    0.76645,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Get a Demo",
+   "source": "dom:button"
+  },
+  {
+   "id": 8,
+   "type": "link",
+   "bbox": [
+    0.77339,
+    0.01556,
+    0.81554,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Login",
+   "source": "dom:a"
+  },
+  {
+   "id": 9,
+   "type": "button",
+   "bbox": [
+    0.82248,
+    0.01556,
+    0.875,
+    0.05111
+   ],
+   "interactable": true,
+   "text": "Sign Up",
+   "source": "dom:button"
+  },
+  {
+   "id": 10,
+   "type": "link",
+   "bbox": [
+    0.125,
+    0.15556,
+    0.27198,
+    0.18889
+   ],
+   "interactable": true,
+   "text": "Try Personal Software",
+   "source": "dom:a"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.125,
+    0.38778,
+    0.27469,
+    0.44556
+   ],
+   "interactable": true,
+   "text": "Get Started. It's FREE",
+   "source": "dom:button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.28302,
+    0.38778,
+    0.37762,
+    0.44556
+   ],
+   "interactable": true,
+   "text": "Get a Demo",
+   "source": "dom:button"
+  },
+  {
+   "id": 13,
+   "type": "icon",
+   "bbox": [
+    0.39306,
+    0.55889,
+    0.40417,
+    0.57667
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 14,
+   "type": "icon",
+   "bbox": [
+    0.59722,
+    0.55889,
+    0.60833,
+    0.57667
+   ],
+   "interactable": false,
+   "source": "dom:img"
+  },
+  {
+   "id": 15,
+   "type": "text",
+   "bbox": [
+    0.125,
+    0.20556,
+    0.85065,
+    0.28889
+   ],
+   "interactable": false,
+   "text": "One Workspace built to think and work",
+   "source": "dom:text"
+  },
+  {
+   "id": 16,
+   "type": "text",
+   "bbox": [
+    0.125,
+    0.29111,
+    0.53763,
+    0.32
+   ],
+   "interactable": false,
+   "text": "ClickUp connects your work, knowledge, and conversations to",
+   "source": "dom:text"
+  },
+  {
+   "id": 17,
+   "type": "text",
+   "bbox": [
+    0.125,
+    0.32222,
+    0.53143,
+    0.35111
+   ],
+   "interactable": false,
+   "text": "AI that can find answers, take action, and build alongside you.",
+   "source": "dom:text"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.13403,
+    0.16222,
+    0.23587,
+    0.18111
+   ],
+   "interactable": false,
+   "text": "Try Personal Software",
+   "source": "dom:text"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.13889,
+    0.40444,
+    0.2608,
+    0.42778
+   ],
+   "interactable": false,
+   "text": "Get Started. It's FREE",
+   "source": "dom:text"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.14461,
+    0.45222,
+    0.25507,
+    0.46889
+   ],
+   "interactable": false,
+   "text": "Free forever. No credit card.",
+   "source": "dom:text"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.21528,
+    0.02333,
+    0.2677,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Intelligence",
+   "source": "dom:text"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.29691,
+    0.40444,
+    0.36373,
+    0.42778
+   ],
+   "interactable": false,
+   "text": "Get a Demo",
+   "source": "dom:text"
+  },
+  {
+   "id": 23,
+   "type": "text",
+   "bbox": [
+    0.29964,
+    0.02333,
+    0.33538,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Product",
+   "source": "dom:text"
+  },
+  {
+   "id": 24,
+   "type": "text",
+   "bbox": [
+    0.36733,
+    0.02333,
+    0.40956,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Solutions",
+   "source": "dom:text"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.40694,
+    0.55778,
+    0.45622,
+    0.57667
+   ],
+   "interactable": false,
+   "text": "Search \u2318K",
+   "source": "dom:text"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.4415,
+    0.02333,
+    0.46755,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Learn",
+   "source": "dom:text"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.49949,
+    0.02333,
+    0.53122,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Pricing",
+   "source": "dom:text"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.55066,
+    0.02333,
+    0.59738,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Enterprise",
+   "source": "dom:text"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.70632,
+    0.02333,
+    0.75951,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Get a Demo",
+   "source": "dom:text"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.78173,
+    0.02333,
+    0.8072,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Login",
+   "source": "dom:text"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.83082,
+    0.02333,
+    0.86667,
+    0.04222
+   ],
+   "interactable": false,
+   "text": "Sign Up",
+   "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.8069444444444445,
+    0.5605555555555556,
+    0.8170138888888889,
+    0.5755555555555556
+   ],
+   "interactable": false,
+   "caption": "add task",
+   "source": "review"
+  },
+  {
+   "id": 33,
+   "type": "icon",
+   "bbox": [
+    0.825,
+    0.5605555555555556,
+    0.8347222222222223,
+    0.5755555555555556
+   ],
+   "interactable": false,
+   "caption": "compose",
+   "source": "review"
+  },
+  {
+   "id": 34,
+   "type": "icon",
+   "bbox": [
+    0.8416666666666667,
+    0.5555555555555556,
+    0.8638888888888889,
+    0.5805555555555556
+   ],
+   "interactable": false,
+   "caption": "user avatar",
+   "source": "review"
+  },
+  {
+   "id": 35,
+   "type": "icon",
+   "bbox": [
+    0.8475694444444445,
+    0.6155555555555555,
+    0.8538194444444445,
+    0.6177777777777778
+   ],
+   "interactable": false,
+   "caption": "more options",
+   "source": "review"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.1527777777777778,
+    0.5622222222222222,
+    0.20208333333333334,
+    0.5766666666666667
+   ],
+   "interactable": false,
+   "text": "Mango Inc.",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.19826388888888888,
+    0.6105555555555555,
+    0.2378472222222222,
+    0.6227777777777778
+   ],
+   "interactable": false,
+   "text": "Atlas 2.0",
+   "source": "review"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.1986111111111111,
+    0.6483333333333333,
+    0.21284722222222222,
+    0.6594444444444445
+   ],
+   "interactable": false,
+   "text": "List",
+   "source": "review"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.234375,
+    0.6488888888888888,
+    0.25763888888888886,
+    0.6594444444444445
+   ],
+   "interactable": false,
+   "text": "Board",
+   "source": "review"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.2923611111111111,
+    0.6483333333333333,
+    0.31180555555555556,
+    0.6588888888888889
+   ],
+   "interactable": false,
+   "text": "View",
+   "source": "review"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.13958333333333334,
+    0.6444444444444445,
+    0.159375,
+    0.655
+   ],
+   "interactable": false,
+   "text": "Home",
+   "source": "review"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.13854166666666667,
+    0.715,
+    0.16319444444444445,
+    0.7255555555555555
+   ],
+   "interactable": false,
+   "text": "Spaces",
+   "source": "review"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.14131944444444444,
+    0.7838888888888889,
+    0.15729166666666666,
+    0.7927777777777778
+   ],
+   "interactable": false,
+   "text": "Chat",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.140625,
+    0.8522222222222222,
+    0.1579861111111111,
+    0.8611111111111112
+   ],
+   "interactable": false,
+   "text": "Brain",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.140625,
+    0.9216666666666666,
+    0.1579861111111111,
+    0.9322222222222222
+   ],
+   "interactable": false,
+   "text": "Apps",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.6440972222222222,
+    0.6116666666666667,
+    0.7006944444444444,
+    0.6238888888888889
+   ],
+   "interactable": false,
+   "text": "atlas-launch",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.20694444444444443,
+    0.6888888888888889,
+    0.23229166666666667,
+    0.7005555555555556
+   ],
+   "interactable": false,
+   "text": "Name",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.4527777777777778,
+    0.6888888888888889,
+    0.46979166666666666,
+    0.7005555555555556
+   ],
+   "interactable": false,
+   "text": "Due",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.5138888888888888,
+    0.6883333333333334,
+    0.5451388888888888,
+    0.7027777777777777
+   ],
+   "interactable": false,
+   "text": "Priority",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.225,
+    0.7355555555555555,
+    0.27569444444444446,
+    0.75
+   ],
+   "interactable": false,
+   "text": "In Progress",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.2934027777777778,
+    0.7366666666666667,
+    0.2982638888888889,
+    0.7477777777777778
+   ],
+   "interactable": false,
+   "text": "2",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.23020833333333332,
+    0.775,
+    0.3375,
+    0.7872222222222223
+   ],
+   "interactable": false,
+   "text": "Confirm the launch date",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.4583333333333333,
+    0.7755555555555556,
+    0.48368055555555556,
+    0.7872222222222223
+   ],
+   "interactable": false,
+   "text": "Dec 8",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.5319444444444444,
+    0.775,
+    0.5638888888888889,
+    0.7872222222222223
+   ],
+   "interactable": false,
+   "text": "Normal",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.23020833333333332,
+    0.8283333333333334,
+    0.37256944444444445,
+    0.8405555555555555
+   ],
+   "interactable": false,
+   "text": "Write the launch announcement",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.4583333333333333,
+    0.8288888888888889,
+    0.48368055555555556,
+    0.8405555555555555
+   ],
+   "interactable": false,
+   "text": "Dec 4",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.5319444444444444,
+    0.8283333333333334,
+    0.5520833333333334,
+    0.8427777777777777
+   ],
+   "interactable": false,
+   "text": "High",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.22465277777777778,
+    0.9044444444444445,
+    0.24861111111111112,
+    0.9183333333333333
+   ],
+   "interactable": false,
+   "text": "Open",
+   "source": "review"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.26631944444444444,
+    0.9055555555555556,
+    0.27118055555555554,
+    0.9166666666666666
+   ],
+   "interactable": false,
+   "text": "2",
+   "source": "review"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.23020833333333332,
+    0.9438888888888889,
+    0.33611111111111114,
+    0.9583333333333334
+   ],
+   "interactable": false,
+   "text": "Send the launch update",
+   "source": "review"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.4583333333333333,
+    0.9444444444444444,
+    0.4895833333333333,
+    0.9561111111111111
+   ],
+   "interactable": false,
+   "text": "Dec 22",
+   "source": "review"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.5319444444444444,
+    0.9444444444444444,
+    0.5496527777777778,
+    0.9561111111111111
+   ],
+   "interactable": false,
+   "text": "Low",
+   "source": "review"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.6538194444444444,
+    0.8761111111111111,
+    0.675,
+    0.8883333333333333
+   ],
+   "interactable": false,
+   "text": "Jake",
+   "source": "review"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.6795138888888889,
+    0.8777777777777778,
+    0.7107638888888889,
+    0.8883333333333333
+   ],
+   "interactable": false,
+   "text": "9:02 am",
+   "source": "review"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.6541666666666667,
+    0.9027777777777778,
+    0.8538194444444445,
+    0.9177777777777778
+   ],
+   "interactable": false,
+   "text": "Engineering is close. Two bugs left, both fixed",
+   "source": "review"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.6534722222222222,
+    0.925,
+    0.696875,
+    0.9372222222222222
+   ],
+   "interactable": false,
+   "text": "this week.",
+   "source": "review"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.6538194444444444,
+    0.9616666666666667,
+    0.6795138888888889,
+    0.9738888888888889
+   ],
+   "interactable": false,
+   "text": "Sarah",
+   "source": "review"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.6847222222222222,
+    0.9633333333333334,
+    0.7163194444444444,
+    0.9738888888888889
+   ],
+   "interactable": false,
+   "text": "9:08 am",
+   "source": "review"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.6541666666666667,
+    0.9883333333333333,
+    0.8572916666666667,
+    1.0
+   ],
+   "interactable": false,
+   "text": "Marketing is ready. We just need the final date.",
+   "source": "review"
+  }
+ ]
+}

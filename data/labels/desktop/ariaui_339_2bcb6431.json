@@ -1,0 +1,806 @@
+{
+ "image": "screens/desktop/ariaui_339_2bcb6431.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Firefox",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "Aria-UI/Aria-UI_Data",
+  "file": "339_2bcb6431-8f49-411a-821f-7de32773d19f.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "The GTK 'Import Passwords to Firefox' file dialog in front is completely unlabeled, while hidden page content and a hidden export dialog under it (33-44) are labeled. There are also stray elements from other windows (0, 1-8) and an empty text duplicate (28). The tabs and back button are missing.",
+   "deleted": 22,
+   "retexted": 1,
+   "added": 35
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.025,
+    0.020833333333333332,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Firefox View",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.2578125,
+    0.025,
+    0.2786458333333333,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Open a new tab (Ctrl+T)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.9052083333333333,
+    0.025,
+    0.9260416666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "List all tabs",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.946875,
+    0.025,
+    0.9645833333333333,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Minimize",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.9645833333333333,
+    0.025,
+    0.9822916666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Restore Down",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.9822916666666667,
+    0.025,
+    1.0,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.021875,
+    0.06574074074074074,
+    0.040625,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Forward",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.040625,
+    0.06574074074074074,
+    0.059375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Reload",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 8,
+   "type": "button",
+   "bbox": [
+    0.12135416666666667,
+    0.0712962962962963,
+    0.165625,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "View site information",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 9,
+   "type": "text",
+   "bbox": [
+    0.13385416666666666,
+    0.07592592592592592,
+    0.16145833333333334,
+    0.09259259259259259
+   ],
+   "interactable": false,
+   "text": "Firefox",
+   "source": "atspi:label"
+  },
+  {
+   "id": 10,
+   "type": "input",
+   "bbox": [
+    0.16979166666666667,
+    0.0712962962962963,
+    0.8453125,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "about:logins",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.8453125,
+    0.0712962962962963,
+    0.8598958333333333,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "Bookmark this page (Ctrl+D)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.921875,
+    0.06574074074074074,
+    0.940625,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Save to Pocket",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.940625,
+    0.06574074074074074,
+    0.959375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Account",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.959375,
+    0.06574074074074074,
+    0.978125,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Extensions",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.978125,
+    0.06574074074074074,
+    1.0,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Firefox",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.8963541666666667,
+    0.11666666666666667,
+    0.9598958333333333,
+    0.14629629629629629
+   ],
+   "interactable": true,
+   "caption": "Sign in to sync",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 17,
+   "type": "button",
+   "bbox": [
+    0.9713541666666666,
+    0.11666666666666667,
+    0.9880208333333333,
+    0.14629629629629629
+   ],
+   "interactable": true,
+   "caption": "Open menu",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 18,
+   "type": "input",
+   "bbox": [
+    0.008333333333333333,
+    0.11851851851851852,
+    0.12447916666666667,
+    0.14814814814814814
+   ],
+   "interactable": true,
+   "caption": "Search Passwords",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 19,
+   "type": "button",
+   "bbox": [
+    0.1328125,
+    0.11851851851851852,
+    0.1578125,
+    0.14814814814814814
+   ],
+   "interactable": true,
+   "caption": "Add password",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 20,
+   "type": "input",
+   "bbox": [
+    0.034375,
+    0.16296296296296298,
+    0.0953125,
+    0.1925925925925926
+   ],
+   "interactable": true,
+   "text": "Name (A-Z)",
+   "caption": "Sort by:",
+   "source": "atspi:combo-box"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.0078125,
+    0.2361111111111111,
+    0.15833333333333333,
+    0.2518518518518518
+   ],
+   "interactable": false,
+   "text": "No passwords saved",
+   "source": "atspi:paragraph"
+  },
+  {
+   "id": 22,
+   "type": "link",
+   "bbox": [
+    0.7723958333333333,
+    0.4842592592592593,
+    0.8145833333333333,
+    0.5
+   ],
+   "interactable": true,
+   "text": "Learn more",
+   "source": "atspi:link"
+  },
+  {
+   "id": 23,
+   "type": "menu",
+   "bbox": [
+    0.0515625,
+    0.0,
+    0.15364583333333334,
+    0.025
+   ],
+   "interactable": true,
+   "text": "Firefox Web Browser",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 24,
+   "type": "menu",
+   "bbox": [
+    0.9447916666666667,
+    0.0,
+    1.0,
+    0.025
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 25,
+   "type": "button",
+   "bbox": [
+    0.2890625,
+    0.3537037037037037,
+    0.3140625,
+    0.3648148148148148
+   ],
+   "interactable": true,
+   "text": "Cancel",
+   "source": "review"
+  },
+  {
+   "id": 26,
+   "type": "button",
+   "bbox": [
+    0.6765625,
+    0.34444444444444444,
+    0.7197916666666667,
+    0.375
+   ],
+   "interactable": true,
+   "text": "Import",
+   "source": "review"
+  },
+  {
+   "id": 27,
+   "type": "icon",
+   "bbox": [
+    0.6609375,
+    0.3537037037037037,
+    0.6682291666666667,
+    0.36666666666666664
+   ],
+   "interactable": true,
+   "caption": "search",
+   "source": "review"
+  },
+  {
+   "id": 28,
+   "type": "input",
+   "bbox": [
+    0.6723958333333333,
+    0.6574074074074074,
+    0.7130208333333333,
+    0.6685185185185185
+   ],
+   "interactable": true,
+   "text": "CSV File",
+   "caption": "file type filter",
+   "source": "review"
+  },
+  {
+   "id": 29,
+   "type": "checkbox",
+   "bbox": [
+    0.28229166666666666,
+    0.6555555555555556,
+    0.2921875,
+    0.6722222222222223
+   ],
+   "interactable": true,
+   "text": "Open files read-only",
+   "source": "review"
+  },
+  {
+   "id": 30,
+   "type": "menu",
+   "bbox": [
+    0.2875,
+    0.39814814814814814,
+    0.32395833333333335,
+    0.41203703703703703
+   ],
+   "interactable": true,
+   "text": "Recent",
+   "source": "review"
+  },
+  {
+   "id": 31,
+   "type": "menu",
+   "bbox": [
+    0.2875,
+    0.4324074074074074,
+    0.32083333333333336,
+    0.4462962962962963
+   ],
+   "interactable": true,
+   "text": "Home",
+   "source": "review"
+  },
+  {
+   "id": 32,
+   "type": "menu",
+   "bbox": [
+    0.2875,
+    0.4685185185185185,
+    0.32916666666666666,
+    0.4824074074074074
+   ],
+   "interactable": true,
+   "text": "Desktop",
+   "source": "review"
+  },
+  {
+   "id": 33,
+   "type": "menu",
+   "bbox": [
+    0.28802083333333334,
+    0.5027777777777778,
+    0.3390625,
+    0.5175925925925926
+   ],
+   "interactable": true,
+   "text": "Documents",
+   "source": "review"
+  },
+  {
+   "id": 34,
+   "type": "menu",
+   "bbox": [
+    0.28958333333333336,
+    0.5388888888888889,
+    0.3380208333333333,
+    0.5527777777777778
+   ],
+   "interactable": true,
+   "text": "Downloads",
+   "source": "review"
+  },
+  {
+   "id": 35,
+   "type": "menu",
+   "bbox": [
+    0.28802083333333334,
+    0.5731481481481482,
+    0.3203125,
+    0.587037037037037
+   ],
+   "interactable": true,
+   "text": "Music",
+   "source": "review"
+  },
+  {
+   "id": 36,
+   "type": "menu",
+   "bbox": [
+    0.2875,
+    0.6092592592592593,
+    0.328125,
+    0.6222222222222222
+   ],
+   "interactable": true,
+   "text": "Pictures",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "menu",
+   "bbox": [
+    0.371875,
+    0.412962962962963,
+    0.7130208333333333,
+    0.42777777777777776
+   ],
+   "interactable": true,
+   "text": "Downloads",
+   "source": "review"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.44895833333333335,
+    0.3537037037037037,
+    0.5520833333333334,
+    0.3675925925925926
+   ],
+   "interactable": false,
+   "text": "Import Passwords to Firefox",
+   "source": "review"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.2947916666666667,
+    0.6574074074074074,
+    0.3640625,
+    0.6712962962962963
+   ],
+   "interactable": false,
+   "text": "Open files read-only",
+   "source": "review"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.3703125,
+    0.39166666666666666,
+    0.38697916666666665,
+    0.4
+   ],
+   "interactable": false,
+   "text": "Name",
+   "source": "review"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.5270833333333333,
+    0.3907407407407407,
+    0.5520833333333334,
+    0.4
+   ],
+   "interactable": false,
+   "text": "Location",
+   "source": "review"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.6583333333333333,
+    0.3907407407407407,
+    0.6703125,
+    0.4
+   ],
+   "interactable": false,
+   "text": "Size",
+   "source": "review"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.6744791666666666,
+    0.39166666666666666,
+    0.6885416666666667,
+    0.40185185185185185
+   ],
+   "interactable": false,
+   "text": "Type",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.6927083333333334,
+    0.3907407407407407,
+    0.7208333333333333,
+    0.4
+   ],
+   "interactable": false,
+   "text": "Accessed",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.3848958333333333,
+    0.4148148148148148,
+    0.42239583333333336,
+    0.42592592592592593
+   ],
+   "interactable": false,
+   "text": "Downloads",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.5291666666666667,
+    0.4166666666666667,
+    0.5494791666666666,
+    0.42592592592592593
+   ],
+   "interactable": false,
+   "text": "Home",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.6947916666666667,
+    0.41574074074074074,
+    0.7130208333333333,
+    0.42592592592592593
+   ],
+   "interactable": false,
+   "text": "7 Oct",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "menu",
+   "bbox": [
+    0.028645833333333332,
+    0.03796296296296296,
+    0.13333333333333333,
+    0.05277777777777778
+   ],
+   "interactable": true,
+   "text": "New Tab",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "menu",
+   "bbox": [
+    0.14166666666666666,
+    0.028703703703703703,
+    0.25677083333333334,
+    0.05277777777777778
+   ],
+   "interactable": true,
+   "text": "Passwords",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "icon",
+   "bbox": [
+    0.12916666666666668,
+    0.041666666666666664,
+    0.13333333333333333,
+    0.049074074074074076
+   ],
+   "interactable": true,
+   "caption": "close tab",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "icon",
+   "bbox": [
+    0.24635416666666668,
+    0.041666666666666664,
+    0.25052083333333336,
+    0.049074074074074076
+   ],
+   "interactable": true,
+   "caption": "close tab",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "icon",
+   "bbox": [
+    0.008854166666666666,
+    0.0787037037037037,
+    0.016145833333333335,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "back",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.04010416666666667,
+    0.03981481481481482,
+    0.06979166666666667,
+    0.05092592592592592
+   ],
+   "interactable": false,
+   "text": "New Tab",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.15729166666666666,
+    0.03981481481481482,
+    0.19375,
+    0.05092592592592592
+   ],
+   "interactable": false,
+   "text": "Passwords",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.008854166666666666,
+    0.17314814814814813,
+    0.03125,
+    0.18425925925925926
+   ],
+   "interactable": false,
+   "text": "Sort by:",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.1203125,
+    0.17314814814814813,
+    0.1578125,
+    0.18425925925925926
+   ],
+   "interactable": false,
+   "text": "0 passwords",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.7635416666666667,
+    0.12685185185185185,
+    0.8911458333333333,
+    0.13796296296296295
+   ],
+   "interactable": false,
+   "text": "Get your passwords on your other devices",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.009895833333333333,
+    0.26944444444444443,
+    0.15625,
+    0.28055555555555556
+   ],
+   "interactable": false,
+   "text": "When you save a password in Firefox, it will show",
+   "source": "review"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.07083333333333333,
+    0.2851851851851852,
+    0.09479166666666666,
+    0.2962962962962963
+   ],
+   "interactable": false,
+   "text": "up here.",
+   "source": "review"
+  }
+ ]
+}

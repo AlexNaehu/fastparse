@@ -17,4 +17,4 @@ FLORENCE_CODE_REV = "f6c1a25888ffc1d945ee8a1a77ac833c7303d46e"  # microsoft/Flor
 # one folder per model. Fill in the repo id once it exists, and bump the revision to the
 # commit you want everyone to evaluate (huggingface-cli upload prints it).
 TEAM_WEIGHTS_REPO = "fastparse-tinyml/fastparse-weights"  # e.g. "<hf-user>/fastparse-weights"
-TEAM_WEIGHTS_REV = "94fcb98ea5177cdfd93b08de990c5dd0d0d85d1c"
+TEAM_WEIGHTS_REV = "94fcb98ea5177cdfd93b08de990c5dd0d0d85d1c"  # icon_captioner/ weights; also contains data/screens/ (test split)

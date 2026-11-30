@@ -1,0 +1,635 @@
+{
+ "image": "screens/desktop/ariaui_250_396476b2.png",
+ "width": 1920,
+ "height": 1080,
+ "meta": {
+  "app": "Firefox",
+  "scale": 1,
+  "label_source": "a11y",
+  "dataset": "Aria-UI/Aria-UI_Data",
+  "file": "250_396476b2-5aee-4d7a-9b7c-8b1ec703d1d0.png",
+  "os": "Ubuntu",
+  "license": "apache-2.0",
+  "review": {
+   "verdict": "fix",
+   "reason": "Firefox about:logins empty state; several stray a11y boxes (phantom 'Home' text, terminal window title, duplicate window-control sets at wrong y, a 'Menu' button on nothing), 'Sort by:' text box spans the dropdown, and bullet list items are typed as interactable menu. Tabs, back/forward and several text lines are unlabeled.",
+   "deleted": 14,
+   "retexted": 1,
+   "added": 20
+  }
+ },
+ "timings_ms": {},
+ "elements": [
+  {
+   "id": 0,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.025,
+    0.020833333333333332,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Firefox View",
+   "source": "atspi:toggle-button"
+  },
+  {
+   "id": 1,
+   "type": "button",
+   "bbox": [
+    0.2578125,
+    0.025,
+    0.2786458333333333,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Open a new tab (Ctrl+T)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 2,
+   "type": "button",
+   "bbox": [
+    0.9052083333333333,
+    0.025,
+    0.9260416666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "List all tabs",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 3,
+   "type": "button",
+   "bbox": [
+    0.946875,
+    0.025,
+    0.9645833333333333,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Minimize",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 4,
+   "type": "button",
+   "bbox": [
+    0.9645833333333333,
+    0.025,
+    0.9822916666666667,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Restore Down",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 5,
+   "type": "button",
+   "bbox": [
+    0.9822916666666667,
+    0.025,
+    1.0,
+    0.06574074074074074
+   ],
+   "interactable": true,
+   "caption": "Close",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 6,
+   "type": "button",
+   "bbox": [
+    0.040625,
+    0.06574074074074074,
+    0.059375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Reload",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 7,
+   "type": "button",
+   "bbox": [
+    0.12135416666666667,
+    0.0712962962962963,
+    0.165625,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "View site information",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 8,
+   "type": "text",
+   "bbox": [
+    0.13385416666666666,
+    0.07592592592592592,
+    0.16145833333333334,
+    0.09259259259259259
+   ],
+   "interactable": false,
+   "text": "Firefox",
+   "source": "atspi:label"
+  },
+  {
+   "id": 9,
+   "type": "input",
+   "bbox": [
+    0.16979166666666667,
+    0.0712962962962963,
+    0.8453125,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "about:logins",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 10,
+   "type": "button",
+   "bbox": [
+    0.8453125,
+    0.0712962962962963,
+    0.8598958333333333,
+    0.09722222222222222
+   ],
+   "interactable": true,
+   "caption": "Bookmark this page (Ctrl+D)",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 11,
+   "type": "button",
+   "bbox": [
+    0.921875,
+    0.06574074074074074,
+    0.940625,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Save to Pocket",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 12,
+   "type": "button",
+   "bbox": [
+    0.940625,
+    0.06574074074074074,
+    0.959375,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Account",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 13,
+   "type": "button",
+   "bbox": [
+    0.959375,
+    0.06574074074074074,
+    0.978125,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Extensions",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 14,
+   "type": "button",
+   "bbox": [
+    0.978125,
+    0.06574074074074074,
+    1.0,
+    0.10277777777777777
+   ],
+   "interactable": true,
+   "caption": "Firefox",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 15,
+   "type": "button",
+   "bbox": [
+    0.8963541666666667,
+    0.11666666666666667,
+    0.9598958333333333,
+    0.14629629629629629
+   ],
+   "interactable": true,
+   "caption": "Sign in to sync",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 16,
+   "type": "button",
+   "bbox": [
+    0.9713541666666666,
+    0.11666666666666667,
+    0.9880208333333333,
+    0.14629629629629629
+   ],
+   "interactable": true,
+   "caption": "Open menu",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 17,
+   "type": "input",
+   "bbox": [
+    0.008333333333333333,
+    0.11851851851851852,
+    0.12447916666666667,
+    0.14814814814814814
+   ],
+   "interactable": true,
+   "caption": "Search Passwords",
+   "source": "atspi:entry"
+  },
+  {
+   "id": 18,
+   "type": "button",
+   "bbox": [
+    0.1328125,
+    0.11851851851851852,
+    0.1578125,
+    0.14814814814814814
+   ],
+   "interactable": true,
+   "caption": "Add password",
+   "source": "atspi:push-button"
+  },
+  {
+   "id": 19,
+   "type": "input",
+   "bbox": [
+    0.034375,
+    0.16296296296296298,
+    0.0953125,
+    0.1925925925925926
+   ],
+   "interactable": true,
+   "caption": "Sort by:",
+   "source": "atspi:combo-box"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.0078125,
+    0.2361111111111111,
+    0.15833333333333333,
+    0.2518518518518518
+   ],
+   "interactable": false,
+   "text": "No passwords saved",
+   "source": "atspi:paragraph"
+  },
+  {
+   "id": 21,
+   "type": "text",
+   "bbox": [
+    0.4796875,
+    0.42314814814814816,
+    0.6869791666666667,
+    0.44907407407407407
+   ],
+   "interactable": false,
+   "text": "Save your passwords to a safe spot",
+   "source": "atspi:heading"
+  },
+  {
+   "id": 22,
+   "type": "text",
+   "bbox": [
+    0.35208333333333336,
+    0.4777777777777778,
+    0.8145833333333333,
+    0.5055555555555555
+   ],
+   "interactable": false,
+   "text": "All passwords you save to Firefox are encrypted. Plus, we watch out for breaches and alert you if you\u2019re affected. Learn more",
+   "source": "atspi:paragraph"
+  },
+  {
+   "id": 23,
+   "type": "link",
+   "bbox": [
+    0.7723958333333333,
+    0.4842592592592593,
+    0.8145833333333333,
+    0.5
+   ],
+   "interactable": true,
+   "text": "Learn more",
+   "source": "atspi:link"
+  },
+  {
+   "id": 24,
+   "type": "link",
+   "bbox": [
+    0.390625,
+    0.5814814814814815,
+    0.45729166666666665,
+    0.5972222222222222
+   ],
+   "interactable": true,
+   "text": "passwords support",
+   "source": "atspi:link"
+  },
+  {
+   "id": 25,
+   "type": "menu",
+   "bbox": [
+    0.0515625,
+    0.0,
+    0.15364583333333334,
+    0.025
+   ],
+   "interactable": true,
+   "text": "Firefox Web Browser",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 26,
+   "type": "menu",
+   "bbox": [
+    0.9447916666666667,
+    0.0,
+    1.0,
+    0.025
+   ],
+   "interactable": true,
+   "text": "System",
+   "source": "atspi:menu"
+  },
+  {
+   "id": 27,
+   "type": "button",
+   "bbox": [
+    0.028645833333333332,
+    0.03796296296296296,
+    0.13333333333333333,
+    0.05277777777777778
+   ],
+   "interactable": true,
+   "text": "New Tab",
+   "source": "review"
+  },
+  {
+   "id": 28,
+   "type": "button",
+   "bbox": [
+    0.14166666666666666,
+    0.028703703703703703,
+    0.25677083333333334,
+    0.06388888888888888
+   ],
+   "interactable": true,
+   "text": "Passwords",
+   "source": "review"
+  },
+  {
+   "id": 29,
+   "type": "icon",
+   "bbox": [
+    0.12916666666666668,
+    0.041666666666666664,
+    0.13333333333333333,
+    0.049074074074074076
+   ],
+   "interactable": true,
+   "caption": "close tab",
+   "source": "review"
+  },
+  {
+   "id": 30,
+   "type": "icon",
+   "bbox": [
+    0.24635416666666668,
+    0.041666666666666664,
+    0.25052083333333336,
+    0.049074074074074076
+   ],
+   "interactable": true,
+   "caption": "close tab",
+   "source": "review"
+  },
+  {
+   "id": 31,
+   "type": "icon",
+   "bbox": [
+    0.008854166666666666,
+    0.0787037037037037,
+    0.016145833333333335,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "back",
+   "source": "review"
+  },
+  {
+   "id": 32,
+   "type": "icon",
+   "bbox": [
+    0.027604166666666666,
+    0.0787037037037037,
+    0.034895833333333334,
+    0.08981481481481482
+   ],
+   "interactable": true,
+   "caption": "forward",
+   "source": "review"
+  },
+  {
+   "id": 33,
+   "type": "button",
+   "bbox": [
+    0.009375,
+    0.007407407407407408,
+    0.041666666666666664,
+    0.017592592592592594
+   ],
+   "interactable": true,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.04010416666666667,
+    0.03981481481481482,
+    0.06979166666666667,
+    0.05092592592592592
+   ],
+   "interactable": false,
+   "text": "New Tab",
+   "source": "review"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.15729166666666666,
+    0.03981481481481482,
+    0.19375,
+    0.05092592592592592
+   ],
+   "interactable": false,
+   "text": "Passwords",
+   "source": "review"
+  },
+  {
+   "id": 36,
+   "type": "text",
+   "bbox": [
+    0.008333333333333333,
+    0.17314814814814813,
+    0.03125,
+    0.18425925925925926
+   ],
+   "interactable": false,
+   "text": "Sort by:",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.03697916666666667,
+    0.17314814814814813,
+    0.07239583333333334,
+    0.18425925925925926
+   ],
+   "interactable": false,
+   "text": "Name (A-Z)",
+   "source": "review"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.1203125,
+    0.17314814814814813,
+    0.1578125,
+    0.18425925925925926
+   ],
+   "interactable": false,
+   "text": "0 passwords",
+   "source": "review"
+  },
+  {
+   "id": 39,
+   "type": "text",
+   "bbox": [
+    0.009895833333333333,
+    0.26851851851851855,
+    0.15625,
+    0.28055555555555556
+   ],
+   "interactable": false,
+   "text": "When you save a password in Firefox, it will show",
+   "source": "review"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.07083333333333333,
+    0.28425925925925927,
+    0.0953125,
+    0.2962962962962963
+   ],
+   "interactable": false,
+   "text": "up here.",
+   "source": "review"
+  },
+  {
+   "id": 41,
+   "type": "text",
+   "bbox": [
+    0.7635416666666667,
+    0.12685185185185185,
+    0.8916666666666667,
+    0.13796296296296295
+   ],
+   "interactable": false,
+   "text": "Get your passwords on your other devices",
+   "source": "review"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.3734375,
+    0.5277777777777778,
+    0.6385416666666667,
+    0.5416666666666666
+   ],
+   "interactable": false,
+   "text": "Create or sign in to your account on the device where your logins are saved.",
+   "source": "review"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.3734375,
+    0.5555555555555556,
+    0.6713541666666667,
+    0.5685185185185185
+   ],
+   "interactable": false,
+   "text": "Go to Settings > Sync > Turn on syncing\u2026 Select the Logins and passwords checkbox.",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.3729166666666667,
+    0.5833333333333334,
+    0.509375,
+    0.5962962962962963
+   ],
+   "interactable": false,
+   "text": "Visit passwords support for more help.",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.47760416666666666,
+    0.007407407407407408,
+    0.5229166666666667,
+    0.016666666666666666
+   ],
+   "interactable": false,
+   "text": "Nov 15  02:39",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "image",
+   "bbox": [
+    0.5239583333333333,
+    0.25555555555555554,
+    0.6354166666666666,
+    0.37592592592592594
+   ],
+   "interactable": false,
+   "caption": "password manager illustration",
+   "source": "review"
+  }
+ ]
+}
