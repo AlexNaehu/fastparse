@@ -1,10 +1,11 @@
 """Fetch public GUI screenshots into a local pool and write one index file.
 
 Downloads (pinned commits) the Linux/macOS parts of OS-Atlas, UI-Vision, Screen2AX-Tree and
-OmniACT, plus three parquet files of ScreenParse web screenshots (skipping the team's test sites,
-see team_test_sites.txt), extracts whole screenshots, deletes the archives, and writes
-<out>/index.jsonl with one row per unique screenshot (>= 400 px wide, openable by PIL,
-deduplicated by file sha1 across datasets). Downloaded data is only read as images/zip/parquet.
+OmniACT, plus twelve parquet files of ScreenParse web screenshots, extracts whole screenshots,
+deletes the archives, and writes <out>/index.jsonl with one row per unique screenshot (>= 400 px
+wide, openable by PIL, deduplicated by file sha1 across datasets). ScreenParse screenshots are
+extracted with their URL host, but indexed only when the host is known and not a team test site
+(see team_test_sites.txt; the file is read each time the index is built). Downloaded data is only read as images/zip/parquet.
 
     .venv/bin/python -I experiments/icon_captioner/fetch_screens.py [--out data/screens/public] [--datasets os_atlas ui_vision screen2ax omniact screenparse]
 """
@@ -16,7 +17,6 @@ import json
 import re
 import time
 import zipfile
-from collections import Counter
 from pathlib import Path
 from urllib.parse import urlparse
 
@@ -63,31 +63,35 @@ def is_test_site(host, words):
     return any(label in words for label in host.split("."))
 
 
+def indexable(host, words):
+    return bool(host) and not is_test_site(host, words)
+
+
 def read_test_sites(path=TEST_SITES_FILE):
     return frozenset(w.strip() for w in path.read_text().splitlines() if w.strip() and not w.startswith("#"))
 
 
 def extract_screenparse(root):
-    """Write each screenshot's bytes unchanged; keep url hosts in hosts.json (the parquet may be deleted later)."""
-    words, hosts, skipped = read_test_sites(), {}, Counter()
+    """Write each screenshot's bytes unchanged; keep url hosts in hosts.json (the parquet is deleted later).
+
+    Every row with a safe id and a decodable image is extracted; the test-site filter runs when the index is built.
+    """
+    hosts = {}
     for p in sorted(root.glob("train/*.parquet")):
         for batch in pq.ParquetFile(p).iter_batches(batch_size=16, columns=["id", "image", "url"]):
             for row in batch.to_pylist():
-                host = host_of(row["url"])
-                if is_test_site(host, words):
-                    skipped[host] += 1
+                if not re.fullmatch(r"[\w.-]+", row["id"]):
                     continue
                 data = row["image"]["bytes"]
                 try:
-                    with Image.open(io.BytesIO(data)) as im:
+                    with Image.open(io.BytesIO(data), formats=["PNG", "JPEG", "WEBP"]) as im:
                         im.verify()
                         ext = im.format.lower()
                 except (OSError, SyntaxError):
                     continue
                 (root / f"{row['id']}.{ext}").write_bytes(data)
-                hosts[f"{row['id']}.{ext}"] = host
+                hosts[f"{row['id']}.{ext}"] = host_of(row["url"])
     (root / "hosts.json").write_text(json.dumps(hosts))
-    print(f"screenparse: skipped {sum(skipped.values())} rows as team test sites; top hosts: {skipped.most_common(10)}")
 
 
 def extract_zip(zpath, dest, keep=lambda name: True):
@@ -126,7 +130,8 @@ def prepare(name, root):
                     n += 1
     elif name == "screenparse":
         extract_screenparse(root)
-    for z in [*root.glob("desktop_domain/*.zip"), root / "data.zip", *root.glob("data/*.parquet")]:
+    for z in [*root.glob("desktop_domain/*.zip"), root / "data.zip", *root.glob("data/*.parquet"),
+              *root.glob("train/*.parquet")]:
         z.unlink(missing_ok=True)
     (root / ".done").touch()
 
@@ -164,6 +169,7 @@ def main():
     index = out / "index.jsonl"
     old_rows = [json.loads(line) for line in index.read_text().splitlines()] if index.exists() else []
     kept = unselected_rows(old_rows, args.datasets)
+    words, skipped = read_test_sites(), 0
     seen, rows = set(), []
     for name in SOURCES:
         root = out / name
@@ -175,6 +181,9 @@ def main():
         for p in sorted(root.rglob("*")) if root.exists() else []:
             rel = p.relative_to(root)
             if p.suffix.lower() not in IMG_EXT or any(s.startswith(".") for s in rel.parts):
+                continue
+            if hosts is not None and not indexable(hosts[rel.name], words):
+                skipped += is_test_site(hosts[rel.name], words)
                 continue
             h = sha1(p.read_bytes())
             try:
@@ -189,6 +198,8 @@ def main():
             stem = "_".join(rel.with_suffix("").parts)
             rows.append({"id": f"{name}/{stem}", "dataset": name, "path": p.as_posix(),
                          "width": width, "height": height, "platform": platform, "app": app})
+    if "screenparse" in args.datasets:
+        print(f"screenparse: skipped {skipped} rows as team test sites")
     ids = {r["id"] for r in rows}  # drop pre-cut "_subN" crops whose whole original is indexed
     rows = [r for r in rows if re.sub(r"_sub\d+$", "", r["id"]) not in ids - {r["id"]}]
     with open(out / "index.jsonl", "w") as f:
