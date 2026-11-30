@@ -54,8 +54,8 @@ detector, OCR and merge are the baseline's.
    0.073, `florence2_light` 0.075, `florence2_medium` 0.070, `florence2_heavy` 0.074 and
    `icon_classifier` 0.058 in the "Icon acc." column (sizes 1,223, 1,096, 796, 679 and 143 MB,
    total over the three stages) and `--` for the other columns of those rows, because the speed
-   runs are on the dev split. The baseline and the three pruned levels are within 0.4 points of
-   each other and the classifier is 1.2 to 1.6 points lower.
+   runs are on the dev split. The baseline and the three pruned levels are less than half a point
+   apart and the classifier is 1.2 to 1.6 points lower.
 4. **A request for the shared eval.** An "agreement with a reference pipeline" task would make the
    comparison with the original Florence-2 official. Today it lives in
    `experiments/icon_captioner/eval_agreement.py`. I did not touch `fastparse/eval/`.
