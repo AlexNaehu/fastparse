@@ -44,18 +44,18 @@ detector, OCR and merge are the baseline's.
    `fastparse-eval --pipeline <p> --device cpu --split test --tasks icons --label-map data/icon_labels/label_map.json`.
    Only the prediction side goes through the map, and the labelled names are accessible names from
    the applications ("close window" where my list has `close`, "thunderbird mail"), so every
-   pipeline scores low (the baseline 7.3%, `florence2_light` 7.5%, `florence2_heavy` 7.4%,
-   `icon_classifier` 5.8%; files in
+   pipeline scores low (the baseline 7.3%, `florence2_light` 7.5%, `florence2_medium` 7.0%,
+   `florence2_heavy` 7.4%, `icon_classifier` 5.8%; files in
    `results/icon_captioner/official_icons/`, my laptop, not an official run). Request to you and
    Regan: map the labelled names onto the label list too (a second map applied to the label side,
    or labels written with names from `data/icon_labels/labels.json`); otherwise near-synonyms
    count as errors for every pipeline. I ran
-   `python scripts/make_tables.py compare --split test results/**/*.json`: for the runs
-   committed in this report it printed the baseline 0.073, `florence2_light` 0.075,
-   `florence2_heavy` 0.074 and `icon_classifier` 0.058 in the "Icon acc." column (sizes 1,223,
-   1,096, 679 and 143 MB, total over the three stages) and `--` for the other columns of those
-   rows, because the speed runs are on the dev split. PENDING: the row for `florence2_medium`,
-   which will join the same command once its official icon run is committed.
+   `python scripts/make_tables.py compare --split test results/**/*.json`: it printed the baseline
+   0.073, `florence2_light` 0.075, `florence2_medium` 0.070, `florence2_heavy` 0.074 and
+   `icon_classifier` 0.058 in the "Icon acc." column (sizes 1,223, 1,096, 796, 679 and 143 MB,
+   total over the three stages) and `--` for the other columns of those rows, because the speed
+   runs are on the dev split. The baseline and the three pruned levels are within 0.4 points of
+   each other and the classifier is 1.2 to 1.6 points lower.
 4. **A request for the shared eval.** An "agreement with a reference pipeline" task would make the
    comparison with the original Florence-2 official. Today it lives in
    `experiments/icon_captioner/eval_agreement.py`. I did not touch `fastparse/eval/`.

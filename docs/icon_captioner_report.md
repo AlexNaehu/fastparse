@@ -25,12 +25,12 @@ Most accuracy numbers here are agreement with the original fine-tuned Florence-2
 | `omniparser_v2` | baseline (the original captioner) | 100.0 (reference) | 100.0 (reference) | 7.3 | 30.4 | 1962 | 1.0x | 1083.9 |
 | `florence2_none` | ONNX Runtime image path, same weights | 100.0 | 100.0 | not run | 30.4 | 1023 | 1.9x | 927.6 |
 | `florence2_light` | light | 83.0 | 70.5 | 7.5 | 22.3 | 771† | 2.5x† | 957.0 |
-| `florence2_medium` | medium | 80.2 | 66.1 | PENDING | 21.6 | 471† | 4.2x† | 656.9 |
+| `florence2_medium` | medium | 80.2 | 66.1 | 7.0 | 21.6 | 471† | 4.2x† | 656.9 |
 | `florence2_heavy` | heavy | 77.9 | 59.3 | 7.4 | 19.9 | 356† | 5.5x† | 539.9 |
 | `florence2_heavy_int8` | heavy, INT8 | 77.6 | 59.4 | not run | 20.0 | 341 | 5.7x | 278.8 |
 | `icon_classifier` | classifier, INT8 | 77.7 | 58.9 | 5.8 | 45.1 | 10.4 | 189x | 4.3 |
 
-Read from `agreement_<variant>.json` (my test split, 15,374 icons), `agreement_team_test_<variant>.json` (team test, 5,069 icons), `official_icons/<pipeline>_cpu_*.json` and `speed/<pipeline>_cpu_*.json` (11 dev screenshots, CPU, 8 threads), all under `results/icon_captioner/`. The baseline row has no agreement file of its own; it is the reference, and its `other` rate is the teacher rate in `agreement_team_test_florence2_none.json`. Speedup is the caption median of the earlier, undisturbed `omniparser_v2` run divided by the row's. **† marks a run whose detector median was above 290 ms, so the laptop was busy** (section 5b); those caption medians are probably a few percent too slow. `florence2_none` and `florence2_heavy_int8` have no official icon run; `PENDING` means the run has not finished. All ten variants are in section 5.
+Read from `agreement_<variant>.json` (my test split, 15,374 icons), `agreement_team_test_<variant>.json` (team test, 5,069 icons), `official_icons/<pipeline>_cpu_*.json` and `speed/<pipeline>_cpu_*.json` (11 dev screenshots, CPU, 8 threads), all under `results/icon_captioner/`. The baseline row has no agreement file of its own; it is the reference, and its `other` rate is the teacher rate in `agreement_team_test_florence2_none.json`. Speedup is the caption median of the earlier, undisturbed `omniparser_v2` run divided by the row's. **† marks a run whose detector median was above 290 ms, so the laptop was busy** (section 5b); those caption medians are probably a few percent too slow. `florence2_none` and `florence2_heavy_int8` have no official icon run; All ten variants are in section 5.
 
 **Two test conditions, two different answers.** On my own split, which comes from the same public datasets as the training data, the pruned levels and the classifier in the table agree with the teacher on 77.6 to 83.0 percent of icons. On the team's 150 test screenshots, which the models never saw, agreement is 58.9 to 70.5 percent. On the 124 screenshots that were never in my data it is 64.4 to 73.8 for the same models (section 7b). Adding web data to the training set did not raise the team-test numbers measurably (section 7b).
 
@@ -270,7 +270,7 @@ fastparse-eval --pipeline <p> --device cpu --split test --tasks icons --label-ma
 | `omniparser_v2` | 3,888 | 52.1 | 7.3 | 284 | 14.0 |
 | `florence2_none` | not run | not run | not run | not run | not run |
 | `florence2_light` | 3,888 | 52.1 | 7.5 | 290 | 14.3 |
-| `florence2_medium` | PENDING | PENDING | PENDING | PENDING | PENDING |
+| `florence2_medium` | 3,888 | 52.1 | 7.0 | 273 | 13.5 |
 | `florence2_heavy` | 3,888 | 52.1 | 7.4 | 288 | 14.2 |
 | `icon_classifier` | 3,888 | 52.1 | 5.8 | 227 | 11.2 |
 
@@ -278,7 +278,7 @@ From `official_icons/<pipeline>_cpu_<time>.json` (`icons.labeled_icons`, `icons.
 
 **This is the first number in my part that is scored against labels not produced by Florence-2.** A labelled icon counts as correct when a predicted element overlaps it at IoU 0.5 and the prediction's caption, passed through the caption-to-label map, equals the labelled name after normalization. Unmatched labelled icons count as wrong. Only the prediction side is mapped. The labelled names are accessible names from the applications ("close window" where my list has `close`, application names such as "thunderbird mail"), so the absolute values are low for every pipeline, the unchanged baseline included. **Read the column as a comparison between pipelines on equal terms, not as absolute icon accuracy.**
 
-What the files show: the baseline scores 7.3%, `florence2_heavy` 7.4% and `icon_classifier` 5.8%. All pipelines share the detector and OCR, so the same 52.1% of labelled icons are matched to a predicted box and only the captions differ. `heavy` is 4 icons ahead of the baseline out of 3,888, which is no difference. The classifier is 57 icons (1.5 points) behind the baseline. `florence2_light` scores 7.5% (290 icons), 6 icons ahead of the baseline, which is also no difference. `PENDING`: where `florence2_medium` falls relative to these. Agreement with the teacher (5a) and this task measure different things: `heavy` copies the baseline's label on 77.9% of icons of my split, yet the two score the same here, and I did not check which labelled icons the correct answers are.
+What the files show: the baseline scores 7.3%, `florence2_heavy` 7.4% and `icon_classifier` 5.8%. All pipelines share the detector and OCR, so the same 52.1% of labelled icons are matched to a predicted box and only the captions differ. `heavy` is 4 icons ahead of the baseline out of 3,888, which is no difference. The classifier is 57 icons (1.5 points) behind the baseline. `florence2_light` scores 7.5% (290 icons, 6 ahead of the baseline) and `florence2_medium` 7.0% (273 icons, 11 behind it). Taken together, the five numbers fall into two groups. The baseline and the three pruned Florence-2 levels are within 0.4 points of each other (7.0 to 7.5%, 273 to 290 icons out of 3,888), and the order does not follow the amount of pruning: `light` is highest, `medium` lowest and `heavy` in between. I did not test whether a difference of this size is more than noise, and I would not read any order into it. The classifier is lower, 46 to 63 icons behind each of the four. Agreement with the teacher (5a) and this task measure different things: `heavy` copies the baseline's label on 77.9% of icons of my split, yet the two score the same here, and I did not check which labelled icons the correct answers are.
 
 ## 6. Error analysis of the classifier
 
@@ -416,7 +416,7 @@ From `agreement_team_test_osatlas_<variant>.json` against `git show d5ff86b:resu
 8. **Generalization gap.** On screenshots the models never saw, every trained variant is 9 to 14 points below its number on my own split (124 clean team screenshots), and about 8 to 13 points below on the 11 dev screenshots. Domain shift is the likely cause, but adding web data did not close it. `heavy` falls to the classifier's level.
 9. **The first numbers on the 26 OS-Atlas screenshots were inflated by training on them**: 89 to 94% then, 52.5 to 67.2% now that they are held out (section 7b).
 10. **After the classifier, OCR limits the pipeline** (section 1): further speedup has to come from OCR.
-11. **On the official icon task `florence2_light` and `florence2_heavy` are not separable from the baseline, and the classifier is 1.5 points behind** (section 5d): 7.5% and 7.4% against 7.3% for the baseline and 5.8% for the classifier. The absolute values are low for everyone because the labels are accessible names. PENDING: where `medium` falls.
+11. **On the official icon task the pruned Florence-2 levels are not separable from the baseline, and the classifier is lower** (section 5d): baseline 7.3%, `light` 7.5%, `medium` 7.0%, `heavy` 7.4%, classifier 5.8%. The four Florence-2 based pipelines are within 0.4 points and not ordered by pruning level; the classifier is 1.2 to 1.6 points behind them. The absolute values are low for everyone because the labels are accessible names.
 
 ## 9. Limitations
 
@@ -454,7 +454,7 @@ It is not yet combined with Hunter's pruned or Landon's distilled detector, or w
 
 **Paper summary**
 
-The icon captioner replaces OmniParser's Florence-2 captioner with two cheaper options: pruned and INT8 Florence-2 levels, and a 64x64 INT8 classifier over a fixed list of 389 labels plus `other`, trained on 129,419 train icons captioned by the original model (the Florence-2 levels were fine-tuned on 100,000 of them). On a laptop CPU the `heavy` level cuts the caption stage by roughly 5.5x and the classifier by 189x (10.4 ms per screen). Their label agreement with the original is 77.9 and 77.7 percent on our own split, but 59.3 and 58.9 percent on the team's 150 test screenshots. On the official icon task the classifier scores 5.8 percent against 7.3 for the baseline. Adding web data did not measurably help.
+The icon captioner replaces OmniParser's Florence-2 captioner with two cheaper options: pruned and INT8 Florence-2 levels, and a 64x64 INT8 classifier over 389 labels plus `other`, trained on 129,419 train icons captioned by the original model. On a laptop CPU the `heavy` level cuts the caption stage roughly 5.5x and the classifier 189x (10.4 ms per screen). Their label agreement with the original is 77.9 and 77.7 percent on our own split, but 59.3 and 58.9 percent on the team's 150 test screenshots. On the official icon task the baseline and the three pruned levels all score 7.0 to 7.5 percent and the classifier 5.8. Web data did not measurably help.
 
 | Pipeline | Agreement with original, my split (%) | Agreement with original, team test (%) | Official icon task (%) | Caption ms per screen | Speedup | Captioner (MB) |
 |-|-|-|-|-|-|-|
