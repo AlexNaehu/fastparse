@@ -310,18 +310,31 @@ function mergeLabels(s, status) {
 // Each proposal is drawn as a filled box (it is a change to a true label). Decisions live in this
 // browser's storage, keyed by proposal id, so they survive reloads and rebuilt pages.
 const FIXC = { hidden_name: "#2dd4bf", collapsed_box: "#ef4444", occluded: "#fb7185", wrong_text: "#f97316",
-               missing_text: "#4ade80", duplicate: "#94a3b8", double_text: "#60a5fa", container_text: "#c084fc" };
+               missing_text: "#4ade80", duplicate: "#94a3b8", double_text: "#60a5fa", container_text: "#c084fc",
+               nothing_there: "#ef4444", wrong_box: "#f59e0b", grouped: "#e879f9", fragment: "#a78bfa", wrong_type: "#38bdf8",
+               wrong_interactable: "#34d399", wrong_caption: "#fda4af", icon_type: "#0ea5e9", row_type: "#818cf8",
+               disabled_control: "#9ca3af", status_icons: "#f472b6" };
+const ROUND = D.fix_round || "review2";
 const DEC_KEY = "fastparse-label-review-2";
 const DEC = (() => { try { return JSON.parse(localStorage.getItem(DEC_KEY) || "{}"); } catch (e) { return {}; } })();
 const saveDec = () => { try { localStorage.setItem(DEC_KEY, JSON.stringify(DEC)); } catch (e) { /* private window: decisions last until reload */ } };
 const changesOf = (s) => (s.fixes && s.fixes.changes) || [];
-const fixBox = (c) => (c.op === "add" ? c.bbox : c.was.bbox);
+const fixBox = (c) => (c.op === "add" || c.op === "rebox" ? c.bbox : c.was.bbox);
+const yn = (v) => (v ? "yes" : "no");
 function describe(c) {
   const w = c.was || {};
   if (c.op === "to_caption") return [`#${c.id} ${w.type}: text ${q(w.text)} → caption`, "not drawn on screen"];
   if (c.op === "delete") return [`delete #${c.id} ${w.type} ${q(w.text || w.caption)}`, ""];
   if (c.op === "retext") return [`#${c.id} ${w.type}: ${q(w.text)} → ${q(c.text)}`, ""];
-  return [`add text label ${q(c.text)}`, c.ocr && c.ocr !== c.text ? `OCR read ${q(c.ocr)}` : ""];
+  if (c.op === "recaption") return [`#${c.id} ${w.type}: caption ${q(w.caption)} → ${q(c.caption)}`, ""];
+  if (c.op === "retype") {
+    const parts = [];
+    if ("type" in c && c.type !== w.type) parts.push(`type ${w.type} → ${c.type}`);
+    if ("inter" in c && c.inter !== w.inter) parts.push(`interactable ${yn(w.inter)} → ${yn(c.inter)}`);
+    return [`#${c.id} ${q(w.text || w.caption)}: ${parts.join(", ")}`, ""];
+  }
+  if (c.op === "rebox") return [`#${c.id} ${w.type} ${q(w.text || w.caption)}: new box`, "its current box is in the true labels"];
+  return [`add ${c.type || "text"} label ${q(c.text || c.caption)}`, c.ocr && c.ocr !== c.text ? `OCR read ${q(c.ocr)}` : ""];
 }
 function fixDraw(c) {
   const color = FIXC[c.category] || "#cccccc", st = DEC[c.cid];
@@ -359,17 +372,22 @@ function exportFixes() {
   screens.forEach((s) => {
     const ok = changesOf(s).filter((c) => DEC[c.cid] === "a");
     if (!ok.length) return;
-    const f = out[s.id] = { verdict: "fix", reason: "second label review: changes approved in the parse viewer",
-                            delete: [], retext: {}, to_caption: [], add: [] };
-    ok.forEach((c) => {
+    const f = out[s.id] = { verdict: "fix", reason: `${ROUND}: changes approved in the parse viewer`,
+                            delete: [], retext: {}, to_caption: [], recaption: {}, retype: {}, rebox: {}, add: [] };
+    const px = (b) => [b[0] * s.w, b[1] * s.h, b[2] * s.w, b[3] * s.h].map(Math.round);  // boxes are whole pixels
+    ok.forEach((c) => {  // the same mapping as fixes_payload() in view_parses.py
       if (c.op === "delete" || c.op === "to_caption") f[c.op].push(c.id);
       else if (c.op === "retext") f.retext[String(c.id)] = c.text;
-      else f.add.push({ type: c.type || "text", interactable: !!c.inter, text: c.text,
-                        bbox_px: [c.bbox[0] * s.w, c.bbox[1] * s.h, c.bbox[2] * s.w, c.bbox[3] * s.h] });
+      else if (c.op === "recaption") f.recaption[String(c.id)] = c.caption;
+      else if (c.op === "retype") f.retype[String(c.id)] = { ...f.retype[String(c.id)],  // a type change and an interactable change can be separate approvals
+                                                              ...("type" in c ? { type: c.type } : {}), ...("inter" in c ? { interactable: c.inter } : {}) };
+      else if (c.op === "rebox") f.rebox[String(c.id)] = px(c.bbox);
+      else f.add.push({ type: c.type || "text", interactable: !!c.inter, text: c.text || null, caption: c.caption || null,
+                        bbox_px: px(c.bbox), ...(c.snap === false ? { snap: false } : {}) });
     });
   });
   const url = URL.createObjectURL(new Blob([JSON.stringify(out, null, 1)], { type: "application/json" }));
-  const a = el("a", { href: url, download: "review2.json" }); document.body.appendChild(a); a.click(); a.remove();
+  const a = el("a", { href: url, download: `${ROUND}.json` }); document.body.appendChild(a); a.click(); a.remove();
   setTimeout(() => URL.revokeObjectURL(url), 1000);
 }
 function decButtons(list, where) {
@@ -398,7 +416,7 @@ function renderFixStats(s) {
   }
   hd("All screenshots");
   add("Approved / rejected / open", `${all.a} / ${all.r} / ${all.u} of ${all.n}`, all.u ? "mid" : "good");
-  const dl = el("button", { class: "fx-btn fx-dl" }, `Download approved changes (${all.a}) as review2.json`);
+  const dl = el("button", { class: "fx-btn fx-dl" }, `Download approved changes (${all.a}) as ${ROUND}.json`);
   dl.onclick = exportFixes;
   const dlw = el("div", { class: "cmp" }); dlw.appendChild(dl); box.appendChild(dlw);
   hd("By category, everywhere");

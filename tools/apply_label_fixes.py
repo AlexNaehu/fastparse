@@ -7,10 +7,15 @@ The fixes file maps a screenshot id to
     {"verdict": "keep" | "fix" | "drop", "reason": "...",
      "delete": [element ids], "retext": {"<element id>": "visible text", or "" for none},
      "to_caption": [element ids whose text is a name not drawn on screen: text moves to caption],
+     "recaption": {"<element id>": "new caption", or "" for none},
+     "retype": {"<element id>": {"type": ..., "interactable": ...}},   # either key, or both
+     "rebox": {"<element id>": [x1, y1, x2, y2]},                      # new box in screenshot pixels, used as is
      "add": [{"type": ..., "interactable": ..., "bbox_px": [x1, y1, x2, y2], "text": ..., "caption": ...}]}
 "drop" removes the screenshot from the manifest and deletes its files. Added boxes are given in
 screenshot pixels and snapped to the element's visible edges (the pixels that differ from the box's
-border color), so a reviewer's slightly loose box becomes a tight one. Element ids are renumbered.
+border color), so a reviewer's slightly loose box becomes a tight one; "snap": false on an added
+element keeps its box as given (a control whose clickable shape is larger than its glyph).
+Element ids are renumbered.
 Each label records what was changed in meta[<key>] (default "review"); a label that already has
 that key is left alone, so reapplying the same fixes file changes nothing. Use a new --key for each
 later review round.
@@ -52,6 +57,8 @@ def apply(label: ParseResult, fix: dict, image: np.ndarray | None = None) -> dic
     gone = set(fix.get("delete", []))
     retext = {int(k): v for k, v in fix.get("retext", {}).items()}
     to_caption = set(fix.get("to_caption", []))
+    by_id = lambda key: {int(k): v for k, v in fix.get(key, {}).items()}  # noqa: E731
+    recaption, retype, rebox = by_id("recaption"), by_id("retype"), by_id("rebox")
     kept = [e for e in label.elements if e.id not in gone]
     deleted = len(label.elements) - len(kept)
     for e in kept:
@@ -60,8 +67,16 @@ def apply(label: ParseResult, fix: dict, image: np.ndarray | None = None) -> dic
         if e.id in to_caption and e.text:
             e.caption = e.caption or e.text  # the accessible name, not visible text
             e.text = None
+        if e.id in recaption:
+            e.caption = recaption[e.id] or None
+        if e.id in retype:
+            e.type = retype[e.id].get("type", e.type)
+            e.interactable = bool(retype[e.id].get("interactable", e.interactable))
+        if e.id in rebox:
+            x1, y1, x2, y2 = rebox[e.id]
+            e.bbox = [x1 / label.width, y1 / label.height, x2 / label.width, y2 / label.height]
     for a in fix.get("add", []):
-        x1, y1, x2, y2 = snap(img, a["bbox_px"])
+        x1, y1, x2, y2 = a["bbox_px"] if a.get("snap") is False else snap(img, a["bbox_px"])
         kept.append(Element(id=0, type=a["type"], interactable=bool(a["interactable"]),
                             bbox=[x1 / label.width, y1 / label.height, x2 / label.width, y2 / label.height],
                             text=a.get("text") or None, caption=a.get("caption") or None, source="review"))
@@ -69,7 +84,8 @@ def apply(label: ParseResult, fix: dict, image: np.ndarray | None = None) -> dic
         e.id = i
     label.elements = kept
     return {"verdict": fix["verdict"], "reason": fix.get("reason", ""), "deleted": deleted,
-            "retexted": len(retext), "to_caption": len(to_caption), "added": len(fix.get("add", []))}
+            "retexted": len(retext), "to_caption": len(to_caption), "recaptioned": len(recaption),
+            "retyped": len(retype), "reboxed": len(rebox), "added": len(fix.get("add", []))}
 
 
 def main() -> None:
