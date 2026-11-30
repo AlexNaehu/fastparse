@@ -34,8 +34,10 @@ fastparse/                 the package; everything the eval runs lives here
   paths.py                 repo paths and pinned model revisions
   components/base.py       Detector / OCR / Captioner interfaces
   components/omniparser_v2.py   baseline components (YOLO11-m, EasyOCR, PaddleOCR, Florence-2)
+  components/ocr_parts.py  OCR split into text finder + text reader (registries; SplitOCR plugs into a Pipeline)
   components/              new components go here, one file each
   eval/run.py              fastparse-eval CLI
+  eval/ocr_bench.py        fastparse-ocr-bench: OCR-only timing + accuracy, finder and reader scored separately
   eval/metrics.py          mAP, small-element recall, OCR CER, icon accuracy, model size
   eval/data.py             data/manifest.json loader
 scripts/                   reusable tools
@@ -113,6 +115,36 @@ the speed profile. Jobs on the Compute Balancer run from a pushed commit, so pus
 
 **Report numbers from `fastparse-eval` only.** It uses the same screenshots, warm-up, repeats and CUDA
 syncing for everyone. Numbers from a training notebook aren't comparable.
+
+## OCR work: text finder vs text reader
+
+OCR is two models: a **finder** (CRAFT, ~70% of CPU time) that locates text lines and a **reader** (EasyOCR's
+CRNN) that reads each line. `fastparse/components/ocr_parts.py` splits them so each can be swapped alone:
+add a class with `@register_finder("name")` (`find(image) -> pixel quads`) or `@register_reader("name")`
+(`read(image, quads) -> TextItems`). Constructor options go after a colon on the command line, e.g.
+`craft:canvas_size=1280` or `craft:weights=weights/craft/pruned50.pth`.
+
+`fastparse-ocr-bench` runs only OCR on the labeled test split, with the same timing protocol as the eval:
+
+```bash
+fastparse-ocr-bench --finder craft                       # finder work: time + accuracy of a finder
+fastparse-ocr-bench --finder craft:canvas_size=1280      #   read with the baseline reader for end-to-end CER
+fastparse-ocr-bench --boxes cache --reader easyocr:qnnpack=True   # reader work: read cached CRAFT boxes (no CRAFT cost)
+fastparse-ocr-bench --boxes gt    --reader easyocr:qnnpack=True   #   or the labels' own boxes (no finder errors at all)
+```
+
+| Score | What it measures |
+|---|---|
+| finder `text_recall` | labeled text elements with a found box center inside |
+| finder `on_text_precision` | found boxes whose center is in a labeled text element (a lower bound: labels miss some minor text) |
+| finder `ref_recall/precision@0.5` | agreement with the baseline CRAFT boxes; shows how far a pruned or quantized finder drifts |
+| reader `CER` | character error rate as in fastparse-eval; with `--boxes gt`, each labeled box against its own reading |
+
+Finder boxes are cached in `results/ocr_cache/<finder spec>/` (git-ignored). The first run computes the
+CRAFT reference boxes once (~10 s per screenshot). The cache is keyed by spec string, so pass
+`--refresh-cache` after changing weights behind the same spec. Results go to `results/ocr_bench/`.
+Final numbers still come from the full pipeline: `fastparse-eval --pipeline omniparser_v2 --finder X --reader Y`.
+`SplitOCR(craft, easyocr)` gives output identical to the baseline (`experiments/ocr/check_split_equivalence.py`).
 
 ## Sharing weights (Hugging Face)
 
