@@ -35,10 +35,10 @@ Florence-2 levels; 8 measures. Times are approximate, on an Apple M5 Pro.
 | 1 | Fetch public screenshots | `.venv/bin/python -I experiments/icon_captioner/fetch_screens.py` | Hugging Face datasets (OS-Atlas, UI-Vision, Screen2AX-Tree, OmniACT, ScreenParse; pinned commits) | `data/screens/public/` and `index.jsonl` | about 10.6 GB download |
 | 2 | Build icon dataset | `.venv/bin/python -I experiments/icon_captioner/build_icon_dataset.py --index data/screens/public/index.jsonl --out data/icons` | `index.jsonl`, runs the `omniparser_v2` pipeline | `data/icons/crops.npy`, `meta.jsonl`, `parts/`, `failed.jsonl` | about 1.5 to 2.5 h on MPS |
 | 3 | Build label list | `.venv/bin/python -I experiments/icon_captioner/build_labels.py --icons data/icons --out data/icon_labels` | `data/icons/meta.jsonl`, `data/icon_labels/overrides.json` | `data/icon_labels/label_map.json`, `labels.json`, `results/icon_captioner/label_stats.json` | minutes |
-| 4 | Train classifier (once per arch) | `.venv/bin/python -I experiments/icon_captioner/train_classifier.py --arch efficientnet_lite0 --out weights/icon_captioner/classifier_runs/efficientnet_lite0` | `data/icons`, `data/icon_labels` | `model.pt`, `labels.json`, `metrics.json` in `--out` | about 10 to 20 min each |
+| 4 | Train classifier (once per arch) | `.venv/bin/python -I experiments/icon_captioner/train_classifier.py --arch efficientnet_lite0 --out weights/icon_captioner/classifier_runs/efficientnet_lite0` | `data/icons`, `data/icon_labels` | `model.pt`, `labels.json`, `metrics.json` in `--out` | about 9 to 26 min each (12 min for `efficientnet_lite0`) |
 | 5 | Export to ONNX FP32 and INT8 | `.venv/bin/python -I experiments/icon_captioner/export_classifier.py --run weights/icon_captioner/classifier_runs/efficientnet_lite0` | `<run>/model.pt`, `data/icons`, `data/icon_labels` | `model_fp32.onnx`, `model_int8.onnx`, `quant_check.json` in the run folder | minutes |
 | 6 | Install the chosen run | copy `model_fp32.onnx`, `model_int8.onnx`, `labels.json` from the chosen run into `weights/icon_captioner/classifier/` | | | seconds |
-| 7 | Prune, fine-tune, export one Florence-2 level | `.venv/bin/python -I experiments/icon_captioner/prune_florence.py --level medium --device mps` | `data/icons` | files listed below | about 25 min per level |
+| 7 | Prune, fine-tune, export one Florence-2 level | `.venv/bin/python -I experiments/icon_captioner/prune_florence.py --level medium --device mps` | `data/icons` | files listed below | about 28 to 47 min of training per level |
 | 8 | Agreement with Florence-2 | see "Measuring" | | `results/icon_captioner/agreement_*.json` | minutes |
 
 Repeat step 7 for `none`, `light`, `medium`, `heavy`. `--epochs` defaults to 5 (what the committed levels were
@@ -93,7 +93,7 @@ Notes for each teammate and the disclaimers on these results are in
 [`docs/icon_captioner_team_notes.md`](../../docs/icon_captioner_team_notes.md).
 
 Weights are not in git. They are on the team's Hugging Face repo under `icon_captioner/` (7.7 GB; the
-classifier alone is 19 MB): `python scripts/fetch_weights.py icon_captioner` or
+classifier alone is 19.7 MB): `python scripts/fetch_weights.py icon_captioner` or
 `python scripts/fetch_weights.py icon_captioner/classifier`. The steps above rebuild them from scratch.
 
 ## The label list
@@ -130,7 +130,7 @@ By default it captions the held-out icon crops of `--split` (default `test`; `--
 (`agreement_dev_<name>.json`). `--screens DIR --tag T` does the same on every `*.png` under DIR (recursive;
 `agreement_T_<name>.json`, with `by_group` per first folder, `.` for files directly in DIR); `--exclude FILE`
 skips the ids listed in it (one per line, path relative to DIR without `.png`, for example `web/shop_01`) and records `excluded`. It reports exact caption match and label agreement, and the same numbers on the `unseen` rows: test crops
-whose pixels (by sha1) do not occur among the train crops (9,330 of the 13,495 test icons).
+whose pixels (by sha1) do not occur among the train crops (11,797 of the 15,374 test icons).
 
 The training scripts write `metrics.json`, `quant_check.json` and `finetune.json` next to the weights, which are
 git-ignored. `results/icon_captioner/training/` holds copies of those files (for example
