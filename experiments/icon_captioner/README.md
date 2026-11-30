@@ -93,7 +93,7 @@ Notes for each teammate and the disclaimers on these results are in
 [`docs/icon_captioner_team_notes.md`](../../docs/icon_captioner_team_notes.md).
 
 Weights are not in git. They are on the team's Hugging Face repo under `icon_captioner/` (7.7 GB; the
-classifier alone is 19.7 MB): `python scripts/fetch_weights.py icon_captioner` or
+classifier alone is 19.8 MB): `python scripts/fetch_weights.py icon_captioner` or
 `python scripts/fetch_weights.py icon_captioner/classifier`. The steps above rebuild them from scratch.
 
 ## The label list

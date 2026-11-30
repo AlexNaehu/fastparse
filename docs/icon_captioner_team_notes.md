@@ -39,22 +39,23 @@ detector, OCR and merge are the baseline's.
    `held_out`; the list is still in `results/icon_captioner/team_test_overlap.json`. The test
    sources Aria-UI and GUI-360 were never in my data. Hunter and Landon: if your detector training
    used OS-Atlas, check your own data against that list.
-3. **Gold icon labels now exist, and they do not match my label list.** The 150 test screenshots
-   are labelled on `main` (reviewed drafts, per SPEC). The icon task runs for all my pipelines:
+3. **Icon labels now exist (reviewed drafts, not hand-drawn gold, in SPEC's words), and they do not
+   match my label list.** The 150 test screenshots are labelled on `main`. The icon task runs for all my pipelines:
    `fastparse-eval --pipeline <p> --device cpu --split test --tasks icons --label-map data/icon_labels/label_map.json`.
    Only the prediction side goes through the map, and the labelled names are accessible names from
    the applications ("close window" where my list has `close`, "thunderbird mail"), so every
-   pipeline scores low (the baseline 7.3%, `florence2_heavy` 7.4%, `icon_classifier` 5.8%; files in
+   pipeline scores low (the baseline 7.3%, `florence2_light` 7.5%, `florence2_heavy` 7.4%,
+   `icon_classifier` 5.8%; files in
    `results/icon_captioner/official_icons/`, my laptop, not an official run). Request to you and
    Regan: map the labelled names onto the label list too (a second map applied to the label side,
    or labels written with names from `data/icon_labels/labels.json`); otherwise near-synonyms
    count as errors for every pipeline. I ran
    `python scripts/make_tables.py compare --split test results/**/*.json`: for the runs
-   committed in this report it printed the baseline 0.073, `florence2_heavy` 0.074 and
-   `icon_classifier` 0.058 in the "Icon acc." column (sizes 1,223, 679 and 143 MB, total over the
-   three stages) and `--` for the other columns of those rows, because the speed runs are on the
-   dev split. PENDING: the rows for `florence2_light` and `florence2_medium`, which will join the
-   same command once their official icon runs are committed.
+   committed in this report it printed the baseline 0.073, `florence2_light` 0.075,
+   `florence2_heavy` 0.074 and `icon_classifier` 0.058 in the "Icon acc." column (sizes 1,223,
+   1,096, 679 and 143 MB, total over the three stages) and `--` for the other columns of those
+   rows, because the speed runs are on the dev split. PENDING: the row for `florence2_medium`,
+   which will join the same command once its official icon run is committed.
 4. **A request for the shared eval.** An "agreement with a reference pipeline" task would make the
    comparison with the original Florence-2 official. Today it lives in
    `experiments/icon_captioner/eval_agreement.py`. I did not touch `fastparse/eval/`.
@@ -131,7 +132,7 @@ in this branch is pinned to that upload: revision `de93e1e8` (full:
 
 ```bash
 python scripts/fetch_weights.py icon_captioner              # everything, 7.7 GB
-python scripts/fetch_weights.py icon_captioner/classifier   # only the classifier, 19.7 MB
+python scripts/fetch_weights.py icon_captioner/classifier   # only the classifier, 19.8 MB
 ```
 
 - `icon_captioner/classifier/`: the installed classifier (`model_int8.onnx`, `model_fp32.onnx`, `labels.json`).
@@ -178,8 +179,9 @@ Please read these before quoting any number from my part.
    few percent too slow; they are marked in the report. Ratios should carry over to the reference
    machines better than absolute milliseconds; neither is official until rerun there.
 6. **INT8 on Florence-2 is not a speed result.** It halves the file size at almost no agreement
-   cost after fine-tuning, but it is not reliably faster on an ARM CPU (slightly faster per
-   screen, inside the noise, and slower at batch 128).
+   cost after fine-tuning, but it is not reliably faster on an ARM CPU (faster per screen, by 12%
+   at `none` and 4 to 7% at the pruned levels where it is inside the noise, and slower at batch
+   128).
 7. **CUDA paths were never run.** The code exists and is unit tested on CPU only.
 8. **Fine-tuning was short.** Five epochs on 100,000 icons
    (`results/icon_captioner/training/florence2_<level>_finetune.json`); validation exact match

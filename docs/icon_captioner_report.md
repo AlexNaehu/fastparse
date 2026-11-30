@@ -24,8 +24,8 @@ Most accuracy numbers here are agreement with the original fine-tuned Florence-2
 |-|-|-|-|-|-|-|-|-|
 | `omniparser_v2` | baseline (the original captioner) | 100.0 (reference) | 100.0 (reference) | 7.3 | 30.4 | 1962 | 1.0x | 1083.9 |
 | `florence2_none` | ONNX Runtime image path, same weights | 100.0 | 100.0 | not run | 30.4 | 1023 | 1.9x | 927.6 |
-| `florence2_light` | light | 83.0 | 70.5 | PENDING | 22.3 | 771† | 2.5x† | 957.0 |
-| `florence2_medium` | medium | 80.2 | 66.0 | PENDING | 21.6 | 471† | 4.2x† | 656.9 |
+| `florence2_light` | light | 83.0 | 70.5 | 7.5 | 22.3 | 771† | 2.5x† | 957.0 |
+| `florence2_medium` | medium | 80.2 | 66.1 | PENDING | 21.6 | 471† | 4.2x† | 656.9 |
 | `florence2_heavy` | heavy | 77.9 | 59.3 | 7.4 | 19.9 | 356† | 5.5x† | 539.9 |
 | `florence2_heavy_int8` | heavy, INT8 | 77.6 | 59.4 | not run | 20.0 | 341 | 5.7x | 278.8 |
 | `icon_classifier` | classifier, INT8 | 77.7 | 58.9 | 5.8 | 45.1 | 10.4 | 189x | 4.3 |
@@ -170,7 +170,7 @@ From `training/florence2_<level>_finetune.json`. Best epoch is 5 for all three. 
 
 | Level | FP32 (%) | INT8 (%) | Change (points) |
 |-|-|-|-|
-| `none` | 100.0 | 85.5 | -14.4 |
+| `none` | 100.0 | 85.6 | -14.4 |
 | `light` | 83.0 | 82.6 | -0.4 |
 | `medium` | 80.2 | 80.1 | -0.1 |
 | `heavy` | 77.9 | 77.6 | -0.3 |
@@ -189,9 +189,9 @@ My own test split (in distribution), 15,374 icons:
 |-|-|-|-|-|-|-|
 | `florence2_none` | 100.0 | 100.0 | 100.0 | 27.3 | 100.0 | 100.0 |
 | `florence2_light` | 72.4 | 83.0 | 84.4 | 25.3 | 67.2 | 79.8 |
-| `florence2_medium` | 69.0 | 80.2 | 82.4 | 24.2 | 63.7 | 76.6 |
+| `florence2_medium` | 69.1 | 80.2 | 82.4 | 24.3 | 63.7 | 76.6 |
 | `florence2_heavy` | 66.7 | 77.9 | 80.8 | 23.2 | 60.9 | 73.8 |
-| `florence2_none_int8` | 72.6 | 85.5 | 84.2 | 29.9 | 72.7 | 85.8 |
+| `florence2_none_int8` | 72.6 | 85.6 | 84.2 | 29.9 | 72.7 | 85.8 |
 | `florence2_light_int8` | 71.8 | 82.6 | 84.1 | 25.2 | 66.6 | 79.4 |
 | `florence2_medium_int8` | 68.8 | 80.1 | 82.2 | 24.4 | 63.5 | 76.5 |
 | `florence2_heavy_int8` | 66.3 | 77.6 | 80.5 | 23.2 | 60.6 | 73.5 |
@@ -206,11 +206,11 @@ All three test conditions side by side (label agreement):
 |-|-|-|-|
 | `florence2_none` | 100.0 | 100.0 | 100.0 |
 | `florence2_light` | 83.0 | 70.5 | 73.5 |
-| `florence2_medium` | 80.2 | 66.0 | 67.2 |
+| `florence2_medium` | 80.2 | 66.1 | 67.2 |
 | `florence2_heavy` | 77.9 | 59.3 | 68.1 |
-| `florence2_none_int8` | 85.5 | 86.8 | 89.1 |
+| `florence2_none_int8` | 85.6 | 86.8 | 89.1 |
 | `florence2_light_int8` | 82.6 | 70.6 | 74.3 |
-| `florence2_medium_int8` | 80.1 | 65.6 | 67.2 |
+| `florence2_medium_int8` | 80.1 | 65.7 | 67.2 |
 | `florence2_heavy_int8` | 77.6 | 59.4 | 67.6 |
 | `icon_classifier` | 77.7 | 58.9 | 66.0 |
 | `icon_classifier_fp32` | 78.0 | 59.5 | 65.8 |
@@ -251,8 +251,8 @@ From `speed/<pipeline>_cpu_*.json`. Speedup is the baseline caption median divid
 
 Per screen from `speed/` (8 threads, a screen's icons in one batch; † marks a disturbed run); per icon from `ms_per_icon` in `agreement_<variant>.json` (batch 128, 6 threads, measured under the same load, so indicative). For the classifier the pair is FP32 then INT8. The two regimes disagree for Florence-2, and both are reported without picking one:
 
-- **Per screen**, the INT8 caption median is lower than FP32 at every level (4.0 to 12.0%). That gain is inside the roughly 10% run-to-run noise. It is also not a clean comparison: the FP32 runs of `light`, `medium` and `heavy` were disturbed and, for `heavy`, the INT8 run was not. The INT8 p90 is higher than the FP32 p90 at `none`, `light` and `medium` and lower at `heavy` (484 against 514 ms).
-- **At batch 128**, INT8 is slower than FP32 at every level.
+- **Per screen**, the INT8 caption median is lower than FP32 at every level, by 12.0% at `none` (1023 to 900 ms), 6.9% at `light`, 6.6% at `medium` and 4.0% at `heavy`. Only `none` is outside the roughly 10% run-to-run noise, and it is one pair of runs, both undisturbed. The other three pairs are inside the noise and are not clean comparisons: the `light` and `medium` runs were all disturbed, and at `heavy` the FP32 run was disturbed (detector 315 ms) while the INT8 run was not (284 ms). The INT8 p90 is higher than the FP32 p90 at `none`, `light` and `medium` and lower at `heavy` (484 against 514 ms).
+- **At batch 128** (`ms_per_icon`, one measurement per variant, taken under load), INT8 is slower than FP32 at every level: by 5% at `none` (13.93 to 14.62 ms, inside the noise) and by 17 to 19% at `light`, `medium` and `heavy`.
 - **Size** is the solid INT8 benefit: the captioner shrinks from 927.6 to 417.0 MB at `none` and from 539.9 to 278.8 MB at `heavy`.
 
 Per icon the original takes 13.93 ms (`florence2_none`, the unpruned weights), `heavy` 4.29 ms, and the INT8 classifier 0.19 ms. There is no batch-128 number for `omniparser_v2` itself; it has no agreement file.
@@ -269,7 +269,7 @@ fastparse-eval --pipeline <p> --device cpu --split test --tasks icons --label-ma
 |-|-|-|-|-|-|
 | `omniparser_v2` | 3,888 | 52.1 | 7.3 | 284 | 14.0 |
 | `florence2_none` | not run | not run | not run | not run | not run |
-| `florence2_light` | PENDING | PENDING | PENDING | PENDING | PENDING |
+| `florence2_light` | 3,888 | 52.1 | 7.5 | 290 | 14.3 |
 | `florence2_medium` | PENDING | PENDING | PENDING | PENDING | PENDING |
 | `florence2_heavy` | 3,888 | 52.1 | 7.4 | 288 | 14.2 |
 | `icon_classifier` | 3,888 | 52.1 | 5.8 | 227 | 11.2 |
@@ -278,7 +278,7 @@ From `official_icons/<pipeline>_cpu_<time>.json` (`icons.labeled_icons`, `icons.
 
 **This is the first number in my part that is scored against labels not produced by Florence-2.** A labelled icon counts as correct when a predicted element overlaps it at IoU 0.5 and the prediction's caption, passed through the caption-to-label map, equals the labelled name after normalization. Unmatched labelled icons count as wrong. Only the prediction side is mapped. The labelled names are accessible names from the applications ("close window" where my list has `close`, application names such as "thunderbird mail"), so the absolute values are low for every pipeline, the unchanged baseline included. **Read the column as a comparison between pipelines on equal terms, not as absolute icon accuracy.**
 
-What the files show: the baseline scores 7.3%, `florence2_heavy` 7.4% and `icon_classifier` 5.8%. All pipelines share the detector and OCR, so the same 52.1% of labelled icons are matched to a predicted box and only the captions differ. `heavy` is 4 icons ahead of the baseline out of 3,888, which is no difference. The classifier is 57 icons (1.5 points) behind the baseline. `PENDING`: where `florence2_light` and `florence2_medium` fall relative to these two. Agreement with the teacher (5a) and this task measure different things: `heavy` copies the baseline's label on 77.9% of icons of my split, yet the two score the same here, and I did not check which labelled icons the correct answers are.
+What the files show: the baseline scores 7.3%, `florence2_heavy` 7.4% and `icon_classifier` 5.8%. All pipelines share the detector and OCR, so the same 52.1% of labelled icons are matched to a predicted box and only the captions differ. `heavy` is 4 icons ahead of the baseline out of 3,888, which is no difference. The classifier is 57 icons (1.5 points) behind the baseline. `florence2_light` scores 7.5% (290 icons), 6 icons ahead of the baseline, which is also no difference. `PENDING`: where `florence2_medium` falls relative to these. Agreement with the teacher (5a) and this task measure different things: `heavy` copies the baseline's label on 77.9% of icons of my split, yet the two score the same here, and I did not check which labelled icons the correct answers are.
 
 ## 6. Error analysis of the classifier
 
@@ -318,7 +318,7 @@ Most frequent confusions (teacher label, then classifier label, count). Three ki
 
 One flaw of the label list shows up here: the teacher's `add` is predicted as the label `add new project project project` (17 times). That label is named after a degenerate teacher caption, and the clustering put it next to `add`. I did not clean it up.
 
-Labels with the lowest agreement (`worst_labels`): `create a new document or file` 18.2% (n=44), `a painting or painting tool` 28.1% (n=32), `music app` 29.2% (n=24), `design` 36.4% (n=22), `a horizontal orientation` 36.7% (n=30), `create new item` 41.7% (n=36). These are mostly vague teacher captions that a human would also struggle to reproduce.
+The seven labels with the lowest agreement (the first seven entries of `worst_labels`): `create a new document or file` 18.2% (n=44), `a painting or painting tool` 28.1% (n=32), `music app` 29.2% (n=24), `design` 36.4% (n=22), `a horizontal orientation` 36.7% (n=30), `a horizontal bar of text` 37.1% (n=35), `create new item` 41.7% (n=36). These are mostly vague teacher captions that a human would also struggle to reproduce.
 
 ## 7. Dev screenshots
 
@@ -326,11 +326,11 @@ Labels with the lowest agreement (`worst_labels`): `create a new document or fil
 |-|-|-|-|-|-|-|
 | `florence2_none` | 100.0 | 100.0 | +0.0 | 100.0 | 30.3 | 100.0 |
 | `florence2_light` | 83.0 | 73.5 | -9.5 | 71.6 | 21.9 | 58.5 |
-| `florence2_medium` | 80.2 | 67.2 | -13.0 | 69.1 | 21.9 | 51.2 |
+| `florence2_medium` | 80.2 | 67.2 | -13.0 | 69.1 | 21.9 | 51.3 |
 | `florence2_heavy` | 77.9 | 68.1 | -9.8 | 66.6 | 20.7 | 53.7 |
-| `florence2_none_int8` | 85.5 | 89.1 | +3.5 | 88.5 | 30.3 | 74.7 |
+| `florence2_none_int8` | 85.6 | 89.1 | +3.5 | 88.5 | 30.3 | 74.7 |
 | `florence2_light_int8` | 82.6 | 74.3 | -8.3 | 72.9 | 24.0 | 57.2 |
-| `florence2_medium_int8` | 80.1 | 67.2 | -12.9 | 70.2 | 21.7 | 51.6 |
+| `florence2_medium_int8` | 80.1 | 67.2 | -12.9 | 70.3 | 21.7 | 51.6 |
 | `florence2_heavy_int8` | 77.6 | 67.6 | -10.1 | 65.8 | 20.9 | 52.4 |
 | `icon_classifier` | 77.7 | 66.0 | -11.7 | 65.6 | 45.7 | 29.9 |
 | `icon_classifier_fp32` | 78.0 | 65.8 | -12.1 | 67.8 | 45.7 | 29.2 |
@@ -352,11 +352,11 @@ The likely reading is still domain shift: the dev set has Windows, web and mobil
 | teacher (`omniparser_v2`) | - | - | - | - | 30.4 | 34.9 |
 | `florence2_none` | 100.0 | 100.0 | 100.0 | 100.0 | 30.4 | 34.9 |
 | `florence2_light` | 70.5 | 75.6 | 69.2 | 67.2 | 22.3 | 27.6 |
-| `florence2_medium` | 66.0 | 69.9 | 65.1 | 63.2 | 21.6 | 27.2 |
+| `florence2_medium` | 66.1 | 69.9 | 65.1 | 63.2 | 21.6 | 27.2 |
 | `florence2_heavy` | 59.3 | 66.8 | 57.5 | 54.1 | 19.9 | 24.6 |
 | `florence2_none_int8` | 86.8 | 88.6 | 86.3 | 86.8 | 30.7 | 34.0 |
 | `florence2_light_int8` | 70.6 | 74.6 | 69.6 | 67.2 | 22.4 | 27.5 |
-| `florence2_medium_int8` | 65.6 | 69.5 | 64.7 | 63.3 | 21.0 | 26.8 |
+| `florence2_medium_int8` | 65.7 | 69.5 | 64.7 | 63.3 | 21.0 | 26.8 |
 | `florence2_heavy_int8` | 59.4 | 66.6 | 57.7 | 54.5 | 20.0 | 24.5 |
 | `icon_classifier` | 58.9 | 66.6 | 57.0 | 52.5 | 45.1 | 45.6 |
 | `icon_classifier_fp32` | 59.5 | 67.9 | 57.5 | 53.4 | 45.8 | 45.8 |
@@ -370,7 +370,7 @@ From `agreement_team_test_<variant>.json` (all 150, with `by_group`) and `agreem
 | `florence2_none` | 100.0 | 100.0 | +0.0 | 100.0 | 100.0 | +0.0 | 100.0 | 100.0 | +0.0 |
 | `florence2_light` | 74.9 | 73.8 | -1.1 | 76.6 | 75.6 | -1.0 | 73.8 | 72.6 | -1.2 |
 | `florence2_medium` | 69.6 | 68.9 | -0.7 | 69.7 | 69.9 | +0.2 | 69.5 | 68.2 | -1.3 |
-| `florence2_heavy` | 64.0 | 64.4 | +0.4 | 64.3 | 66.8 | +2.4 | 63.8 | 62.9 | -0.9 |
+| `florence2_heavy` | 64.0 | 64.4 | +0.4 | 64.4 | 66.8 | +2.4 | 63.8 | 62.9 | -0.9 |
 | `florence2_none_int8` | 87.2 | 86.7 | -0.4 | 89.3 | 88.6 | -0.7 | 85.8 | 85.5 | -0.3 |
 | `florence2_light_int8` | 75.0 | 74.0 | -1.0 | 76.4 | 74.6 | -1.8 | 74.1 | 73.5 | -0.5 |
 | `florence2_medium_int8` | 69.0 | 68.0 | -1.0 | 69.6 | 69.5 | -0.1 | 68.7 | 67.1 | -1.6 |
@@ -380,9 +380,9 @@ From `agreement_team_test_<variant>.json` (all 150, with `by_group`) and `agreem
 
 **What the comparison shows.** Adding web data did not help measurably on the 124 clean screenshots, and it did not help on web:
 
-- **On the 124 clean screenshots**, the change is between -1.1 and +1.9 points. Five of the six pruned Florence-2 variants (`light`, `medium`, `light_int8`, `medium_int8`, `heavy_int8`) are 0.1 to 1.1 points lower than before, and `heavy` is 0.4 higher. Only the classifier is higher (+1.9 INT8, +0.8 FP32). One standard error on 2,535 icons near 65% is about 1 point, more once icons from the same screenshot are counted as correlated, so most of these changes are noise.
+- **On the 124 clean screenshots**, the change is between -1.1 and +1.9 points. Three of the ten variants are higher: `heavy` (+0.4), `icon_classifier` (+1.9) and `icon_classifier_fp32` (+0.8). Six are lower, by 0.1 to 1.1 points: `light`, `medium`, `light_int8`, `medium_int8`, `heavy_int8` and `none_int8` (-0.4, never trained on my data). `none` is unchanged at 100. One standard error on 2,535 icons near 65% is about 1 point, more once icons from the same screenshot are counted as correlated, so most of these changes are noise.
 - **On web**, the same 993 icons, the change is -1.8 to +2.4 points with no consistent sign: `heavy` +2.4 and `heavy_int8` +1.5, but the classifier -1.8, `light_int8` -1.8 and `light` -1.0. Web grew from about 5% to 24.9% of the training icons, and web agreement did not rise.
-- **On the desktop part of the 124**, the classifier gained (+4.3 INT8, +2.1 FP32) and the Florence-2 variants lost 0.5 to 1.6 points. The classifier's gain on desktop is the largest single change in the table. I did not test why.
+- **On the desktop part of the 124**, the classifier gained (+4.3 INT8, +2.1 FP32) and the trained Florence-2 variants lost 0.5 to 1.6 points (`none_int8`, which never trained on my data, lost 0.3). The classifier's gain on desktop is the largest single change in the table. I did not test why.
 - The label list changed as well (342 labels plus `other` in the first version, 389 plus `other` now), so the two columns agree with the teacher on different label sets. The comparison is a fair reading of "did the retrained system agree with the teacher more", not a controlled test of the web data alone, which would need the old label list with the new data.
 
 So the headline: **the web data brought no measurable gain on the team's clean screenshots.** The gap between my own split and the team test did shrink, from 11 to 19 points to about 9 to 14 points on the 124 (for example `light` 83.0 against 73.8, `heavy` 77.9 against 64.4), but that is because my own split numbers fell, not because the team test numbers rose. The other findings of the first version hold: heavier pruning generalizes worse (`light` 73.8, `medium` 68.9, `heavy` 64.4 on the 124, a spread of 9.4 points between `light` and `heavy`, against 5.1 points on my split), and the classifier retreats to `other`.
@@ -409,14 +409,14 @@ From `agreement_team_test_osatlas_<variant>.json` against `git show d5ff86b:resu
 1. **The vision tower dominates**, not the decoder: 80.9% of generate time in the profile against 9.6% for the decoder layers (section 4).
 2. **A runtime change alone about halves the baseline caption stage with identical captions.** `omniparser_v2` 1962 ms, `florence2_none` 1023 ms (1.9x), and the image path alone is 1.6x in ONNX Runtime at equal threads.
 3. **Pruning plus fine-tuning buys a further speedup at a measured agreement cost.** Against `none`: `light` about 1.3x faster for -17.0 points of label agreement on my split, `medium` 2.2x for -19.8, `heavy` 2.9x for -22.1. Over the baseline, `heavy` is 5.5x and `heavy_int8` 5.7x. The `light`, `medium` and `heavy` timings are from disturbed runs, so the speedups are probably a few percent too small.
-4. **INT8 on Florence-2 costs almost no agreement after fine-tuning, and is not reliably faster on this CPU.** Agreement change -0.1 to -0.4 points at the three trained levels, -14.4 at `none`. Per screen the INT8 caption median is lower than FP32 at every level, inside the noise and with unequal disturbance between runs; at batch 128 it is slower at every level (section 5c). The solid benefit is size, 278.8 MB at `heavy`.
+4. **INT8 on Florence-2 costs almost no agreement after fine-tuning, and is not reliably faster on this CPU.** Agreement change -0.1 to -0.4 points at the three trained levels, -14.4 at `none`. Per screen the INT8 caption median is lower than FP32 at every level (12.0% at `none`, 4.0 to 6.9% at the three pruned levels, where it is inside the noise and the runs were disturbed unequally); at batch 128 it is slower at every level (section 5c). The solid benefit is size, 278.8 MB at `heavy`.
 5. **The classifier is two orders of magnitude faster than the baseline** (10.4 ms against 1962 ms, 189x; 34x faster than `heavy`) at 4.3 MB. Its label agreement on my split (77.7%) is 0.2 points below `heavy`, 2.5 below `medium` and 5.3 below `light`; on the team test it is 58.9% against 59.3 for `heavy` and 70.5 for `light`. It outputs only label strings and `other`, and on the official icon task it scores 5.8% against 7.3% for the baseline (section 5d).
 6. **About 78% is close to the ceiling for this teacher and label list at 64x64.** `resnet50` is 0.8 points better than `efficientnet_lite0` and the largest error group involves `other`.
 7. **Web data did not measurably improve agreement on the team's clean test screenshots** (section 7b): -1.1 to +1.9 points on the 124, no consistent sign on web, even though web is now 24.9% of the training icons. The first version of this report said more varied training data was the likely fix for the generalization gap; this test did not support that.
 8. **Generalization gap.** On screenshots the models never saw, every trained variant is 9 to 14 points below its number on my own split (124 clean team screenshots), and about 8 to 13 points below on the 11 dev screenshots. Domain shift is the likely cause, but adding web data did not close it. `heavy` falls to the classifier's level.
 9. **The first numbers on the 26 OS-Atlas screenshots were inflated by training on them**: 89 to 94% then, 52.5 to 67.2% now that they are held out (section 7b).
 10. **After the classifier, OCR limits the pipeline** (section 1): further speedup has to come from OCR.
-11. **On the official icon task `florence2_heavy` is not separable from the baseline, and the classifier is 1.5 points behind** (section 5d): 7.4% and 7.3% against 5.8%. The absolute values are low for everyone because the labels are accessible names. PENDING: where `light` and `medium` fall.
+11. **On the official icon task `florence2_light` and `florence2_heavy` are not separable from the baseline, and the classifier is 1.5 points behind** (section 5d): 7.5% and 7.4% against 7.3% for the baseline and 5.8% for the classifier. The absolute values are low for everyone because the labels are accessible names. PENDING: where `medium` falls.
 
 ## 9. Limitations
 
@@ -454,13 +454,13 @@ It is not yet combined with Hunter's pruned or Landon's distilled detector, or w
 
 **Paper summary**
 
-The icon captioner replaces OmniParser's Florence-2 captioner with two cheaper options: pruned and INT8 Florence-2 levels, and a 64x64 INT8 classifier over a fixed list of 389 labels plus `other`, trained on 160,560 icons captioned by the original model. On a laptop CPU the `heavy` level cuts the caption stage by roughly 5.5x and the classifier by 189x (10.4 ms per screen). Their label agreement with the original is 77.9 and 77.7 percent on our own split, but 59.3 and 58.9 percent on the team's 150 test screenshots. On the official icon task the classifier scores 5.8 percent against 7.3 for the baseline. Adding web data did not measurably help.
+The icon captioner replaces OmniParser's Florence-2 captioner with two cheaper options: pruned and INT8 Florence-2 levels, and a 64x64 INT8 classifier over a fixed list of 389 labels plus `other`, trained on 129,419 train icons captioned by the original model (the Florence-2 levels were fine-tuned on 100,000 of them). On a laptop CPU the `heavy` level cuts the caption stage by roughly 5.5x and the classifier by 189x (10.4 ms per screen). Their label agreement with the original is 77.9 and 77.7 percent on our own split, but 59.3 and 58.9 percent on the team's 150 test screenshots. On the official icon task the classifier scores 5.8 percent against 7.3 for the baseline. Adding web data did not measurably help.
 
 | Pipeline | Agreement with original, my split (%) | Agreement with original, team test (%) | Official icon task (%) | Caption ms per screen | Speedup | Captioner (MB) |
 |-|-|-|-|-|-|-|
 | `omniparser_v2` | 100.0 (reference) | 100.0 (reference) | 7.3 | 1962 | 1.0x | 1083.9 |
 | `florence2_none` | 100.0 | 100.0 | not run | 1023 | 1.9x | 927.6 |
-| `florence2_light` | 83.0 | 70.5 | PENDING | 771† | 2.5x† | 957.0 |
+| `florence2_light` | 83.0 | 70.5 | 7.5 | 771† | 2.5x† | 957.0 |
 | `florence2_heavy` | 77.9 | 59.3 | 7.4 | 356† | 5.5x† | 539.9 |
 | `icon_classifier` | 77.7 | 58.9 | 5.8 | 10.4 | 189x | 4.3 |
 
