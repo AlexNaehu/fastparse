@@ -13,6 +13,22 @@
    "deleted": 3,
    "retexted": 1,
    "added": 4
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 8,
+   "retexted": 0,
+   "to_caption": 29,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 7,
+   "added": 7
   }
  },
  "timings_ms": {},
@@ -27,7 +43,7 @@
     0.05
    ],
    "interactable": true,
-   "text": "The Rust Programming Language",
+   "caption": "The Rust Programming Language",
    "source": "dom:a"
   },
   {
@@ -40,7 +56,7 @@
     0.08266
    ],
    "interactable": true,
-   "text": "Foreword",
+   "caption": "Foreword",
    "source": "dom:a"
   },
   {
@@ -53,7 +69,7 @@
     0.11531
    ],
    "interactable": true,
-   "text": "Introduction",
+   "caption": "Introduction",
    "source": "dom:a"
   },
   {
@@ -66,7 +82,7 @@
     0.14797
    ],
    "interactable": true,
-   "text": "1. Getting Started",
+   "caption": "1. Getting Started",
    "source": "dom:a"
   },
   {
@@ -79,7 +95,7 @@
     0.18063
    ],
    "interactable": true,
-   "text": "1.1. Installation",
+   "caption": "1.1. Installation",
    "source": "dom:a"
   },
   {
@@ -92,7 +108,7 @@
     0.21328
    ],
    "interactable": true,
-   "text": "1.2. Hello, World!",
+   "caption": "1.2. Hello, World!",
    "source": "dom:a"
   },
   {
@@ -105,7 +121,7 @@
     0.24594
    ],
    "interactable": true,
-   "text": "1.3. Hello, Cargo!",
+   "caption": "1.3. Hello, Cargo!",
    "source": "dom:a"
   },
   {
@@ -118,7 +134,7 @@
     0.27859
    ],
    "interactable": true,
-   "text": "2. Programming a Guessing Game",
+   "caption": "2. Programming a Guessing Game",
    "source": "dom:a"
   },
   {
@@ -131,7 +147,7 @@
     0.31125
    ],
    "interactable": true,
-   "text": "3. Common Programming Concepts",
+   "caption": "3. Common Programming Concepts",
    "source": "dom:a"
   },
   {
@@ -144,7 +160,7 @@
     0.34391
    ],
    "interactable": true,
-   "text": "3.1. Variables and Mutability",
+   "caption": "3.1. Variables and Mutability",
    "source": "dom:a"
   },
   {
@@ -157,7 +173,7 @@
     0.37656
    ],
    "interactable": true,
-   "text": "3.2. Data Types",
+   "caption": "3.2. Data Types",
    "source": "dom:a"
   },
   {
@@ -170,7 +186,7 @@
     0.40922
    ],
    "interactable": true,
-   "text": "3.3. Functions",
+   "caption": "3.3. Functions",
    "source": "dom:a"
   },
   {
@@ -183,7 +199,7 @@
     0.44188
    ],
    "interactable": true,
-   "text": "3.4. Comments",
+   "caption": "3.4. Comments",
    "source": "dom:a"
   },
   {
@@ -196,7 +212,7 @@
     0.47453
    ],
    "interactable": true,
-   "text": "3.5. Control Flow",
+   "caption": "3.5. Control Flow",
    "source": "dom:a"
   },
   {
@@ -209,7 +225,7 @@
     0.50719
    ],
    "interactable": true,
-   "text": "4. Understanding Ownership",
+   "caption": "4. Understanding Ownership",
    "source": "dom:a"
   },
   {
@@ -222,7 +238,7 @@
     0.53984
    ],
    "interactable": true,
-   "text": "4.1. What is Ownership?",
+   "caption": "4.1. What is Ownership?",
    "source": "dom:a"
   },
   {
@@ -235,7 +251,7 @@
     0.5725
    ],
    "interactable": true,
-   "text": "4.2. References and Borrowing",
+   "caption": "4.2. References and Borrowing",
    "source": "dom:a"
   },
   {
@@ -248,7 +264,7 @@
     0.60516
    ],
    "interactable": true,
-   "text": "4.3. The Slice Type",
+   "caption": "4.3. The Slice Type",
    "source": "dom:a"
   },
   {
@@ -261,7 +277,7 @@
     0.63781
    ],
    "interactable": true,
-   "text": "5. Using Structs to Structure Related Data",
+   "caption": "5. Using Structs to Structure Related Data",
    "source": "dom:a"
   },
   {
@@ -274,7 +290,7 @@
     0.67047
    ],
    "interactable": true,
-   "text": "5.1. Defining and Instantiating Structs",
+   "caption": "5.1. Defining and Instantiating Structs",
    "source": "dom:a"
   },
   {
@@ -287,7 +303,7 @@
     0.70313
    ],
    "interactable": true,
-   "text": "5.2. An Example Program Using Structs",
+   "caption": "5.2. An Example Program Using Structs",
    "source": "dom:a"
   },
   {
@@ -300,7 +316,7 @@
     0.73578
    ],
    "interactable": true,
-   "text": "5.3. Methods",
+   "caption": "5.3. Methods",
    "source": "dom:a"
   },
   {
@@ -313,7 +329,7 @@
     0.76844
    ],
    "interactable": true,
-   "text": "6. Enums and Pattern Matching",
+   "caption": "6. Enums and Pattern Matching",
    "source": "dom:a"
   },
   {
@@ -326,7 +342,7 @@
     0.80109
    ],
    "interactable": true,
-   "text": "6.1. Defining an Enum",
+   "caption": "6.1. Defining an Enum",
    "source": "dom:a"
   },
   {
@@ -339,7 +355,7 @@
     0.83375
    ],
    "interactable": true,
-   "text": "6.2. The match Control Flow Construct",
+   "caption": "6.2. The match Control Flow Construct",
    "source": "dom:a"
   },
   {
@@ -352,7 +368,7 @@
     0.88974
    ],
    "interactable": true,
-   "text": "6.3. Concise Control Flow with if let and let...else",
+   "caption": "6.3. Concise Control Flow with if let and let...else",
    "source": "dom:a"
   },
   {
@@ -365,7 +381,7 @@
     0.9224
    ],
    "interactable": true,
-   "text": "7. Packages, Crates, and Modules",
+   "caption": "7. Packages, Crates, and Modules",
    "source": "dom:a"
   },
   {
@@ -378,7 +394,7 @@
     0.95505
    ],
    "interactable": true,
-   "text": "7.1. Packages and Crates",
+   "caption": "7.1. Packages and Crates",
    "source": "dom:a"
   },
   {
@@ -391,7 +407,7 @@
     1
    ],
    "interactable": true,
-   "text": "7.2. Control Scope and Privacy with Modules",
+   "caption": "7.2. Control Scope and Privacy with Modules",
    "source": "dom:a"
   },
   {
@@ -469,7 +485,7 @@
     0.27387
    ],
    "interactable": true,
-   "text": "\u201cInstallation\u201d section of Chapter 1",
+   "caption": "\u201cInstallation\u201d section of Chapter 1",
    "source": "dom:a"
   },
   {
@@ -482,7 +498,7 @@
     0.29965
    ],
    "interactable": true,
-   "text": "Appendix E",
+   "caption": "Appendix E",
    "source": "dom:a"
   },
   {
@@ -495,7 +511,7 @@
     0.34321
    ],
    "interactable": true,
-   "text": "https://doc.rust-lang.org/stable/book/",
+   "caption": "https://doc.rust-lang.org/stable/book/",
    "source": "dom:a"
   },
   {
@@ -508,7 +524,7 @@
     0.41366
    ],
    "interactable": true,
-   "text": "translations",
+   "caption": "translations",
    "source": "dom:a"
   },
   {
@@ -521,7 +537,7 @@
     0.45722
    ],
    "interactable": true,
-   "text": "paperback and ebook format from No Starch Press",
+   "caption": "paperback and ebook format from No Starch Press",
    "source": "dom:a"
   },
   {
@@ -944,19 +960,6 @@
    "type": "text",
    "bbox": [
     0.34653,
-    0.08049,
-    0.71272,
-    0.12826
-   ],
-   "interactable": false,
-   "text": "The Rust Programming Language",
-   "source": "dom:text"
-  },
-  {
-   "id": 72,
-   "type": "text",
-   "bbox": [
-    0.34653,
     0.15208,
     0.80749,
     0.17653
@@ -966,7 +969,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.34653,
@@ -979,7 +982,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.34653,
@@ -992,46 +995,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
-   "type": "text",
-   "bbox": [
-    0.34653,
-    0.24943,
-    0.8212,
-    0.27387
-   ],
-   "interactable": false,
-   "text": "the \u201cInstallation\u201d section of Chapter 1 for instructions on installing or updating Rust, and see",
-   "source": "dom:text"
-  },
-  {
-   "id": 76,
-   "type": "text",
-   "bbox": [
-    0.34653,
-    0.27521,
-    0.55063,
-    0.29965
-   ],
-   "interactable": false,
-   "text": "Appendix E for information on editions.",
-   "source": "dom:text"
-  },
-  {
-   "id": 77,
-   "type": "text",
-   "bbox": [
-    0.34653,
-    0.31877,
-    0.82668,
-    0.34321
-   ],
-   "interactable": false,
-   "text": "The HTML format is available online at https://doc.rust-lang.org/stable/book/ and offline with",
-   "source": "dom:text"
-  },
-  {
-   "id": 78,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.34653,
@@ -1044,33 +1008,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
-   "type": "text",
-   "bbox": [
-    0.34653,
-    0.38922,
-    0.60507,
-    0.41366
-   ],
-   "interactable": false,
-   "text": "Several community translations are also available.",
-   "source": "dom:text"
-  },
-  {
-   "id": 80,
-   "type": "text",
-   "bbox": [
-    0.34653,
-    0.43278,
-    0.732,
-    0.45722
-   ],
-   "interactable": false,
-   "text": "This text is available in paperback and ebook format from No Starch Press.",
-   "source": "dom:text"
-  },
-  {
-   "id": 81,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.36042,
@@ -1083,33 +1021,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
-   "type": "text",
-   "bbox": [
-    0.36042,
-    0.52545,
-    0.77513,
-    0.5499
-   ],
-   "interactable": false,
-   "text": "Book, featuring: quizzes, highlighting, visualizations, and more: https://rust-",
-   "source": "dom:text"
-  },
-  {
-   "id": 83,
-   "type": "text",
-   "bbox": [
-    0.36042,
-    0.55123,
-    0.45932,
-    0.57568
-   ],
-   "interactable": false,
-   "text": "book.cs.brown.edu",
-   "source": "dom:text"
-  },
-  {
-   "id": 84,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.50047,
@@ -1122,7 +1034,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 77,
    "type": "icon",
    "bbox": [
     0.953125,
@@ -1135,7 +1047,7 @@
    "source": "review"
   },
   {
-   "id": 86,
+   "id": 78,
    "type": "icon",
    "bbox": [
     0.22916666666666666,
@@ -1148,7 +1060,7 @@
    "source": "review"
   },
   {
-   "id": 87,
+   "id": 79,
    "type": "link",
    "bbox": [
     0.7138888888888889,
@@ -1157,11 +1069,11 @@
     0.5488888888888889
    ],
    "interactable": true,
-   "text": "https://rust-",
+   "caption": "https://rust-",
    "source": "review"
   },
   {
-   "id": 88,
+   "id": 80,
    "type": "link",
    "bbox": [
     0.3611111111111111,
@@ -1170,6 +1082,97 @@
     0.5705555555555556
    ],
    "interactable": true,
+   "caption": "book.cs.brown.edu",
+   "source": "review"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.34652777777777777,
+    0.2538888888888889,
+    0.8208333333333333,
+    0.2722222222222222
+   ],
+   "interactable": false,
+   "text": "the \u201cInstallation\u201d section of Chapter 1 for instructions on installing or updating Rust, and see",
+   "source": "review"
+  },
+  {
+   "id": 82,
+   "type": "text",
+   "bbox": [
+    0.34652777777777777,
+    0.28055555555555556,
+    0.55,
+    0.29888888888888887
+   ],
+   "interactable": false,
+   "text": "Appendix E for information on editions.",
+   "source": "review"
+  },
+  {
+   "id": 83,
+   "type": "text",
+   "bbox": [
+    0.34652777777777777,
+    0.3238888888888889,
+    0.8260416666666667,
+    0.3422222222222222
+   ],
+   "interactable": false,
+   "text": "The HTML format is available online at https://doc.rust-lang.org/stable/book/ and offline with",
+   "source": "review"
+  },
+  {
+   "id": 84,
+   "type": "text",
+   "bbox": [
+    0.346875,
+    0.3938888888888889,
+    0.6045138888888889,
+    0.4122222222222222
+   ],
+   "interactable": false,
+   "text": "Several community translations are also available.",
+   "source": "review"
+  },
+  {
+   "id": 85,
+   "type": "text",
+   "bbox": [
+    0.34652777777777777,
+    0.43833333333333335,
+    0.73125,
+    0.45666666666666667
+   ],
+   "interactable": false,
+   "text": "This text is available in paperback and ebook format from No Starch Press.",
+   "source": "review"
+  },
+  {
+   "id": 86,
+   "type": "text",
+   "bbox": [
+    0.3611111111111111,
+    0.5305555555555556,
+    0.775,
+    0.5488888888888889
+   ],
+   "interactable": false,
+   "text": "Book, featuring: quizzes, highlighting, visualizations, and more: https://rust-",
+   "source": "review"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.3611111111111111,
+    0.5561111111111111,
+    0.45868055555555554,
+    0.5705555555555556
+   ],
+   "interactable": false,
    "text": "book.cs.brown.edu",
    "source": "review"
   }

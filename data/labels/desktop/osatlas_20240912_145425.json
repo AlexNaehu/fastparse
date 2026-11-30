@@ -16,6 +16,30 @@
    "deleted": 0,
    "retexted": 7,
    "added": 22
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 7,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 4
   }
  },
  "timings_ms": {},
@@ -69,7 +93,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.21/StatusNotifierItem",
+   "caption": ":1.21/StatusNotifierItem",
    "source": "atspi:menu"
   },
   {
@@ -381,7 +405,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.72/StatusNotifierItem",
+   "caption": ":1.72/StatusNotifierItem",
    "source": "atspi:menu"
   },
   {
@@ -511,7 +535,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -576,7 +600,7 @@
     0.2652777777777778
    ],
    "interactable": true,
-   "text": "Functions",
+   "caption": "Functions",
    "source": "atspi:radio-button"
   },
   {
@@ -706,7 +730,7 @@
     0.24097222222222223
    ],
    "interactable": true,
-   "text": "Navigator",
+   "caption": "Navigator",
    "source": "atspi:radio-button"
   },
   {
@@ -745,7 +769,7 @@
     0.16805555555555557
    ],
    "interactable": true,
-   "text": "Properties",
+   "caption": "Properties",
    "source": "atspi:radio-button"
   },
   {
@@ -1148,7 +1172,7 @@
     0.21666666666666667
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "atspi:radio-button"
   },
   {
@@ -1187,7 +1211,7 @@
     0.19236111111111112
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "atspi:radio-button"
   },
   {
@@ -1787,6 +1811,58 @@
    ],
    "interactable": false,
    "text": "100%",
+   "source": "review"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.0046875,
+    0.005555555555555556,
+    0.02890625,
+    0.013194444444444444
+   ],
+   "interactable": false,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.497265625,
+    0.005555555555555556,
+    0.53125,
+    0.014583333333333334
+   ],
+   "interactable": false,
+   "text": "Sep 12 14:54",
+   "source": "review"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.0375,
+    0.09722222222222222,
+    0.071875,
+    0.10555555555555556
+   ],
+   "interactable": false,
+   "text": "Liberation Sa",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.032421875,
+    0.12430555555555556,
+    0.042578125,
+    0.13125
+   ],
+   "interactable": false,
+   "text": "G16",
    "source": "review"
   }
  ]

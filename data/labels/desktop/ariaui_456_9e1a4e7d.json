@@ -16,6 +16,30 @@
    "deleted": 76,
    "retexted": 0,
    "added": 34
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 8,
+   "added": 2
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 11,
+   "to_caption": 0,
+   "added": 2
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 4
   }
  },
  "timings_ms": {},
@@ -43,7 +67,7 @@
     0.025
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -225,6 +249,7 @@
     0.18888888888888888
    ],
    "interactable": true,
+   "text": "Help us make LibreOffice even better!",
    "caption": "Help us make LibreOffice even better!",
    "source": "atspi:text"
   },
@@ -238,6 +263,7 @@
     0.18888888888888888
    ],
    "interactable": true,
+   "text": "Get involved",
    "caption": "Get involved",
    "source": "atspi:push-button"
   },
@@ -251,6 +277,7 @@
     0.15185185185185185
    ],
    "interactable": true,
+   "text": "Default Paragraph Styl",
    "caption": "Default Paragraph Style",
    "source": "atspi:text"
   },
@@ -264,6 +291,7 @@
     0.15185185185185185
    ],
    "interactable": true,
+   "text": "Liberation Serif",
    "caption": "Liberation Serif",
    "source": "atspi:text"
   },
@@ -277,6 +305,7 @@
     0.15185185185185185
    ],
    "interactable": true,
+   "text": "12 pt",
    "caption": "12 pt",
    "source": "atspi:text"
   },
@@ -316,6 +345,7 @@
     0.8092592592592592
    ],
    "interactable": true,
+   "text": "Reset",
    "caption": "Reset",
    "source": "atspi:push-button"
   },
@@ -329,6 +359,7 @@
     0.8092592592592592
    ],
    "interactable": true,
+   "text": "Apply",
    "caption": "Apply",
    "source": "atspi:push-button"
   },
@@ -342,6 +373,7 @@
     0.8092592592592592
    ],
    "interactable": true,
+   "text": "Reset to Parent",
    "caption": "Reset to Parent",
    "source": "atspi:push-button"
   },
@@ -355,6 +387,7 @@
     0.8092592592592592
    ],
    "interactable": true,
+   "text": "Help",
    "caption": "Help",
    "source": "atspi:push-button"
   },
@@ -368,6 +401,7 @@
     0.8092592592592592
    ],
    "interactable": true,
+   "text": "Cancel",
    "caption": "Cancel",
    "source": "atspi:push-button"
   },
@@ -381,6 +415,7 @@
     0.8092592592592592
    ],
    "interactable": true,
+   "text": "OK",
    "caption": "OK",
    "source": "atspi:push-button"
   },
@@ -589,7 +624,7 @@
     0.37777777777777777
    ],
    "interactable": true,
-   "text": "Default Paragraph Style",
+   "caption": "Default Paragraph Style",
    "source": "review"
   },
   {
@@ -602,7 +637,7 @@
     0.4009259259259259
    ],
    "interactable": true,
-   "text": "AutoUpdate",
+   "caption": "AutoUpdate",
    "source": "review"
   },
   {
@@ -615,7 +650,7 @@
     0.44074074074074077
    ],
    "interactable": true,
-   "text": "Default Paragraph Style",
+   "caption": "Default Paragraph Style",
    "source": "review"
   },
   {
@@ -628,7 +663,7 @@
     0.4777777777777778
    ],
    "interactable": true,
-   "text": "- None -",
+   "caption": "- None -",
    "source": "review"
   },
   {
@@ -641,7 +676,7 @@
     0.5148148148148148
    ],
    "interactable": true,
-   "text": "Text Styles",
+   "caption": "Text Styles",
    "source": "review"
   },
   {
@@ -654,7 +689,7 @@
     0.44074074074074077
    ],
    "interactable": true,
-   "text": "Edit Style",
+   "caption": "Edit Style",
    "source": "review"
   },
   {
@@ -667,7 +702,7 @@
     0.4777777777777778
    ],
    "interactable": true,
-   "text": "Edit Style",
+   "caption": "Edit Style",
    "source": "review"
   },
   {
@@ -824,6 +859,110 @@
    ],
    "interactable": false,
    "text": "Edit Style",
+   "source": "review"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.009375,
+    0.007407407407407408,
+    0.041666666666666664,
+    0.017592592592592594
+   ],
+   "interactable": false,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.34739583333333335,
+    0.9851851851851852,
+    0.4005208333333333,
+    0.9972222222222222
+   ],
+   "interactable": false,
+   "text": "Default Page Style",
+   "source": "review"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.44375,
+    0.03611111111111111,
+    0.55625,
+    0.04722222222222222
+   ],
+   "interactable": false,
+   "text": "Untitled 1 - LibreOffice Writer",
+   "source": "review"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.9822916666666667,
+    0.987037037037037,
+    0.9947916666666666,
+    0.9953703703703703
+   ],
+   "interactable": false,
+   "text": "100%",
+   "source": "review"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.17291666666666666,
+    0.9861111111111112,
+    0.22864583333333333,
+    0.9972222222222222
+   ],
+   "interactable": false,
+   "text": "0 words, 0 characters",
+   "source": "review"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.575,
+    0.9851851851851852,
+    0.6125,
+    0.9981481481481481
+   ],
+   "interactable": false,
+   "text": "English (USA)",
+   "source": "review"
+  },
+  {
+   "id": 68,
+   "type": "text",
+   "bbox": [
+    0.47760416666666666,
+    0.007407407407407408,
+    0.5229166666666667,
+    0.016666666666666666
+   ],
+   "interactable": false,
+   "text": "Nov 15  03:06",
+   "source": "review"
+  },
+  {
+   "id": 69,
+   "type": "text",
+   "bbox": [
+    0.0203125,
+    0.9861111111111112,
+    0.0515625,
+    0.9972222222222222
+   ],
+   "interactable": false,
+   "text": "Page 1 of 1",
    "source": "review"
   }
  ]

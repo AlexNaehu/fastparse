@@ -13,6 +13,30 @@
    "deleted": 1,
    "retexted": 2,
    "added": 6
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 35,
+   "retexted": 0,
+   "to_caption": 6,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 15,
+   "added": 9
   }
  },
  "timings_ms": {},
@@ -27,7 +51,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "index",
+   "caption": "index",
    "source": "dom:a"
   },
   {
@@ -40,7 +64,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "modules",
+   "caption": "modules",
    "source": "dom:a"
   },
   {
@@ -53,7 +77,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "next",
+   "caption": "next",
    "source": "dom:a"
   },
   {
@@ -66,7 +90,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "previous",
+   "caption": "previous",
    "source": "dom:a"
   },
   {
@@ -79,7 +103,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "Python",
+   "caption": "Python",
    "source": "dom:a"
   },
   {
@@ -92,7 +116,7 @@
     0.04375
    ],
    "interactable": true,
-   "text": "English",
+   "caption": "English",
    "source": "dom:select"
   },
   {
@@ -105,7 +129,7 @@
     0.04375
    ],
    "interactable": true,
-   "text": "3.15.2",
+   "caption": "3.15.2",
    "source": "dom:select"
   },
   {
@@ -118,7 +142,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "3.15.2 documentation",
+   "caption": "3.15.2 documentation",
    "source": "dom:a"
   },
   {
@@ -131,7 +155,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "The Python standard library",
+   "caption": "The Python standard library",
    "source": "dom:a"
   },
   {
@@ -144,7 +168,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "File and Directory Access",
+   "caption": "File and Directory Access",
    "source": "dom:a"
   },
   {
@@ -157,7 +181,7 @@
     0.07708
    ],
    "interactable": true,
-   "text": "Quick search",
+   "caption": "Quick search",
    "source": "dom:input"
   },
   {
@@ -170,7 +194,7 @@
     0.07708
    ],
    "interactable": true,
-   "text": "Go",
+   "caption": "Go",
    "source": "dom:input"
   },
   {
@@ -183,7 +207,7 @@
     0.07708
    ],
    "interactable": true,
-   "text": "Auto",
+   "caption": "Auto",
    "source": "dom:select"
   },
   {
@@ -196,7 +220,7 @@
     0.26179
    ],
    "interactable": true,
-   "text": "Lib/pathlib/",
+   "caption": "Lib/pathlib/",
    "source": "dom:a"
   },
   {
@@ -209,7 +233,7 @@
     0.35533
    ],
    "interactable": true,
-   "text": "pure paths",
+   "caption": "pure paths",
    "source": "dom:a"
   },
   {
@@ -222,7 +246,7 @@
     0.38377
    ],
    "interactable": true,
-   "text": "concrete paths",
+   "caption": "concrete paths",
    "source": "dom:a"
   },
   {
@@ -235,7 +259,7 @@
     0.8022
    ],
    "interactable": true,
-   "text": "Path",
+   "caption": "Path",
    "source": "dom:a"
   },
   {
@@ -248,7 +272,7 @@
     0.83075
    ],
    "interactable": true,
-   "text": "concrete path",
+   "caption": "concrete path",
    "source": "dom:a"
   },
   {
@@ -261,7 +285,7 @@
     0.95161
    ],
    "interactable": true,
-   "text": "WindowsPath",
+   "caption": "WindowsPath",
    "source": "dom:a"
   },
   {
@@ -274,7 +298,7 @@
     0.95161
    ],
    "interactable": true,
-   "text": "PureWindowsPath",
+   "caption": "PureWindowsPath",
    "source": "dom:a"
   },
   {
@@ -300,7 +324,7 @@
     0.20128
    ],
    "interactable": true,
-   "text": "pathlib \u2014 Object-oriented filesystem paths",
+   "caption": "pathlib \u2014 Object-oriented filesystem paths",
    "source": "dom:a"
   },
   {
@@ -547,7 +571,7 @@
     0.58635
    ],
    "interactable": true,
-   "text": "Comparison to the os and os.path modules",
+   "caption": "Comparison to the os and os.path modules",
    "source": "dom:a"
   },
   {
@@ -599,7 +623,7 @@
     0.77073
    ],
    "interactable": true,
-   "text": "os.path \u2014 Common pathname manipulations",
+   "caption": "os.path \u2014 Common pathname manipulations",
    "source": "dom:a"
   },
   {
@@ -671,19 +695,6 @@
    "type": "text",
    "bbox": [
     0.01806,
-    0.14981,
-    0.11956,
-    0.17425
-   ],
-   "interactable": false,
-   "text": "Table of Contents",
-   "source": "dom:text"
-  },
-  {
-   "id": 51,
-   "type": "text",
-   "bbox": [
-    0.01806,
     0.65299,
     0.09425,
     0.67632
@@ -693,7 +704,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.01806,
@@ -706,7 +717,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.01806,
@@ -719,59 +730,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.68002,
-    0.13403,
-    0.6978
-   ],
-   "interactable": false,
-   "text": "File and Directory Access",
-   "source": "dom:text"
-  },
-  {
-   "id": 55,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.83368,
-    0.08051,
-    0.85146
-   ],
-   "interactable": false,
-   "text": "Report a bug",
-   "source": "dom:text"
-  },
-  {
-   "id": 56,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.85293,
-    0.10165,
-    0.87071
-   ],
-   "interactable": false,
-   "text": "Improve this page",
-   "source": "dom:text"
-  },
-  {
-   "id": 57,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.87219,
-    0.08022,
-    0.88997
-   ],
-   "interactable": false,
-   "text": "Show source",
-   "source": "dom:text"
-  },
-  {
-   "id": 58,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.02569,
@@ -784,7 +743,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.02569,
@@ -797,98 +756,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
-   "type": "text",
-   "bbox": [
-    0.03186,
-    0.02264,
-    0.07351,
-    0.04153
-   ],
-   "interactable": false,
-   "text": "Python \u00bb",
-   "source": "dom:text"
-  },
-  {
-   "id": 61,
-   "type": "text",
-   "bbox": [
-    0.03889,
-    0.20276,
-    0.07992,
-    0.22054
-   ],
-   "interactable": false,
-   "text": "Basic use",
-   "source": "dom:text"
-  },
-  {
-   "id": 62,
-   "type": "text",
-   "bbox": [
-    0.03889,
-    0.22201,
-    0.08583,
-    0.23979
-   ],
-   "interactable": false,
-   "text": "Exceptions",
-   "source": "dom:text"
-  },
-  {
-   "id": 63,
-   "type": "text",
-   "bbox": [
-    0.03889,
-    0.24127,
-    0.08518,
-    0.25905
-   ],
-   "interactable": false,
-   "text": "Pure paths",
-   "source": "dom:text"
-  },
-  {
-   "id": 64,
-   "type": "text",
-   "bbox": [
-    0.03889,
-    0.33753,
-    0.10488,
-    0.35531
-   ],
-   "interactable": false,
-   "text": "Concrete paths",
-   "source": "dom:text"
-  },
-  {
-   "id": 65,
-   "type": "text",
-   "bbox": [
-    0.03889,
-    0.51082,
-    0.11209,
-    0.52859
-   ],
-   "interactable": false,
-   "text": "Pattern language",
-   "source": "dom:text"
-  },
-  {
-   "id": 66,
-   "type": "text",
-   "bbox": [
-    0.03889,
-    0.53007,
-    0.17803,
-    0.54785
-   ],
-   "interactable": false,
-   "text": "Comparison to the glob module",
-   "source": "dom:text"
-  },
-  {
-   "id": 67,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.03889,
@@ -901,7 +769,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.03889,
@@ -914,189 +782,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
-   "type": "text",
-   "bbox": [
-    0.03889,
-    0.60708,
-    0.07961,
-    0.62486
-   ],
-   "interactable": false,
-   "text": "Protocols",
-   "source": "dom:text"
-  },
-  {
-   "id": 70,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.26052,
-    0.13285,
-    0.2783
-   ],
-   "interactable": false,
-   "text": "General properties",
-   "source": "dom:text"
-  },
-  {
-   "id": 71,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.27977,
-    0.09592,
-    0.29755
-   ],
-   "interactable": false,
-   "text": "Operators",
-   "source": "dom:text"
-  },
-  {
-   "id": 72,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.29903,
-    0.16472,
-    0.31681
-   ],
-   "interactable": false,
-   "text": "Accessing individual parts",
-   "source": "dom:text"
-  },
-  {
-   "id": 73,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.31828,
-    0.1557,
-    0.33606
-   ],
-   "interactable": false,
-   "text": "Methods and properties",
-   "source": "dom:text"
-  },
-  {
-   "id": 74,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.35679,
-    0.17448,
-    0.37457
-   ],
-   "interactable": false,
-   "text": "Parsing and generating URIs",
-   "source": "dom:text"
-  },
-  {
-   "id": 75,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.37604,
-    0.18442,
-    0.39382
-   ],
-   "interactable": false,
-   "text": "Expanding and resolving paths",
-   "source": "dom:text"
-  },
-  {
-   "id": 76,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.3953,
-    0.17662,
-    0.41307
-   ],
-   "interactable": false,
-   "text": "Querying file type and status",
-   "source": "dom:text"
-  },
-  {
-   "id": 77,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.41455,
-    0.15816,
-    0.43233
-   ],
-   "interactable": false,
-   "text": "Reading and writing files",
-   "source": "dom:text"
-  },
-  {
-   "id": 78,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.4338,
-    0.13602,
-    0.45158
-   ],
-   "interactable": false,
-   "text": "Reading directories",
-   "source": "dom:text"
-  },
-  {
-   "id": 79,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.45306,
-    0.17656,
-    0.47083
-   ],
-   "interactable": false,
-   "text": "Creating files and directories",
-   "source": "dom:text"
-  },
-  {
-   "id": 80,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.47231,
-    0.1805,
-    0.49009
-   ],
-   "interactable": false,
-   "text": "Copying, moving and deleting",
-   "source": "dom:text"
-  },
-  {
-   "id": 81,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.49156,
-    0.16986,
-    0.50934
-   ],
-   "interactable": false,
-   "text": "Permissions and ownership",
-   "source": "dom:text"
-  },
-  {
-   "id": 82,
-   "type": "text",
-   "bbox": [
-    0.05278,
-    0.58783,
-    0.14026,
-    0.60561
-   ],
-   "interactable": false,
-   "text": "Corresponding tools",
-   "source": "dom:text"
-  },
-  {
-   "id": 83,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.24643,
@@ -1109,20 +795,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
-   "type": "text",
-   "bbox": [
-    0.26749,
-    0.24179,
-    0.39703,
-    0.26179
-   ],
-   "interactable": false,
-   "text": "Source code: Lib/pathlib/",
-   "source": "dom:text"
-  },
-  {
-   "id": 85,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.26749,
@@ -1135,59 +808,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
-   "type": "text",
-   "bbox": [
-    0.26749,
-    0.33533,
-    0.82127,
-    0.35533
-   ],
-   "interactable": false,
-   "text": "systems. Path classes are divided between pure paths , which provide purely computational operations without",
-   "source": "dom:text"
-  },
-  {
-   "id": 87,
-   "type": "text",
-   "bbox": [
-    0.26749,
-    0.36377,
-    0.69805,
-    0.38377
-   ],
-   "interactable": false,
-   "text": "I/O, and concrete paths , which inherit from pure paths but also provide I/O operations.",
-   "source": "dom:text"
-  },
-  {
-   "id": 88,
-   "type": "text",
-   "bbox": [
-    0.26749,
-    0.7822,
-    0.82081,
-    0.80332
-   ],
-   "interactable": false,
-   "text": "If you\u2019ve never used this module before or just aren\u2019t sure which class is right for your task, Path is most likely",
-   "source": "dom:text"
-  },
-  {
-   "id": 89,
-   "type": "text",
-   "bbox": [
-    0.26749,
-    0.81075,
-    0.69554,
-    0.83075
-   ],
-   "interactable": false,
-   "text": "what you need. It instantiates a concrete path for the platform the code is running on.",
-   "source": "dom:text"
-  },
-  {
-   "id": 90,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.26749,
@@ -1200,7 +821,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.26819,
@@ -1213,7 +834,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.28069,
@@ -1226,7 +847,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1239,7 +860,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.29527,
@@ -1252,46 +873,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
-   "type": "text",
-   "bbox": [
-    0.29527,
-    0.98859,
-    0.81026,
-    1
-   ],
-   "interactable": false,
-   "text": "case, instantiating one of the pure classes may be useful since those simply don\u2019t have any OS-accessing",
-   "source": "dom:text"
-  },
-  {
-   "id": 96,
-   "type": "text",
-   "bbox": [
-    0.29596,
-    0.93161,
-    0.70405,
-    0.95273
-   ],
-   "interactable": false,
-   "text": "WindowsPath when running on Unix, but you can instantiate PureWindowsPath .",
-   "source": "dom:text"
-  },
-  {
-   "id": 97,
-   "type": "text",
-   "bbox": [
-    0.3289,
-    0.02264,
-    0.79849,
-    0.04153
-   ],
-   "interactable": false,
-   "text": "3.15.2 documentation \u00bb The Python standard library \u00bb File and Directory Access \u00bb pathlib \u2014 Object-",
-   "source": "dom:text"
-  },
-  {
-   "id": 98,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.77367,
@@ -1304,20 +886,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
-   "type": "text",
-   "bbox": [
-    0.83334,
-    0.02264,
-    0.98194,
-    0.04153
-   ],
-   "interactable": false,
-   "text": "previous | next | modules | index",
-   "source": "dom:text"
-  },
-  {
-   "id": 100,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.84803,
@@ -1330,7 +899,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.98295,
@@ -1343,7 +912,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.01840277777777778,
@@ -1356,7 +925,7 @@
    "source": "review"
   },
   {
-   "id": 103,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.08020833333333334,
@@ -1369,7 +938,7 @@
    "source": "review"
   },
   {
-   "id": 104,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.27152777777777776,
@@ -1382,7 +951,7 @@
    "source": "review"
   },
   {
-   "id": 105,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.8159722222222222,
@@ -1395,7 +964,7 @@
    "source": "review"
   },
   {
-   "id": 106,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.9611111111111111,
@@ -1408,7 +977,7 @@
    "source": "review"
   },
   {
-   "id": 107,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.8565972222222222,
@@ -1418,6 +987,123 @@
    ],
    "interactable": false,
    "text": "Quick search",
+   "source": "review"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.03263888888888889,
+    0.025555555555555557,
+    0.07291666666666667,
+    0.04111111111111111
+   ],
+   "interactable": false,
+   "text": "Python \u00bb",
+   "source": "review"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.26805555555555555,
+    0.245,
+    0.3972222222222222,
+    0.26222222222222225
+   ],
+   "interactable": false,
+   "text": "Source code: Lib/pathlib/",
+   "source": "review"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.26805555555555555,
+    0.3383333333333333,
+    0.8211805555555556,
+    0.35555555555555557
+   ],
+   "interactable": false,
+   "text": "systems. Path classes are divided between pure paths , which provide purely computational operations without",
+   "source": "review"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.26840277777777777,
+    0.3661111111111111,
+    0.6975694444444445,
+    0.38333333333333336
+   ],
+   "interactable": false,
+   "text": "I/O, and concrete paths , which inherit from pure paths but also provide I/O operations.",
+   "source": "review"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.26840277777777777,
+    0.785,
+    0.8208333333333333,
+    0.8022222222222222
+   ],
+   "interactable": false,
+   "text": "If you\u2019ve never used this module before or just aren\u2019t sure which class is right for your task, Path is most likely",
+   "source": "review"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.2677083333333333,
+    0.8138888888888889,
+    0.6951388888888889,
+    0.8311111111111111
+   ],
+   "interactable": false,
+   "text": "what you need. It instantiates a concrete path for the platform the code is running on.",
+   "source": "review"
+  },
+  {
+   "id": 79,
+   "type": "text",
+   "bbox": [
+    0.29583333333333334,
+    0.9338888888888889,
+    0.7034722222222223,
+    0.9527777777777777
+   ],
+   "interactable": false,
+   "text": "WindowsPath when running on Unix, but you can instantiate PureWindowsPath .",
+   "source": "review"
+  },
+  {
+   "id": 80,
+   "type": "text",
+   "bbox": [
+    0.3295138888888889,
+    0.025,
+    0.7982638888888889,
+    0.04111111111111111
+   ],
+   "interactable": false,
+   "text": "3.15.2 documentation \u00bb The Python standard library \u00bb File and Directory Access \u00bb pathlib \u2014 Object-",
+   "source": "review"
+  },
+  {
+   "id": 81,
+   "type": "text",
+   "bbox": [
+    0.8340277777777778,
+    0.025555555555555557,
+    0.9819444444444444,
+    0.04055555555555555
+   ],
+   "interactable": false,
+   "text": "previous | next | modules | index",
    "source": "review"
   }
  ]

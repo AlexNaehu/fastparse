@@ -13,7 +13,18 @@
    "deleted": 1,
    "retexted": 0,
    "added": 24
-  }
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 0
+  },
+  "review7": [
+   "named keyboard button, desmos logo and 'powered by desmos' badge; added 'powered by' text"
+  ]
  },
  "timings_ms": {},
  "elements": [
@@ -40,7 +51,7 @@
     0.04389
    ],
    "interactable": true,
-   "text": "Save",
+   "caption": "Save",
    "source": "dom:button"
   },
   {
@@ -53,7 +64,7 @@
     0.045
    ],
    "interactable": true,
-   "text": "Log In",
+   "caption": "Log In",
    "source": "dom:button"
   },
   {
@@ -66,7 +77,7 @@
     0.045
    ],
    "interactable": true,
-   "text": "Sign Up",
+   "caption": "Sign Up",
    "source": "dom:button"
   },
   {
@@ -247,7 +258,7 @@
     0.91
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:button"
   },
   {
@@ -260,7 +271,7 @@
     0.91
    ],
    "interactable": true,
-   "text": "sign up",
+   "caption": "sign up",
    "source": "dom:button"
   },
   {
@@ -312,6 +323,7 @@
     0.99444
    ],
    "interactable": true,
+   "caption": "Toggle keyboard",
    "source": "dom:button"
   },
   {
@@ -324,6 +336,7 @@
     0.03446
    ],
    "interactable": false,
+   "caption": "desmos",
    "source": "dom:svg"
   },
   {
@@ -336,6 +349,7 @@
     1
    ],
    "interactable": false,
+   "caption": "powered by desmos",
    "source": "dom:i"
   },
   {
@@ -739,6 +753,18 @@
    "interactable": false,
    "text": "-8",
    "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.1326,
+    0.9489,
+    0.1778,
+    0.9661
+   ],
+   "interactable": false,
+   "text": "powered by"
   }
  ]
 }

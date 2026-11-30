@@ -1,0 +1,2466 @@
+{
+ "about": "Third label review (full scan of every text label). Applied with --key review3.",
+ "categories": {
+  "hidden_name": {
+   "title": "Hidden name stored as text",
+   "explain": "The element is an icon, swatch, checkbox or thumbnail. Its accessible name isn't drawn on screen, so it moves from text to caption (OCR can't be expected to read it)."
+  },
+  "collapsed_box": {
+   "title": "Box doesn't cover the element",
+   "explain": "The box is a thin strip or sliver over empty space (collapsed, hidden or off-screen element). Deleted."
+  },
+  "occluded": {
+   "title": "Hidden behind an overlay",
+   "explain": "The element is covered by a banner or dialog. Deleted."
+  },
+  "wrong_text": {
+   "title": "Text differs from what's shown",
+   "explain": "The label's text is an internal name; replaced with the visible text."
+  },
+  "missing_text": {
+   "title": "Visible UI text with no label",
+   "explain": "Text drawn by the app with no label at all. Added as a text label (box from OCR, snapped to the text)."
+  },
+  "duplicate": {
+   "title": "Exact duplicate",
+   "explain": "Same box and text labeled twice. The plain-text copy is deleted."
+  },
+  "double_text": {
+   "title": "Text counted twice (clickable + its text line)",
+   "explain": "A link/button/menu carries the same text as the text line labeled inside it. The clickable element keeps the name as caption; the inner text line stays the text label."
+  },
+  "container_text": {
+   "title": "Container repeats its children's text",
+   "explain": "The element's text is just the text of labels inside it joined together. Interactable containers keep it as caption; plain ones are deleted."
+  },
+  "inline_link": {
+   "title": "Inline link inside a labeled line",
+   "explain": "A link inside a sentence whose line is already labeled with the full text. The link keeps its text as caption so the words are counted once."
+  }
+ },
+ "screens": {
+  "osatlas_20240912_150233": [
+   {
+    "op": "to_caption",
+    "id": 24,
+    "category": "hidden_name",
+    "reason": "icon: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "A16-CircleArrow",
+     "caption": null,
+     "bbox": [
+      0.852734375,
+      0.5770833333333333,
+      0.886328125,
+      0.6368055555555555
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 102,
+    "category": "hidden_name",
+    "reason": "icon: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "A30-CurvedArrow-Gray",
+     "caption": null,
+     "bbox": [
+      0.921484375,
+      0.8215277777777777,
+      0.955078125,
+      0.88125
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 123,
+    "category": "hidden_name",
+    "reason": "icon: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "A27-CurvedArrow-DarkRed",
+     "caption": null,
+     "bbox": [
+      0.921484375,
+      0.7604166666666666,
+      0.955078125,
+      0.8201388888888889
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 39,
+    "category": "hidden_name",
+    "reason": "icon, tray icons or thumbnail: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "A17-CircleArrow",
+     "caption": null,
+     "bbox": [
+      0.887109375,
+      0.5770833333333333,
+      0.920703125,
+      0.6368055555555555
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 40,
+    "category": "hidden_name",
+    "reason": "icon, tray icons or thumbnail: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 56,
+    "category": "hidden_name",
+    "reason": "icon, tray icons or thumbnail: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "A33-CurvedArrow-LightBlue-TwoDirections",
+     "caption": null,
+     "bbox": [
+      0.921484375,
+      0.8826388888888889,
+      0.955078125,
+      0.9423611111111111
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 72,
+    "category": "hidden_name",
+    "reason": "icon, tray icons or thumbnail: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "A21-CircleArrow-Green",
+     "caption": null,
+     "bbox": [
+      0.921484375,
+      0.6381944444444444,
+      0.955078125,
+      0.6979166666666666
+     ]
+    }
+   }
+  ],
+  "ariaui_266_c0876355": [
+   {
+    "op": "to_caption",
+    "id": 1,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9447916666666667,
+      0.0,
+      1.0,
+      0.025
+     ]
+    }
+   }
+  ],
+  "osatlas_20240911_171523": [
+   {
+    "op": "to_caption",
+    "id": 7,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_113659": [
+   {
+    "op": "to_caption",
+    "id": 3,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_113734": [
+   {
+    "op": "to_caption",
+    "id": 65,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_113754": [
+   {
+    "op": "to_caption",
+    "id": 38,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_114242": [
+   {
+    "op": "to_caption",
+    "id": 19,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_114248": [
+   {
+    "op": "to_caption",
+    "id": 49,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_143643": [
+   {
+    "op": "to_caption",
+    "id": 81,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_143815": [
+   {
+    "op": "to_caption",
+    "id": 31,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_143825": [
+   {
+    "op": "to_caption",
+    "id": 54,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_143845": [
+   {
+    "op": "to_caption",
+    "id": 57,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_145425": [
+   {
+    "op": "to_caption",
+    "id": 37,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_150035": [
+   {
+    "op": "to_caption",
+    "id": 73,
+    "category": "hidden_name",
+    "reason": "tray icons: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_150056": [
+   {
+    "op": "to_caption",
+    "id": 154,
+    "category": "hidden_name",
+    "reason": "icon, tray icons or thumbnail: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_150155": [
+   {
+    "op": "to_caption",
+    "id": 4,
+    "category": "hidden_name",
+    "reason": "icon, tray icons or thumbnail: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_150208": [
+   {
+    "op": "to_caption",
+    "id": 81,
+    "category": "hidden_name",
+    "reason": "icon, tray icons or thumbnail: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "osatlas_20240912_150224": [
+   {
+    "op": "to_caption",
+    "id": 32,
+    "category": "hidden_name",
+    "reason": "icon, tray icons or thumbnail: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "Progress",
+     "caption": null,
+     "bbox": [
+      0.849609375,
+      0.40902777777777777,
+      0.883203125,
+      0.45208333333333334
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 99,
+    "category": "hidden_name",
+    "reason": "icon, tray icons or thumbnail: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "menu",
+     "inter": true,
+     "text": "System",
+     "caption": null,
+     "bbox": [
+      0.9515625,
+      0.0,
+      1.0,
+      0.01875
+     ]
+    }
+   }
+  ],
+  "web_netlify_02": [
+   {
+    "op": "to_caption",
+    "id": 0,
+    "category": "hidden_name",
+    "reason": "logo link: its name 'Netlify Drop' isn't the visible text",
+    "by": "eye",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Netlify Drop",
+     "caption": null,
+     "bbox": [
+      0.00833,
+      0.00556,
+      0.0623,
+      0.0463
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 17,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #14",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "folder",
+     "caption": null,
+     "bbox": [
+      0.4817708333333333,
+      0.575925925925926,
+      0.5057291666666667,
+      0.5888888888888889
+     ]
+    }
+   }
+  ],
+  "web_rust_docs_01": [
+   {
+    "op": "to_caption",
+    "id": 26,
+    "category": "hidden_name",
+    "reason": "icon button: the name is not visible text",
+    "by": "eye",
+    "was": {
+     "type": "button",
+     "inter": true,
+     "text": "Copy item path",
+     "caption": null,
+     "bbox": [
+      0.25741,
+      0.03889,
+      0.28033,
+      0.07667
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 33,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #67",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Global",
+     "caption": null,
+     "bbox": [
+      0.32653,
+      0.19,
+      0.36654,
+      0.21222
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 34,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #85",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Allocator",
+     "caption": null,
+     "bbox": [
+      0.2207,
+      0.23889,
+      0.27321,
+      0.25889
+     ]
+    }
+   }
+  ],
+  "web_usps_01": [
+   {
+    "op": "delete",
+    "id": 77,
+    "category": "duplicate",
+    "reason": "my earlier addition repeats the existing labels Forever, \u00ae, Stamps:",
+    "by": "eye",
+    "was": {
+     "type": "text",
+     "inter": false,
+     "text": "Forever\u00ae Stamps:",
+     "caption": null,
+     "bbox": [
+      0.6586805555555556,
+      0.6588888888888889,
+      0.7475694444444444,
+      0.6794444444444444
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 17,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #48",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Stamps & Supplies",
+     "caption": null,
+     "bbox": [
+      0.6469,
+      0.62687,
+      0.75935,
+      0.6491
+     ]
+    }
+   }
+  ],
+  "web_rotten_tomatoes_01": [
+   {
+    "op": "to_caption",
+    "id": 27,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #35",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Versant",
+     "caption": null,
+     "bbox": [
+      0.10939,
+      0.8766,
+      0.1395,
+      0.89104
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 28,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #35",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Terms",
+     "caption": null,
+     "bbox": [
+      0.26267,
+      0.8766,
+      0.28622,
+      0.89104
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 29,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #35",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Privacy Policy",
+     "caption": null,
+     "bbox": [
+      0.44148,
+      0.8766,
+      0.49566,
+      0.89104
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 30,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #36",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Your Rights",
+     "caption": null,
+     "bbox": [
+      0.37061,
+      0.89828,
+      0.41559,
+      0.91273
+     ]
+    }
+   }
+  ],
+  "web_spotify_01": [
+   {
+    "op": "to_caption",
+    "id": 36,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #81",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Travis Scott",
+     "caption": null,
+     "bbox": [
+      0.55139,
+      0.40559,
+      0.60104,
+      0.42781
+     ]
+    }
+   }
+  ],
+  "web_python_docs_01": [
+   {
+    "op": "to_caption",
+    "id": 21,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #53",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "pathlib \u2014 Object-oriented filesystem paths",
+     "caption": null,
+     "bbox": [
+      0.025,
+      0.18351,
+      0.21829,
+      0.20128
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 44,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #54",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "os.path \u2014 Common pathname manipulations",
+     "caption": null,
+     "bbox": [
+      0.025,
+      0.75295,
+      0.22354,
+      0.77073
+     ]
+    }
+   }
+  ],
+  "web_steam_store_01": [
+   {
+    "op": "to_caption",
+    "id": 41,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #38",
+    "by": "rule",
+    "was": {
+     "type": "button",
+     "inter": true,
+     "text": "language",
+     "caption": null,
+     "bbox": [
+      0.8684027777777777,
+      0.015,
+      0.9097222222222222,
+      0.02722222222222222
+     ]
+    }
+   }
+  ],
+  "web_excalidraw_libraries_01": [
+   {
+    "op": "to_caption",
+    "id": 0,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #20",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Excalidraw",
+     "caption": null,
+     "bbox": [
+      0.62906,
+      0.18722,
+      0.69376,
+      0.21278
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 2,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #22",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "MIT License",
+     "caption": null,
+     "bbox": [
+      0.54523,
+      0.27128,
+      0.59623,
+      0.28795
+     ]
+    }
+   }
+  ],
+  "web_cdc_01": [
+   {
+    "op": "to_caption",
+    "id": 8,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #12",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Ebola Situation Summary",
+     "caption": null,
+     "bbox": [
+      0.10893,
+      0.79097,
+      0.29846,
+      0.82512
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 9,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #14",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Steps to Food Safety",
+     "caption": null,
+     "bbox": [
+      0.42296,
+      0.79097,
+      0.57702,
+      0.82512
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 10,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #19",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "What To Do If You Get the Flu",
+     "caption": null,
+     "bbox": [
+      0.68827,
+      0.79097,
+      0.90431,
+      0.82512
+     ]
+    }
+   }
+  ],
+  "web_hugging_face_02": [
+   {
+    "op": "to_caption",
+    "id": 12,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #73",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "microsoft",
+     "caption": null,
+     "bbox": [
+      0.07917,
+      0.11333,
+      0.13424,
+      0.14111
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 13,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #73",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "OmniParser-v2.0",
+     "caption": null,
+     "bbox": [
+      0.14188,
+      0.11333,
+      0.26688,
+      0.14111
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 33,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #59",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "GitHub Repo",
+     "caption": null,
+     "bbox": [
+      0.08643,
+      0.38667,
+      0.14825,
+      0.41111
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 34,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #59",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "OmniParser V2 Blog Post",
+     "caption": null,
+     "bbox": [
+      0.15766,
+      0.38667,
+      0.27706,
+      0.41111
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 35,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #59",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Huggingface demo",
+     "caption": null,
+     "bbox": [
+      0.28293,
+      0.38667,
+      0.37423,
+      0.41111
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 38,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #69",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "paper",
+     "caption": null,
+     "bbox": [
+      0.21194,
+      0.8801,
+      0.24043,
+      0.90455
+     ]
+    }
+   }
+  ],
+  "web_kaggle_02": [
+   {
+    "op": "to_caption",
+    "id": 13,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #61",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "documentation",
+     "caption": null,
+     "bbox": [
+      0.46766,
+      0.28146,
+      0.54612,
+      0.30479
+     ]
+    }
+   }
+  ],
+  "web_arxiv_01": [
+   {
+    "op": "to_caption",
+    "id": 18,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #80",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "arXiv:2611.34944",
+     "caption": null,
+     "bbox": [
+      0.02875,
+      0.39785,
+      0.11326,
+      0.41563
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 19,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #80",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "pdf",
+     "caption": null,
+     "bbox": [
+      0.11619,
+      0.39785,
+      0.13186,
+      0.41563
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 20,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #80",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "html",
+     "caption": null,
+     "bbox": [
+      0.13755,
+      0.39785,
+      0.15877,
+      0.41563
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 21,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #80",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "other",
+     "caption": null,
+     "bbox": [
+      0.16446,
+      0.39785,
+      0.18914,
+      0.41563
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 27,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #81",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "arXiv:2611.34943",
+     "caption": null,
+     "bbox": [
+      0.02875,
+      0.51516,
+      0.11326,
+      0.53293
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 28,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #81",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "pdf",
+     "caption": null,
+     "bbox": [
+      0.11619,
+      0.51516,
+      0.13186,
+      0.53293
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 29,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #81",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "html",
+     "caption": null,
+     "bbox": [
+      0.13755,
+      0.51516,
+      0.15877,
+      0.53293
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 30,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #81",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "other",
+     "caption": null,
+     "bbox": [
+      0.16446,
+      0.51516,
+      0.18914,
+      0.53293
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 43,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #82",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "arXiv:2611.34941",
+     "caption": null,
+     "bbox": [
+      0.02875,
+      0.63247,
+      0.11326,
+      0.65024
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 44,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #82",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "pdf",
+     "caption": null,
+     "bbox": [
+      0.11619,
+      0.63247,
+      0.13186,
+      0.65024
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 45,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #82",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "html",
+     "caption": null,
+     "bbox": [
+      0.13755,
+      0.63247,
+      0.15877,
+      0.65024
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 46,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #82",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "other",
+     "caption": null,
+     "bbox": [
+      0.16446,
+      0.63247,
+      0.18914,
+      0.65024
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 54,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #83",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "arXiv:2611.34940",
+     "caption": null,
+     "bbox": [
+      0.02875,
+      0.73106,
+      0.11326,
+      0.74884
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 55,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #83",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "pdf",
+     "caption": null,
+     "bbox": [
+      0.11619,
+      0.73106,
+      0.13186,
+      0.74884
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 56,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #83",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "html",
+     "caption": null,
+     "bbox": [
+      0.13755,
+      0.73106,
+      0.15877,
+      0.74884
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 57,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #83",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "other",
+     "caption": null,
+     "bbox": [
+      0.16446,
+      0.73106,
+      0.18914,
+      0.74884
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 65,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #84",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "arXiv:2611.34939",
+     "caption": null,
+     "bbox": [
+      0.02875,
+      0.84837,
+      0.11326,
+      0.86615
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 66,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #84",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "pdf",
+     "caption": null,
+     "bbox": [
+      0.11619,
+      0.84837,
+      0.13186,
+      0.86615
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 67,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #84",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "html",
+     "caption": null,
+     "bbox": [
+      0.13755,
+      0.84837,
+      0.15877,
+      0.86615
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 68,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #84",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "other",
+     "caption": null,
+     "bbox": [
+      0.16446,
+      0.84837,
+      0.18914,
+      0.86615
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 73,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #85",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "arXiv:2611.34931",
+     "caption": null,
+     "bbox": [
+      0.02875,
+      0.96568,
+      0.11326,
+      0.98345
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 74,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #85",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "pdf",
+     "caption": null,
+     "bbox": [
+      0.11619,
+      0.96568,
+      0.13186,
+      0.98345
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 75,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #85",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "html",
+     "caption": null,
+     "bbox": [
+      0.13755,
+      0.96568,
+      0.15877,
+      0.98345
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 76,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #85",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "other",
+     "caption": null,
+     "bbox": [
+      0.16446,
+      0.96568,
+      0.18914,
+      0.98345
+     ]
+    }
+   }
+  ],
+  "web_arxiv_02": [
+   {
+    "op": "to_caption",
+    "id": 12,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #47",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "view email",
+     "caption": null,
+     "bbox": [
+      0.094,
+      0.59323,
+      0.13965,
+      0.61101
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 34,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #65",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "What is the Explorer?",
+     "caption": null,
+     "bbox": [
+      0.16187,
+      0.80026,
+      0.23969,
+      0.8147
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 35,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #66",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "What is Connected Papers?",
+     "caption": null,
+     "bbox": [
+      0.14521,
+      0.84026,
+      0.24422,
+      0.8547
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 36,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #67",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "What is Litmaps?",
+     "caption": null,
+     "bbox": [
+      0.10452,
+      0.88026,
+      0.16623,
+      0.8947
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 37,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #68",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "What are Smart Citations?",
+     "caption": null,
+     "bbox": [
+      0.156,
+      0.92026,
+      0.25084,
+      0.9347
+     ]
+    }
+   }
+  ],
+  "web_cloudflare_01": [
+   {
+    "op": "to_caption",
+    "id": 13,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #96",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "React",
+     "caption": null,
+     "bbox": [
+      0.62113,
+      0.48583,
+      0.65131,
+      0.50806
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 14,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #96",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Vue",
+     "caption": null,
+     "bbox": [
+      0.65764,
+      0.48583,
+      0.67873,
+      0.50806
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 15,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #96",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Svelte",
+     "caption": null,
+     "bbox": [
+      0.68506,
+      0.48583,
+      0.7181,
+      0.50806
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 21,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #97",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "JavaScript",
+     "caption": null,
+     "bbox": [
+      0.50127,
+      0.5525,
+      0.55785,
+      0.57472
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 22,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #97",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "TypeScript",
+     "caption": null,
+     "bbox": [
+      0.56417,
+      0.5525,
+      0.62195,
+      0.57472
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 23,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #97",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Python",
+     "caption": null,
+     "bbox": [
+      0.62828,
+      0.5525,
+      0.66585,
+      0.57472
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 24,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #97",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Rust",
+     "caption": null,
+     "bbox": [
+      0.67218,
+      0.5525,
+      0.69583,
+      0.57472
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 26,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #98",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "pricing",
+     "caption": null,
+     "bbox": [
+      0.51484,
+      0.65472,
+      0.55168,
+      0.67694
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 123,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #97",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "and",
+     "caption": null,
+     "bbox": [
+      0.7020833333333333,
+      0.5566666666666666,
+      0.7222222222222222,
+      0.5744444444444444
+     ]
+    }
+   }
+  ],
+  "web_stripe_docs_02": [
+   {
+    "op": "to_caption",
+    "id": 36,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #104",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "REST",
+     "caption": null,
+     "bbox": [
+      0.39094,
+      0.21667,
+      0.41545,
+      0.23556
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 63,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #111",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "the Stripe Dashboard",
+     "caption": null,
+     "bbox": [
+      0.34518,
+      0.93844,
+      0.44269,
+      0.95733
+     ]
+    }
+   }
+  ],
+  "web_react_docs_02": [
+   {
+    "op": "to_caption",
+    "id": 32,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #74",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Reference",
+     "caption": null,
+     "bbox": [
+      0.27222,
+      0.385,
+      0.33006,
+      0.41056
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 35,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #75",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Usage",
+     "caption": null,
+     "bbox": [
+      0.27222,
+      0.50819,
+      0.30774,
+      0.53375
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 36,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #77",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Adding state to a component",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.55222,
+      0.45314,
+      0.57778
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 37,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #78",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Updating state based on the previous state",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.58736,
+      0.53132,
+      0.61292
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 38,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #79",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Updating objects and arrays in state",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.6225,
+      0.49102,
+      0.64806
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 39,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #80",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Avoiding recreating the initial state",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.65764,
+      0.48522,
+      0.68319
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 40,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #81",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Resetting state with a key",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.69278,
+      0.43507,
+      0.71833
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 41,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #82",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Storing information from previous renders",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.72792,
+      0.52595,
+      0.75347
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 42,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #76",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Troubleshooting",
+     "caption": null,
+     "bbox": [
+      0.27222,
+      0.77194,
+      0.36469,
+      0.7975
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 43,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #83",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "I\u2019ve updated the state, but logging gives me the old value",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.81597,
+      0.60859,
+      0.84153
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 44,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #84",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "I\u2019ve updated the state, but the screen doesn\u2019t update",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.85111,
+      0.58644,
+      0.87667
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 45,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #85",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "I\u2019m getting an error: \u201cToo many re-renders\u201d",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.88625,
+      0.52981,
+      0.91181
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 46,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #86",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "My initializer or updater function runs twice",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.92139,
+      0.53296,
+      0.94694
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 47,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #87",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "I\u2019m trying to set state to a function, but it gets called instead",
+     "caption": null,
+     "bbox": [
+      0.28889,
+      0.95653,
+      0.62785,
+      0.98208
+     ]
+    }
+   }
+  ],
+  "web_vue_docs_01": [
+   {
+    "op": "to_caption",
+    "id": 50,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #109",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Vue 2 EOL",
+     "caption": null,
+     "bbox": [
+      0.61408,
+      0.29688,
+      0.66378,
+      0.31576
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 51,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #110",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Migration Guide",
+     "caption": null,
+     "bbox": [
+      0.50375,
+      0.32286,
+      0.57977,
+      0.34175
+     ]
+    }
+   }
+  ],
+  "web_asana_01": [
+   {
+    "op": "to_caption",
+    "id": 10,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #17",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Terms of Service",
+     "caption": null,
+     "bbox": [
+      0.45087,
+      0.8053,
+      0.51746,
+      0.82196
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 11,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #17",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Privacy Statement",
+     "caption": null,
+     "bbox": [
+      0.61197,
+      0.8053,
+      0.68436,
+      0.82196
+     ]
+    }
+   }
+  ],
+  "web_steam_store_02": [
+   {
+    "op": "to_caption",
+    "id": 79,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #77",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "language",
+     "caption": null,
+     "bbox": [
+      0.8684027777777777,
+      0.015,
+      0.9097222222222222,
+      0.02722222222222222
+     ]
+    }
+   }
+  ],
+  "web_penpot_01": [
+   {
+    "op": "to_caption",
+    "id": 32,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #17",
+    "by": "rule",
+    "was": {
+     "type": "button",
+     "inter": true,
+     "text": "Product",
+     "caption": null,
+     "bbox": [
+      0.171875,
+      0.03666666666666667,
+      0.22569444444444445,
+      0.050555555555555555
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 33,
+    "category": "double_text",
+    "reason": "same text and nearly the same box as text #19",
+    "by": "rule",
+    "was": {
+     "type": "button",
+     "inter": true,
+     "text": "Community",
+     "caption": null,
+     "bbox": [
+      0.2503472222222222,
+      0.03666666666666667,
+      0.32430555555555557,
+      0.05388888888888889
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 9,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #16",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Cookie Policy",
+     "caption": null,
+     "bbox": [
+      0.49256,
+      0.91667,
+      0.56567,
+      0.93778
+     ]
+    }
+   }
+  ],
+  "web_meetup_01": [
+   {
+    "op": "to_caption",
+    "id": 20,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #65",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Privacy Policy",
+     "caption": null,
+     "bbox": [
+      0.35301,
+      0.92774,
+      0.41319,
+      0.94552
+     ]
+    }
+   }
+  ],
+  "web_kaggle_03": [
+   {
+    "op": "to_caption",
+    "id": 13,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #53",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Documentation",
+     "caption": null,
+     "bbox": [
+      0.32123,
+      0.25701,
+      0.40084,
+      0.28035
+     ]
+    }
+   }
+  ],
+  "web_microsoft_02": [
+   {
+    "op": "to_caption",
+    "id": 11,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #33",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "2",
+     "caption": null,
+     "bbox": [
+      0.64722,
+      0.425,
+      0.65034,
+      0.43981
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 12,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #37",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "1",
+     "caption": null,
+     "bbox": [
+      0.59868,
+      0.44722,
+      0.60081,
+      0.46204
+     ]
+    }
+   }
+  ],
+  "web_netlify_01": [
+   {
+    "op": "to_caption",
+    "id": 13,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #53",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Learn more",
+     "caption": null,
+     "bbox": [
+      0.50703,
+      0.08056,
+      0.54395,
+      0.09537
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 14,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #53",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "join the waitlist",
+     "caption": null,
+     "bbox": [
+      0.55351,
+      0.08056,
+      0.60342,
+      0.09537
+     ]
+    }
+   }
+  ],
+  "web_stripe_docs_03": [
+   {
+    "op": "to_caption",
+    "id": 40,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #78",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "Billing",
+     "caption": null,
+     "bbox": [
+      0.50457,
+      0.41444,
+      0.53576,
+      0.43444
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 41,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #78",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "features",
+     "caption": null,
+     "bbox": [
+      0.57512,
+      0.41444,
+      0.61765,
+      0.43444
+     ]
+    }
+   },
+   {
+    "op": "to_caption",
+    "id": 42,
+    "category": "inline_link",
+    "reason": "inline link: its text is already part of text line #80",
+    "by": "rule",
+    "was": {
+     "type": "link",
+     "inter": true,
+     "text": "test your Billing integration",
+     "caption": null,
+     "bbox": [
+      0.34436,
+      0.48556,
+      0.48256,
+      0.50556
+     ]
+    }
+   }
+  ]
+ }
+}

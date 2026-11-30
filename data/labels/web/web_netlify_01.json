@@ -13,6 +13,22 @@
    "deleted": 3,
    "retexted": 1,
    "added": 16
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 3,
+   "retexted": 0,
+   "to_caption": 26,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -39,7 +55,7 @@
     0.05249
    ],
    "interactable": true,
-   "text": "Start",
+   "caption": "Start",
    "source": "dom:a"
   },
   {
@@ -52,7 +68,7 @@
     0.05249
    ],
    "interactable": true,
-   "text": "Build",
+   "caption": "Build",
    "source": "dom:summary"
   },
   {
@@ -65,7 +81,7 @@
     0.05249
    ],
    "interactable": true,
-   "text": "Deploy",
+   "caption": "Deploy",
    "source": "dom:a"
   },
   {
@@ -78,7 +94,7 @@
     0.05249
    ],
    "interactable": true,
-   "text": "Manage",
+   "caption": "Manage",
    "source": "dom:summary"
   },
   {
@@ -91,7 +107,7 @@
     0.05249
    ],
    "interactable": true,
-   "text": "Extend",
+   "caption": "Extend",
    "source": "dom:summary"
   },
   {
@@ -104,7 +120,7 @@
     0.05249
    ],
    "interactable": true,
-   "text": "Reference",
+   "caption": "Reference",
    "source": "dom:summary"
   },
   {
@@ -117,7 +133,7 @@
     0.05249
    ],
    "interactable": true,
-   "text": "Resources",
+   "caption": "Resources",
    "source": "dom:summary"
   },
   {
@@ -130,7 +146,7 @@
     0.05249
    ],
    "interactable": true,
-   "text": "AI",
+   "caption": "AI",
    "source": "dom:a"
   },
   {
@@ -169,7 +185,7 @@
     0.05093
    ],
    "interactable": true,
-   "text": "Login",
+   "caption": "Login",
    "source": "dom:button"
   },
   {
@@ -182,7 +198,7 @@
     0.05093
    ],
    "interactable": true,
-   "text": "Sign Up",
+   "caption": "Sign Up",
    "source": "dom:a"
   },
   {
@@ -195,7 +211,7 @@
     0.09537
    ],
    "interactable": true,
-   "text": "Learn more",
+   "caption": "Learn more",
    "source": "dom:a"
   },
   {
@@ -208,7 +224,7 @@
     0.09537
    ],
    "interactable": true,
-   "text": "join the waitlist",
+   "caption": "join the waitlist",
    "source": "dom:a"
   },
   {
@@ -221,7 +237,7 @@
     0.40453
    ],
    "interactable": true,
-   "text": "Start path",
+   "caption": "Start path",
    "source": "dom:tab"
   },
   {
@@ -234,7 +250,7 @@
     0.40453
    ],
    "interactable": true,
-   "text": "Product",
+   "caption": "Product",
    "source": "dom:tab"
   },
   {
@@ -247,7 +263,7 @@
     0.51045
    ],
    "interactable": true,
-   "text": "Create new app",
+   "caption": "Create new app",
    "source": "dom:a"
   },
   {
@@ -260,7 +276,7 @@
     0.51045
    ],
    "interactable": true,
-   "text": "Launch existing app",
+   "caption": "Launch existing app",
    "source": "dom:a"
   },
   {
@@ -273,7 +289,7 @@
     0.51045
    ],
    "interactable": true,
-   "text": "Set up your agent",
+   "caption": "Set up your agent",
    "source": "dom:a"
   },
   {
@@ -286,7 +302,7 @@
     0.6852
    ],
    "interactable": true,
-   "text": "Equip agent",
+   "caption": "Equip agent",
    "source": "dom:tab"
   },
   {
@@ -299,7 +315,7 @@
     0.68427
    ],
    "interactable": true,
-   "text": "Learn",
+   "caption": "Learn",
    "source": "dom:tab"
   },
   {
@@ -312,7 +328,7 @@
     0.81856
    ],
    "interactable": true,
-   "text": "Copy",
+   "caption": "Copy",
    "source": "dom:button"
   },
   {
@@ -325,7 +341,7 @@
     0.99521
    ],
    "interactable": true,
-   "text": "Copy",
+   "caption": "Copy",
    "source": "dom:button"
   },
   {
@@ -338,7 +354,7 @@
     0.69945
    ],
    "interactable": true,
-   "text": "RSS",
+   "caption": "RSS",
    "source": "dom:a"
   },
   {
@@ -351,7 +367,7 @@
     0.69718
    ],
    "interactable": true,
-   "text": "See all \u2192",
+   "caption": "See all \u2192",
    "source": "dom:a"
   },
   {
@@ -364,7 +380,7 @@
     0.7663
    ],
    "interactable": true,
-   "text": "Improved formatting for pull requests from Agent Runners",
+   "caption": "Improved formatting for pull requests from Agent Runners",
    "source": "dom:a"
   },
   {
@@ -377,7 +393,7 @@
     0.83278
    ],
    "interactable": true,
-   "text": "Improved context for Agent Runners",
+   "caption": "Improved context for Agent Runners",
    "source": "dom:a"
   },
   {
@@ -390,7 +406,7 @@
     0.89926
    ],
    "interactable": true,
-   "text": "Domain capture for Enterprise plans",
+   "caption": "Domain capture for Enterprise plans",
    "source": "dom:a"
   },
   {
@@ -403,7 +419,7 @@
     0.96574
    ],
    "interactable": true,
-   "text": "Organization Webhooks for project creation and publishing",
+   "caption": "Organization Webhooks for project creation and publishing",
    "source": "dom:a"
   },
   {
@@ -416,7 +432,7 @@
     0.98519
    ],
    "interactable": true,
-   "text": "Ask Netlify",
+   "caption": "Ask Netlify",
    "source": "dom:button"
   },
   {
@@ -1109,45 +1125,6 @@
   },
   {
    "id": 84,
-   "type": "text",
-   "bbox": [
-    0.1984375,
-    0.5472222222222223,
-    0.24166666666666667,
-    0.5564814814814815
-   ],
-   "interactable": false,
-   "text": "Let's create \u2192",
-   "source": "review"
-  },
-  {
-   "id": 85,
-   "type": "text",
-   "bbox": [
-    0.40989583333333335,
-    0.5472222222222223,
-    0.4473958333333333,
-    0.5592592592592592
-   ],
-   "interactable": false,
-   "text": "Let's drop \u2192",
-   "source": "review"
-  },
-  {
-   "id": 86,
-   "type": "text",
-   "bbox": [
-    0.6208333333333333,
-    0.5472222222222223,
-    0.6630208333333333,
-    0.5592592592592592
-   ],
-   "interactable": false,
-   "text": "Let's set up \u2192",
-   "source": "review"
-  },
-  {
-   "id": 87,
    "type": "text",
    "bbox": [
     0.5614583333333333,

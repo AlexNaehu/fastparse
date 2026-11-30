@@ -16,6 +16,30 @@
    "deleted": 22,
    "retexted": 0,
    "added": 18
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 8,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 1,
+   "to_caption": 0,
+   "added": 0
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -212,6 +236,7 @@
     0.12777777777777777
    ],
    "interactable": true,
+   "text": "Getting Started",
    "caption": "Getting Started",
    "source": "atspi:push-button"
   },
@@ -238,7 +263,7 @@
     0.7324074074074074
    ],
    "interactable": true,
-   "text": "YouTube",
+   "caption": "YouTube",
    "source": "atspi:link"
   },
   {
@@ -251,7 +276,7 @@
     0.7324074074074074
    ],
    "interactable": true,
-   "text": "Facebook",
+   "caption": "Facebook",
    "source": "atspi:link"
   },
   {
@@ -342,7 +367,7 @@
     0.7324074074074074
    ],
    "interactable": true,
-   "text": "Twitter",
+   "caption": "Twitter",
    "source": "atspi:link"
   },
   {
@@ -355,7 +380,7 @@
     0.7324074074074074
    ],
    "interactable": true,
-   "text": "Add Shortcut",
+   "caption": "Add Shortcut",
    "source": "atspi:link"
   },
   {
@@ -381,7 +406,7 @@
     0.025
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -394,7 +419,7 @@
     0.062037037037037036
    ],
    "interactable": true,
-   "text": "New Tab",
+   "caption": "New Tab",
    "source": "review"
   },
   {
@@ -446,7 +471,7 @@
     0.5537037037037037
    ],
    "interactable": true,
-   "text": "Search with Google or enter address",
+   "caption": "Search with Google or enter address",
    "source": "review"
   },
   {
@@ -472,7 +497,7 @@
     0.019444444444444445
    ],
    "interactable": true,
-   "text": "Nov 4 04:42",
+   "caption": "Nov 4 04:42",
    "source": "review"
   },
   {
@@ -596,19 +621,6 @@
    "id": 44,
    "type": "text",
    "bbox": [
-    0.009375,
-    0.007407407407407408,
-    0.041666666666666664,
-    0.017592592592592594
-   ],
-   "interactable": false,
-   "text": "Activities",
-   "source": "review"
-  },
-  {
-   "id": 45,
-   "type": "text",
-   "bbox": [
     0.4796875,
     0.007407407407407408,
     0.5208333333333334,
@@ -616,6 +628,19 @@
    ],
    "interactable": false,
    "text": "Nov 4 04:42",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.007291666666666667,
+    0.11018518518518519,
+    0.08177083333333333,
+    0.12407407407407407
+   ],
+   "interactable": false,
+   "text": "Import bookmarks...",
    "source": "review"
   }
  ]

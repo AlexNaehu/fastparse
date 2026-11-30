@@ -13,6 +13,22 @@
    "deleted": 3,
    "retexted": 1,
    "added": 4
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 3,
+   "retexted": 0,
+   "to_caption": 3,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 3
   }
  },
  "timings_ms": {},
@@ -53,7 +69,7 @@
     0.59328
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:button"
   },
   {
@@ -66,7 +82,7 @@
     0.74661
    ],
    "interactable": true,
-   "text": "Continue with QR code",
+   "caption": "Continue with QR code",
    "source": "dom:button"
   },
   {
@@ -79,7 +95,7 @@
     0.79816
    ],
    "interactable": true,
-   "text": "Join for free",
+   "caption": "Join for free",
    "source": "dom:a"
   },
   {
@@ -92,7 +108,7 @@
     0.83372
    ],
    "interactable": true,
-   "text": "Terms of Service",
+   "caption": "Terms of Service",
    "source": "dom:a"
   },
   {
@@ -105,7 +121,7 @@
     0.83372
    ],
    "interactable": true,
-   "text": "Privacy Policy",
+   "caption": "Privacy Policy",
    "source": "dom:a"
   },
   {
@@ -118,7 +134,7 @@
     0.83372
    ],
    "interactable": true,
-   "text": "Notice at Collection",
+   "caption": "Notice at Collection",
    "source": "dom:a"
   },
   {
@@ -164,45 +180,6 @@
    "id": 11,
    "type": "text",
    "bbox": [
-    0.36042,
-    0.50151,
-    0.44166,
-    0.51929
-   ],
-   "interactable": false,
-   "text": "Forgot password?",
-   "source": "dom:text"
-  },
-  {
-   "id": 12,
-   "type": "text",
-   "bbox": [
-    0.36042,
-    0.77439,
-    0.51489,
-    0.7955
-   ],
-   "interactable": false,
-   "text": "New to Pinterest? Join for free",
-   "source": "dom:text"
-  },
-  {
-   "id": 13,
-   "type": "text",
-   "bbox": [
-    0.36042,
-    0.81816,
-    0.56303,
-    0.83372
-   ],
-   "interactable": false,
-   "text": "Terms of Service \u00b7 Privacy Policy \u00b7 Notice at Collection",
-   "source": "dom:text"
-  },
-  {
-   "id": 14,
-   "type": "text",
-   "bbox": [
     0.44015,
     0.70929,
     0.55984,
@@ -213,7 +190,7 @@
    "source": "dom:text"
   },
   {
-   "id": 15,
+   "id": 12,
    "type": "text",
    "bbox": [
     0.48464,
@@ -226,7 +203,7 @@
    "source": "dom:text"
   },
   {
-   "id": 16,
+   "id": 13,
    "type": "text",
    "bbox": [
     0.49397,
@@ -239,7 +216,7 @@
    "source": "dom:text"
   },
   {
-   "id": 17,
+   "id": 14,
    "type": "button",
    "bbox": [
     0.36041666666666666,
@@ -248,11 +225,11 @@
     0.6833333333333333
    ],
    "interactable": true,
-   "text": "Continue with Google",
+   "caption": "Continue with Google",
    "source": "review"
   },
   {
-   "id": 18,
+   "id": 15,
    "type": "text",
    "bbox": [
     0.4440972222222222,
@@ -265,7 +242,7 @@
    "source": "review"
   },
   {
-   "id": 19,
+   "id": 16,
    "type": "icon",
    "bbox": [
     0.6173611111111111,
@@ -278,7 +255,7 @@
    "source": "review"
   },
   {
-   "id": 20,
+   "id": 17,
    "type": "link",
    "bbox": [
     0.3611111111111111,
@@ -287,7 +264,46 @@
     0.5188888888888888
    ],
    "interactable": true,
+   "caption": "Forgot password?",
+   "source": "review"
+  },
+  {
+   "id": 18,
+   "type": "text",
+   "bbox": [
+    0.3611111111111111,
+    0.5038888888888889,
+    0.44131944444444443,
+    0.5188888888888888
+   ],
+   "interactable": false,
    "text": "Forgot password?",
+   "source": "review"
+  },
+  {
+   "id": 19,
+   "type": "text",
+   "bbox": [
+    0.3611111111111111,
+    0.7777777777777778,
+    0.5149305555555556,
+    0.7933333333333333
+   ],
+   "interactable": false,
+   "text": "New to Pinterest? Join for free",
+   "source": "review"
+  },
+  {
+   "id": 20,
+   "type": "text",
+   "bbox": [
+    0.36041666666666666,
+    0.82,
+    0.5631944444444444,
+    0.8327777777777777
+   ],
+   "interactable": false,
+   "text": "Terms of Service \u00b7 Privacy Policy \u00b7 Notice at Collection",
    "source": "review"
   }
  ]

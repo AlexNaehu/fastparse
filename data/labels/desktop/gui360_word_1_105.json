@@ -16,6 +16,22 @@
    "deleted": 4,
    "retexted": 11,
    "added": 42
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 7,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 1,
+   "to_caption": 0,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -56,7 +72,7 @@
     0.07608695652173914
    ],
    "interactable": true,
-   "text": "UFO",
+   "caption": "UFO",
    "source": "uia:MenuItem"
   },
   {
@@ -108,6 +124,7 @@
     0.11684782608695653
    ],
    "interactable": true,
+   "text": "File",
    "caption": "File Tab",
    "source": "uia:Button"
   },
@@ -277,7 +294,7 @@
     0.11684782608695653
    ],
    "interactable": true,
-   "text": "Share",
+   "caption": "Share",
    "source": "uia:MenuItem"
   },
   {
@@ -661,7 +678,7 @@
     0.25
    ],
    "interactable": true,
-   "text": "Paragraph",
+   "caption": "Paragraph",
    "source": "uia:MenuItem"
   },
   {
@@ -674,7 +691,7 @@
     0.21603260869565216
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "uia:MenuItem"
   },
   {
@@ -700,7 +717,7 @@
     0.25
    ],
    "interactable": true,
-   "text": "Editing",
+   "caption": "Editing",
    "source": "uia:MenuItem"
   },
   {
@@ -738,7 +755,7 @@
     0.22554347826086957
    ],
    "interactable": true,
-   "text": "Sensitivity",
+   "caption": "Sensitivity",
    "source": "uia:MenuItem"
   },
   {
@@ -854,7 +871,7 @@
     0.297554347826087
    ],
    "interactable": true,
-   "text": "Orientation",
+   "caption": "Orientation",
    "source": "uia:MenuItem"
   },
   {
@@ -1587,19 +1604,6 @@
    "id": 121,
    "type": "text",
    "bbox": [
-    0.32403846153846155,
-    0.970108695652174,
-    0.4221153846153846,
-    0.9809782608695652
-   ],
-   "interactable": false,
-   "text": "Text Predictions: On",
-   "source": "review"
-  },
-  {
-   "id": 122,
-   "type": "text",
-   "bbox": [
     0.48846153846153845,
     0.970108695652174,
     0.6105769230769231,
@@ -1610,7 +1614,7 @@
    "source": "review"
   },
   {
-   "id": 123,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.9586538461538462,

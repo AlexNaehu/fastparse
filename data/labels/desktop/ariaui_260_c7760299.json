@@ -16,6 +16,30 @@
    "deleted": 30,
    "retexted": 1,
    "added": 32
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 9,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 4,
+   "to_caption": 0,
+   "added": 0
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -147,6 +171,7 @@
     0.09722222222222222
    ],
    "interactable": true,
+   "text": "about:debugging#/runtime/this-firefox",
    "caption": "about:debugging#/runtime/this-firefox",
    "source": "atspi:entry"
   },
@@ -251,6 +276,7 @@
     0.4203703703703704
    ],
    "interactable": true,
+   "text": "Refresh devices",
    "caption": "Refresh devices",
    "source": "atspi:push-button"
   },
@@ -303,7 +329,7 @@
     0.2935185185185185
    ],
    "interactable": true,
-   "text": "Temporary Extensions (0)",
+   "caption": "Temporary Extensions (0)",
    "source": "atspi:link"
   },
   {
@@ -329,7 +355,7 @@
     0.3907407407407407
    ],
    "interactable": true,
-   "text": "Extensions (1)",
+   "caption": "Extensions (1)",
    "source": "atspi:link"
   },
   {
@@ -368,7 +394,7 @@
     0.6277777777777778
    ],
    "interactable": true,
-   "text": "Service Workers (0)",
+   "caption": "Service Workers (0)",
    "source": "atspi:link"
   },
   {
@@ -381,7 +407,7 @@
     0.6962962962962963
    ],
    "interactable": true,
-   "text": "Shared Workers (0)",
+   "caption": "Shared Workers (0)",
    "source": "atspi:link"
   },
   {
@@ -394,7 +420,7 @@
     0.7638888888888888
    ],
    "interactable": true,
-   "text": "Other Workers (2)",
+   "caption": "Other Workers (2)",
    "source": "atspi:link"
   },
   {
@@ -407,6 +433,7 @@
     0.8194444444444444
    ],
    "interactable": true,
+   "text": "Inspect",
    "caption": "Inspect",
    "source": "atspi:push-button"
   },
@@ -420,6 +447,7 @@
     0.8861111111111111
    ],
    "interactable": true,
+   "text": "Inspect",
    "caption": "Inspect",
    "source": "atspi:push-button"
   },
@@ -446,7 +474,7 @@
     0.025
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -459,7 +487,7 @@
     0.06296296296296296
    ],
    "interactable": true,
-   "text": "Add-ons Manager",
+   "caption": "Add-ons Manager",
    "source": "review"
   },
   {
@@ -485,7 +513,7 @@
     0.06296296296296296
    ],
    "interactable": true,
-   "text": "Debugging - Runtime / th",
+   "caption": "Debugging - Runtime / th",
    "source": "review"
   },
   {
@@ -550,7 +578,7 @@
     0.019444444444444445
    ],
    "interactable": true,
-   "text": "Nov 4 04:40",
+   "caption": "Nov 4 04:40",
    "source": "review"
   },
   {
@@ -583,19 +611,6 @@
    "id": 43,
    "type": "text",
    "bbox": [
-    0.009375,
-    0.007407407407407408,
-    0.041666666666666664,
-    0.017592592592592594
-   ],
-   "interactable": false,
-   "text": "Activities",
-   "source": "review"
-  },
-  {
-   "id": 44,
-   "type": "text",
-   "bbox": [
     0.4796875,
     0.007407407407407408,
     0.5208333333333334,
@@ -606,7 +621,7 @@
    "source": "review"
   },
   {
-   "id": 45,
+   "id": 44,
    "type": "icon",
    "bbox": [
     0.024479166666666666,
@@ -619,7 +634,7 @@
    "source": "review"
   },
   {
-   "id": 46,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.036458333333333336,
@@ -632,7 +647,7 @@
    "source": "review"
   },
   {
-   "id": 47,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.04739583333333333,
@@ -645,7 +660,7 @@
    "source": "review"
   },
   {
-   "id": 48,
+   "id": 47,
    "type": "image",
    "bbox": [
     0.16770833333333332,
@@ -658,7 +673,7 @@
    "source": "review"
   },
   {
-   "id": 49,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.17916666666666667,
@@ -671,7 +686,7 @@
    "source": "review"
   },
   {
-   "id": 50,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.1671875,
@@ -684,7 +699,7 @@
    "source": "review"
   },
   {
-   "id": 51,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.1796875,
@@ -697,7 +712,7 @@
    "source": "review"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.2,
@@ -710,7 +725,7 @@
    "source": "review"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.18125,
@@ -723,7 +738,7 @@
    "source": "review"
   },
   {
-   "id": 54,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.4197916666666667,
@@ -736,7 +751,7 @@
    "source": "review"
   },
   {
-   "id": 55,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.18125,
@@ -749,7 +764,7 @@
    "source": "review"
   },
   {
-   "id": 56,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.3776041666666667,
@@ -762,7 +777,7 @@
    "source": "review"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.18125,
@@ -775,7 +790,7 @@
    "source": "review"
   },
   {
-   "id": 58,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.17916666666666667,
@@ -788,7 +803,7 @@
    "source": "review"
   },
   {
-   "id": 59,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.1671875,
@@ -801,7 +816,7 @@
    "source": "review"
   },
   {
-   "id": 60,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.17916666666666667,
@@ -814,7 +829,7 @@
    "source": "review"
   },
   {
-   "id": 61,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.1671875,
@@ -827,7 +842,7 @@
    "source": "review"
   },
   {
-   "id": 62,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.17916666666666667,
@@ -840,7 +855,7 @@
    "source": "review"
   },
   {
-   "id": 63,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.2,
@@ -853,7 +868,7 @@
    "source": "review"
   },
   {
-   "id": 64,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.2,
@@ -863,6 +878,32 @@
    ],
    "interactable": false,
    "text": "resource://gre/modules/PageThumbs.worker.js",
+   "source": "review"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.4713541666666667,
+    0.42777777777777776,
+    0.49375,
+    0.43796296296296294
+   ],
+   "interactable": false,
+   "text": "Inspect",
+   "source": "review"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.421875,
+    0.3037037037037037,
+    0.5015625,
+    0.3148148148148148
+   ],
+   "interactable": false,
+   "text": "Load Temporary Add-on...",
    "source": "review"
   }
  ]

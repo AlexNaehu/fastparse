@@ -13,6 +13,14 @@
    "deleted": 0,
    "retexted": 1,
    "added": 0
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 24,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -39,7 +47,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:a"
   },
   {
@@ -52,7 +60,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Contact",
+   "caption": "Contact",
    "source": "dom:a"
   },
   {
@@ -77,7 +85,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "3",
+   "caption": "3",
    "source": "dom:a"
   },
   {
@@ -90,7 +98,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "15",
+   "caption": "15",
    "source": "dom:a"
   },
   {
@@ -127,7 +135,7 @@
     0.06333
    ],
    "interactable": true,
-   "text": "AdminLTE 3",
+   "caption": "AdminLTE 3",
    "source": "dom:a"
   },
   {
@@ -140,7 +148,7 @@
     0.11333
    ],
    "interactable": true,
-   "text": "Alexander Pierce",
+   "caption": "Alexander Pierce",
    "source": "dom:a"
   },
   {
@@ -178,7 +186,7 @@
     0.25111
    ],
    "interactable": true,
-   "text": "Dashboard",
+   "caption": "Dashboard",
    "source": "dom:a"
   },
   {
@@ -215,7 +223,7 @@
     0.39507
    ],
    "interactable": true,
-   "text": "Charts",
+   "caption": "Charts",
    "source": "dom:a"
   },
   {
@@ -228,7 +236,7 @@
     0.44306
    ],
    "interactable": true,
-   "text": "UI Elements",
+   "caption": "UI Elements",
    "source": "dom:a"
   },
   {
@@ -241,7 +249,7 @@
     0.49104
    ],
    "interactable": true,
-   "text": "Forms",
+   "caption": "Forms",
    "source": "dom:a"
   },
   {
@@ -254,7 +262,7 @@
     0.53903
    ],
    "interactable": true,
-   "text": "Tables",
+   "caption": "Tables",
    "source": "dom:a"
   },
   {
@@ -279,7 +287,7 @@
     0.67679
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "dom:a"
   },
   {
@@ -292,7 +300,7 @@
     0.72477
    ],
    "interactable": true,
-   "text": "Kanban Board",
+   "caption": "Kanban Board",
    "source": "dom:a"
   },
   {
@@ -305,7 +313,7 @@
     0.77276
    ],
    "interactable": true,
-   "text": "Mailbox",
+   "caption": "Mailbox",
    "source": "dom:a"
   },
   {
@@ -318,7 +326,7 @@
     0.82075
    ],
    "interactable": true,
-   "text": "Pages",
+   "caption": "Pages",
    "source": "dom:a"
   },
   {
@@ -331,7 +339,7 @@
     0.86873
    ],
    "interactable": true,
-   "text": "Extras",
+   "caption": "Extras",
    "source": "dom:a"
   },
   {
@@ -344,7 +352,7 @@
     0.91672
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:a"
   },
   {
@@ -357,7 +365,7 @@
     1
    ],
    "interactable": true,
-   "text": "Tabbed IFrame Plugin",
+   "caption": "Tabbed IFrame Plugin",
    "source": "dom:a"
   },
   {
@@ -383,7 +391,7 @@
     0.44851
    ],
    "interactable": true,
-   "text": "on",
+   "caption": "on",
    "source": "dom:input"
   },
   {
@@ -469,7 +477,7 @@
     0.66418
    ],
    "interactable": true,
-   "text": "Add",
+   "caption": "Add",
    "source": "dom:button"
   },
   {
@@ -508,7 +516,7 @@
     0.2095
    ],
    "interactable": true,
-   "text": "today",
+   "caption": "today",
    "source": "dom:button"
   },
   {
@@ -521,7 +529,7 @@
     0.2095
    ],
    "interactable": true,
-   "text": "month",
+   "caption": "month",
    "source": "dom:button"
   },
   {
@@ -534,7 +542,7 @@
     0.2095
    ],
    "interactable": true,
-   "text": "week",
+   "caption": "week",
    "source": "dom:button"
   },
   {
@@ -547,7 +555,7 @@
     0.2095
    ],
    "interactable": true,
-   "text": "day",
+   "caption": "day",
    "source": "dom:button"
   },
   {
@@ -1658,19 +1666,6 @@
    "id": 127,
    "type": "text",
    "bbox": [
-    0.90424,
-    0.08444,
-    0.93224,
-    0.10667
-   ],
-   "interactable": false,
-   "text": "Home",
-   "source": "dom:text"
-  },
-  {
-   "id": 128,
-   "type": "text",
-   "bbox": [
     0.91032,
     0.17727,
     0.93478,
@@ -1681,7 +1676,7 @@
    "source": "dom:text"
   },
   {
-   "id": 129,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.91541,
@@ -1694,7 +1689,7 @@
    "source": "dom:text"
   },
   {
-   "id": 130,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.91541,
@@ -1707,7 +1702,7 @@
    "source": "dom:text"
   },
   {
-   "id": 131,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.91541,
@@ -1720,7 +1715,7 @@
    "source": "dom:text"
   },
   {
-   "id": 132,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.91653,
@@ -1733,7 +1728,7 @@
    "source": "dom:text"
   },
   {
-   "id": 133,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.9375,
@@ -1746,7 +1741,7 @@
    "source": "dom:text"
   },
   {
-   "id": 134,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.94724,
@@ -1759,7 +1754,7 @@
    "source": "dom:text"
   },
   {
-   "id": 135,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.95214,
@@ -1772,7 +1767,7 @@
    "source": "dom:text"
   },
   {
-   "id": 136,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.97437,
@@ -1785,7 +1780,7 @@
    "source": "dom:text"
   },
   {
-   "id": 137,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.97437,
@@ -1798,7 +1793,7 @@
    "source": "dom:text"
   },
   {
-   "id": 138,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.97437,
@@ -1811,7 +1806,7 @@
    "source": "dom:text"
   },
   {
-   "id": 139,
+   "id": 138,
    "type": "text",
    "bbox": [
     0.97437,
@@ -1824,7 +1819,7 @@
    "source": "dom:text"
   },
   {
-   "id": 140,
+   "id": 139,
    "type": "text",
    "bbox": [
     0.97989,
@@ -1837,7 +1832,7 @@
    "source": "dom:text"
   },
   {
-   "id": 141,
+   "id": 140,
    "type": "text",
    "bbox": [
     0.97989,

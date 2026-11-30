@@ -16,6 +16,38 @@
    "deleted": 28,
    "retexted": 0,
    "added": 40
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 9,
+   "added": 3
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 2
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -82,7 +114,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -147,7 +179,7 @@
     0.21666666666666667
    ],
    "interactable": true,
-   "text": "Animation",
+   "caption": "Animation",
    "source": "atspi:radio-button"
   },
   {
@@ -264,7 +296,7 @@
     0.24097222222222223
    ],
    "interactable": true,
-   "text": "Master Slides",
+   "caption": "Master Slides",
    "source": "atspi:radio-button"
   },
   {
@@ -498,7 +530,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.21/StatusNotifierItem",
+   "caption": ":1.21/StatusNotifierItem",
    "source": "atspi:menu"
   },
   {
@@ -745,7 +777,7 @@
     0.16805555555555557
    ],
    "interactable": true,
-   "text": "Properties",
+   "caption": "Properties",
    "source": "atspi:radio-button"
   },
   {
@@ -810,7 +842,7 @@
     0.3138888888888889
    ],
    "interactable": true,
-   "text": "Navigator",
+   "caption": "Navigator",
    "source": "atspi:radio-button"
   },
   {
@@ -823,7 +855,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.72/StatusNotifierItem",
+   "caption": ":1.72/StatusNotifierItem",
    "source": "atspi:menu"
   },
   {
@@ -875,7 +907,7 @@
     0.28958333333333336
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "atspi:radio-button"
   },
   {
@@ -888,7 +920,7 @@
     0.19236111111111112
    ],
    "interactable": true,
-   "text": "Slide Transition",
+   "caption": "Slide Transition",
    "source": "atspi:radio-button"
   },
   {
@@ -1135,7 +1167,7 @@
     0.2652777777777778
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "atspi:radio-button"
   },
   {
@@ -1666,19 +1698,6 @@
    "id": 126,
    "type": "text",
    "bbox": [
-    0.028125,
-    0.9868055555555556,
-    0.03203125,
-    0.9986111111111111
-   ],
-   "interactable": false,
-   "text": "Slide 1 of 2",
-   "source": "review"
-  },
-  {
-   "id": 127,
-   "type": "text",
-   "bbox": [
     0.344140625,
     0.9888888888888889,
     0.36875,
@@ -1689,7 +1708,7 @@
    "source": "review"
   },
   {
-   "id": 128,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.78359375,
@@ -1699,6 +1718,97 @@
    ],
    "interactable": false,
    "text": "English (USA)",
+   "source": "review"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.497265625,
+    0.005555555555555556,
+    0.53046875,
+    0.014583333333333334
+   ],
+   "interactable": false,
+   "text": "Sep 12 15:01",
+   "source": "review"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.640234375,
+    0.9902777777777778,
+    0.649609375,
+    0.9965277777777778
+   ],
+   "interactable": false,
+   "text": "0.00",
+   "source": "review"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.984375,
+    0.9902777777777778,
+    0.99609375,
+    0.9965277777777778
+   ],
+   "interactable": false,
+   "text": "151%",
+   "source": "review"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.0046875,
+    0.005555555555555556,
+    0.02890625,
+    0.013194444444444444
+   ],
+   "interactable": false,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.58515625,
+    0.9888888888888889,
+    0.608203125,
+    0.9979166666666667
+   ],
+   "interactable": false,
+   "text": "0.86 / 1.39",
+   "source": "review"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.626171875,
+    0.9902777777777778,
+    0.6375,
+    0.9965277777777778
+   ],
+   "interactable": false,
+   "text": "0.00",
+   "source": "review"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.03203125,
+    0.9881944444444445,
+    0.0578125,
+    0.9979166666666667
+   ],
+   "interactable": false,
+   "text": "Slide 1 of 2",
    "source": "review"
   }
  ]

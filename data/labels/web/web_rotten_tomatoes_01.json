@@ -13,6 +13,22 @@
    "deleted": 6,
    "retexted": 3,
    "added": 13
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 11,
+   "retexted": 0,
+   "to_caption": 7,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 4,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -155,7 +171,7 @@
     0.24444
    ],
    "interactable": true,
-   "text": "Free Movies",
+   "caption": "Free Movies",
    "source": "dom:a"
   },
   {
@@ -168,7 +184,7 @@
     0.24444
    ],
    "interactable": true,
-   "text": "What to Watch",
+   "caption": "What to Watch",
    "source": "dom:a"
   },
   {
@@ -181,7 +197,7 @@
     0.24444
    ],
    "interactable": true,
-   "text": "Seen on the Screen",
+   "caption": "Seen on the Screen",
    "source": "dom:a"
   },
   {
@@ -194,7 +210,7 @@
     0.24444
    ],
    "interactable": true,
-   "text": "Rotten Tomatoes App",
+   "caption": "Rotten Tomatoes App",
    "source": "dom:a"
   },
   {
@@ -358,7 +374,7 @@
     0.66222
    ],
    "interactable": true,
-   "text": "VIEW ALL",
+   "caption": "VIEW ALL",
    "source": "dom:a"
   },
   {
@@ -371,7 +387,7 @@
     0.89104
    ],
    "interactable": true,
-   "text": "Versant",
+   "caption": "Versant",
    "source": "dom:a"
   },
   {
@@ -384,7 +400,7 @@
     0.89104
    ],
    "interactable": true,
-   "text": "Terms",
+   "caption": "Terms",
    "source": "dom:a"
   },
   {
@@ -397,7 +413,7 @@
     0.89104
    ],
    "interactable": true,
-   "text": "Privacy Policy",
+   "caption": "Privacy Policy",
    "source": "dom:a"
   },
   {
@@ -410,7 +426,7 @@
     0.91273
    ],
    "interactable": true,
-   "text": "Your Rights",
+   "caption": "Your Rights",
    "source": "dom:a"
   },
   {
@@ -423,7 +439,7 @@
     0.94697
    ],
    "interactable": true,
-   "text": "Your Privacy Choices",
+   "caption": "Your Privacy Choices",
    "source": "dom:button"
   },
   {
@@ -436,23 +452,11 @@
     0.94697
    ],
    "interactable": true,
-   "text": "Continue",
+   "caption": "Continue",
    "source": "dom:button"
   },
   {
    "id": 33,
-   "type": "image",
-   "bbox": [
-    0.13542,
-    0.13889,
-    0.24722,
-    0.19444
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 34,
    "type": "icon",
    "bbox": [
     0.27639,
@@ -464,43 +468,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 35,
-   "type": "image",
-   "bbox": [
-    0.11806,
-    0.25111,
-    0.49931,
-    0.59556
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 36,
-   "type": "image",
-   "bbox": [
-    0.5,
-    0.25111,
-    0.69063,
-    0.59556
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 37,
-   "type": "image",
-   "bbox": [
-    0.69132,
-    0.25111,
-    0.88194,
-    0.59556
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 38,
+   "id": 34,
    "type": "image",
    "bbox": [
     0.32192,
@@ -512,7 +480,7 @@
    "source": "dom:img"
   },
   {
-   "id": 39,
+   "id": 35,
    "type": "text",
    "bbox": [
     0.02222,
@@ -525,7 +493,7 @@
    "source": "dom:text"
   },
   {
-   "id": 40,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.02222,
@@ -538,7 +506,7 @@
    "source": "dom:text"
   },
   {
-   "id": 41,
+   "id": 37,
    "type": "text",
    "bbox": [
     0.02222,
@@ -551,7 +519,7 @@
    "source": "dom:text"
   },
   {
-   "id": 42,
+   "id": 38,
    "type": "text",
    "bbox": [
     0.02222,
@@ -564,7 +532,7 @@
    "source": "dom:text"
   },
   {
-   "id": 43,
+   "id": 39,
    "type": "text",
    "bbox": [
     0.125,
@@ -577,7 +545,7 @@
    "source": "dom:text"
   },
   {
-   "id": 44,
+   "id": 40,
    "type": "text",
    "bbox": [
     0.12847,
@@ -590,7 +558,7 @@
    "source": "dom:text"
   },
   {
-   "id": 45,
+   "id": 41,
    "type": "text",
    "bbox": [
     0.12847,
@@ -603,7 +571,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
+   "id": 42,
    "type": "text",
    "bbox": [
     0.1375,
@@ -616,7 +584,7 @@
    "source": "dom:text"
   },
   {
-   "id": 47,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.1375,
@@ -629,7 +597,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.20224,
@@ -642,7 +610,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.26161,
@@ -655,7 +623,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.33158,
@@ -668,7 +636,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.42307,
@@ -681,7 +649,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.51944,
@@ -694,7 +662,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.51944,
@@ -707,46 +675,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
-   "type": "text",
-   "bbox": [
-    0.58968,
-    0.17655,
-    0.6222,
-    0.19432
-   ],
-   "interactable": false,
-   "text": "MOVIES",
-   "source": "dom:text"
-  },
-  {
-   "id": 55,
-   "type": "text",
-   "bbox": [
-    0.62171,
-    0.12568,
-    0.73084,
-    0.14123
-   ],
-   "interactable": false,
-   "text": "About Rotten Tomatoes\u00ae",
-   "source": "dom:text"
-  },
-  {
-   "id": 56,
-   "type": "text",
-   "bbox": [
-    0.64461,
-    0.17655,
-    0.68996,
-    0.19432
-   ],
-   "interactable": false,
-   "text": "TV SHOWS",
-   "source": "dom:text"
-  },
-  {
-   "id": 57,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.67447,
@@ -759,7 +688,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.71076,
@@ -772,7 +701,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.71076,
@@ -785,7 +714,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.71237,
@@ -798,7 +727,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.73189,
@@ -811,46 +740,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
-   "type": "text",
-   "bbox": [
-    0.75167,
-    0.12568,
-    0.77856,
-    0.14123
-   ],
-   "interactable": false,
-   "text": "Critics",
-   "source": "dom:text"
-  },
-  {
-   "id": 63,
-   "type": "text",
-   "bbox": [
-    0.76547,
-    0.17655,
-    0.79055,
-    0.19432
-   ],
-   "interactable": false,
-   "text": "NEWS",
-   "source": "dom:text"
-  },
-  {
-   "id": 64,
-   "type": "text",
-   "bbox": [
-    0.79939,
-    0.12568,
-    0.86458,
-    0.14123
-   ],
-   "interactable": false,
-   "text": "LOGIN/SIGNUP",
-   "source": "dom:text"
-  },
-  {
-   "id": 65,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.80252,
@@ -863,20 +753,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
-   "type": "text",
-   "bbox": [
-    0.81296,
-    0.17655,
-    0.86528,
-    0.19432
-   ],
-   "interactable": false,
-   "text": "SHOWTIMES",
-   "source": "dom:text"
-  },
-  {
-   "id": 67,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.83034,
@@ -889,7 +766,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 57,
    "type": "icon",
    "bbox": [
     0.24791666666666667,
@@ -902,7 +779,7 @@
    "source": "review"
   },
   {
-   "id": 69,
+   "id": 58,
    "type": "icon",
    "bbox": [
     0.2673611111111111,
@@ -915,7 +792,7 @@
    "source": "review"
   },
   {
-   "id": 70,
+   "id": 59,
    "type": "icon",
    "bbox": [
     0.28680555555555554,
@@ -928,7 +805,7 @@
    "source": "review"
   },
   {
-   "id": 71,
+   "id": 60,
    "type": "icon",
    "bbox": [
     0.3055555555555556,
@@ -941,7 +818,7 @@
    "source": "review"
   },
   {
-   "id": 72,
+   "id": 61,
    "type": "icon",
    "bbox": [
     0.325,
@@ -954,7 +831,7 @@
    "source": "review"
   },
   {
-   "id": 73,
+   "id": 62,
    "type": "icon",
    "bbox": [
     0.3451388888888889,
@@ -967,7 +844,7 @@
    "source": "review"
   },
   {
-   "id": 74,
+   "id": 63,
    "type": "icon",
    "bbox": [
     0.3645833333333333,
@@ -980,7 +857,7 @@
    "source": "review"
   },
   {
-   "id": 75,
+   "id": 64,
    "type": "image",
    "bbox": [
     0.1284722222222222,
@@ -993,7 +870,7 @@
    "source": "review"
   },
   {
-   "id": 76,
+   "id": 65,
    "type": "image",
    "bbox": [
     0.2513888888888889,
@@ -1006,7 +883,7 @@
    "source": "review"
   },
   {
-   "id": 77,
+   "id": 66,
    "type": "image",
    "bbox": [
     0.3701388888888889,
@@ -1019,7 +896,7 @@
    "source": "review"
   },
   {
-   "id": 78,
+   "id": 67,
    "type": "image",
    "bbox": [
     0.4909722222222222,
@@ -1032,7 +909,7 @@
    "source": "review"
   },
   {
-   "id": 79,
+   "id": 68,
    "type": "image",
    "bbox": [
     0.6118055555555556,
@@ -1045,7 +922,7 @@
    "source": "review"
   },
   {
-   "id": 80,
+   "id": 69,
    "type": "image",
    "bbox": [
     0.7326388888888888,

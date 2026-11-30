@@ -16,6 +16,30 @@
    "deleted": 3,
    "retexted": 17,
    "added": 49
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 3,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 2
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -1403,7 +1427,7 @@
     0.592391304347826
    ],
    "interactable": true,
-   "text": "artificial",
+   "caption": "artificial",
    "source": "review"
   },
   {
@@ -1416,7 +1440,7 @@
     0.6304347826086957
    ],
    "interactable": true,
-   "text": "intelligence, computer science, robotics, economics, and philosophy",
+   "caption": "intelligence, computer science, robotics, economics, and philosophy",
    "source": "review"
   },
   {
@@ -1735,19 +1759,6 @@
    "id": 133,
    "type": "text",
    "bbox": [
-    0.38461538461538464,
-    0.970108695652174,
-    0.4826923076923077,
-    0.9809782608695652
-   ],
-   "interactable": false,
-   "text": "Text Predictions: On",
-   "source": "review"
-  },
-  {
-   "id": 134,
-   "type": "text",
-   "bbox": [
     0.6644230769230769,
     0.970108695652174,
     0.6923076923076923,
@@ -1758,7 +1769,7 @@
    "source": "review"
   },
   {
-   "id": 135,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.9596153846153846,
@@ -1771,7 +1782,7 @@
    "source": "review"
   },
   {
-   "id": 136,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.4701923076923077,
@@ -1784,33 +1795,7 @@
    "source": "review"
   },
   {
-   "id": 137,
-   "type": "text",
-   "bbox": [
-    0.16346153846153846,
-    0.5720108695652174,
-    0.7826923076923077,
-    0.59375
-   ],
-   "interactable": false,
-   "text": "An agent is a broad concept that spans multiple disciplines, including artificial",
-   "source": "review"
-  },
-  {
-   "id": 138,
-   "type": "text",
-   "bbox": [
-    0.16346153846153846,
-    0.6086956521739131,
-    0.7990384615384616,
-    0.6304347826086957
-   ],
-   "interactable": false,
-   "text": "intelligence, computer science, robotics, economics, and philosophy. In its most",
-   "source": "review"
-  },
-  {
-   "id": 139,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.16346153846153846,
@@ -1823,7 +1808,7 @@
    "source": "review"
   },
   {
-   "id": 140,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.16442307692307692,
@@ -1836,7 +1821,7 @@
    "source": "review"
   },
   {
-   "id": 141,
+   "id": 138,
    "type": "text",
    "bbox": [
     0.16442307692307692,
@@ -1849,7 +1834,7 @@
    "source": "review"
   },
   {
-   "id": 142,
+   "id": 139,
    "type": "text",
    "bbox": [
     0.16346153846153846,
@@ -1862,7 +1847,7 @@
    "source": "review"
   },
   {
-   "id": 143,
+   "id": 140,
    "type": "text",
    "bbox": [
     0.16442307692307692,
@@ -1875,7 +1860,7 @@
    "source": "review"
   },
   {
-   "id": 144,
+   "id": 141,
    "type": "text",
    "bbox": [
     0.16442307692307692,
@@ -1888,7 +1873,7 @@
    "source": "review"
   },
   {
-   "id": 145,
+   "id": 142,
    "type": "text",
    "bbox": [
     0.16346153846153846,
@@ -1898,6 +1883,45 @@
    ],
    "interactable": false,
    "text": "within an environment, gathering data through sensors (such as cameras, microphones, or",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.16346153846153846,
+    0.5720108695652174,
+    0.7826923076923077,
+    0.59375
+   ],
+   "interactable": false,
+   "text": "An agent is a broad concept that spans multiple disciplines, including artificial",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "text",
+   "bbox": [
+    0.16346153846153846,
+    0.6086956521739131,
+    0.7990384615384616,
+    0.6304347826086957
+   ],
+   "interactable": false,
+   "text": "intelligence, computer science, robotics, economics, and philosophy. In its most",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.16346153846153846,
+    0.9211956521739131,
+    0.8278846153846153,
+    0.936141304347826
+   ],
+   "interactable": false,
+   "text": "data streams), analyzing that data using reasoning mechanisms or machine learning",
    "source": "review"
   }
  ]

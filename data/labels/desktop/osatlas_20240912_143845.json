@@ -16,6 +16,30 @@
    "deleted": 0,
    "retexted": 0,
    "added": 32
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 8,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -212,7 +236,7 @@
     0.16805555555555557
    ],
    "interactable": true,
-   "text": "Properties",
+   "caption": "Properties",
    "source": "atspi:radio-button"
   },
   {
@@ -277,7 +301,7 @@
     0.2652777777777778
    ],
    "interactable": true,
-   "text": "Functions",
+   "caption": "Functions",
    "source": "atspi:radio-button"
   },
   {
@@ -342,7 +366,7 @@
     0.21666666666666667
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "atspi:radio-button"
   },
   {
@@ -589,7 +613,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.21/StatusNotifierItem",
+   "caption": ":1.21/StatusNotifierItem",
    "source": "atspi:menu"
   },
   {
@@ -771,7 +795,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -1018,7 +1042,7 @@
     0.24097222222222223
    ],
    "interactable": true,
-   "text": "Navigator",
+   "caption": "Navigator",
    "source": "atspi:radio-button"
   },
   {
@@ -1239,7 +1263,7 @@
     0.19236111111111112
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "atspi:radio-button"
   },
   {
@@ -1252,7 +1276,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.72/StatusNotifierItem",
+   "caption": ":1.72/StatusNotifierItem",
    "source": "atspi:menu"
   },
   {
@@ -1670,7 +1694,7 @@
     0.18125
    ],
    "interactable": true,
-   "text": "Default",
+   "caption": "Default",
    "source": "review"
   },
   {
@@ -1794,19 +1818,6 @@
    "id": 136,
    "type": "text",
    "bbox": [
-    0.028125,
-    0.9868055555555556,
-    0.03125,
-    0.9986111111111111
-   ],
-   "interactable": false,
-   "text": "Sheet 1 of 1",
-   "source": "review"
-  },
-  {
-   "id": 137,
-   "type": "text",
-   "bbox": [
     0.361328125,
     0.9888888888888889,
     0.377734375,
@@ -1817,7 +1828,7 @@
    "source": "review"
   },
   {
-   "id": 138,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.5875,
@@ -1830,7 +1841,7 @@
    "source": "review"
   },
   {
-   "id": 139,
+   "id": 138,
    "type": "text",
    "bbox": [
     0.81796875,
@@ -1843,7 +1854,7 @@
    "source": "review"
   },
   {
-   "id": 140,
+   "id": 139,
    "type": "text",
    "bbox": [
     0.984375,
@@ -1853,6 +1864,19 @@
    ],
    "interactable": false,
    "text": "100%",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.03203125,
+    0.9895833333333334,
+    0.057421875,
+    0.9965277777777778
+   ],
+   "interactable": false,
+   "text": "Sheet 1 of 1",
    "source": "review"
   }
  ]

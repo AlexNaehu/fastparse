@@ -16,6 +16,38 @@
    "deleted": 0,
    "retexted": 0,
    "added": 27
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 1,
+   "to_caption": 6,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 4
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -121,7 +153,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -225,7 +257,7 @@
     0.21388888888888888
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "atspi:radio-button"
   },
   {
@@ -420,7 +452,7 @@
     0.18958333333333333
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "atspi:radio-button"
   },
   {
@@ -719,7 +751,7 @@
     0.14097222222222222
    ],
    "interactable": true,
-   "text": "Properties",
+   "caption": "Properties",
    "source": "atspi:radio-button"
   },
   {
@@ -745,7 +777,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.21/StatusNotifierItem",
+   "text": "us",
    "source": "atspi:menu"
   },
   {
@@ -862,7 +894,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.72/StatusNotifierItem",
+   "caption": ":1.72/StatusNotifierItem",
    "source": "atspi:menu"
   },
   {
@@ -1096,7 +1128,7 @@
     0.23819444444444443
    ],
    "interactable": true,
-   "text": "Navigator",
+   "caption": "Navigator",
    "source": "atspi:radio-button"
   },
   {
@@ -1148,7 +1180,7 @@
     0.16527777777777777
    ],
    "interactable": true,
-   "text": "Shapes",
+   "caption": "Shapes",
    "source": "atspi:radio-button"
   },
   {
@@ -1455,19 +1487,6 @@
    "id": 110,
    "type": "text",
    "bbox": [
-    0.0046875,
-    0.005555555555555556,
-    0.02890625,
-    0.013194444444444444
-   ],
-   "interactable": false,
-   "text": "Activities",
-   "source": "review"
-  },
-  {
-   "id": 111,
-   "type": "text",
-   "bbox": [
     0.497265625,
     0.005555555555555556,
     0.53125,
@@ -1478,7 +1497,7 @@
    "source": "review"
   },
   {
-   "id": 112,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.473828125,
@@ -1491,7 +1510,7 @@
    "source": "review"
   },
   {
-   "id": 113,
+   "id": 112,
    "type": "text",
    "bbox": [
     0.048046875,
@@ -1504,7 +1523,7 @@
    "source": "review"
   },
   {
-   "id": 114,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.859375,
@@ -1517,7 +1536,7 @@
    "source": "review"
   },
   {
-   "id": 115,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.857421875,
@@ -1530,7 +1549,7 @@
    "source": "review"
   },
   {
-   "id": 116,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.86953125,
@@ -1543,7 +1562,7 @@
    "source": "review"
   },
   {
-   "id": 117,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.85703125,
@@ -1556,7 +1575,7 @@
    "source": "review"
   },
   {
-   "id": 118,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.856640625,
@@ -1569,7 +1588,7 @@
    "source": "review"
   },
   {
-   "id": 119,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.86953125,
@@ -1582,7 +1601,7 @@
    "source": "review"
   },
   {
-   "id": 120,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.85546875,
@@ -1595,7 +1614,7 @@
    "source": "review"
   },
   {
-   "id": 121,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.03203125,
@@ -1608,7 +1627,7 @@
    "source": "review"
   },
   {
-   "id": 122,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.356640625,
@@ -1621,7 +1640,7 @@
    "source": "review"
   },
   {
-   "id": 123,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.60546875,
@@ -1634,7 +1653,7 @@
    "source": "review"
   },
   {
-   "id": 124,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.755859375,
@@ -1647,7 +1666,7 @@
    "source": "review"
   },
   {
-   "id": 125,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.984375,
@@ -1657,6 +1676,71 @@
    ],
    "interactable": false,
    "text": "113%",
+   "source": "review"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.897265625,
+    0.14097222222222222,
+    0.91328125,
+    0.1486111111111111
+   ],
+   "interactable": false,
+   "text": "Letter",
+   "source": "review"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.897265625,
+    0.16875,
+    0.91796875,
+    0.1763888888888889
+   ],
+   "interactable": false,
+   "text": "Portrait",
+   "source": "review"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.897265625,
+    0.19722222222222222,
+    0.911328125,
+    0.20416666666666666
+   ],
+   "interactable": false,
+   "text": "None",
+   "source": "review"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.897265625,
+    0.24930555555555556,
+    0.934765625,
+    0.25972222222222224
+   ],
+   "interactable": false,
+   "text": "Normal (0.75\u2033)",
+   "source": "review"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.91953125,
+    0.22361111111111112,
+    0.956640625,
+    0.23333333333333334
+   ],
+   "interactable": false,
+   "text": "Insert Image...",
    "source": "review"
   }
  ]
