@@ -201,3 +201,60 @@ def _omniparser_v2_onnx(device: str = "cpu", **kw) -> Pipeline:
     det = YoloDetector(w, device="cpu", imgsz=1280, name="yolo11m_onnx_fp32")
     return Pipeline("omniparser_v2_onnx", det, EasyOCRFullScreen(device=device),
                     Florence2Captioner(device=device, resize_crops=False), device=device, merge_iou=0.7, **kw)
+
+
+# --------------------------------------------------------------------------- icon captioners
+# Same detector, OCR and merge as omniparser_v2; only the captioner differs. The weights are in the team
+# weights repo under icon_captioner/ (see the "Fetch the weights first" line in each docstring below).
+
+def _baseline_parts(device: str):
+    from fastparse.components.omniparser_v2 import EasyOCRFullScreen, YoloDetector
+
+    return YoloDetector(device=device), EasyOCRFullScreen(device=device)
+
+
+def _florence2_variant(level: str, int8: bool):
+    # Levels are defined in fastparse/components/florence2_compressed.py (LEVELS); "none" is
+    # unpruned, with the vision path still run through ONNX Runtime.
+    name = f"florence2_{level}" + ("_int8" if int8 else "")
+
+    @register(name)
+    def build(device: str = "cpu", **kw) -> Pipeline:
+        """Pruned Florence-2 captioner (level and FP32 or INT8 as in the pipeline name), with the baseline detector,
+        OCR and merge. Code and results: experiments/icon_captioner/, docs/icon_captioner_report.md.
+
+        Fetch the weights first: ``python scripts/fetch_weights.py icon_captioner``.
+        """
+        from fastparse import paths
+        from fastparse.components.florence2_compressed import CompressedFlorence2Captioner
+
+        cap = CompressedFlorence2Captioner(paths.WEIGHTS / "icon_captioner" / "florence2" / level,
+                                           device=device, int8=int8)
+        return Pipeline(name, *_baseline_parts(device), cap, device=device, merge_iou=0.7, **kw)
+
+
+for _level in ("none", "light", "medium", "heavy"):
+    for _int8 in (False, True):
+        _florence2_variant(_level, _int8)
+
+
+def _icon_classifier(name: str, fp32_on_cpu: bool):
+    @register(name)
+    def build(device: str = "cpu", **kw) -> Pipeline:
+        """Icon classifier captioner (INT8 on CPU and MPS, FP32 on CUDA or for ``icon_classifier_fp32``): one label from
+        a fixed list plus ``other`` per icon, all icons of a screenshot in one batch, with the baseline detector, OCR
+        and merge. Code and results: experiments/icon_captioner/, docs/icon_captioner_report.md.
+
+        Fetch the weights first: ``python scripts/fetch_weights.py icon_captioner/classifier``.
+        """
+        from fastparse import paths
+        from fastparse.components.icon_classifier import IconClassifierCaptioner
+
+        fp32 = fp32_on_cpu or device.startswith("cuda")
+        cap = IconClassifierCaptioner(paths.WEIGHTS / "icon_captioner" / "classifier", device=device,
+                                      precision="fp32" if fp32 else "int8")
+        return Pipeline(name, *_baseline_parts(device), cap, device=device, merge_iou=0.7, **kw)
+
+
+_icon_classifier("icon_classifier", fp32_on_cpu=False)
+_icon_classifier("icon_classifier_fp32", fp32_on_cpu=True)
