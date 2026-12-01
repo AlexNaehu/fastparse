@@ -284,7 +284,7 @@ Speedup is the baseline caption median divided by the row's, and covers the capt
 | `florence2_heavy_int8` | 1 | 321 | 344 | 104 | 04:49 | -- |
 | `florence2_heavy_int8` | 2 | 284 | 341 | 106 | 04:53 | kept |
 
-The classifiers were timed once and `florence2_heavy_int8` twice, because the first try of each was already acceptable under the 290 ms rule (the second try of `florence2_heavy_int8` came in at 284 ms).
+The classifiers were timed once and `florence2_heavy_int8` twice, because timing stopped at the first try with a detector median of 290 ms or less: the classifiers' first try, and the second try of `florence2_heavy_int8` (284 ms, after a first try at 321 ms).
 
 ### 5c. Throughput per icon, and the two INT8 regimes
 

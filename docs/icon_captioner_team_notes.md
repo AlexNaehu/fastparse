@@ -257,7 +257,7 @@ report (section 9).
     macOS screenshots, ServiceNow/ui-vision, macpaw-research/Screen2AX-Tree, Writer/omniact, and
     ScreenParse, CC-BY-4.0) and the original captioner is OmniParser's fine-tuned Florence-2. OS-Atlas Linux
     screenshots were indexed but are held out and not used for anything. Each source has its own
-    licence. The derived weights are for this course project; check those licenses before any
+    license. The derived weights are for this course project; check those licenses before any
     other use. The datasets themselves are not in the repo or in the weights repo.
 15. **Data and sets are small or partial.** Web is one screenshot per website and 24.9% of used icons,
     and there are few Windows screenshots. 8 screenshots failed, 7 of them because of the baseline crash
