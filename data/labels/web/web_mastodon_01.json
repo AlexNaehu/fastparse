@@ -13,6 +13,33 @@
    "deleted": 1,
    "retexted": 1,
    "added": 5
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 4,
+   "retexted": 0,
+   "to_caption": 20,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 8,
+   "added": 2
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 10,
+   "reboxed": 2,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -39,7 +66,7 @@
     0.14922
    ],
    "interactable": true,
-   "text": "About",
+   "caption": "About",
    "source": "dom:a"
   },
   {
@@ -52,7 +79,7 @@
     0.19193
    ],
    "interactable": true,
-   "text": "Explore",
+   "caption": "Explore",
    "source": "dom:a"
   },
   {
@@ -65,7 +92,7 @@
     0.35293
    ],
    "interactable": true,
-   "text": "Mastodon",
+   "caption": "Mastodon",
    "source": "dom:a"
   },
   {
@@ -78,7 +105,7 @@
     0.41786
    ],
    "interactable": true,
-   "text": "Create an account",
+   "caption": "Create an account",
    "source": "dom:a"
   },
   {
@@ -91,7 +118,7 @@
     0.4712
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:a"
   },
   {
@@ -104,7 +131,7 @@
     0.87892
    ],
    "interactable": true,
-   "text": "About",
+   "caption": "About",
    "source": "dom:a"
   },
   {
@@ -117,7 +144,7 @@
     0.87892
    ],
    "interactable": true,
-   "text": "Terms",
+   "caption": "Terms",
    "source": "dom:a"
   },
   {
@@ -130,7 +157,7 @@
     0.87892
    ],
    "interactable": true,
-   "text": "Privacy",
+   "caption": "Privacy",
    "source": "dom:a"
   },
   {
@@ -143,7 +170,7 @@
     0.87892
    ],
    "interactable": true,
-   "text": "Status",
+   "caption": "Status",
    "source": "dom:a"
   },
   {
@@ -169,7 +196,7 @@
     0.97267
    ],
    "interactable": true,
-   "text": "Source Code",
+   "caption": "Source Code",
    "source": "dom:a"
   },
   {
@@ -182,7 +209,7 @@
     0.97267
    ],
    "interactable": true,
-   "text": "Apps",
+   "caption": "Apps",
    "source": "dom:a"
   },
   {
@@ -195,7 +222,7 @@
     0.97267
    ],
    "interactable": true,
-   "text": "Help",
+   "caption": "Help",
    "source": "dom:a"
   },
   {
@@ -208,7 +235,7 @@
     0.97267
    ],
    "interactable": true,
-   "text": "Feedback",
+   "caption": "Feedback",
    "source": "dom:a"
   },
   {
@@ -221,12 +248,12 @@
     0.11688
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:input"
   },
   {
    "id": 16,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.29236,
     0.12576,
@@ -234,12 +261,12 @@
     0.1791
    ],
    "interactable": true,
-   "text": "Posts",
+   "caption": "Posts",
    "source": "dom:a"
   },
   {
    "id": 17,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.43079,
     0.12576,
@@ -247,12 +274,12 @@
     0.1791
    ],
    "interactable": true,
-   "text": "Hashtags",
+   "caption": "Hashtags",
    "source": "dom:a"
   },
   {
    "id": 18,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.56922,
     0.12576,
@@ -260,17 +287,17 @@
     0.1791
    ],
    "interactable": true,
-   "text": "News",
+   "caption": "News",
    "source": "dom:a"
   },
   {
    "id": 19,
-   "type": "icon",
+   "type": "image",
    "bbox": [
-    0.30347,
-    0.19354,
-    0.33681,
-    0.23799
+    0.3034722222222222,
+    0.19333333333333333,
+    0.33125,
+    0.23777777777777778
    ],
    "interactable": true,
    "caption": "@redsad@ohai.social",
@@ -286,7 +313,7 @@
     0.21854
    ],
    "interactable": true,
-   "text": "captain acab \ud83c\udff3\ufe0f\u200d\ud83c\udf08\ud83c\uddf5\ud83c\uddf8",
+   "caption": "captain acab \ud83c\udff3\ufe0f\u200d\ud83c\udf08\ud83c\uddf5\ud83c\uddf8",
    "source": "dom:a"
   },
   {
@@ -299,7 +326,7 @@
     0.21854
    ],
    "interactable": true,
-   "text": "5h",
+   "caption": "5h",
    "source": "dom:a"
   },
   {
@@ -317,7 +344,7 @@
   },
   {
    "id": 23,
-   "type": "link",
+   "type": "image",
    "bbox": [
     0.33681,
     0.28009,
@@ -342,7 +369,7 @@
   },
   {
    "id": 25,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.67431,
     0.28898,
@@ -350,7 +377,7 @@
     0.31564
    ],
    "interactable": true,
-   "text": "Hide",
+   "caption": "Hide",
    "source": "dom:button"
   },
   {
@@ -363,7 +390,7 @@
     0.95342
    ],
    "interactable": true,
-   "text": "49",
+   "caption": "49",
    "source": "dom:button"
   },
   {
@@ -376,7 +403,7 @@
     0.95342
    ],
    "interactable": true,
-   "text": "361",
+   "caption": "361",
    "source": "dom:button"
   },
   {
@@ -389,12 +416,12 @@
     0.95342
    ],
    "interactable": true,
-   "text": "623",
+   "caption": "623",
    "source": "dom:button"
   },
   {
    "id": 29,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.62986,
     0.91786,
@@ -402,12 +429,12 @@
     0.95342
    ],
    "interactable": true,
-   "text": "Share",
+   "caption": "Share",
    "source": "dom:button"
   },
   {
    "id": 30,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.65208,
     0.91786,
@@ -415,12 +442,12 @@
     0.95342
    ],
    "interactable": true,
-   "text": "Save post",
+   "caption": "Save post",
    "source": "dom:button"
   },
   {
    "id": 31,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.67431,
     0.91786,
@@ -428,17 +455,17 @@
     0.95342
    ],
    "interactable": true,
-   "text": "More",
+   "caption": "More",
    "source": "dom:button"
   },
   {
    "id": 32,
-   "type": "icon",
+   "type": "image",
    "bbox": [
-    0.30347,
-    0.97675,
-    0.33681,
-    1
+    0.3034722222222222,
+    0.9766666666666667,
+    0.33125,
+    1.0
    ],
    "interactable": true,
    "caption": "@molly0xfff@hachyderm.io",
@@ -454,7 +481,7 @@
     1
    ],
    "interactable": true,
-   "text": "Molly White",
+   "caption": "Molly White",
    "source": "dom:a"
   },
   {
@@ -467,7 +494,7 @@
     1
    ],
    "interactable": true,
-   "text": "2h",
+   "caption": "2h",
    "source": "dom:a"
   },
   {
@@ -566,32 +593,6 @@
    "type": "text",
    "bbox": [
     0.11389,
-    0.86226,
-    0.23456,
-    0.87892
-   ],
-   "interactable": false,
-   "text": "About Terms Privacy Status",
-   "source": "dom:text"
-  },
-  {
-   "id": 43,
-   "type": "text",
-   "bbox": [
-    0.11389,
-    0.88403,
-    0.15089,
-    0.90069
-   ],
-   "interactable": false,
-   "text": "Directory",
-   "source": "dom:text"
-  },
-  {
-   "id": 44,
-   "type": "text",
-   "bbox": [
-    0.11389,
     0.91913,
     0.25007,
     0.9358
@@ -601,7 +602,7 @@
    "source": "dom:text"
   },
   {
-   "id": 45,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.11389,
@@ -614,20 +615,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
-   "type": "text",
-   "bbox": [
-    0.11389,
-    0.95601,
-    0.26124,
-    0.97267
-   ],
-   "interactable": false,
-   "text": "Source Code Apps Help Feedback",
-   "source": "dom:text"
-  },
-  {
-   "id": 47,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.13333,
@@ -640,7 +628,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.13333,
@@ -653,7 +641,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.14871,
@@ -666,7 +654,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.17327,
@@ -679,7 +667,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.17744,
@@ -692,7 +680,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.19268,
@@ -705,7 +693,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.19268,
@@ -718,7 +706,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.33681,
@@ -731,20 +719,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
-   "type": "text",
-   "bbox": [
-    0.33681,
-    0.21854,
-    0.43075,
-    0.23632
-   ],
-   "interactable": false,
-   "text": "@redsad@ohai.social",
-   "source": "dom:text"
-  },
-  {
-   "id": 56,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.33681,
@@ -757,7 +732,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.33681,
@@ -770,7 +745,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.34849,
@@ -783,7 +758,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.35347,
@@ -796,7 +771,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.39661,
@@ -809,19 +784,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
-   "type": "text",
-   "bbox": [
-    0.41839,
-    0.19533,
-    0.44478,
-    0.21644
-   ],
-   "interactable": false,
-   "source": "dom:text"
-  },
-  {
-   "id": 62,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.44605,
@@ -834,7 +797,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.47733,
@@ -847,7 +810,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.47769,
@@ -860,7 +823,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.62518,
@@ -873,7 +836,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 61,
    "type": "icon",
    "bbox": [
     0.11388888888888889,
@@ -886,7 +849,7 @@
    "source": "review"
   },
   {
-   "id": 67,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.3267361111111111,
@@ -899,7 +862,7 @@
    "source": "review"
   },
   {
-   "id": 68,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.13125,
@@ -912,7 +875,7 @@
    "source": "review"
   },
   {
-   "id": 69,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.45694444444444443,
@@ -925,7 +888,7 @@
    "source": "review"
   },
   {
-   "id": 70,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.40868055555555555,
@@ -935,6 +898,32 @@
    ],
    "interactable": false,
    "text": "2h",
+   "source": "review"
+  },
+  {
+   "id": 66,
+   "type": "text",
+   "bbox": [
+    0.11388888888888889,
+    0.8655555555555555,
+    0.23472222222222222,
+    0.8783333333333333
+   ],
+   "interactable": false,
+   "text": "About Terms Privacy Status",
+   "source": "review"
+  },
+  {
+   "id": 67,
+   "type": "text",
+   "bbox": [
+    0.11388888888888889,
+    0.9588888888888889,
+    0.26145833333333335,
+    0.9716666666666667
+   ],
+   "interactable": false,
+   "text": "Source Code Apps Help Feedback",
    "source": "review"
   }
  ]

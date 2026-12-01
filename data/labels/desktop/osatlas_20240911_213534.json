@@ -16,13 +16,44 @@
    "deleted": 0,
    "retexted": 0,
    "added": 28
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 2
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 6,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 61,
+   "reboxed": 5,
+   "added": 0
+  },
+  "review9": {
+   "verdict": "fix",
+   "reason": "Calc column letters G-AA and row numbers 29-68 were unlabeled; added (AB/AC were already labeled; D-F are half under the Wizards submenu, 1-28 under the File menu).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 61
   }
  },
  "timings_ms": {},
  "elements": [
   {
    "id": 0,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1875,
     0.09027777777777778,
@@ -61,7 +92,7 @@
   },
   {
    "id": 3,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.388671875,
     0.06319444444444444,
@@ -74,20 +105,20 @@
   },
   {
    "id": 4,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2625,
     0.09027777777777778,
     0.275390625,
     0.11458333333333333
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Merge and Center Cells",
    "source": "atspi:push-button"
   },
   {
    "id": 5,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.379296875,
     0.09027777777777778,
@@ -152,7 +183,7 @@
   },
   {
    "id": 10,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.304296875,
     0.09027777777777778,
@@ -165,7 +196,7 @@
   },
   {
    "id": 11,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.37578125,
     0.06319444444444444,
@@ -204,7 +235,7 @@
   },
   {
    "id": 14,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.42109375,
     0.09027777777777778,
@@ -217,7 +248,7 @@
   },
   {
    "id": 15,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.454296875,
     0.09027777777777778,
@@ -230,7 +261,7 @@
   },
   {
    "id": 16,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.249609375,
     0.09027777777777778,
@@ -243,14 +274,14 @@
   },
   {
    "id": 17,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.059765625,
     0.9680555555555556,
     0.06953125,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move To End",
    "source": "atspi:push-button"
   },
@@ -269,7 +300,7 @@
   },
   {
    "id": 19,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.278515625,
     0.09027777777777778,
@@ -282,20 +313,20 @@
   },
   {
    "id": 20,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.204296875,
     0.06319444444444444,
     0.221484375,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Undo",
    "source": "atspi:push-button"
   },
   {
    "id": 21,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2078125,
     0.09027777777777778,
@@ -315,13 +346,13 @@
     0.146875,
     0.20208333333333334
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Reload",
    "source": "atspi:menu-item"
   },
   {
    "id": 23,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.175390625,
     0.06319444444444444,
@@ -334,27 +365,27 @@
   },
   {
    "id": 24,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.221484375,
     0.06319444444444444,
     0.238671875,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Redo",
    "source": "atspi:push-button"
   },
   {
    "id": 25,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.05,
     0.9680555555555556,
     0.059765625,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move Right",
    "source": "atspi:push-button"
   },
@@ -373,7 +404,7 @@
   },
   {
    "id": 27,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.241796875,
     0.06319444444444444,
@@ -386,7 +417,7 @@
   },
   {
    "id": 28,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.18828125,
     0.06319444444444444,
@@ -412,7 +443,7 @@
   },
   {
    "id": 30,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.308203125,
     0.06319444444444444,
@@ -433,12 +464,12 @@
     0.48333333333333334
    ],
    "interactable": true,
-   "text": "Exit LibreOffice",
+   "text": "Exit LibreOffice Ctrl+Q",
    "source": "atspi:menu-item"
   },
   {
    "id": 32,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.270703125,
     0.06319444444444444,
@@ -490,7 +521,7 @@
   },
   {
    "id": 36,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.21875,
@@ -498,12 +529,12 @@
     0.24097222222222223
    ],
    "interactable": true,
-   "text": "Navigator",
+   "caption": "Navigator",
    "source": "atspi:radio-button"
   },
   {
    "id": 37,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3203125,
     0.09027777777777778,
@@ -524,12 +555,12 @@
     0.4125
    ],
    "interactable": true,
-   "text": "Print...",
+   "text": "Print... Ctrl+P",
    "source": "atspi:menu-item"
   },
   {
    "id": 39,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1703125,
     0.09027777777777778,
@@ -542,7 +573,7 @@
   },
   {
    "id": 40,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.463671875,
     0.06319444444444444,
@@ -555,7 +586,7 @@
   },
   {
    "id": 41,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.32109375,
     0.06319444444444444,
@@ -620,7 +651,7 @@
   },
   {
    "id": 46,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.97109375,
     0.11944444444444445,
@@ -633,20 +664,20 @@
   },
   {
    "id": 47,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.040234375,
     0.9680555555555556,
     0.05,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move Left",
    "source": "atspi:push-button"
   },
   {
    "id": 48,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.19444444444444445,
@@ -654,12 +685,12 @@
     0.21666666666666667
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "atspi:radio-button"
   },
   {
    "id": 49,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.434765625,
     0.06319444444444444,
@@ -672,7 +703,7 @@
   },
   {
    "id": 50,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.14583333333333334,
@@ -680,12 +711,12 @@
     0.16805555555555557
    ],
    "interactable": true,
-   "text": "Properties",
+   "caption": "Properties",
    "source": "atspi:radio-button"
   },
   {
    "id": 51,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.29140625,
     0.09027777777777778,
@@ -698,7 +729,7 @@
   },
   {
    "id": 52,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.23359375,
     0.09027777777777778,
@@ -724,7 +755,7 @@
   },
   {
    "id": 54,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3375,
     0.09027777777777778,
@@ -737,7 +768,7 @@
   },
   {
    "id": 55,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2546875,
     0.06319444444444444,
@@ -763,7 +794,7 @@
   },
   {
    "id": 57,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.437109375,
     0.09027777777777778,
@@ -776,7 +807,7 @@
   },
   {
    "id": 58,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.220703125,
     0.09027777777777778,
@@ -789,7 +820,7 @@
   },
   {
    "id": 59,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.44765625,
     0.06319444444444444,
@@ -802,7 +833,7 @@
   },
   {
    "id": 60,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.154296875,
     0.09027777777777778,
@@ -815,7 +846,7 @@
   },
   {
    "id": 61,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.287890625,
     0.06319444444444444,
@@ -836,12 +867,12 @@
     0.2548611111111111
    ],
    "interactable": true,
-   "text": "Save As...",
+   "text": "Save As... Shift+Ctrl+S",
    "source": "atspi:menu-item"
   },
   {
    "id": 63,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.24305555555555555,
@@ -849,7 +880,7 @@
     0.2652777777777778
    ],
    "interactable": true,
-   "text": "Functions",
+   "caption": "Functions",
    "source": "atspi:radio-button"
   },
   {
@@ -893,7 +924,7 @@
   },
   {
    "id": 67,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.333984375,
     0.06319444444444444,
@@ -906,7 +937,7 @@
   },
   {
    "id": 68,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4765625,
     0.06319444444444444,
@@ -932,7 +963,7 @@
   },
   {
    "id": 70,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.491796875,
     0.09027777777777778,
@@ -945,7 +976,7 @@
   },
   {
    "id": 71,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.155078125,
     0.06319444444444444,
@@ -958,7 +989,7 @@
   },
   {
    "id": 72,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3921875,
     0.09027777777777778,
@@ -971,7 +1002,7 @@
   },
   {
    "id": 73,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.346875,
     0.06319444444444444,
@@ -984,7 +1015,7 @@
   },
   {
    "id": 74,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4046875,
     0.06319444444444444,
@@ -1010,7 +1041,7 @@
   },
   {
    "id": 76,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.471484375,
     0.09027777777777778,
@@ -1036,7 +1067,7 @@
   },
   {
    "id": 78,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.362890625,
     0.06319444444444444,
@@ -1062,7 +1093,7 @@
   },
   {
    "id": 80,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.350390625,
     0.09027777777777778,
@@ -1075,20 +1106,20 @@
   },
   {
    "id": 81,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.03046875,
     0.9680555555555556,
     0.040234375,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move To Home",
    "source": "atspi:push-button"
   },
   {
    "id": 82,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.512109375,
     0.09027777777777778,
@@ -1114,7 +1145,7 @@
   },
   {
    "id": 84,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.1701388888888889,
@@ -1122,7 +1153,7 @@
     0.19236111111111112
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "atspi:radio-button"
   },
   {
@@ -1135,7 +1166,7 @@
     0.2375
    ],
    "interactable": true,
-   "text": "Save",
+   "text": "Save Ctrl+S",
    "source": "atspi:menu-item"
   },
   {
@@ -1147,7 +1178,7 @@
     0.146875,
     0.21944444444444444
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Versions...",
    "source": "atspi:menu-item"
   },
@@ -1161,12 +1192,12 @@
     0.09652777777777778
    ],
    "interactable": true,
-   "text": "Open...",
+   "text": "Open... Ctrl+O",
    "source": "atspi:menu-item"
   },
   {
    "id": 88,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.36328125,
     0.09027777777777778,
@@ -1179,7 +1210,7 @@
   },
   {
    "id": 89,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.421875,
     0.06319444444444444,
@@ -1205,7 +1236,7 @@
   },
   {
    "id": 91,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.509765625,
     0.06319444444444444,
@@ -1231,7 +1262,7 @@
   },
   {
    "id": 93,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.408203125,
     0.09027777777777778,
@@ -1257,7 +1288,7 @@
   },
   {
    "id": 95,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.49375,
     0.06319444444444444,
@@ -1322,7 +1353,7 @@
   },
   {
    "id": 100,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.525,
     0.09027777777777778,
@@ -1350,8 +1381,8 @@
    "id": 102,
    "type": "menu",
    "bbox": [
-    0.2375,
-    0.04861111111111111,
+    0.236328125,
+    0.044444444444444446,
     0.2546875,
     0.06180555555555556
    ],
@@ -1363,13 +1394,13 @@
    "id": 103,
    "type": "menu",
    "bbox": [
-    0.03984375,
-    0.3819444444444444,
-    0.143359375,
-    0.3923611111111111
+    0.028125,
+    0.37777777777777777,
+    0.146875,
+    0.3951388888888889
    ],
    "interactable": true,
-   "text": "Print Preview",
+   "text": "Print Preview Shift+Ctrl+O",
    "source": "review"
   },
   {
@@ -1389,10 +1420,10 @@
    "id": 105,
    "type": "icon",
    "bbox": [
-    0.96484375,
-    0.03263888888888889,
-    0.96796875,
-    0.03333333333333333
+    0.9625,
+    0.024305555555555556,
+    0.9703125,
+    0.03819444444444445
    ],
    "interactable": true,
    "caption": "minimize window",
@@ -1402,10 +1433,10 @@
    "id": 106,
    "type": "icon",
    "bbox": [
-    0.978125,
-    0.02847222222222222,
-    0.98125,
-    0.034027777777777775
+    0.97578125,
+    0.024305555555555556,
+    0.98359375,
+    0.03819444444444445
    ],
    "interactable": true,
    "caption": "maximize window",
@@ -1455,9 +1486,9 @@
    "type": "icon",
    "bbox": [
     0.92890625,
-    0.99375,
+    0.9909722222222223,
     0.932421875,
-    0.9944444444444445
+    0.9972222222222222
    ],
    "interactable": true,
    "caption": "zoom out",
@@ -1708,6 +1739,825 @@
    ],
    "interactable": false,
    "text": "100%",
+   "source": "review"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.92109375,
+    0.14375,
+    0.92890625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "AB",
+   "source": "review"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.953515625,
+    0.14375,
+    0.9609375,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "AC",
+   "source": "review"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.250390625,
+    0.14375,
+    0.254296875,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "G",
+   "source": "review"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.2828125,
+    0.14375,
+    0.286328125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "H",
+   "source": "review"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.316015625,
+    0.14375,
+    0.3171875,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "I",
+   "source": "review"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.346875,
+    0.14375,
+    0.349609375,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "J",
+   "source": "review"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.379296875,
+    0.14375,
+    0.3828125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "K",
+   "source": "review"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.411328125,
+    0.14375,
+    0.4140625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "L",
+   "source": "review"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.4421875,
+    0.14375,
+    0.447265625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "M",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.14375,
+    0.478515625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "N",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.50625,
+    0.14375,
+    0.510546875,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "O",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.539453125,
+    0.14375,
+    0.542578125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "P",
+   "source": "review"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.5703125,
+    0.14375,
+    0.574609375,
+    0.1527777777777778
+   ],
+   "interactable": false,
+   "text": "Q",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.603515625,
+    0.14375,
+    0.606640625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "R",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "text",
+   "bbox": [
+    0.63515625,
+    0.14375,
+    0.63828125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "S",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.6671875,
+    0.14375,
+    0.670703125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "T",
+   "source": "review"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.69921875,
+    0.14375,
+    0.702734375,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "U",
+   "source": "review"
+  },
+  {
+   "id": 147,
+   "type": "text",
+   "bbox": [
+    0.730859375,
+    0.14375,
+    0.734765625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "V",
+   "source": "review"
+  },
+  {
+   "id": 148,
+   "type": "text",
+   "bbox": [
+    0.762109375,
+    0.14375,
+    0.767578125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "W",
+   "source": "review"
+  },
+  {
+   "id": 149,
+   "type": "text",
+   "bbox": [
+    0.7953125,
+    0.14375,
+    0.798828125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "X",
+   "source": "review"
+  },
+  {
+   "id": 150,
+   "type": "text",
+   "bbox": [
+    0.82734375,
+    0.14375,
+    0.830859375,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "Y",
+   "source": "review"
+  },
+  {
+   "id": 151,
+   "type": "text",
+   "bbox": [
+    0.859375,
+    0.14375,
+    0.862890625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "Z",
+   "source": "review"
+  },
+  {
+   "id": 152,
+   "type": "text",
+   "bbox": [
+    0.8890625,
+    0.14375,
+    0.896875,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "AA",
+   "source": "review"
+  },
+  {
+   "id": 153,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.4875,
+    0.0390625,
+    0.49444444444444446
+   ],
+   "interactable": false,
+   "text": "29",
+   "source": "review"
+  },
+  {
+   "id": 154,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.49930555555555556,
+    0.0390625,
+    0.50625
+   ],
+   "interactable": false,
+   "text": "30",
+   "source": "review"
+  },
+  {
+   "id": 155,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5111111111111111,
+    0.03828125,
+    0.5180555555555556
+   ],
+   "interactable": false,
+   "text": "31",
+   "source": "review"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5229166666666667,
+    0.0390625,
+    0.5298611111111111
+   ],
+   "interactable": false,
+   "text": "32",
+   "source": "review"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5347222222222222,
+    0.0390625,
+    0.5416666666666666
+   ],
+   "interactable": false,
+   "text": "33",
+   "source": "review"
+  },
+  {
+   "id": 158,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5465277777777777,
+    0.0390625,
+    0.5534722222222223
+   ],
+   "interactable": false,
+   "text": "34",
+   "source": "review"
+  },
+  {
+   "id": 159,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5583333333333333,
+    0.0390625,
+    0.5652777777777778
+   ],
+   "interactable": false,
+   "text": "35",
+   "source": "review"
+  },
+  {
+   "id": 160,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5701388888888889,
+    0.0390625,
+    0.5770833333333333
+   ],
+   "interactable": false,
+   "text": "36",
+   "source": "review"
+  },
+  {
+   "id": 161,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5819444444444445,
+    0.0390625,
+    0.5888888888888889
+   ],
+   "interactable": false,
+   "text": "37",
+   "source": "review"
+  },
+  {
+   "id": 162,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.59375,
+    0.0390625,
+    0.6006944444444444
+   ],
+   "interactable": false,
+   "text": "38",
+   "source": "review"
+  },
+  {
+   "id": 163,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6055555555555555,
+    0.0390625,
+    0.6125
+   ],
+   "interactable": false,
+   "text": "39",
+   "source": "review"
+  },
+  {
+   "id": 164,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6173611111111111,
+    0.0390625,
+    0.6243055555555556
+   ],
+   "interactable": false,
+   "text": "40",
+   "source": "review"
+  },
+  {
+   "id": 165,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6291666666666667,
+    0.03828125,
+    0.6361111111111111
+   ],
+   "interactable": false,
+   "text": "41",
+   "source": "review"
+  },
+  {
+   "id": 166,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6409722222222223,
+    0.0390625,
+    0.6479166666666667
+   ],
+   "interactable": false,
+   "text": "42",
+   "source": "review"
+  },
+  {
+   "id": 167,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6527777777777778,
+    0.0390625,
+    0.6597222222222222
+   ],
+   "interactable": false,
+   "text": "43",
+   "source": "review"
+  },
+  {
+   "id": 168,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6645833333333333,
+    0.0390625,
+    0.6715277777777777
+   ],
+   "interactable": false,
+   "text": "44",
+   "source": "review"
+  },
+  {
+   "id": 169,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6763888888888889,
+    0.0390625,
+    0.6833333333333333
+   ],
+   "interactable": false,
+   "text": "45",
+   "source": "review"
+  },
+  {
+   "id": 170,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6881944444444444,
+    0.0390625,
+    0.6951388888888889
+   ],
+   "interactable": false,
+   "text": "46",
+   "source": "review"
+  },
+  {
+   "id": 171,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.7,
+    0.0390625,
+    0.7069444444444445
+   ],
+   "interactable": false,
+   "text": "47",
+   "source": "review"
+  },
+  {
+   "id": 172,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.7118055555555556,
+    0.0390625,
+    0.71875
+   ],
+   "interactable": false,
+   "text": "48",
+   "source": "review"
+  },
+  {
+   "id": 173,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.7236111111111111,
+    0.0390625,
+    0.7305555555555555
+   ],
+   "interactable": false,
+   "text": "49",
+   "source": "review"
+  },
+  {
+   "id": 174,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7354166666666667,
+    0.0390625,
+    0.7423611111111111
+   ],
+   "interactable": false,
+   "text": "50",
+   "source": "review"
+  },
+  {
+   "id": 175,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7472222222222222,
+    0.03828125,
+    0.7541666666666667
+   ],
+   "interactable": false,
+   "text": "51",
+   "source": "review"
+  },
+  {
+   "id": 176,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7590277777777777,
+    0.0390625,
+    0.7659722222222223
+   ],
+   "interactable": false,
+   "text": "52",
+   "source": "review"
+  },
+  {
+   "id": 177,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7708333333333334,
+    0.0390625,
+    0.7777777777777778
+   ],
+   "interactable": false,
+   "text": "53",
+   "source": "review"
+  },
+  {
+   "id": 178,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7826388888888889,
+    0.0390625,
+    0.7895833333333333
+   ],
+   "interactable": false,
+   "text": "54",
+   "source": "review"
+  },
+  {
+   "id": 179,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7944444444444444,
+    0.0390625,
+    0.8013888888888889
+   ],
+   "interactable": false,
+   "text": "55",
+   "source": "review"
+  },
+  {
+   "id": 180,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.80625,
+    0.0390625,
+    0.8131944444444444
+   ],
+   "interactable": false,
+   "text": "56",
+   "source": "review"
+  },
+  {
+   "id": 181,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.8180555555555555,
+    0.0390625,
+    0.825
+   ],
+   "interactable": false,
+   "text": "57",
+   "source": "review"
+  },
+  {
+   "id": 182,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.8298611111111112,
+    0.0390625,
+    0.8368055555555556
+   ],
+   "interactable": false,
+   "text": "58",
+   "source": "review"
+  },
+  {
+   "id": 183,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.8416666666666667,
+    0.0390625,
+    0.8486111111111111
+   ],
+   "interactable": false,
+   "text": "59",
+   "source": "review"
+  },
+  {
+   "id": 184,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.8534722222222222,
+    0.0390625,
+    0.8604166666666667
+   ],
+   "interactable": false,
+   "text": "60",
+   "source": "review"
+  },
+  {
+   "id": 185,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.8652777777777778,
+    0.03828125,
+    0.8722222222222222
+   ],
+   "interactable": false,
+   "text": "61",
+   "source": "review"
+  },
+  {
+   "id": 186,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.8770833333333333,
+    0.0390625,
+    0.8840277777777777
+   ],
+   "interactable": false,
+   "text": "62",
+   "source": "review"
+  },
+  {
+   "id": 187,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.8888888888888888,
+    0.0390625,
+    0.8958333333333334
+   ],
+   "interactable": false,
+   "text": "63",
+   "source": "review"
+  },
+  {
+   "id": 188,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.9006944444444445,
+    0.0390625,
+    0.9076388888888889
+   ],
+   "interactable": false,
+   "text": "64",
+   "source": "review"
+  },
+  {
+   "id": 189,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.9125,
+    0.0390625,
+    0.9194444444444444
+   ],
+   "interactable": false,
+   "text": "65",
+   "source": "review"
+  },
+  {
+   "id": 190,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.9243055555555556,
+    0.0390625,
+    0.93125
+   ],
+   "interactable": false,
+   "text": "66",
+   "source": "review"
+  },
+  {
+   "id": 191,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.9361111111111111,
+    0.0390625,
+    0.9430555555555555
+   ],
+   "interactable": false,
+   "text": "67",
+   "source": "review"
+  },
+  {
+   "id": 192,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.9479166666666666,
+    0.0390625,
+    0.9548611111111112
+   ],
+   "interactable": false,
+   "text": "68",
    "source": "review"
   }
  ]

@@ -13,6 +13,37 @@
    "deleted": 0,
    "retexted": 0,
    "added": 0
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 10,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 0,
+   "reboxed": 0,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -27,6 +58,7 @@
     0.08947
    ],
    "interactable": true,
+   "caption": "Glitch Blog",
    "source": "dom:a"
   },
   {
@@ -52,7 +84,7 @@
     0.07668
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:a"
   },
   {
@@ -267,55 +299,6 @@
   },
   {
    "id": 20,
-   "type": "image",
-   "bbox": [
-    0.23333,
-    0.9191,
-    0.40417,
-    1
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 21,
-   "type": "image",
-   "bbox": [
-    0.41458,
-    0.9191,
-    0.58542,
-    1
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 22,
-   "type": "image",
-   "bbox": [
-    0.59583,
-    0.9191,
-    0.76667,
-    1
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 23,
-   "type": "text",
-   "bbox": [
-    0.23333,
-    0.13391,
-    0.29218,
-    0.15243
-   ],
-   "interactable": false,
-   "text": "Glitch Updates",
-   "source": "dom:text"
-  },
-  {
-   "id": 24,
    "type": "text",
    "bbox": [
     0.24375,
@@ -328,7 +311,7 @@
    "source": "dom:text"
   },
   {
-   "id": 25,
+   "id": 21,
    "type": "text",
    "bbox": [
     0.24375,
@@ -341,7 +324,7 @@
    "source": "dom:text"
   },
   {
-   "id": 26,
+   "id": 22,
    "type": "text",
    "bbox": [
     0.24375,
@@ -354,7 +337,7 @@
    "source": "dom:text"
   },
   {
-   "id": 27,
+   "id": 23,
    "type": "text",
    "bbox": [
     0.24375,
@@ -367,7 +350,7 @@
    "source": "dom:text"
   },
   {
-   "id": 28,
+   "id": 24,
    "type": "text",
    "bbox": [
     0.24375,
@@ -380,33 +363,7 @@
    "source": "dom:text"
   },
   {
-   "id": 29,
-   "type": "text",
-   "bbox": [
-    0.3026,
-    0.13391,
-    0.36431,
-    0.15243
-   ],
-   "interactable": false,
-   "text": "Tips & Tutorials",
-   "source": "dom:text"
-  },
-  {
-   "id": 30,
-   "type": "text",
-   "bbox": [
-    0.37472,
-    0.13391,
-    0.43188,
-    0.15243
-   ],
-   "interactable": false,
-   "text": "Apps We Love",
-   "source": "dom:text"
-  },
-  {
-   "id": 31,
+   "id": 25,
    "type": "text",
    "bbox": [
     0.425,
@@ -419,7 +376,7 @@
    "source": "dom:text"
   },
   {
-   "id": 32,
+   "id": 26,
    "type": "text",
    "bbox": [
     0.425,
@@ -432,7 +389,7 @@
    "source": "dom:text"
   },
   {
-   "id": 33,
+   "id": 27,
    "type": "text",
    "bbox": [
     0.425,
@@ -445,46 +402,7 @@
    "source": "dom:text"
   },
   {
-   "id": 34,
-   "type": "text",
-   "bbox": [
-    0.4423,
-    0.13391,
-    0.51626,
-    0.15243
-   ],
-   "interactable": false,
-   "text": "Creator Interviews",
-   "source": "dom:text"
-  },
-  {
-   "id": 35,
-   "type": "text",
-   "bbox": [
-    0.52668,
-    0.13391,
-    0.58463,
-    0.15243
-   ],
-   "interactable": false,
-   "text": "Industry News",
-   "source": "dom:text"
-  },
-  {
-   "id": 36,
-   "type": "text",
-   "bbox": [
-    0.59504,
-    0.13391,
-    0.65793,
-    0.15243
-   ],
-   "interactable": false,
-   "text": "Internet Culture",
-   "source": "dom:text"
-  },
-  {
-   "id": 37,
+   "id": 28,
    "type": "text",
    "bbox": [
     0.60625,
@@ -497,7 +415,7 @@
    "source": "dom:text"
   },
   {
-   "id": 38,
+   "id": 29,
    "type": "text",
    "bbox": [
     0.60625,
@@ -510,7 +428,7 @@
    "source": "dom:text"
   },
   {
-   "id": 39,
+   "id": 30,
    "type": "text",
    "bbox": [
     0.60625,
@@ -523,20 +441,7 @@
    "source": "dom:text"
   },
   {
-   "id": 40,
-   "type": "text",
-   "bbox": [
-    0.6678,
-    0.05723,
-    0.71505,
-    0.07668
-   ],
-   "interactable": false,
-   "text": "Glitch.com",
-   "source": "dom:text"
-  },
-  {
-   "id": 41,
+   "id": 31,
    "type": "text",
    "bbox": [
     0.72546,
@@ -547,6 +452,32 @@
    "interactable": false,
    "text": "Search",
    "source": "dom:text"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.25625,
+    0.044444444444444446,
+    0.38958333333333334,
+    0.08981481481481482
+   ],
+   "interactable": false,
+   "text": "GlitchBlog",
+   "source": "review"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.3385416666666667,
+    0.9398148148148148,
+    0.38385416666666666,
+    0.9546296296296296
+   ],
+   "interactable": false,
+   "text": "Welcome to my room!",
+   "source": "review"
   }
  ]
 }

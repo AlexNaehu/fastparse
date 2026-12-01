@@ -13,6 +13,33 @@
    "deleted": 2,
    "retexted": 1,
    "added": 2
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 8,
+   "retexted": 0,
+   "to_caption": 73,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 8,
+   "added": 3
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 3,
+   "reboxed": 1,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -27,7 +54,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "index",
+   "caption": "index",
    "source": "dom:a"
   },
   {
@@ -40,7 +67,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "modules",
+   "caption": "modules",
    "source": "dom:a"
   },
   {
@@ -53,7 +80,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "next",
+   "caption": "next",
    "source": "dom:a"
   },
   {
@@ -66,7 +93,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "previous",
+   "caption": "previous",
    "source": "dom:a"
   },
   {
@@ -79,12 +106,12 @@
     0.04153
    ],
    "interactable": true,
-   "text": "Python",
+   "caption": "Python",
    "source": "dom:a"
   },
   {
    "id": 5,
-   "type": "button",
+   "type": "input",
    "bbox": [
     0.0762,
     0.02264,
@@ -97,7 +124,7 @@
   },
   {
    "id": 6,
-   "type": "button",
+   "type": "input",
    "bbox": [
     0.26787,
     0.02264,
@@ -118,7 +145,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "3.15.2 documentation",
+   "caption": "3.15.2 documentation",
    "source": "dom:a"
   },
   {
@@ -131,7 +158,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "Python built-ins reference",
+   "caption": "Python built-ins reference",
    "source": "dom:a"
   },
   {
@@ -144,7 +171,7 @@
     0.04153
    ],
    "interactable": true,
-   "text": "Built-in functions",
+   "caption": "Built-in functions",
    "source": "dom:a"
   },
   {
@@ -175,7 +202,7 @@
   },
   {
    "id": 12,
-   "type": "button",
+   "type": "input",
    "bbox": [
     0.94762,
     0.05597,
@@ -196,7 +223,7 @@
     0.35465
    ],
    "interactable": true,
-   "text": "abs()",
+   "caption": "abs()",
    "source": "dom:a"
   },
   {
@@ -209,7 +236,7 @@
     0.37576
    ],
    "interactable": true,
-   "text": "aiter()",
+   "caption": "aiter()",
    "source": "dom:a"
   },
   {
@@ -222,7 +249,7 @@
     0.39687
    ],
    "interactable": true,
-   "text": "all()",
+   "caption": "all()",
    "source": "dom:a"
   },
   {
@@ -235,7 +262,7 @@
     0.41799
    ],
    "interactable": true,
-   "text": "anext()",
+   "caption": "anext()",
    "source": "dom:a"
   },
   {
@@ -248,7 +275,7 @@
     0.4391
    ],
    "interactable": true,
-   "text": "any()",
+   "caption": "any()",
    "source": "dom:a"
   },
   {
@@ -261,7 +288,7 @@
     0.46021
    ],
    "interactable": true,
-   "text": "ascii()",
+   "caption": "ascii()",
    "source": "dom:a"
   },
   {
@@ -274,7 +301,7 @@
     0.52132
    ],
    "interactable": true,
-   "text": "bin()",
+   "caption": "bin()",
    "source": "dom:a"
   },
   {
@@ -287,7 +314,7 @@
     0.54243
    ],
    "interactable": true,
-   "text": "bool()",
+   "caption": "bool()",
    "source": "dom:a"
   },
   {
@@ -300,7 +327,7 @@
     0.56354
    ],
    "interactable": true,
-   "text": "breakpoint()",
+   "caption": "breakpoint()",
    "source": "dom:a"
   },
   {
@@ -313,7 +340,7 @@
     0.58465
    ],
    "interactable": true,
-   "text": "bytearray()",
+   "caption": "bytearray()",
    "source": "dom:a"
   },
   {
@@ -326,7 +353,7 @@
     0.60576
    ],
    "interactable": true,
-   "text": "bytes()",
+   "caption": "bytes()",
    "source": "dom:a"
   },
   {
@@ -339,7 +366,7 @@
     0.66687
    ],
    "interactable": true,
-   "text": "callable()",
+   "caption": "callable()",
    "source": "dom:a"
   },
   {
@@ -352,7 +379,7 @@
     0.68799
    ],
    "interactable": true,
-   "text": "chr()",
+   "caption": "chr()",
    "source": "dom:a"
   },
   {
@@ -365,7 +392,7 @@
     0.7091
    ],
    "interactable": true,
-   "text": "classmethod()",
+   "caption": "classmethod()",
    "source": "dom:a"
   },
   {
@@ -378,7 +405,7 @@
     0.73021
    ],
    "interactable": true,
-   "text": "compile()",
+   "caption": "compile()",
    "source": "dom:a"
   },
   {
@@ -391,7 +418,7 @@
     0.75132
    ],
    "interactable": true,
-   "text": "complex()",
+   "caption": "complex()",
    "source": "dom:a"
   },
   {
@@ -404,7 +431,7 @@
     0.81243
    ],
    "interactable": true,
-   "text": "delattr()",
+   "caption": "delattr()",
    "source": "dom:a"
   },
   {
@@ -417,7 +444,7 @@
     0.83354
    ],
    "interactable": true,
-   "text": "dict()",
+   "caption": "dict()",
    "source": "dom:a"
   },
   {
@@ -430,7 +457,7 @@
     0.85465
    ],
    "interactable": true,
-   "text": "dir()",
+   "caption": "dir()",
    "source": "dom:a"
   },
   {
@@ -443,7 +470,7 @@
     0.87576
    ],
    "interactable": true,
-   "text": "divmod()",
+   "caption": "divmod()",
    "source": "dom:a"
   },
   {
@@ -456,7 +483,7 @@
     0.35465
    ],
    "interactable": true,
-   "text": "enumerate()",
+   "caption": "enumerate()",
    "source": "dom:a"
   },
   {
@@ -469,7 +496,7 @@
     0.37576
    ],
    "interactable": true,
-   "text": "eval()",
+   "caption": "eval()",
    "source": "dom:a"
   },
   {
@@ -482,7 +509,7 @@
     0.39687
    ],
    "interactable": true,
-   "text": "exec()",
+   "caption": "exec()",
    "source": "dom:a"
   },
   {
@@ -495,7 +522,7 @@
     0.45799
    ],
    "interactable": true,
-   "text": "filter()",
+   "caption": "filter()",
    "source": "dom:a"
   },
   {
@@ -508,7 +535,7 @@
     0.4791
    ],
    "interactable": true,
-   "text": "float()",
+   "caption": "float()",
    "source": "dom:a"
   },
   {
@@ -521,7 +548,7 @@
     0.50021
    ],
    "interactable": true,
-   "text": "format()",
+   "caption": "format()",
    "source": "dom:a"
   },
   {
@@ -534,7 +561,7 @@
     0.52132
    ],
    "interactable": true,
-   "text": "frozendict()",
+   "caption": "frozendict()",
    "source": "dom:a"
   },
   {
@@ -547,7 +574,7 @@
     0.54243
    ],
    "interactable": true,
-   "text": "frozenset()",
+   "caption": "frozenset()",
    "source": "dom:a"
   },
   {
@@ -560,7 +587,7 @@
     0.60354
    ],
    "interactable": true,
-   "text": "getattr()",
+   "caption": "getattr()",
    "source": "dom:a"
   },
   {
@@ -573,7 +600,7 @@
     0.62465
    ],
    "interactable": true,
-   "text": "globals()",
+   "caption": "globals()",
    "source": "dom:a"
   },
   {
@@ -586,7 +613,7 @@
     0.68576
    ],
    "interactable": true,
-   "text": "hasattr()",
+   "caption": "hasattr()",
    "source": "dom:a"
   },
   {
@@ -599,7 +626,7 @@
     0.70688
    ],
    "interactable": true,
-   "text": "hash()",
+   "caption": "hash()",
    "source": "dom:a"
   },
   {
@@ -612,7 +639,7 @@
     0.72799
    ],
    "interactable": true,
-   "text": "help()",
+   "caption": "help()",
    "source": "dom:a"
   },
   {
@@ -625,7 +652,7 @@
     0.7491
    ],
    "interactable": true,
-   "text": "hex()",
+   "caption": "hex()",
    "source": "dom:a"
   },
   {
@@ -638,7 +665,7 @@
     0.81021
    ],
    "interactable": true,
-   "text": "id()",
+   "caption": "id()",
    "source": "dom:a"
   },
   {
@@ -651,7 +678,7 @@
     0.83132
    ],
    "interactable": true,
-   "text": "input()",
+   "caption": "input()",
    "source": "dom:a"
   },
   {
@@ -664,7 +691,7 @@
     0.85243
    ],
    "interactable": true,
-   "text": "int()",
+   "caption": "int()",
    "source": "dom:a"
   },
   {
@@ -677,7 +704,7 @@
     0.87354
    ],
    "interactable": true,
-   "text": "isinstance()",
+   "caption": "isinstance()",
    "source": "dom:a"
   },
   {
@@ -690,7 +717,7 @@
     0.89465
    ],
    "interactable": true,
-   "text": "issubclass()",
+   "caption": "issubclass()",
    "source": "dom:a"
   },
   {
@@ -703,7 +730,7 @@
     0.91576
    ],
    "interactable": true,
-   "text": "iter()",
+   "caption": "iter()",
    "source": "dom:a"
   },
   {
@@ -716,7 +743,7 @@
     0.35743
    ],
    "interactable": true,
-   "text": "len()",
+   "caption": "len()",
    "source": "dom:a"
   },
   {
@@ -729,7 +756,7 @@
     0.37854
    ],
    "interactable": true,
-   "text": "list()",
+   "caption": "list()",
    "source": "dom:a"
   },
   {
@@ -742,7 +769,7 @@
     0.39965
    ],
    "interactable": true,
-   "text": "locals()",
+   "caption": "locals()",
    "source": "dom:a"
   },
   {
@@ -755,7 +782,7 @@
     0.46076
    ],
    "interactable": true,
-   "text": "map()",
+   "caption": "map()",
    "source": "dom:a"
   },
   {
@@ -768,7 +795,7 @@
     0.48187
    ],
    "interactable": true,
-   "text": "max()",
+   "caption": "max()",
    "source": "dom:a"
   },
   {
@@ -781,7 +808,7 @@
     0.50299
    ],
    "interactable": true,
-   "text": "memoryview()",
+   "caption": "memoryview()",
    "source": "dom:a"
   },
   {
@@ -794,7 +821,7 @@
     0.5241
    ],
    "interactable": true,
-   "text": "min()",
+   "caption": "min()",
    "source": "dom:a"
   },
   {
@@ -807,7 +834,7 @@
     0.58521
    ],
    "interactable": true,
-   "text": "next()",
+   "caption": "next()",
    "source": "dom:a"
   },
   {
@@ -820,7 +847,7 @@
     0.64632
    ],
    "interactable": true,
-   "text": "object()",
+   "caption": "object()",
    "source": "dom:a"
   },
   {
@@ -833,7 +860,7 @@
     0.66743
    ],
    "interactable": true,
-   "text": "oct()",
+   "caption": "oct()",
    "source": "dom:a"
   },
   {
@@ -846,7 +873,7 @@
     0.68854
    ],
    "interactable": true,
-   "text": "open()",
+   "caption": "open()",
    "source": "dom:a"
   },
   {
@@ -859,7 +886,7 @@
     0.70965
    ],
    "interactable": true,
-   "text": "ord()",
+   "caption": "ord()",
    "source": "dom:a"
   },
   {
@@ -872,7 +899,7 @@
     0.77076
    ],
    "interactable": true,
-   "text": "pow()",
+   "caption": "pow()",
    "source": "dom:a"
   },
   {
@@ -885,7 +912,7 @@
     0.79187
    ],
    "interactable": true,
-   "text": "print()",
+   "caption": "print()",
    "source": "dom:a"
   },
   {
@@ -898,7 +925,7 @@
     0.81299
    ],
    "interactable": true,
-   "text": "property()",
+   "caption": "property()",
    "source": "dom:a"
   },
   {
@@ -911,7 +938,7 @@
     0.35576
    ],
    "interactable": true,
-   "text": "range()",
+   "caption": "range()",
    "source": "dom:a"
   },
   {
@@ -924,7 +951,7 @@
     0.37688
    ],
    "interactable": true,
-   "text": "repr()",
+   "caption": "repr()",
    "source": "dom:a"
   },
   {
@@ -937,7 +964,7 @@
     0.39799
    ],
    "interactable": true,
-   "text": "reversed()",
+   "caption": "reversed()",
    "source": "dom:a"
   },
   {
@@ -950,7 +977,7 @@
     0.4191
    ],
    "interactable": true,
-   "text": "round()",
+   "caption": "round()",
    "source": "dom:a"
   },
   {
@@ -963,7 +990,7 @@
     0.48021
    ],
    "interactable": true,
-   "text": "set()",
+   "caption": "set()",
    "source": "dom:a"
   },
   {
@@ -976,7 +1003,7 @@
     0.50132
    ],
    "interactable": true,
-   "text": "setattr()",
+   "caption": "setattr()",
    "source": "dom:a"
   },
   {
@@ -989,7 +1016,7 @@
     0.52243
    ],
    "interactable": true,
-   "text": "sentinel()",
+   "caption": "sentinel()",
    "source": "dom:a"
   },
   {
@@ -1002,7 +1029,7 @@
     0.54354
    ],
    "interactable": true,
-   "text": "slice()",
+   "caption": "slice()",
    "source": "dom:a"
   },
   {
@@ -1015,7 +1042,7 @@
     0.56465
    ],
    "interactable": true,
-   "text": "sorted()",
+   "caption": "sorted()",
    "source": "dom:a"
   },
   {
@@ -1028,7 +1055,7 @@
     0.58576
    ],
    "interactable": true,
-   "text": "staticmethod()",
+   "caption": "staticmethod()",
    "source": "dom:a"
   },
   {
@@ -1041,7 +1068,7 @@
     0.60688
    ],
    "interactable": true,
-   "text": "str()",
+   "caption": "str()",
    "source": "dom:a"
   },
   {
@@ -1054,7 +1081,7 @@
     0.62799
    ],
    "interactable": true,
-   "text": "sum()",
+   "caption": "sum()",
    "source": "dom:a"
   },
   {
@@ -1067,7 +1094,7 @@
     0.6491
    ],
    "interactable": true,
-   "text": "super()",
+   "caption": "super()",
    "source": "dom:a"
   },
   {
@@ -1080,7 +1107,7 @@
     0.71021
    ],
    "interactable": true,
-   "text": "tuple()",
+   "caption": "tuple()",
    "source": "dom:a"
   },
   {
@@ -1093,7 +1120,7 @@
     0.73132
    ],
    "interactable": true,
-   "text": "type()",
+   "caption": "type()",
    "source": "dom:a"
   },
   {
@@ -1106,7 +1133,7 @@
     0.79243
    ],
    "interactable": true,
-   "text": "vars()",
+   "caption": "vars()",
    "source": "dom:a"
   },
   {
@@ -1119,7 +1146,7 @@
     0.85354
    ],
    "interactable": true,
-   "text": "zip()",
+   "caption": "zip()",
    "source": "dom:a"
   },
   {
@@ -1132,7 +1159,7 @@
     0.91465
    ],
    "interactable": true,
-   "text": "__import__()",
+   "caption": "__import__()",
    "source": "dom:a"
   },
   {
@@ -1256,84 +1283,6 @@
    "id": 95,
    "type": "text",
    "bbox": [
-    0.025,
-    0.17571,
-    0.102,
-    0.19349
-   ],
-   "interactable": false,
-   "text": "Built-in Constants",
-   "source": "dom:text"
-  },
-  {
-   "id": 96,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.24865,
-    0.10527,
-    0.26642
-   ],
-   "interactable": false,
-   "text": "Built-in Exceptions",
-   "source": "dom:text"
-  },
-  {
-   "id": 97,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.32937,
-    0.08051,
-    0.34715
-   ],
-   "interactable": false,
-   "text": "Report a bug",
-   "source": "dom:text"
-  },
-  {
-   "id": 98,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.34863,
-    0.10165,
-    0.36641
-   ],
-   "interactable": false,
-   "text": "Improve this page",
-   "source": "dom:text"
-  },
-  {
-   "id": 99,
-   "type": "text",
-   "bbox": [
-    0.025,
-    0.36788,
-    0.08022,
-    0.38566
-   ],
-   "interactable": false,
-   "text": "Show source",
-   "source": "dom:text"
-  },
-  {
-   "id": 100,
-   "type": "text",
-   "bbox": [
-    0.03186,
-    0.02264,
-    0.07351,
-    0.04153
-   ],
-   "interactable": false,
-   "text": "Python \u00bb",
-   "source": "dom:text"
-  },
-  {
-   "id": 101,
-   "type": "text",
-   "bbox": [
     0.26749,
     0.12158,
     0.43031,
@@ -1344,20 +1293,20 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 96,
    "type": "text",
    "bbox": [
-    0.26749,
-    0.19557,
-    0.81573,
-    0.21557
+    0.2677083333333333,
+    0.19833333333333333,
+    0.8204861111111111,
+    0.21555555555555556
    ],
    "interactable": false,
    "text": "The Python interpreter has a number of functions and types built into it that are always available. They are list-",
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.26749,
@@ -1370,7 +1319,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.28832,
@@ -1383,20 +1332,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
-   "type": "text",
-   "bbox": [
-    0.3289,
-    0.02264,
-    0.64923,
-    0.04153
-   ],
-   "interactable": false,
-   "text": "3.15.2 documentation \u00bb Python built-ins reference \u00bb Built-in functions",
-   "source": "dom:text"
-  },
-  {
-   "id": 106,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.36016,
@@ -1409,7 +1345,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.36016,
@@ -1422,7 +1358,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.36016,
@@ -1435,7 +1371,7 @@
    "source": "dom:text"
   },
   {
-   "id": 109,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.36016,
@@ -1448,7 +1384,7 @@
    "source": "dom:text"
   },
   {
-   "id": 110,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.36016,
@@ -1461,7 +1397,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1474,7 +1410,7 @@
    "source": "dom:text"
   },
   {
-   "id": 112,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1487,7 +1423,7 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1500,7 +1436,7 @@
    "source": "dom:text"
   },
   {
-   "id": 114,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1513,7 +1449,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1526,7 +1462,7 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1539,7 +1475,7 @@
    "source": "dom:text"
   },
   {
-   "id": 117,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1552,7 +1488,7 @@
    "source": "dom:text"
   },
   {
-   "id": 118,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1565,7 +1501,7 @@
    "source": "dom:text"
   },
   {
-   "id": 119,
+   "id": 112,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1578,7 +1514,7 @@
    "source": "dom:text"
   },
   {
-   "id": 120,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1591,7 +1527,7 @@
    "source": "dom:text"
   },
   {
-   "id": 121,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1604,7 +1540,7 @@
    "source": "dom:text"
   },
   {
-   "id": 122,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1617,7 +1553,7 @@
    "source": "dom:text"
   },
   {
-   "id": 123,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1630,7 +1566,7 @@
    "source": "dom:text"
   },
   {
-   "id": 124,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1643,7 +1579,7 @@
    "source": "dom:text"
   },
   {
-   "id": 125,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1656,7 +1592,7 @@
    "source": "dom:text"
   },
   {
-   "id": 126,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1669,7 +1605,7 @@
    "source": "dom:text"
   },
   {
-   "id": 127,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1682,7 +1618,7 @@
    "source": "dom:text"
   },
   {
-   "id": 128,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1695,7 +1631,7 @@
    "source": "dom:text"
   },
   {
-   "id": 129,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1708,7 +1644,7 @@
    "source": "dom:text"
   },
   {
-   "id": 130,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.36085,
@@ -1721,7 +1657,7 @@
    "source": "dom:text"
   },
   {
-   "id": 131,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.45727,
@@ -1734,7 +1670,7 @@
    "source": "dom:text"
   },
   {
-   "id": 132,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.45727,
@@ -1747,7 +1683,7 @@
    "source": "dom:text"
   },
   {
-   "id": 133,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.45727,
@@ -1760,7 +1696,7 @@
    "source": "dom:text"
   },
   {
-   "id": 134,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.45727,
@@ -1773,7 +1709,7 @@
    "source": "dom:text"
   },
   {
-   "id": 135,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.45727,
@@ -1786,7 +1722,7 @@
    "source": "dom:text"
   },
   {
-   "id": 136,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1799,7 +1735,7 @@
    "source": "dom:text"
   },
   {
-   "id": 137,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1812,7 +1748,7 @@
    "source": "dom:text"
   },
   {
-   "id": 138,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1825,7 +1761,7 @@
    "source": "dom:text"
   },
   {
-   "id": 139,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1838,7 +1774,7 @@
    "source": "dom:text"
   },
   {
-   "id": 140,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1851,7 +1787,7 @@
    "source": "dom:text"
   },
   {
-   "id": 141,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1864,7 +1800,7 @@
    "source": "dom:text"
   },
   {
-   "id": 142,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1877,7 +1813,7 @@
    "source": "dom:text"
   },
   {
-   "id": 143,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1890,7 +1826,7 @@
    "source": "dom:text"
   },
   {
-   "id": 144,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1903,7 +1839,7 @@
    "source": "dom:text"
   },
   {
-   "id": 145,
+   "id": 138,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1916,7 +1852,7 @@
    "source": "dom:text"
   },
   {
-   "id": 146,
+   "id": 139,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1929,7 +1865,7 @@
    "source": "dom:text"
   },
   {
-   "id": 147,
+   "id": 140,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1942,7 +1878,7 @@
    "source": "dom:text"
   },
   {
-   "id": 148,
+   "id": 141,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1955,7 +1891,7 @@
    "source": "dom:text"
   },
   {
-   "id": 149,
+   "id": 142,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1968,7 +1904,7 @@
    "source": "dom:text"
   },
   {
-   "id": 150,
+   "id": 143,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1981,7 +1917,7 @@
    "source": "dom:text"
   },
   {
-   "id": 151,
+   "id": 144,
    "type": "text",
    "bbox": [
     0.45796,
@@ -1994,7 +1930,7 @@
    "source": "dom:text"
   },
   {
-   "id": 152,
+   "id": 145,
    "type": "text",
    "bbox": [
     0.45796,
@@ -2007,7 +1943,7 @@
    "source": "dom:text"
   },
   {
-   "id": 153,
+   "id": 146,
    "type": "text",
    "bbox": [
     0.45796,
@@ -2020,7 +1956,7 @@
    "source": "dom:text"
   },
   {
-   "id": 154,
+   "id": 147,
    "type": "text",
    "bbox": [
     0.45796,
@@ -2033,7 +1969,7 @@
    "source": "dom:text"
   },
   {
-   "id": 155,
+   "id": 148,
    "type": "text",
    "bbox": [
     0.45796,
@@ -2046,7 +1982,7 @@
    "source": "dom:text"
   },
   {
-   "id": 156,
+   "id": 149,
    "type": "text",
    "bbox": [
     0.54794,
@@ -2059,7 +1995,7 @@
    "source": "dom:text"
   },
   {
-   "id": 157,
+   "id": 150,
    "type": "text",
    "bbox": [
     0.54794,
@@ -2072,7 +2008,7 @@
    "source": "dom:text"
   },
   {
-   "id": 158,
+   "id": 151,
    "type": "text",
    "bbox": [
     0.54794,
@@ -2085,7 +2021,7 @@
    "source": "dom:text"
   },
   {
-   "id": 159,
+   "id": 152,
    "type": "text",
    "bbox": [
     0.54794,
@@ -2098,7 +2034,7 @@
    "source": "dom:text"
   },
   {
-   "id": 160,
+   "id": 153,
    "type": "text",
    "bbox": [
     0.54794,
@@ -2111,7 +2047,7 @@
    "source": "dom:text"
   },
   {
-   "id": 161,
+   "id": 154,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2124,7 +2060,7 @@
    "source": "dom:text"
   },
   {
-   "id": 162,
+   "id": 155,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2137,7 +2073,7 @@
    "source": "dom:text"
   },
   {
-   "id": 163,
+   "id": 156,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2150,7 +2086,7 @@
    "source": "dom:text"
   },
   {
-   "id": 164,
+   "id": 157,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2163,7 +2099,7 @@
    "source": "dom:text"
   },
   {
-   "id": 165,
+   "id": 158,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2176,7 +2112,7 @@
    "source": "dom:text"
   },
   {
-   "id": 166,
+   "id": 159,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2189,7 +2125,7 @@
    "source": "dom:text"
   },
   {
-   "id": 167,
+   "id": 160,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2202,7 +2138,7 @@
    "source": "dom:text"
   },
   {
-   "id": 168,
+   "id": 161,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2215,7 +2151,7 @@
    "source": "dom:text"
   },
   {
-   "id": 169,
+   "id": 162,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2228,7 +2164,7 @@
    "source": "dom:text"
   },
   {
-   "id": 170,
+   "id": 163,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2241,7 +2177,7 @@
    "source": "dom:text"
   },
   {
-   "id": 171,
+   "id": 164,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2254,7 +2190,7 @@
    "source": "dom:text"
   },
   {
-   "id": 172,
+   "id": 165,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2267,7 +2203,7 @@
    "source": "dom:text"
   },
   {
-   "id": 173,
+   "id": 166,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2280,7 +2216,7 @@
    "source": "dom:text"
   },
   {
-   "id": 174,
+   "id": 167,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2293,7 +2229,7 @@
    "source": "dom:text"
   },
   {
-   "id": 175,
+   "id": 168,
    "type": "text",
    "bbox": [
     0.54863,
@@ -2306,7 +2242,7 @@
    "source": "dom:text"
   },
   {
-   "id": 176,
+   "id": 169,
    "type": "text",
    "bbox": [
     0.63861,
@@ -2319,7 +2255,7 @@
    "source": "dom:text"
   },
   {
-   "id": 177,
+   "id": 170,
    "type": "text",
    "bbox": [
     0.63861,
@@ -2332,7 +2268,7 @@
    "source": "dom:text"
   },
   {
-   "id": 178,
+   "id": 171,
    "type": "text",
    "bbox": [
     0.63861,
@@ -2345,7 +2281,7 @@
    "source": "dom:text"
   },
   {
-   "id": 179,
+   "id": 172,
    "type": "text",
    "bbox": [
     0.63861,
@@ -2358,7 +2294,7 @@
    "source": "dom:text"
   },
   {
-   "id": 180,
+   "id": 173,
    "type": "text",
    "bbox": [
     0.63861,
@@ -2371,7 +2307,7 @@
    "source": "dom:text"
   },
   {
-   "id": 181,
+   "id": 174,
    "type": "text",
    "bbox": [
     0.63861,
@@ -2384,7 +2320,7 @@
    "source": "dom:text"
   },
   {
-   "id": 182,
+   "id": 175,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2397,7 +2333,7 @@
    "source": "dom:text"
   },
   {
-   "id": 183,
+   "id": 176,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2410,7 +2346,7 @@
    "source": "dom:text"
   },
   {
-   "id": 184,
+   "id": 177,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2423,7 +2359,7 @@
    "source": "dom:text"
   },
   {
-   "id": 185,
+   "id": 178,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2436,7 +2372,7 @@
    "source": "dom:text"
   },
   {
-   "id": 186,
+   "id": 179,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2449,7 +2385,7 @@
    "source": "dom:text"
   },
   {
-   "id": 187,
+   "id": 180,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2462,7 +2398,7 @@
    "source": "dom:text"
   },
   {
-   "id": 188,
+   "id": 181,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2475,7 +2411,7 @@
    "source": "dom:text"
   },
   {
-   "id": 189,
+   "id": 182,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2488,7 +2424,7 @@
    "source": "dom:text"
   },
   {
-   "id": 190,
+   "id": 183,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2501,7 +2437,7 @@
    "source": "dom:text"
   },
   {
-   "id": 191,
+   "id": 184,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2514,7 +2450,7 @@
    "source": "dom:text"
   },
   {
-   "id": 192,
+   "id": 185,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2527,7 +2463,7 @@
    "source": "dom:text"
   },
   {
-   "id": 193,
+   "id": 186,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2540,7 +2476,7 @@
    "source": "dom:text"
   },
   {
-   "id": 194,
+   "id": 187,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2553,7 +2489,7 @@
    "source": "dom:text"
   },
   {
-   "id": 195,
+   "id": 188,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2566,7 +2502,7 @@
    "source": "dom:text"
   },
   {
-   "id": 196,
+   "id": 189,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2579,7 +2515,7 @@
    "source": "dom:text"
   },
   {
-   "id": 197,
+   "id": 190,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2592,7 +2528,7 @@
    "source": "dom:text"
   },
   {
-   "id": 198,
+   "id": 191,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2605,7 +2541,7 @@
    "source": "dom:text"
   },
   {
-   "id": 199,
+   "id": 192,
    "type": "text",
    "bbox": [
     0.6393,
@@ -2618,20 +2554,7 @@
    "source": "dom:text"
   },
   {
-   "id": 200,
-   "type": "text",
-   "bbox": [
-    0.82741,
-    0.02264,
-    0.98194,
-    0.04153
-   ],
-   "interactable": false,
-   "text": "| previous | next | modules | index",
-   "source": "dom:text"
-  },
-  {
-   "id": 201,
+   "id": 193,
    "type": "text",
    "bbox": [
     0.90859,
@@ -2644,7 +2567,7 @@
    "source": "dom:text"
   },
   {
-   "id": 202,
+   "id": 194,
    "type": "text",
    "bbox": [
     0.98295,
@@ -2657,7 +2580,7 @@
    "source": "dom:text"
   },
   {
-   "id": 203,
+   "id": 195,
    "type": "icon",
    "bbox": [
     0.24583333333333332,
@@ -2670,7 +2593,7 @@
    "source": "review"
   },
   {
-   "id": 204,
+   "id": 196,
    "type": "text",
    "bbox": [
     0.26805555555555555,
@@ -2680,6 +2603,45 @@
    ],
    "interactable": false,
    "text": "ed here in alphabetical order.",
+   "source": "review"
+  },
+  {
+   "id": 197,
+   "type": "text",
+   "bbox": [
+    0.03263888888888889,
+    0.025555555555555557,
+    0.07291666666666667,
+    0.04111111111111111
+   ],
+   "interactable": false,
+   "text": "Python \u00bb",
+   "source": "review"
+  },
+  {
+   "id": 198,
+   "type": "text",
+   "bbox": [
+    0.3295138888888889,
+    0.025555555555555557,
+    0.6489583333333333,
+    0.04111111111111111
+   ],
+   "interactable": false,
+   "text": "3.15.2 documentation \u00bb Python built-ins reference \u00bb Built-in functions",
+   "source": "review"
+  },
+  {
+   "id": 199,
+   "type": "text",
+   "bbox": [
+    0.828125,
+    0.025555555555555557,
+    0.9819444444444444,
+    0.04055555555555555
+   ],
+   "interactable": false,
+   "text": "| previous | next | modules | index",
    "source": "review"
   }
  ]

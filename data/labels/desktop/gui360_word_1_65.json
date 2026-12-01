@@ -16,13 +16,48 @@
    "deleted": 4,
    "retexted": 11,
    "added": 60
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 6,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 28
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 4,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 52,
+   "reboxed": 1,
+   "added": 1
   }
  },
  "timings_ms": {},
  "elements": [
   {
    "id": 0,
-   "type": "menu",
+   "type": "button",
    "bbox": [
     0.04807692307692308,
     0.010869565217391304,
@@ -35,7 +70,7 @@
   },
   {
    "id": 1,
-   "type": "menu",
+   "type": "input",
    "bbox": [
     0.375,
     0.021739130434782608,
@@ -48,7 +83,7 @@
   },
   {
    "id": 2,
-   "type": "menu",
+   "type": "button",
    "bbox": [
     0.7730769230769231,
     0.010869565217391304,
@@ -56,12 +91,12 @@
     0.07608695652173914
    ],
    "interactable": true,
-   "text": "UFO",
+   "caption": "UFO",
    "source": "uia:MenuItem"
   },
   {
    "id": 3,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.8538461538461538,
     0.010869565217391304,
@@ -74,7 +109,7 @@
   },
   {
    "id": 4,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9,
     0.010869565217391304,
@@ -87,7 +122,7 @@
   },
   {
    "id": 5,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9461538461538461,
     0.010869565217391304,
@@ -100,7 +135,7 @@
   },
   {
    "id": 6,
-   "type": "button",
+   "type": "menu",
    "bbox": [
     0.011538461538461539,
     0.07608695652173914,
@@ -269,7 +304,7 @@
   },
   {
    "id": 19,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.8125,
     0.08016304347826086,
@@ -282,7 +317,7 @@
   },
   {
    "id": 20,
-   "type": "input",
+   "type": "button",
    "bbox": [
     0.8605769230769231,
     0.08016304347826086,
@@ -295,7 +330,7 @@
   },
   {
    "id": 21,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.95,
     0.07608695652173914,
@@ -303,12 +338,12 @@
     0.11684782608695653
    ],
    "interactable": true,
-   "text": "Share",
+   "caption": "Share",
    "source": "uia:MenuItem"
   },
   {
    "id": 22,
-   "type": "menu",
+   "type": "button",
    "bbox": [
     0.026923076923076925,
     0.17391304347826086,
@@ -320,7 +355,7 @@
   },
   {
    "id": 23,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.06923076923076923,
     0.19293478260869565,
@@ -333,7 +368,7 @@
   },
   {
    "id": 24,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.08461538461538462,
     0.22826086956521738,
@@ -359,7 +394,7 @@
   },
   {
    "id": 26,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2644230769230769,
     0.12364130434782608,
@@ -385,7 +420,7 @@
   },
   {
    "id": 28,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3076923076923077,
     0.12364130434782608,
@@ -398,7 +433,7 @@
   },
   {
    "id": 29,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2701923076923077,
     0.19293478260869565,
@@ -411,7 +446,7 @@
   },
   {
    "id": 30,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2951923076923077,
     0.19293478260869565,
@@ -424,7 +459,7 @@
   },
   {
    "id": 31,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.22692307692307692,
     0.19293478260869565,
@@ -436,7 +471,7 @@
   },
   {
    "id": 32,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.275,
     0.15760869565217392,
@@ -449,7 +484,7 @@
   },
   {
    "id": 33,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3230769230769231,
     0.12228260869565218,
@@ -462,7 +497,7 @@
   },
   {
    "id": 34,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.34807692307692306,
     0.12228260869565218,
@@ -475,7 +510,7 @@
   },
   {
    "id": 35,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1076923076923077,
     0.15760869565217392,
@@ -488,7 +523,7 @@
   },
   {
    "id": 36,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1326923076923077,
     0.15760869565217392,
@@ -501,7 +536,7 @@
   },
   {
    "id": 37,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1576923076923077,
     0.15760869565217392,
@@ -514,7 +549,7 @@
   },
   {
    "id": 38,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.18076923076923077,
     0.15760869565217392,
@@ -526,7 +561,7 @@
   },
   {
    "id": 39,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1971153846153846,
     0.15760869565217392,
@@ -539,7 +574,7 @@
   },
   {
    "id": 40,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2221153846153846,
     0.15760869565217392,
@@ -552,7 +587,7 @@
   },
   {
    "id": 41,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.24711538461538463,
     0.15760869565217392,
@@ -565,7 +600,7 @@
   },
   {
    "id": 42,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.1076923076923077,
     0.19293478260869565,
@@ -577,7 +612,7 @@
   },
   {
    "id": 43,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.14807692307692308,
     0.19293478260869565,
@@ -590,7 +625,7 @@
   },
   {
    "id": 44,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.17115384615384616,
     0.19293478260869565,
@@ -602,7 +637,7 @@
   },
   {
    "id": 45,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1875,
     0.19293478260869565,
@@ -615,7 +650,7 @@
   },
   {
    "id": 46,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.21057692307692308,
     0.19293478260869565,
@@ -627,7 +662,7 @@
   },
   {
    "id": 47,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3230769230769231,
     0.19293478260869565,
@@ -640,7 +675,7 @@
   },
   {
    "id": 48,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.34807692307692306,
     0.19293478260869565,
@@ -653,7 +688,7 @@
   },
   {
    "id": 49,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.36346153846153845,
     0.22826086956521738,
@@ -666,7 +701,7 @@
   },
   {
    "id": 50,
-   "type": "menu",
+   "type": "button",
    "bbox": [
     0.37884615384615383,
     0.11956521739130435,
@@ -674,12 +709,12 @@
     0.25
    ],
    "interactable": true,
-   "text": "Paragraph",
+   "caption": "Paragraph",
    "source": "uia:MenuItem"
   },
   {
    "id": 51,
-   "type": "menu",
+   "type": "button",
    "bbox": [
     0.45576923076923076,
     0.12228260869565218,
@@ -687,12 +722,12 @@
     0.21603260869565216
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "uia:MenuItem"
   },
   {
    "id": 52,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.48846153846153845,
     0.22826086956521738,
@@ -705,7 +740,7 @@
   },
   {
    "id": 53,
-   "type": "menu",
+   "type": "button",
    "bbox": [
     0.5038461538461538,
     0.11956521739130435,
@@ -713,12 +748,12 @@
     0.25
    ],
    "interactable": true,
-   "text": "Editing",
+   "caption": "Editing",
    "source": "uia:MenuItem"
   },
   {
    "id": 54,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.5644230769230769,
     0.12228260869565218,
@@ -731,7 +766,7 @@
   },
   {
    "id": 55,
-   "type": "menu",
+   "type": "button",
    "bbox": [
     0.5644230769230769,
     0.17391304347826086,
@@ -743,7 +778,7 @@
   },
   {
    "id": 56,
-   "type": "menu",
+   "type": "button",
    "bbox": [
     0.6201923076923077,
     0.12228260869565218,
@@ -782,7 +817,7 @@
   },
   {
    "id": 59,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.9615384615384616,
     0.22010869565217392,
@@ -859,7 +894,7 @@
   },
   {
    "id": 65,
-   "type": "menu",
+   "type": "button",
    "bbox": [
     0.5009615384615385,
     0.2554347826086957,
@@ -867,7 +902,7 @@
     0.297554347826087
    ],
    "interactable": true,
-   "text": "Orientation",
+   "caption": "Orientation",
    "source": "uia:MenuItem"
   },
   {
@@ -885,7 +920,7 @@
   },
   {
    "id": 67,
-   "type": "button",
+   "type": "checkbox",
    "bbox": [
     0.6932692307692307,
     0.25679347826086957,
@@ -911,7 +946,7 @@
   },
   {
    "id": 69,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.95,
     0.2554347826086957,
@@ -926,19 +961,6 @@
    "type": "input",
    "bbox": [
     0.11538461538461539,
-    0.3220108695652174,
-    0.8673076923076923,
-    0.4470108695652174
-   ],
-   "interactable": true,
-   "caption": "Header -Section 1-",
-   "source": "uia:Edit"
-  },
-  {
-   "id": 71,
-   "type": "input",
-   "bbox": [
-    0.11538461538461539,
     0.4470108695652174,
     0.8673076923076923,
     0.9592391304347826
@@ -948,19 +970,7 @@
    "source": "uia:Edit"
   },
   {
-   "id": 72,
-   "type": "other",
-   "bbox": [
-    0.9759615384615384,
-    0.30027173913043476,
-    0.9923076923076923,
-    0.9592391304347826
-   ],
-   "interactable": true,
-   "source": "uia:ScrollBar"
-  },
-  {
-   "id": 73,
+   "id": 71,
    "type": "button",
    "bbox": [
     0.011538461538461539,
@@ -973,7 +983,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 74,
+   "id": 72,
    "type": "button",
    "bbox": [
     0.17884615384615385,
@@ -986,8 +996,8 @@
    "source": "uia:Button"
   },
   {
-   "id": 75,
-   "type": "button",
+   "id": 73,
+   "type": "icon",
    "bbox": [
     0.40384615384615385,
     0.9605978260869565,
@@ -999,7 +1009,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 76,
+   "id": 74,
    "type": "button",
    "bbox": [
     0.4346153846153846,
@@ -1012,8 +1022,8 @@
    "source": "uia:Button"
   },
   {
-   "id": 77,
-   "type": "button",
+   "id": 75,
+   "type": "icon",
    "bbox": [
     0.8201923076923077,
     0.9605978260869565,
@@ -1025,34 +1035,8 @@
    "source": "uia:Button"
   },
   {
-   "id": 78,
-   "type": "button",
-   "bbox": [
-    0.8375,
-    0.9605978260869565,
-    0.8817307692307692,
-    0.9891304347826086
-   ],
-   "interactable": true,
-   "caption": "Zoom Out",
-   "source": "uia:Button"
-  },
-  {
-   "id": 79,
-   "type": "button",
-   "bbox": [
-    0.8865384615384615,
-    0.9605978260869565,
-    0.9336538461538462,
-    0.9891304347826086
-   ],
-   "interactable": true,
-   "caption": "Zoom In",
-   "source": "uia:Button"
-  },
-  {
-   "id": 80,
-   "type": "button",
+   "id": 76,
+   "type": "icon",
    "bbox": [
     0.9336538461538462,
     0.9605978260869565,
@@ -1064,7 +1048,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 81,
+   "id": 77,
    "type": "button",
    "bbox": [
     0.9509615384615384,
@@ -1077,7 +1061,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 82,
+   "id": 78,
    "type": "icon",
    "bbox": [
     0.023076923076923078,
@@ -1090,7 +1074,7 @@
    "source": "review"
   },
   {
-   "id": 83,
+   "id": 79,
    "type": "icon",
    "bbox": [
     0.07596153846153846,
@@ -1098,12 +1082,12 @@
     0.08557692307692308,
     0.14945652173913043
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "cut",
    "source": "review"
   },
   {
-   "id": 84,
+   "id": 80,
    "type": "icon",
    "bbox": [
     0.07307692307692308,
@@ -1111,12 +1095,12 @@
     0.08846153846153847,
     0.18478260869565216
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "copy",
    "source": "review"
   },
   {
-   "id": 85,
+   "id": 81,
    "type": "icon",
    "bbox": [
     0.03653846153846154,
@@ -1129,20 +1113,20 @@
    "source": "review"
   },
   {
-   "id": 86,
+   "id": 82,
    "type": "button",
    "bbox": [
-    0.29423076923076924,
-    0.970108695652174,
-    0.3923076923076923,
-    0.9809782608695652
+    0.2875,
+    0.9605978260869565,
+    0.4009615384615385,
+    0.9891304347826086
    ],
    "interactable": true,
    "text": "Text Predictions: On",
    "source": "review"
   },
   {
-   "id": 87,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.11057692307692307,
@@ -1155,7 +1139,7 @@
    "source": "review"
   },
   {
-   "id": 88,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.2826923076923077,
@@ -1168,7 +1152,7 @@
    "source": "review"
   },
   {
-   "id": 89,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.8846153846153846,
@@ -1181,7 +1165,7 @@
    "source": "review"
   },
   {
-   "id": 90,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.03461538461538462,
@@ -1194,7 +1178,7 @@
    "source": "review"
   },
   {
-   "id": 91,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.3875,
@@ -1207,7 +1191,7 @@
    "source": "review"
   },
   {
-   "id": 92,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.46153846153846156,
@@ -1220,7 +1204,7 @@
    "source": "review"
   },
   {
-   "id": 93,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.5125,
@@ -1233,7 +1217,7 @@
    "source": "review"
   },
   {
-   "id": 94,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.5673076923076923,
@@ -1246,7 +1230,7 @@
    "source": "review"
   },
   {
-   "id": 95,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.6971153846153846,
@@ -1259,7 +1243,7 @@
    "source": "review"
   },
   {
-   "id": 96,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.7490384615384615,
@@ -1272,7 +1256,7 @@
    "source": "review"
   },
   {
-   "id": 97,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.026923076923076925,
@@ -1285,7 +1269,7 @@
    "source": "review"
   },
   {
-   "id": 98,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.22115384615384615,
@@ -1298,7 +1282,7 @@
    "source": "review"
   },
   {
-   "id": 99,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.45384615384615384,
@@ -1311,7 +1295,7 @@
    "source": "review"
   },
   {
-   "id": 100,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.5711538461538461,
@@ -1324,7 +1308,7 @@
    "source": "review"
   },
   {
-   "id": 101,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.6230769230769231,
@@ -1337,7 +1321,7 @@
    "source": "review"
   },
   {
-   "id": 102,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.6971153846153846,
@@ -1350,7 +1334,7 @@
    "source": "review"
   },
   {
-   "id": 103,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.75,
@@ -1363,7 +1347,7 @@
    "source": "review"
   },
   {
-   "id": 104,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.04230769230769231,
@@ -1376,7 +1360,7 @@
    "source": "review"
   },
   {
-   "id": 105,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.10096153846153846,
@@ -1389,7 +1373,7 @@
    "source": "review"
   },
   {
-   "id": 106,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.20673076923076922,
@@ -1402,7 +1386,7 @@
    "source": "review"
   },
   {
-   "id": 107,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.3663461538461538,
@@ -1415,7 +1399,7 @@
    "source": "review"
   },
   {
-   "id": 108,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.4653846153846154,
@@ -1428,7 +1412,7 @@
    "source": "review"
   },
   {
-   "id": 109,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.5240384615384616,
@@ -1441,7 +1425,7 @@
    "source": "review"
   },
   {
-   "id": 110,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.625,
@@ -1454,7 +1438,7 @@
    "source": "review"
   },
   {
-   "id": 111,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.6990384615384615,
@@ -1467,7 +1451,7 @@
    "source": "review"
   },
   {
-   "id": 112,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.7730769230769231,
@@ -1480,7 +1464,7 @@
    "source": "review"
   },
   {
-   "id": 113,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.8278846153846153,
@@ -1493,7 +1477,7 @@
    "source": "review"
   },
   {
-   "id": 114,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.02980769230769231,
@@ -1506,7 +1490,7 @@
    "source": "review"
   },
   {
-   "id": 115,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.7894230769230769,
@@ -1519,7 +1503,7 @@
    "source": "review"
   },
   {
-   "id": 116,
+   "id": 112,
    "type": "text",
    "bbox": [
     0.019230769230769232,
@@ -1532,7 +1516,7 @@
    "source": "review"
   },
   {
-   "id": 117,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.09326923076923077,
@@ -1545,7 +1529,7 @@
    "source": "review"
   },
   {
-   "id": 118,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.18557692307692308,
@@ -1558,20 +1542,7 @@
    "source": "review"
   },
   {
-   "id": 119,
-   "type": "text",
-   "bbox": [
-    0.29423076923076924,
-    0.970108695652174,
-    0.3923076923076923,
-    0.9809782608695652
-   ],
-   "interactable": false,
-   "text": "Text Predictions: On",
-   "source": "review"
-  },
-  {
-   "id": 120,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.45865384615384613,
@@ -1584,7 +1555,7 @@
    "source": "review"
   },
   {
-   "id": 121,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.9586538461538462,
@@ -1597,7 +1568,7 @@
    "source": "review"
   },
   {
-   "id": 122,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.21153846153846154,
@@ -1610,7 +1581,7 @@
    "source": "review"
   },
   {
-   "id": 123,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.36153846153846153,
@@ -1623,7 +1594,7 @@
    "source": "review"
   },
   {
-   "id": 124,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.36153846153846153,
@@ -1636,7 +1607,7 @@
    "source": "review"
   },
   {
-   "id": 125,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.47596153846153844,
@@ -1649,7 +1620,7 @@
    "source": "review"
   },
   {
-   "id": 126,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.6288461538461538,
@@ -1662,7 +1633,7 @@
    "source": "review"
   },
   {
-   "id": 127,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.6278846153846154,
@@ -1675,7 +1646,7 @@
    "source": "review"
   },
   {
-   "id": 128,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.21153846153846154,
@@ -1688,7 +1659,7 @@
    "source": "review"
   },
   {
-   "id": 129,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.36153846153846153,
@@ -1701,7 +1672,7 @@
    "source": "review"
   },
   {
-   "id": 130,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.47596153846153844,
@@ -1714,7 +1685,7 @@
    "source": "review"
   },
   {
-   "id": 131,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.475,
@@ -1727,7 +1698,7 @@
    "source": "review"
   },
   {
-   "id": 132,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.47596153846153844,
@@ -1740,7 +1711,7 @@
    "source": "review"
   },
   {
-   "id": 133,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.4740384615384615,
@@ -1753,7 +1724,7 @@
    "source": "review"
   },
   {
-   "id": 134,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.6278846153846154,
@@ -1766,7 +1737,7 @@
    "source": "review"
   },
   {
-   "id": 135,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.6288461538461538,
@@ -1779,7 +1750,7 @@
    "source": "review"
   },
   {
-   "id": 136,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.6288461538461538,
@@ -1792,7 +1763,7 @@
    "source": "review"
   },
   {
-   "id": 137,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.21153846153846154,
@@ -1805,7 +1776,7 @@
    "source": "review"
   },
   {
-   "id": 138,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.36153846153846153,
@@ -1818,7 +1789,7 @@
    "source": "review"
   },
   {
-   "id": 139,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.47596153846153844,
@@ -1831,7 +1802,7 @@
    "source": "review"
   },
   {
-   "id": 140,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.47596153846153844,
@@ -1844,7 +1815,7 @@
    "source": "review"
   },
   {
-   "id": 141,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.475,
@@ -1854,6 +1825,396 @@
    ],
    "interactable": false,
    "text": "complex patterns in data.",
+   "source": "review"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.6222826086956522,
+    0.7451923076923077,
+    0.6385869565217391
+   ],
+   "interactable": false,
+   "text": "Autonomous vehicles,",
+   "source": "review"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.6453804347826086,
+    0.7336538461538461,
+    0.6616847826086957
+   ],
+   "interactable": false,
+   "text": "speech recognition,",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.6288461538461538,
+    0.6684782608695652,
+    0.7346153846153847,
+    0.6847826086956522
+   ],
+   "interactable": false,
+   "text": "medical diagnostics",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.21153846153846154,
+    0.6997282608695652,
+    0.3076923076923077,
+    0.7146739130434783
+   ],
+   "interactable": false,
+   "text": "Natural Language",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.6983695652173914,
+    0.5903846153846154,
+    0.7146739130434783
+   ],
+   "interactable": false,
+   "text": "Enabling machines to",
+   "source": "review"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.21153846153846154,
+    0.7214673913043478,
+    0.2721153846153846,
+    0.7377717391304348
+   ],
+   "interactable": false,
+   "text": "Processing",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.7214673913043478,
+    0.614423076923077,
+    0.7377717391304348
+   ],
+   "interactable": false,
+   "text": "understand, interpret, and",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.7214673913043478,
+    0.7461538461538462,
+    0.7377717391304348
+   ],
+   "interactable": false,
+   "text": "translation, sentiment",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.7459239130434783,
+    0.5615384615384615,
+    0.7608695652173914
+   ],
+   "interactable": false,
+   "text": "generate human",
+   "source": "review"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.7445652173913043,
+    0.6711538461538461,
+    0.7608695652173914
+   ],
+   "interactable": false,
+   "text": "analysis",
+   "source": "review"
+  },
+  {
+   "id": 147,
+   "type": "text",
+   "bbox": [
+    0.47307692307692306,
+    0.7703804347826086,
+    0.5259615384615385,
+    0.7907608695652174
+   ],
+   "interactable": false,
+   "text": "language.",
+   "source": "review"
+  },
+  {
+   "id": 148,
+   "type": "text",
+   "bbox": [
+    0.21057692307692308,
+    0.7921195652173914,
+    0.30288461538461536,
+    0.8084239130434783
+   ],
+   "interactable": false,
+   "text": "Computer Vision",
+   "source": "review"
+  },
+  {
+   "id": 149,
+   "type": "text",
+   "bbox": [
+    0.36153846153846153,
+    0.7934782608695652,
+    0.39134615384615384,
+    0.8057065217391305
+   ],
+   "interactable": false,
+   "text": "15.00",
+   "source": "review"
+  },
+  {
+   "id": 150,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.7921195652173914,
+    0.5903846153846154,
+    0.8084239130434783
+   ],
+   "interactable": false,
+   "text": "Teaching machines to",
+   "source": "review"
+  },
+  {
+   "id": 151,
+   "type": "text",
+   "bbox": [
+    0.6288461538461538,
+    0.7921195652173914,
+    0.7259615384615384,
+    0.8084239130434783
+   ],
+   "interactable": false,
+   "text": "Facial recognition,",
+   "source": "review"
+  },
+  {
+   "id": 152,
+   "type": "text",
+   "bbox": [
+    0.47596153846153844,
+    0.8152173913043478,
+    0.5865384615384616,
+    0.8315217391304348
+   ],
+   "interactable": false,
+   "text": "interpret and analyze",
+   "source": "review"
+  },
+  {
+   "id": 153,
+   "type": "text",
+   "bbox": [
+    0.6288461538461538,
+    0.8152173913043478,
+    0.7192307692307692,
+    0.8315217391304348
+   ],
+   "interactable": false,
+   "text": "medical imaging,",
+   "source": "review"
+  },
+  {
+   "id": 154,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.8383152173913043,
+    0.6009615384615384,
+    0.8546195652173914
+   ],
+   "interactable": false,
+   "text": "visual data from images",
+   "source": "review"
+  },
+  {
+   "id": 155,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.8383152173913043,
+    0.739423076923077,
+    0.8546195652173914
+   ],
+   "interactable": false,
+   "text": "surveillance systems",
+   "source": "review"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.4740384615384615,
+    0.8627717391304348,
+    0.5365384615384615,
+    0.8817934782608695
+   ],
+   "interactable": false,
+   "text": "and videos.",
+   "source": "review"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.21153846153846154,
+    0.8858695652173914,
+    0.34423076923076923,
+    0.9021739130434783
+   ],
+   "interactable": false,
+   "text": "Reinforcement Learning",
+   "source": "review"
+  },
+  {
+   "id": 158,
+   "type": "text",
+   "bbox": [
+    0.3605769230769231,
+    0.8872282608695652,
+    0.39134615384615384,
+    0.8994565217391305
+   ],
+   "interactable": false,
+   "text": "22.00",
+   "source": "review"
+  },
+  {
+   "id": 159,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.8858695652173914,
+    0.6105769230769231,
+    0.9021739130434783
+   ],
+   "interactable": false,
+   "text": "Training AI agents to learn",
+   "source": "review"
+  },
+  {
+   "id": 160,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.8858695652173914,
+    0.7259615384615384,
+    0.9021739130434783
+   ],
+   "interactable": false,
+   "text": "Game AI, robotics,",
+   "source": "review"
+  },
+  {
+   "id": 161,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.9089673913043478,
+    0.6076923076923076,
+    0.9252717391304348
+   ],
+   "interactable": false,
+   "text": "optimal decision-making",
+   "source": "review"
+  },
+  {
+   "id": 162,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.9103260869565217,
+    0.7365384615384616,
+    0.9225543478260869
+   ],
+   "interactable": false,
+   "text": "autonomous control",
+   "source": "review"
+  },
+  {
+   "id": 163,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.9320652173913043,
+    0.5932692307692308,
+    0.9483695652173914
+   ],
+   "interactable": false,
+   "text": "through trial and error.",
+   "source": "review"
+  },
+  {
+   "id": 164,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.9334239130434783,
+    0.6721153846153847,
+    0.9483695652173914
+   ],
+   "interactable": false,
+   "text": "systems",
+   "source": "review"
+  },
+  {
+   "id": 165,
+   "type": "text",
+   "bbox": [
+    0.6278846153846154,
+    0.6983695652173914,
+    0.7298076923076923,
+    0.7146739130434783
+   ],
+   "interactable": false,
+   "text": "Chatbots, machine",
+   "source": "review"
+  },
+  {
+   "id": 166,
+   "type": "other",
+   "bbox": [
+    0.8375,
+    0.9605978260869565,
+    0.9336538461538462,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "zoom slider",
    "source": "review"
   }
  ]

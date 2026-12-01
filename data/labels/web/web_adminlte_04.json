@@ -13,6 +13,25 @@
    "deleted": 1,
    "retexted": 4,
    "added": 5
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 2,
+   "retexted": 0,
+   "to_caption": 26,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 21,
+   "reboxed": 0,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -39,7 +58,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:a"
   },
   {
@@ -52,7 +71,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Contact",
+   "caption": "Contact",
    "source": "dom:a"
   },
   {
@@ -69,7 +88,7 @@
   },
   {
    "id": 4,
-   "type": "link",
+   "type": "icon",
    "bbox": [
     0.8625,
     0.00889,
@@ -77,12 +96,12 @@
     0.05333
    ],
    "interactable": true,
-   "text": "3",
+   "caption": "3",
    "source": "dom:a"
   },
   {
    "id": 5,
-   "type": "link",
+   "type": "icon",
    "bbox": [
     0.89722,
     0.00889,
@@ -90,7 +109,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "15",
+   "caption": "15",
    "source": "dom:a"
   },
   {
@@ -127,7 +146,7 @@
     0.06333
    ],
    "interactable": true,
-   "text": "AdminLTE 3",
+   "caption": "AdminLTE 3",
    "source": "dom:a"
   },
   {
@@ -140,7 +159,7 @@
     0.11333
    ],
    "interactable": true,
-   "text": "Alexander Pierce",
+   "caption": "Alexander Pierce",
    "source": "dom:a"
   },
   {
@@ -170,7 +189,7 @@
   },
   {
    "id": 12,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.20667,
@@ -178,12 +197,12 @@
     0.25111
    ],
    "interactable": true,
-   "text": "Dashboard",
+   "caption": "Dashboard",
    "source": "dom:a"
   },
   {
    "id": 13,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.25465,
@@ -191,12 +210,12 @@
     0.2991
    ],
    "interactable": true,
-   "text": "Widgets",
+   "caption": "Widgets",
    "source": "dom:a"
   },
   {
    "id": 14,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.30264,
@@ -204,12 +223,12 @@
     0.34708
    ],
    "interactable": true,
-   "text": "Layout Options",
+   "caption": "Layout Options",
    "source": "dom:a"
   },
   {
    "id": 15,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.35063,
@@ -217,12 +236,12 @@
     0.39507
    ],
    "interactable": true,
-   "text": "Charts",
+   "caption": "Charts",
    "source": "dom:a"
   },
   {
    "id": 16,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.39861,
@@ -230,12 +249,12 @@
     0.44306
    ],
    "interactable": true,
-   "text": "UI Elements",
+   "caption": "UI Elements",
    "source": "dom:a"
   },
   {
    "id": 17,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.4466,
@@ -243,12 +262,12 @@
     0.49104
    ],
    "interactable": true,
-   "text": "Forms",
+   "caption": "Forms",
    "source": "dom:a"
   },
   {
    "id": 18,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.49458,
@@ -256,12 +275,12 @@
     0.53903
    ],
    "interactable": true,
-   "text": "General Elements",
+   "caption": "General Elements",
    "source": "dom:a"
   },
   {
    "id": 19,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.54257,
@@ -269,12 +288,12 @@
     0.58701
    ],
    "interactable": true,
-   "text": "Advanced Elements",
+   "caption": "Advanced Elements",
    "source": "dom:a"
   },
   {
    "id": 20,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.59056,
@@ -282,12 +301,12 @@
     0.635
    ],
    "interactable": true,
-   "text": "Editors",
+   "caption": "Editors",
    "source": "dom:a"
   },
   {
    "id": 21,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.63854,
@@ -295,12 +314,12 @@
     0.68299
    ],
    "interactable": true,
-   "text": "Validation",
+   "caption": "Validation",
    "source": "dom:a"
   },
   {
    "id": 22,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.68653,
@@ -308,12 +327,12 @@
     0.73097
    ],
    "interactable": true,
-   "text": "Tables",
+   "caption": "Tables",
    "source": "dom:a"
   },
   {
    "id": 23,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.7763,
@@ -321,12 +340,12 @@
     0.82075
    ],
    "interactable": true,
-   "text": "Calendar",
+   "caption": "Calendar",
    "source": "dom:a"
   },
   {
    "id": 24,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.82429,
@@ -334,12 +353,12 @@
     0.86873
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "dom:a"
   },
   {
    "id": 25,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.87227,
@@ -347,12 +366,12 @@
     0.91672
    ],
    "interactable": true,
-   "text": "Kanban Board",
+   "caption": "Kanban Board",
    "source": "dom:a"
   },
   {
    "id": 26,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.92026,
@@ -360,12 +379,12 @@
     0.9647
    ],
    "interactable": true,
-   "text": "Mailbox",
+   "caption": "Mailbox",
    "source": "dom:a"
   },
   {
    "id": 27,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.96825,
@@ -373,7 +392,7 @@
     1
    ],
    "interactable": true,
-   "text": "Pages",
+   "caption": "Pages",
    "source": "dom:a"
   },
   {
@@ -437,7 +456,7 @@
     0.60851
    ],
    "interactable": true,
-   "text": "Submit",
+   "caption": "Submit",
    "source": "dom:button"
   },
   {
@@ -470,19 +489,6 @@
    "id": 35,
    "type": "input",
    "bbox": [
-    0.19826,
-    0.98062,
-    0.56771,
-    1
-   ],
-   "interactable": true,
-   "text": ".rounded-0",
-   "source": "dom:input"
-  },
-  {
-   "id": 36,
-   "type": "input",
-   "bbox": [
     0.6059,
     0.2174,
     0.97535,
@@ -493,7 +499,7 @@
    "source": "dom:input"
   },
   {
-   "id": 37,
+   "id": 36,
    "type": "input",
    "bbox": [
     0.6059,
@@ -506,7 +512,7 @@
    "source": "dom:input"
   },
   {
-   "id": 38,
+   "id": 37,
    "type": "input",
    "bbox": [
     0.6059,
@@ -519,7 +525,7 @@
    "source": "dom:input"
   },
   {
-   "id": 39,
+   "id": 38,
    "type": "input",
    "bbox": [
     0.6059,
@@ -532,7 +538,7 @@
    "source": "dom:input"
   },
   {
-   "id": 40,
+   "id": 39,
    "type": "input",
    "bbox": [
     0.70087,
@@ -545,7 +551,7 @@
    "source": "dom:input"
   },
   {
-   "id": 41,
+   "id": 40,
    "type": "input",
    "bbox": [
     0.82748,
@@ -558,7 +564,7 @@
    "source": "dom:input"
   },
   {
-   "id": 42,
+   "id": 41,
    "type": "input",
    "bbox": [
     0.6059,
@@ -567,6 +573,19 @@
     0.74764
    ],
    "interactable": true,
+   "text": "Enter ...",
+   "source": "dom:input"
+  },
+  {
+   "id": 42,
+   "type": "input",
+   "bbox": [
+    0.79583,
+    0.70542,
+    0.97535,
+    0.74764
+   ],
+   "interactable": false,
    "text": "Enter ...",
    "source": "dom:input"
   },
@@ -574,19 +593,6 @@
    "id": 43,
    "type": "input",
    "bbox": [
-    0.79583,
-    0.70542,
-    0.97535,
-    0.74764
-   ],
-   "interactable": true,
-   "text": "Enter ...",
-   "source": "dom:input"
-  },
-  {
-   "id": 44,
-   "type": "input",
-   "bbox": [
     0.6059,
     0.80097,
     0.78542,
@@ -597,7 +603,7 @@
    "source": "dom:textarea"
   },
   {
-   "id": 45,
+   "id": 44,
    "type": "input",
    "bbox": [
     0.79583,
@@ -605,12 +611,12 @@
     0.97535,
     0.89653
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Enter ...",
    "source": "dom:textarea"
   },
   {
-   "id": 46,
+   "id": 45,
    "type": "input",
    "bbox": [
     0.6059,
@@ -623,8 +629,8 @@
    "source": "dom:input"
   },
   {
-   "id": 47,
-   "type": "icon",
+   "id": 46,
+   "type": "image",
    "bbox": [
     0.01444,
     0.08111,
@@ -636,7 +642,7 @@
    "source": "dom:img"
   },
   {
-   "id": 48,
+   "id": 47,
    "type": "icon",
    "bbox": [
     0.6059,
@@ -648,7 +654,7 @@
    "source": "dom:i"
   },
   {
-   "id": 49,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.01389,
@@ -661,7 +667,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.03943,
@@ -674,7 +680,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.03943,
@@ -687,7 +693,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.03943,
@@ -700,7 +706,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.03943,
@@ -713,7 +719,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.03943,
@@ -726,7 +732,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.03943,
@@ -739,7 +745,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.03943,
@@ -752,7 +758,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.03943,
@@ -765,7 +771,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.03943,
@@ -778,7 +784,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.03943,
@@ -791,7 +797,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.03943,
@@ -804,7 +810,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.03943,
@@ -817,7 +823,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.03943,
@@ -830,7 +836,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.03943,
@@ -843,7 +849,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.03943,
@@ -856,7 +862,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.03943,
@@ -869,7 +875,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.04291,
@@ -882,7 +888,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.04472,
@@ -895,7 +901,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.13588,
@@ -908,7 +914,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.13734,
@@ -921,7 +927,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.14921,
@@ -934,7 +940,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.18438,
@@ -947,7 +953,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.19826,
@@ -960,7 +966,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.19826,
@@ -973,7 +979,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.19826,
@@ -986,7 +992,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.19826,
@@ -999,7 +1005,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.19826,
@@ -1012,7 +1018,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.19826,
@@ -1025,7 +1031,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.19826,
@@ -1038,7 +1044,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.19826,
@@ -1051,7 +1057,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.19826,
@@ -1064,7 +1070,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.20729,
@@ -1077,7 +1083,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.21215,
@@ -1090,7 +1096,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.22222,
@@ -1103,7 +1109,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.27244,
@@ -1116,7 +1122,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.52487,
@@ -1129,7 +1135,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.6059,
@@ -1142,7 +1148,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.6059,
@@ -1155,7 +1161,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.6059,
@@ -1168,7 +1174,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.6059,
@@ -1181,7 +1187,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.6059,
@@ -1194,7 +1200,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.61923,
@@ -1207,7 +1213,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.79583,
@@ -1220,7 +1226,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.79583,
@@ -1233,20 +1239,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
-   "type": "text",
-   "bbox": [
-    0.8836,
-    0.08444,
-    0.9116,
-    0.10667
-   ],
-   "interactable": false,
-   "text": "Home",
-   "source": "dom:text"
-  },
-  {
-   "id": 95,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.88777,
@@ -1259,7 +1252,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.91653,
@@ -1272,7 +1265,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.92661,
@@ -1285,7 +1278,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 96,
    "type": "input",
    "bbox": [
     0.19895833333333332,
@@ -1294,11 +1287,11 @@
     0.4861111111111111
    ],
    "interactable": true,
-   "text": "Choose file",
+   "caption": "Choose file",
    "source": "review"
   },
   {
-   "id": 99,
+   "id": 97,
    "type": "button",
    "bbox": [
     0.46458333333333335,
@@ -1307,11 +1300,11 @@
     0.4855555555555556
    ],
    "interactable": true,
-   "text": "Browse",
+   "caption": "Browse",
    "source": "review"
   },
   {
-   "id": 100,
+   "id": 98,
    "type": "button",
    "bbox": [
     0.5166666666666667,
@@ -1320,11 +1313,11 @@
     0.4861111111111111
    ],
    "interactable": true,
-   "text": "Upload",
+   "caption": "Upload",
    "source": "review"
   },
   {
-   "id": 101,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.2076388888888889,
@@ -1337,7 +1330,7 @@
    "source": "review"
   },
   {
-   "id": 102,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.4739583333333333,

@@ -13,6 +13,45 @@
    "deleted": 3,
    "retexted": 0,
    "added": 2
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 12,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "recaptioned": 0,
+   "retyped": 2,
+   "reboxed": 0,
+   "added": 0
+  },
+  "review9": {
+   "verdict": "fix",
+   "reason": "\"docker\" wordmark next to the labeled HUB badge was unlabeled.",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -27,7 +66,7 @@
     0.02556
    ],
    "interactable": true,
-   "text": "Claim credits",
+   "caption": "Claim credits",
    "source": "dom:a"
   },
   {
@@ -40,7 +79,7 @@
     0.08167
    ],
    "interactable": true,
-   "text": "HUB",
+   "caption": "HUB",
    "source": "dom:a"
   },
   {
@@ -117,7 +156,7 @@
     0.0925
    ],
    "interactable": true,
-   "text": "Sign in",
+   "caption": "Sign in",
    "source": "dom:a"
   },
   {
@@ -130,7 +169,7 @@
     0.0925
    ],
    "interactable": true,
-   "text": "Sign up",
+   "caption": "Sign up",
    "source": "dom:a"
   },
   {
@@ -143,7 +182,7 @@
     0.16444
    ],
    "interactable": true,
-   "text": "Explore",
+   "caption": "Explore",
    "source": "dom:a"
   },
   {
@@ -156,7 +195,7 @@
     0.16444
    ],
    "interactable": true,
-   "text": "Official Images",
+   "caption": "Official Images",
    "source": "dom:a"
   },
   {
@@ -169,12 +208,12 @@
     0.32
    ],
    "interactable": true,
-   "text": "LANGUAGES & FRAMEWORKS",
+   "caption": "LANGUAGES & FRAMEWORKS",
    "source": "dom:a"
   },
   {
    "id": 12,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.02778,
     0.35333,
@@ -182,12 +221,12 @@
     0.40667
    ],
    "interactable": true,
-   "text": "Overview",
+   "caption": "Overview",
    "source": "dom:tab"
   },
   {
    "id": 13,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.09147,
     0.35333,
@@ -195,7 +234,7 @@
     0.40667
    ],
    "interactable": true,
-   "text": "Tags",
+   "caption": "Tags",
    "source": "dom:tab"
   },
   {
@@ -280,7 +319,7 @@
     0.87106
    ],
    "interactable": true,
-   "text": "3.16.0a2-trixie, 3.16-rc-trixie\u2060",
+   "caption": "3.16.0a2-trixie, 3.16-rc-trixie\u2060",
    "source": "dom:a"
   },
   {
@@ -293,7 +332,7 @@
     0.9205
    ],
    "interactable": true,
-   "text": "3.16.0a2-slim-trixie, 3.16-rc-slim-trixie, 3.16.0a2-slim, 3.16-rc-slim\u2060",
+   "caption": "3.16.0a2-slim-trixie, 3.16-rc-slim-trixie, 3.16.0a2-slim, 3.16-rc-slim\u2060",
    "source": "dom:a"
   },
   {
@@ -306,7 +345,7 @@
     0.57776
    ],
    "interactable": true,
-   "text": "3.12.16-slim",
+   "caption": "3.12.16-slim",
    "source": "dom:combobox"
   },
   {
@@ -345,7 +384,7 @@
     0.98421
    ],
    "interactable": true,
-   "text": "Cookies Settings",
+   "caption": "Cookies Settings",
    "source": "dom:button"
   },
   {
@@ -358,7 +397,7 @@
     0.98421
    ],
    "interactable": true,
-   "text": "Reject All",
+   "caption": "Reject All",
    "source": "dom:button"
   },
   {
@@ -371,7 +410,7 @@
     0.98421
    ],
    "interactable": true,
-   "text": "Accept All Cookies",
+   "caption": "Accept All Cookies",
    "source": "dom:button"
   },
   {
@@ -501,19 +540,6 @@
    "id": 38,
    "type": "text",
    "bbox": [
-    0.02778,
-    0.14667,
-    0.19083,
-    0.16444
-   ],
-   "interactable": false,
-   "text": "Explore / Official Images / python",
-   "source": "dom:text"
-  },
-  {
-   "id": 39,
-   "type": "text",
-   "bbox": [
     0.03889,
     0.37028,
     0.08036,
@@ -524,7 +550,7 @@
    "source": "dom:text"
   },
   {
-   "id": 40,
+   "id": 39,
    "type": "text",
    "bbox": [
     0.05069,
@@ -537,7 +563,7 @@
    "source": "dom:text"
   },
   {
-   "id": 41,
+   "id": 40,
    "type": "text",
    "bbox": [
     0.05069,
@@ -550,7 +576,7 @@
    "source": "dom:text"
   },
   {
-   "id": 42,
+   "id": 41,
    "type": "text",
    "bbox": [
     0.05069,
@@ -563,7 +589,7 @@
    "source": "dom:text"
   },
   {
-   "id": 43,
+   "id": 42,
    "type": "text",
    "bbox": [
     0.05069,
@@ -576,7 +602,7 @@
    "source": "dom:text"
   },
   {
-   "id": 44,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.07292,
@@ -589,7 +615,7 @@
    "source": "dom:text"
   },
   {
-   "id": 45,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.07292,
@@ -602,7 +628,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.07292,
@@ -615,7 +641,7 @@
    "source": "dom:text"
   },
   {
-   "id": 47,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.07292,
@@ -628,7 +654,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.07917,
@@ -641,7 +667,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.07917,
@@ -654,7 +680,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.11181,
@@ -667,7 +693,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.13333,
@@ -680,7 +706,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.13333,
@@ -693,7 +719,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.13889,
@@ -706,7 +732,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.18456,
@@ -719,7 +745,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.21395,
@@ -732,7 +758,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.21494,
@@ -745,7 +771,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.22061,
@@ -758,7 +784,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.28572,
@@ -771,7 +797,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.34286,
@@ -784,7 +810,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.34629,
@@ -797,7 +823,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.35677,
@@ -810,7 +836,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.35816,
@@ -823,7 +849,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.38281,
@@ -836,7 +862,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.39243,
@@ -849,7 +875,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.39811,
@@ -862,7 +888,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.4365,
@@ -875,7 +901,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.53958,
@@ -888,7 +914,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.62836,
@@ -901,7 +927,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.68957,
@@ -914,7 +940,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.68957,
@@ -927,7 +953,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.68957,
@@ -940,7 +966,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.68957,
@@ -953,7 +979,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.68957,
@@ -966,7 +992,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.68957,
@@ -979,7 +1005,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.68957,
@@ -992,7 +1018,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1005,7 +1031,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.68957,
@@ -1018,7 +1044,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.69582,
@@ -1031,7 +1057,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.69929,
@@ -1044,7 +1070,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.69929,
@@ -1057,7 +1083,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.72107,
@@ -1070,7 +1096,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.74229,
@@ -1083,7 +1109,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.82493,
@@ -1096,7 +1122,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.89185,
@@ -1109,7 +1135,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.94191,
@@ -1122,7 +1148,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "icon",
    "bbox": [
     0.9850694444444444,
@@ -1135,7 +1161,7 @@
    "source": "review"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.0954861111111111,
@@ -1145,6 +1171,32 @@
    ],
    "interactable": false,
    "text": "HUB",
+   "source": "review"
+  },
+  {
+   "id": 87,
+   "type": "text",
+   "bbox": [
+    0.027777777777777776,
+    0.14888888888888888,
+    0.18993055555555555,
+    0.16444444444444445
+   ],
+   "interactable": false,
+   "text": "Explore / Official Images / python",
+   "source": "review"
+  },
+  {
+   "id": 88,
+   "type": "text",
+   "bbox": [
+    0.03958333333333333,
+    0.06333333333333334,
+    0.08888888888888889,
+    0.08222222222222222
+   ],
+   "interactable": false,
+   "text": "docker",
    "source": "review"
   }
  ]

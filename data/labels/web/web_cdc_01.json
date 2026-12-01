@@ -13,6 +13,42 @@
    "deleted": 2,
    "retexted": 0,
    "added": 2
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 2,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 3,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 10
   }
  },
  "timings_ms": {},
@@ -27,7 +63,7 @@
     0.02889
    ],
    "interactable": true,
-   "text": "Here's how you know",
+   "caption": "Here's how you know",
    "source": "dom:button"
   },
   {
@@ -65,7 +101,7 @@
     0.13413
    ],
    "interactable": true,
-   "text": "HEALTH TOPICS",
+   "caption": "HEALTH TOPICS",
    "source": "dom:button"
   },
   {
@@ -78,7 +114,7 @@
     0.13413
    ],
    "interactable": true,
-   "text": "OUTBREAKS",
+   "caption": "OUTBREAKS",
    "source": "dom:button"
   },
   {
@@ -91,7 +127,7 @@
     0.13413
    ],
    "interactable": true,
-   "text": "ABOUT CDC",
+   "caption": "ABOUT CDC",
    "source": "dom:button"
   },
   {
@@ -104,7 +140,7 @@
     0.13413
    ],
    "interactable": true,
-   "text": "SEARCH",
+   "caption": "SEARCH",
    "source": "dom:a"
   },
   {
@@ -117,7 +153,7 @@
     0.48531
    ],
    "interactable": true,
-   "text": "Learn More",
+   "caption": "Learn More",
    "source": "dom:a"
   },
   {
@@ -130,7 +166,7 @@
     0.82512
    ],
    "interactable": true,
-   "text": "Ebola Situation Summary",
+   "caption": "Ebola Situation Summary",
    "source": "dom:a"
   },
   {
@@ -143,7 +179,7 @@
     0.82512
    ],
    "interactable": true,
-   "text": "Steps to Food Safety",
+   "caption": "Steps to Food Safety",
    "source": "dom:a"
   },
   {
@@ -156,7 +192,7 @@
     0.82512
    ],
    "interactable": true,
-   "text": "What To Do If You Get the Flu",
+   "caption": "What To Do If You Get the Flu",
    "source": "dom:a"
   },
   {
@@ -175,19 +211,6 @@
    "id": 12,
    "type": "text",
    "bbox": [
-    0.06757,
-    0.01,
-    0.36723,
-    0.02889
-   ],
-   "interactable": false,
-   "text": "An official website of the United States government. Here's how you know",
-   "source": "dom:text"
-  },
-  {
-   "id": 13,
-   "type": "text",
-   "bbox": [
     0.10893,
     0.78986,
     0.29846,
@@ -198,7 +221,7 @@
    "source": "dom:text"
   },
   {
-   "id": 14,
+   "id": 13,
    "type": "text",
    "bbox": [
     0.11007,
@@ -211,7 +234,7 @@
    "source": "dom:text"
   },
   {
-   "id": 15,
+   "id": 14,
    "type": "text",
    "bbox": [
     0.42296,
@@ -224,7 +247,7 @@
    "source": "dom:text"
   },
   {
-   "id": 16,
+   "id": 15,
    "type": "text",
    "bbox": [
     0.57585,
@@ -237,7 +260,7 @@
    "source": "dom:text"
   },
   {
-   "id": 17,
+   "id": 16,
    "type": "text",
    "bbox": [
     0.58576,
@@ -250,7 +273,7 @@
    "source": "dom:text"
   },
   {
-   "id": 18,
+   "id": 17,
    "type": "text",
    "bbox": [
     0.58576,
@@ -263,7 +286,7 @@
    "source": "dom:text"
   },
   {
-   "id": 19,
+   "id": 18,
    "type": "text",
    "bbox": [
     0.59965,
@@ -276,7 +299,7 @@
    "source": "dom:text"
   },
   {
-   "id": 20,
+   "id": 19,
    "type": "text",
    "bbox": [
     0.68827,
@@ -289,7 +312,7 @@
    "source": "dom:text"
   },
   {
-   "id": 21,
+   "id": 20,
    "type": "text",
    "bbox": [
     0.68946,
@@ -302,7 +325,7 @@
    "source": "dom:text"
   },
   {
-   "id": 22,
+   "id": 21,
    "type": "text",
    "bbox": [
     0.78014,
@@ -315,7 +338,7 @@
    "source": "dom:text"
   },
   {
-   "id": 23,
+   "id": 22,
    "type": "text",
    "bbox": [
     0.89357,
@@ -328,20 +351,7 @@
    "source": "dom:text"
   },
   {
-   "id": 24,
-   "type": "text",
-   "bbox": [
-    0.91361,
-    0.01,
-    0.94583,
-    0.02889
-   ],
-   "interactable": false,
-   "text": "Espa\u00f1ol",
-   "source": "dom:text"
-  },
-  {
-   "id": 25,
+   "id": 23,
    "type": "icon",
    "bbox": [
     0.9114583333333334,
@@ -354,7 +364,7 @@
    "source": "review"
   },
   {
-   "id": 26,
+   "id": 24,
    "type": "icon",
    "bbox": [
     0.05416666666666667,
@@ -364,6 +374,149 @@
    ],
    "interactable": false,
    "caption": "US flag",
+   "source": "review"
+  },
+  {
+   "id": 25,
+   "type": "text",
+   "bbox": [
+    0.06770833333333333,
+    0.013333333333333334,
+    0.36736111111111114,
+    0.028333333333333332
+   ],
+   "interactable": false,
+   "text": "An official website of the United States government. Here's how you know",
+   "source": "review"
+  },
+  {
+   "id": 26,
+   "type": "text",
+   "bbox": [
+    0.05659722222222222,
+    0.065,
+    0.10173611111111111,
+    0.10277777777777777
+   ],
+   "interactable": false,
+   "text": "CDC",
+   "source": "review"
+  },
+  {
+   "id": 27,
+   "type": "text",
+   "bbox": [
+    0.11319444444444444,
+    0.07833333333333334,
+    0.21180555555555555,
+    0.08555555555555555
+   ],
+   "interactable": false,
+   "text": "U.S. CENTERS FOR DISEASE",
+   "source": "review"
+  },
+  {
+   "id": 28,
+   "type": "text",
+   "bbox": [
+    0.11319444444444444,
+    0.08388888888888889,
+    0.21180555555555555,
+    0.09722222222222222
+   ],
+   "interactable": false,
+   "text": "CONTROL AND PREVENTION",
+   "source": "review"
+  },
+  {
+   "id": 29,
+   "type": "text",
+   "bbox": [
+    0.284375,
+    0.14055555555555554,
+    0.6368055555555555,
+    0.24222222222222223
+   ],
+   "interactable": false,
+   "text": "STOP EBOLA!",
+   "source": "review"
+  },
+  {
+   "id": 30,
+   "type": "text",
+   "bbox": [
+    0.29270833333333335,
+    0.2644444444444444,
+    0.44583333333333336,
+    0.30277777777777776
+   ],
+   "interactable": false,
+   "text": "SYMPTOMS:",
+   "source": "review"
+  },
+  {
+   "id": 31,
+   "type": "text",
+   "bbox": [
+    0.2791666666666667,
+    0.31777777777777777,
+    0.4166666666666667,
+    0.3761111111111111
+   ],
+   "interactable": false,
+   "text": "-FEVER",
+   "source": "review"
+  },
+  {
+   "id": 32,
+   "type": "text",
+   "bbox": [
+    0.28368055555555555,
+    0.3572222222222222,
+    0.4510416666666667,
+    0.41888888888888887
+   ],
+   "interactable": false,
+   "text": "-HEADACHE",
+   "source": "review"
+  },
+  {
+   "id": 33,
+   "type": "text",
+   "bbox": [
+    0.3034722222222222,
+    0.3972222222222222,
+    0.44722222222222224,
+    0.4538888888888889
+   ],
+   "interactable": false,
+   "text": "WEAKNESS",
+   "source": "review"
+  },
+  {
+   "id": 34,
+   "type": "text",
+   "bbox": [
+    0.3059027777777778,
+    0.43722222222222223,
+    0.43854166666666666,
+    0.49333333333333335
+   ],
+   "interactable": false,
+   "text": "VOMITING",
+   "source": "review"
+  },
+  {
+   "id": 35,
+   "type": "text",
+   "bbox": [
+    0.47430555555555554,
+    0.39,
+    0.5819444444444445,
+    0.44333333333333336
+   ],
+   "interactable": false,
+   "text": "PERSON",
    "source": "review"
   }
  ]

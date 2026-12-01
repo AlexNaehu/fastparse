@@ -1,0 +1,2381 @@
+{
+ "run": "test-vs-baseline__craft_canvas_size=960__easyocr_cpu_20261130-212506",
+ "finder": "craft:canvas_size=960",
+ "reader": "easyocr",
+ "boxes": "run",
+ "reference": "craft",
+ "device": "cpu",
+ "split": "test",
+ "labels": "baseline",
+ "time": "2026-11-30T21:25:06",
+ "env": {
+  "host": "LRW04255XQ.tld",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.14",
+  "cpu": "Apple M2 Pro",
+  "logical_cores": 12,
+  "torch": "2.15.0",
+  "torch_threads": 8,
+  "device": "cpu",
+  "omniparser_commit": "a25511420c0785b4d1b92c0809aabf29cbb01285",
+  "ultralytics": "8.3.70",
+  "transformers": "4.45.2",
+  "easyocr": "1.7.2",
+  "git_commit": "143938eded86a04bac2fb220409e32017af0afc4"
+ },
+ "protocol": {
+  "warmup": 1,
+  "repeats": 3,
+  "timed": [
+   "ocr",
+   "ocr.det",
+   "ocr.rec"
+  ]
+ },
+ "model_size_mb": {
+  "finder": 83.2,
+  "reader": 15.1,
+  "total": 98.3
+ },
+ "speed": {
+  "overall": {
+   "ocr": {
+    "median": 1002.0302705015638,
+    "p90": 1889.5427631025082,
+    "n": 150
+   },
+   "ocr.det": {
+    "median": 493.78677101049107,
+    "p90": 833.1520041057955,
+    "n": 150
+   },
+   "ocr.rec": {
+    "median": 489.7519165024278,
+    "p90": 1256.788037798833,
+    "n": 150
+   }
+  },
+  "by_complexity": {
+   "medium": {
+    "ocr": {
+     "median": 1259.1896045050817,
+     "p90": 2071.3836879949667,
+     "n": 86
+    },
+    "ocr.det": {
+     "median": 500.03527099761413,
+     "p90": 854.6830205013976,
+     "n": 86
+    },
+    "ocr.rec": {
+     "median": 665.9098749951227,
+     "p90": 1338.1570414931048,
+     "n": 86
+    }
+   },
+   "simple": {
+    "ocr": {
+     "median": 910.1533759967424,
+     "p90": 1324.689208791824,
+     "n": 49
+    },
+    "ocr.det": {
+     "median": 493.2053330121562,
+     "p90": 713.890166406054,
+     "n": 49
+    },
+    "ocr.rec": {
+     "median": 379.34995799150784,
+     "p90": 673.7028004048628,
+     "n": 49
+    }
+   },
+   "busy": {
+    "ocr": {
+     "median": 497.4827490077587,
+     "p90": 1840.247725212248,
+     "n": 15
+    },
+    "ocr.det": {
+     "median": 407.7098330017179,
+     "p90": 942.9769504000433,
+     "n": 15
+    },
+    "ocr.rec": {
+     "median": 101.00120800780132,
+     "p90": 888.0026417959016,
+     "n": 15
+    }
+   }
+  },
+  "per_image": [
+   {
+    "id": "web_python_docs_02",
+    "app": "Python Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 114,
+    "ms": {
+     "ocr.det": 617.3448749905219,
+     "ocr.rec": 1395.7854170002975,
+     "ocr": 2013.1302919908194
+    }
+   },
+   {
+    "id": "web_apple_01",
+    "app": "Apple",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 29,
+    "ms": {
+     "ocr.det": 473.05400000186637,
+     "ocr.rec": 334.2595409922069,
+     "ocr": 807.3135409940733
+    }
+   },
+   {
+    "id": "web_docker_hub_02",
+    "app": "Docker Hub",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 91,
+    "ms": {
+     "ocr.det": 528.7892920023296,
+     "ocr.rec": 1100.9311250090832,
+     "ocr": 1629.7204170114128
+    }
+   },
+   {
+    "id": "web_kaggle_01",
+    "app": "Kaggle",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 53,
+    "ms": {
+     "ocr.det": 478.30891600460745,
+     "ocr.rec": 618.4990000037942,
+     "ocr": 1096.8079160084017
+    }
+   },
+   {
+    "id": "web_rotten_tomatoes_01",
+    "app": "Rotten Tomatoes",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 55,
+    "ms": {
+     "ocr.det": 507.1972080040723,
+     "ocr.rec": 641.0070000129053,
+     "ocr": 1148.2042080169776
+    }
+   },
+   {
+    "id": "web_adminlte_03",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 52,
+    "ms": {
+     "ocr.det": 490.73137500090525,
+     "ocr.rec": 490.79825000080746,
+     "ocr": 981.5296250017127
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_01",
+    "app": "Bootstrap Examples",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 54,
+    "ms": {
+     "ocr.det": 503.46720800735056,
+     "ocr.rec": 509.09966600011103,
+     "ocr": 1012.5668740074616
+    }
+   },
+   {
+    "id": "web_draw_io_01",
+    "app": "draw.io",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 42,
+    "ms": {
+     "ocr.det": 513.9460840000538,
+     "ocr.rec": 352.71025000838563,
+     "ocr": 866.6563340084394
+    }
+   },
+   {
+    "id": "web_bing_01",
+    "app": "Bing",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 67,
+    "ms": {
+     "ocr.det": 531.034958010423,
+     "ocr.rec": 1020.2252500021132,
+     "ocr": 1551.2602080125362
+    }
+   },
+   {
+    "id": "web_wolfram_alpha_01",
+    "app": "Wolfram Alpha",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 25,
+    "ms": {
+     "ocr.det": 509.2017920105718,
+     "ocr.rec": 274.7370840079384,
+     "ocr": 783.9388760185102
+    }
+   },
+   {
+    "id": "web_shopify_01",
+    "app": "Shopify",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 18,
+    "ms": {
+     "ocr.det": 495.7567920064321,
+     "ocr.rec": 272.8864170057932,
+     "ocr": 768.6432090122253
+    }
+   },
+   {
+    "id": "web_airbnb_01",
+    "app": "Airbnb",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 85,
+    "ms": {
+     "ocr.det": 504.60262499109376,
+     "ocr.rec": 989.8208340018755,
+     "ocr": 1494.4234589929692
+    }
+   },
+   {
+    "id": "web_spotify_01",
+    "app": "Spotify",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 63,
+    "ms": {
+     "ocr.det": 485.91324999870267,
+     "ocr.rec": 733.8809999928344,
+     "ocr": 1219.794249991537
+    }
+   },
+   {
+    "id": "web_flickr_01",
+    "app": "Flickr",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 30,
+    "ms": {
+     "ocr.det": 607.5539159937762,
+     "ocr.rec": 379.34995799150784,
+     "ocr": 986.903873985284
+    }
+   },
+   {
+    "id": "web_usps_01",
+    "app": "USPS",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 64,
+    "ms": {
+     "ocr.det": 480.11383300763555,
+     "ocr.rec": 643.5598749958444,
+     "ocr": 1123.67370800348
+    }
+   },
+   {
+    "id": "web_usps_02",
+    "app": "USPS",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 67,
+    "ms": {
+     "ocr.det": 483.5268750030082,
+     "ocr.rec": 665.8527499967022,
+     "ocr": 1149.3796249997104
+    }
+   },
+   {
+    "id": "web_microsoft_01",
+    "app": "Microsoft",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 58,
+    "ms": {
+     "ocr.det": 425.8623749919934,
+     "ocr.rec": 755.5868339986773,
+     "ocr": 1181.4492089906707
+    }
+   },
+   {
+    "id": "web_mui_dashboard_01",
+    "app": "MUI Dashboard",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 57,
+    "ms": {
+     "ocr.det": 416.73654099577107,
+     "ocr.rec": 542.4427089892561,
+     "ocr": 959.1792499850271
+    }
+   },
+   {
+    "id": "web_stackblitz_01",
+    "app": "StackBlitz",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 15,
+    "ms": {
+     "ocr.det": 439.7949159902055,
+     "ocr.rec": 227.84874998615123,
+     "ocr": 667.6436659763567
+    }
+   },
+   {
+    "id": "web_glitch_01",
+    "app": "Glitch",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 26,
+    "ms": {
+     "ocr.det": 414.5286249986384,
+     "ocr.rec": 277.68920800008345,
+     "ocr": 692.2178329987219
+    }
+   },
+   {
+    "id": "web_grubhub_01",
+    "app": "Grubhub",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 6,
+    "ms": {
+     "ocr.det": 392.025500012096,
+     "ocr.rec": 67.03829200705513,
+     "ocr": 459.06379201915115
+    }
+   },
+   {
+    "id": "web_python_docs_01",
+    "app": "Python Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 102,
+    "ms": {
+     "ocr.det": 593.407374995877,
+     "ocr.rec": 1430.3195419925032,
+     "ocr": 2023.7269169883803
+    }
+   },
+   {
+    "id": "web_rust_playground_01",
+    "app": "Rust Playground",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 13,
+    "ms": {
+     "ocr.det": 451.86283299699426,
+     "ocr.rec": 165.78016700805165,
+     "ocr": 617.6430000050459
+    }
+   },
+   {
+    "id": "web_zapier_01",
+    "app": "Zapier",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 61,
+    "ms": {
+     "ocr.det": 542.61266598769,
+     "ocr.rec": 777.6001250022091,
+     "ocr": 1320.212790989899
+    }
+   },
+   {
+    "id": "web_steam_store_01",
+    "app": "Steam Store",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 24,
+    "ms": {
+     "ocr.det": 465.16424999572337,
+     "ocr.rec": 267.9396250023274,
+     "ocr": 733.1038749980507
+    }
+   },
+   {
+    "id": "web_excalidraw_libraries_01",
+    "app": "Excalidraw Libraries",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 47,
+    "ms": {
+     "ocr.det": 494.36820900882594,
+     "ocr.rec": 585.5532080022385,
+     "ocr": 1079.9214170110645
+    }
+   },
+   {
+    "id": "web_squarespace_01",
+    "app": "Squarespace",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 30,
+    "ms": {
+     "ocr.det": 504.546083000605,
+     "ocr.rec": 355.5810000107158,
+     "ocr": 860.1270830113208
+    }
+   },
+   {
+    "id": "web_gumroad_01",
+    "app": "Gumroad",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 56,
+    "ms": {
+     "ocr.det": 487.45008300466,
+     "ocr.rec": 649.4385419937316,
+     "ocr": 1136.8886249983916
+    }
+   },
+   {
+    "id": "web_cdc_01",
+    "app": "CDC",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 24,
+    "ms": {
+     "ocr.det": 468.8977920013713,
+     "ocr.rec": 263.97954099229537,
+     "ocr": 732.8773329936666
+    }
+   },
+   {
+    "id": "osatlas_20240911_171523",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 4,
+    "ms": {
+     "ocr.det": 397.29479199741036,
+     "ocr.rec": 43.6735410039546,
+     "ocr": 440.96833300136495
+    }
+   },
+   {
+    "id": "osatlas_20240911_213512",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 2,
+    "ms": {
+     "ocr.det": 395.5962079926394,
+     "ocr.rec": 18.969916010973975,
+     "ocr": 414.56612400361337
+    }
+   },
+   {
+    "id": "osatlas_20240911_213534",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 5,
+    "ms": {
+     "ocr.det": 391.8492919910932,
+     "ocr.rec": 47.90766700170934,
+     "ocr": 439.75695899280254
+    }
+   },
+   {
+    "id": "osatlas_20240911_213602",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 5,
+    "ms": {
+     "ocr.det": 391.9022500049323,
+     "ocr.rec": 54.126333008753136,
+     "ocr": 446.0285830136854
+    }
+   },
+   {
+    "id": "osatlas_20240911_213623",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 13,
+    "ms": {
+     "ocr.det": 393.3039589901455,
+     "ocr.rec": 135.87916699179914,
+     "ocr": 529.1831259819446
+    }
+   },
+   {
+    "id": "osatlas_20240911_213639",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 5,
+    "ms": {
+     "ocr.det": 405.63950000796467,
+     "ocr.rec": 66.27133399888407,
+     "ocr": 471.91083400684875
+    }
+   },
+   {
+    "id": "osatlas_20240911_213645",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 3,
+    "ms": {
+     "ocr.det": 420.2671249950072,
+     "ocr.rec": 27.35558300628327,
+     "ocr": 447.62270800129045
+    }
+   },
+   {
+    "id": "osatlas_20240911_214641",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 6,
+    "ms": {
+     "ocr.det": 407.7098330017179,
+     "ocr.rec": 72.30558300216217,
+     "ocr": 480.0154160038801
+    }
+   },
+   {
+    "id": "osatlas_20240912_113659",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 4,
+    "ms": {
+     "ocr.det": 417.58979100268334,
+     "ocr.rec": 38.659500001813285,
+     "ocr": 456.2492910044966
+    }
+   },
+   {
+    "id": "osatlas_20240912_113734",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 10,
+    "ms": {
+     "ocr.det": 409.49616600119043,
+     "ocr.rec": 118.17108398827258,
+     "ocr": 527.667249989463
+    }
+   },
+   {
+    "id": "osatlas_20240912_113754",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 9,
+    "ms": {
+     "ocr.det": 402.81591699749697,
+     "ocr.rec": 98.1872919946909,
+     "ocr": 501.00320899218787
+    }
+   },
+   {
+    "id": "osatlas_20240912_114101",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 4,
+    "ms": {
+     "ocr.det": 414.85570900840685,
+     "ocr.rec": 36.90695800469257,
+     "ocr": 451.7626670130994
+    }
+   },
+   {
+    "id": "osatlas_20240912_114242",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 1,
+    "ms": {
+     "ocr.det": 409.3607920076465,
+     "ocr.rec": 7.387958001345396,
+     "ocr": 416.7487500089919
+    }
+   },
+   {
+    "id": "osatlas_20240912_114248",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 1,
+    "ms": {
+     "ocr.det": 398.49520799180027,
+     "ocr.rec": 8.111000002827495,
+     "ocr": 406.60620799462777
+    }
+   },
+   {
+    "id": "osatlas_20240912_143643",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 2,
+    "ms": {
+     "ocr.det": 394.0882919996511,
+     "ocr.rec": 15.197291999356821,
+     "ocr": 409.28558399900794
+    }
+   },
+   {
+    "id": "osatlas_20240912_143815",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 10,
+    "ms": {
+     "ocr.det": 392.64354199985974,
+     "ocr.rec": 111.51916599192191,
+     "ocr": 504.16270799178164
+    }
+   },
+   {
+    "id": "osatlas_20240912_143825",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 9,
+    "ms": {
+     "ocr.det": 396.77295899309684,
+     "ocr.rec": 85.83549999457318,
+     "ocr": 482.60845898767
+    }
+   },
+   {
+    "id": "osatlas_20240912_143845",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 12,
+    "ms": {
+     "ocr.det": 396.48154099995736,
+     "ocr.rec": 101.00120800780132,
+     "ocr": 497.4827490077587
+    }
+   },
+   {
+    "id": "osatlas_20240912_145425",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 0,
+    "ms": {
+     "ocr.det": 388.85445799678564,
+     "ocr.rec": 0.0005829933797940612,
+     "ocr": 388.85504099016543
+    }
+   },
+   {
+    "id": "osatlas_20240912_145821",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 1,
+    "ms": {
+     "ocr.det": 387.4851669970667,
+     "ocr.rec": 11.629959000856616,
+     "ocr": 399.1151259979233
+    }
+   },
+   {
+    "id": "osatlas_20240912_150035",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 4,
+    "ms": {
+     "ocr.det": 403.0537920043571,
+     "ocr.rec": 38.308832998154685,
+     "ocr": 441.3626250025118
+    }
+   },
+   {
+    "id": "osatlas_20240912_150056",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 2,
+    "ms": {
+     "ocr.det": 389.0182500035735,
+     "ocr.rec": 23.55754100426566,
+     "ocr": 412.57579100783914
+    }
+   },
+   {
+    "id": "osatlas_20240912_150155",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 2,
+    "ms": {
+     "ocr.det": 396.36495799641125,
+     "ocr.rec": 23.561458991025575,
+     "ocr": 419.9264169874368
+    }
+   },
+   {
+    "id": "osatlas_20240912_150208",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 2,
+    "ms": {
+     "ocr.det": 394.6221669903025,
+     "ocr.rec": 22.014750007656403,
+     "ocr": 416.6369169979589
+    }
+   },
+   {
+    "id": "osatlas_20240912_150224",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 2,
+    "ms": {
+     "ocr.det": 388.1327919953037,
+     "ocr.rec": 22.70775000215508,
+     "ocr": 410.8405419974588
+    }
+   },
+   {
+    "id": "osatlas_20240912_150233",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 1,
+    "ms": {
+     "ocr.det": 400.62200000102166,
+     "ocr.rec": 6.003916001645848,
+     "ocr": 406.6259160026675
+    }
+   },
+   {
+    "id": "ariaui_250_396476b2",
+    "app": "Firefox",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 16,
+    "ms": {
+     "ocr.det": 413.1955420016311,
+     "ocr.rec": 226.62804200081155,
+     "ocr": 639.8235840024427
+    }
+   },
+   {
+    "id": "ariaui_250_f68a365b",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 38,
+    "ms": {
+     "ocr.det": 449.1928749921499,
+     "ocr.rec": 453.97787500405684,
+     "ocr": 903.1707499962067
+    }
+   },
+   {
+    "id": "ariaui_259_cb5e5490",
+    "app": "Firefox",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 31,
+    "ms": {
+     "ocr.det": 414.09604100044817,
+     "ocr.rec": 531.4778329920955,
+     "ocr": 945.5738739925437
+    }
+   },
+   {
+    "id": "ariaui_260_c7760299",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 22,
+    "ms": {
+     "ocr.det": 401.1967080004979,
+     "ocr.rec": 349.63166700617876,
+     "ocr": 750.8283750066767
+    }
+   },
+   {
+    "id": "ariaui_267_bc283581",
+    "app": "Firefox",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 7,
+    "ms": {
+     "ocr.det": 395.72825000504963,
+     "ocr.rec": 92.58850000333041,
+     "ocr": 488.31675000838004
+    }
+   },
+   {
+    "id": "ariaui_270_c6a29c7a",
+    "app": "Firefox",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 9,
+    "ms": {
+     "ocr.det": 404.5826660003513,
+     "ocr.rec": 90.68254199519288,
+     "ocr": 495.2652079955442
+    }
+   },
+   {
+    "id": "ariaui_285_6cbaa4bd",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 21,
+    "ms": {
+     "ocr.det": 401.34366700658575,
+     "ocr.rec": 252.3672079987591,
+     "ocr": 653.7108750053449
+    }
+   },
+   {
+    "id": "ariaui_339_2bcb6431",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 17,
+    "ms": {
+     "ocr.det": 427.7962079941062,
+     "ocr.rec": 177.46533299214207,
+     "ocr": 605.2615409862483
+    }
+   },
+   {
+    "id": "ariaui_378_d0fda760",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 22,
+    "ms": {
+     "ocr.det": 410.38670801208355,
+     "ocr.rec": 207.74154100217856,
+     "ocr": 618.1282490142621
+    }
+   },
+   {
+    "id": "ariaui_397_57d06e34",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 8,
+    "ms": {
+     "ocr.det": 394.79133300483227,
+     "ocr.rec": 81.57195799867623,
+     "ocr": 476.3632910035085
+    }
+   },
+   {
+    "id": "ariaui_456_9e1a4e7d",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 30,
+    "ms": {
+     "ocr.det": 411.91170799720567,
+     "ocr.rec": 327.36745799775235,
+     "ocr": 739.279165994958
+    }
+   },
+   {
+    "id": "ariaui_505_63f1c6ac",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 40,
+    "ms": {
+     "ocr.det": 408.26700000616256,
+     "ocr.rec": 459.79366700339597,
+     "ocr": 868.0606670095585
+    }
+   },
+   {
+    "id": "ariaui_513_cd4bb223",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 13,
+    "ms": {
+     "ocr.det": 398.809666003217,
+     "ocr.rec": 135.44800000090618,
+     "ocr": 534.2576660041232
+    }
+   },
+   {
+    "id": "ariaui_552_c4ee309e",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 18,
+    "ms": {
+     "ocr.det": 403.98241599905305,
+     "ocr.rec": 185.98991699400358,
+     "ocr": 589.9723329930566
+    }
+   },
+   {
+    "id": "ariaui_600_f43e7ace",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 20,
+    "ms": {
+     "ocr.det": 411.7607499938458,
+     "ocr.rec": 211.23462500690948,
+     "ocr": 622.9953750007553
+    }
+   },
+   {
+    "id": "ariaui_712_3f5f6191",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 21,
+    "ms": {
+     "ocr.det": 397.83579199865926,
+     "ocr.rec": 229.2059579922352,
+     "ocr": 627.0417499908945
+    }
+   },
+   {
+    "id": "ariaui_266_c0876355",
+    "app": "Ubuntu desktop",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 0,
+    "ms": {
+     "ocr.det": 404.94783299800474,
+     "ocr.rec": 0.0006250047590583563,
+     "ocr": 404.9484580027638
+    }
+   },
+   {
+    "id": "web_hugging_face_01",
+    "app": "Hugging Face",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 110,
+    "ms": {
+     "ocr.det": 570.6915420014411,
+     "ocr.rec": 1074.8970840068068,
+     "ocr": 1645.588626008248
+    }
+   },
+   {
+    "id": "web_hugging_face_02",
+    "app": "Hugging Face",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 101,
+    "ms": {
+     "ocr.det": 619.4187090004561,
+     "ocr.rec": 1431.9714169978397,
+     "ocr": 2051.390125998296
+    }
+   },
+   {
+    "id": "web_youtube_01",
+    "app": "YouTube",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 28,
+    "ms": {
+     "ocr.det": 629.4199169933563,
+     "ocr.rec": 282.22316699975636,
+     "ocr": 911.6430839931127
+    }
+   },
+   {
+    "id": "web_youtube_02",
+    "app": "YouTube",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 67,
+    "ms": {
+     "ocr.det": 495.88195799151435,
+     "ocr.rec": 719.7058749879943,
+     "ocr": 1215.5878329795087
+    }
+   },
+   {
+    "id": "web_apple_02",
+    "app": "Apple",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 36,
+    "ms": {
+     "ocr.det": 467.10958299809135,
+     "ocr.rec": 343.8007920049131,
+     "ocr": 810.9103750030044
+    }
+   },
+   {
+    "id": "web_docker_hub_01",
+    "app": "Docker Hub",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 76,
+    "ms": {
+     "ocr.det": 496.6033339878777,
+     "ocr.rec": 897.6427919988055,
+     "ocr": 1394.2461259866832
+    }
+   },
+   {
+    "id": "web_kaggle_02",
+    "app": "Kaggle",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 53,
+    "ms": {
+     "ocr.det": 538.5041249974165,
+     "ocr.rec": 653.2317920064088,
+     "ocr": 1191.7359170038253
+    }
+   },
+   {
+    "id": "web_arxiv_01",
+    "app": "arXiv",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 113,
+    "ms": {
+     "ocr.det": 569.8215419979533,
+     "ocr.rec": 1393.1845829938538,
+     "ocr": 1963.0061249918072
+    }
+   },
+   {
+    "id": "web_arxiv_02",
+    "app": "arXiv",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 151,
+    "ms": {
+     "ocr.det": 799.9823330028448,
+     "ocr.rec": 2018.13475000381,
+     "ocr": 2818.117083006655
+    }
+   },
+   {
+    "id": "web_adminlte_01",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 60,
+    "ms": {
+     "ocr.det": 701.5857920050621,
+     "ocr.rec": 561.3650420127669,
+     "ocr": 1262.950834017829
+    }
+   },
+   {
+    "id": "web_adminlte_02",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 98,
+    "ms": {
+     "ocr.det": 530.4467500100145,
+     "ocr.rec": 1053.1219580007019,
+     "ocr": 1583.5687080107164
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_02",
+    "app": "Bootstrap Examples",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 40,
+    "ms": {
+     "ocr.det": 585.1867910096189,
+     "ocr.rec": 455.05120800225995,
+     "ocr": 1040.2379990118789
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_03",
+    "app": "Bootstrap Examples",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 113,
+    "ms": {
+     "ocr.det": 536.9237080012681,
+     "ocr.rec": 1018.3870420005405,
+     "ocr": 1555.3107500018086
+    }
+   },
+   {
+    "id": "web_photopea_01",
+    "app": "Photopea",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 34,
+    "ms": {
+     "ocr.det": 711.6410830058157,
+     "ocr.rec": 490.5436660046689,
+     "ocr": 1202.1847490104847
+    }
+   },
+   {
+    "id": "web_desmos_01",
+    "app": "Desmos",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 9,
+    "ms": {
+     "ocr.det": 448.24741600314155,
+     "ocr.rec": 79.34416701027658,
+     "ocr": 527.5915830134181
+    }
+   },
+   {
+    "id": "web_desmos_02",
+    "app": "Desmos",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 16,
+    "ms": {
+     "ocr.det": 456.65349999035243,
+     "ocr.rec": 129.51154199254233,
+     "ocr": 586.1650419828948
+    }
+   },
+   {
+    "id": "web_cloudflare_01",
+    "app": "Cloudflare",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 104,
+    "ms": {
+     "ocr.det": 555.6559170072433,
+     "ocr.rec": 1327.872291993117,
+     "ocr": 1883.5282090003602
+    }
+   },
+   {
+    "id": "web_stripe_docs_01",
+    "app": "Stripe Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 89,
+    "ms": {
+     "ocr.det": 619.5032499963418,
+     "ocr.rec": 1027.000833011698,
+     "ocr": 1646.5040830080397
+    }
+   },
+   {
+    "id": "web_stripe_docs_02",
+    "app": "Stripe Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 166,
+    "ms": {
+     "ocr.det": 550.9415830019861,
+     "ocr.rec": 1801.9754579872824,
+     "ocr": 2352.9170409892686
+    }
+   },
+   {
+    "id": "web_amazon_01",
+    "app": "Amazon",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 130,
+    "ms": {
+     "ocr.det": 556.1837090062909,
+     "ocr.rec": 1396.850833989447,
+     "ocr": 1953.0345429957379
+    }
+   },
+   {
+    "id": "web_home_depot_01",
+    "app": "Home Depot",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 52,
+    "ms": {
+     "ocr.det": 493.2053330121562,
+     "ocr.rec": 527.8665829973761,
+     "ocr": 1021.0719160095323
+    }
+   },
+   {
+    "id": "web_substack_01",
+    "app": "Substack",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 71,
+    "ms": {
+     "ocr.det": 494.43695800437126,
+     "ocr.rec": 813.1042089953553,
+     "ocr": 1307.5411669997266
+    }
+   },
+   {
+    "id": "web_tumblr_01",
+    "app": "Tumblr",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 91,
+    "ms": {
+     "ocr.det": 489.0181669907179,
+     "ocr.rec": 941.5029590018094,
+     "ocr": 1430.5211259925272
+    }
+   },
+   {
+    "id": "web_pinterest_01",
+    "app": "Pinterest",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 33,
+    "ms": {
+     "ocr.det": 491.5037089958787,
+     "ocr.rec": 418.6496670008637,
+     "ocr": 910.1533759967424
+    }
+   },
+   {
+    "id": "web_dribbble_01",
+    "app": "Dribbble",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 43,
+    "ms": {
+     "ocr.det": 458.54466600576416,
+     "ocr.rec": 416.58170901064295,
+     "ocr": 875.1263750164071
+    }
+   },
+   {
+    "id": "web_observable_01",
+    "app": "Observable",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 57,
+    "ms": {
+     "ocr.det": 463.48237499478273,
+     "ocr.rec": 528.0112920008833,
+     "ocr": 991.493666995666
+    }
+   },
+   {
+    "id": "web_rust_docs_01",
+    "app": "Rust Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 93,
+    "ms": {
+     "ocr.det": 487.0497499941848,
+     "ocr.rec": 768.3786249981495,
+     "ocr": 1255.4283749923343
+    }
+   },
+   {
+    "id": "web_rust_docs_02",
+    "app": "Rust Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 97,
+    "ms": {
+     "ocr.det": 540.3432080056518,
+     "ocr.rec": 1227.8360419877572,
+     "ocr": 1768.179249993409
+    }
+   },
+   {
+    "id": "web_react_docs_01",
+    "app": "React Docs",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 56,
+    "ms": {
+     "ocr.det": 517.843333989731,
+     "ocr.rec": 823.4600419964409,
+     "ocr": 1341.303375986172
+    }
+   },
+   {
+    "id": "web_react_docs_02",
+    "app": "React Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 63,
+    "ms": {
+     "ocr.det": 490.8060409943573,
+     "ocr.rec": 845.3794579982059,
+     "ocr": 1336.1854989925632
+    }
+   },
+   {
+    "id": "web_vue_docs_01",
+    "app": "Vue Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 110,
+    "ms": {
+     "ocr.det": 530.9435840026708,
+     "ocr.rec": 1348.4417909930926,
+     "ocr": 1879.3853749957634
+    }
+   },
+   {
+    "id": "web_asana_01",
+    "app": "Asana",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 30,
+    "ms": {
+     "ocr.det": 456.21758300694637,
+     "ocr.rec": 349.0425409981981,
+     "ocr": 805.2601240051445
+    }
+   },
+   {
+    "id": "web_clickup_01",
+    "app": "ClickUp",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 54,
+    "ms": {
+     "ocr.det": 515.408874998684,
+     "ocr.rec": 560.4955419985345,
+     "ocr": 1075.9044169972185
+    }
+   },
+   {
+    "id": "web_mastodon_01",
+    "app": "Mastodon",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 37,
+    "ms": {
+     "ocr.det": 1141.4580830023624,
+     "ocr.rec": 430.3680830053054,
+     "ocr": 1571.8261660076678
+    }
+   },
+   {
+    "id": "web_steam_store_02",
+    "app": "Steam Store",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 56,
+    "ms": {
+     "ocr.det": 617.8103749989532,
+     "ocr.rec": 681.1167920095613,
+     "ocr": 1298.9271670085145
+    }
+   },
+   {
+    "id": "web_can_i_use_01",
+    "app": "Can I Use",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 114,
+    "ms": {
+     "ocr.det": 676.4812909968896,
+     "ocr.rec": 1006.2803339969832,
+     "ocr": 1682.7616249938728
+    }
+   },
+   {
+    "id": "web_shields_io_01",
+    "app": "Shields.io",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 45,
+    "ms": {
+     "ocr.det": 792.8485419979552,
+     "ocr.rec": 527.6871249952819,
+     "ocr": 1320.535666993237
+    }
+   },
+   {
+    "id": "web_penpot_01",
+    "app": "Penpot",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 37,
+    "ms": {
+     "ocr.det": 722.8865000070073,
+     "ocr.rec": 488.96016700018663,
+     "ocr": 1211.846667007194
+    }
+   },
+   {
+    "id": "web_ghost_01",
+    "app": "Ghost",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 27,
+    "ms": {
+     "ocr.det": 635.8766669873148,
+     "ocr.rec": 263.67183300317265,
+     "ocr": 899.5484999904875
+    }
+   },
+   {
+    "id": "web_yahoo_finance_01",
+    "app": "Yahoo Finance",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 122,
+    "ms": {
+     "ocr.det": 562.4711670097895,
+     "ocr.rec": 1173.396792000858,
+     "ocr": 1735.8679590106476
+    }
+   },
+   {
+    "id": "web_engadget_01",
+    "app": "Engadget",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 52,
+    "ms": {
+     "ocr.det": 617.384833007236,
+     "ocr.rec": 571.9077090034261,
+     "ocr": 1189.2925420106621
+    }
+   },
+   {
+    "id": "web_meetup_01",
+    "app": "Meetup",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 104,
+    "ms": {
+     "ocr.det": 575.8130839967635,
+     "ocr.rec": 1163.1999169912888,
+     "ocr": 1739.0130009880522
+    }
+   },
+   {
+    "id": "web_adminlte_04",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 67,
+    "ms": {
+     "ocr.det": 574.479374990915,
+     "ocr.rec": 749.1956670128275,
+     "ocr": 1323.6750420037424
+    }
+   },
+   {
+    "id": "web_adminlte_05",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 86,
+    "ms": {
+     "ocr.det": 717.9657080123434,
+     "ocr.rec": 769.6473749965662,
+     "ocr": 1487.6130830089096
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_04",
+    "app": "Bootstrap Examples",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 37,
+    "ms": {
+     "ocr.det": 830.8356250054203,
+     "ocr.rec": 521.5020830073627,
+     "ocr": 1352.337708012783
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_05",
+    "app": "Bootstrap Examples",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 39,
+    "ms": {
+     "ocr.det": 742.8026660054456,
+     "ocr.rec": 486.4077910024207,
+     "ocr": 1229.2104570078664
+    }
+   },
+   {
+    "id": "web_docker_hub_03",
+    "app": "Docker Hub",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 61,
+    "ms": {
+     "ocr.det": 552.6435420033522,
+     "ocr.rec": 630.0035419990309,
+     "ocr": 1182.647084002383
+    }
+   },
+   {
+    "id": "web_kaggle_03",
+    "app": "Kaggle",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 49,
+    "ms": {
+     "ocr.det": 853.9994160091737,
+     "ocr.rec": 552.4448750074953,
+     "ocr": 1406.444291016669
+    }
+   },
+   {
+    "id": "web_hugging_face_03",
+    "app": "Hugging Face",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 144,
+    "ms": {
+     "ocr.det": 737.4056249973364,
+     "ocr.rec": 1353.9716249943012,
+     "ocr": 2091.3772499916377
+    }
+   },
+   {
+    "id": "web_cloudflare_02",
+    "app": "Cloudflare",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 62,
+    "ms": {
+     "ocr.det": 697.918749996461,
+     "ocr.rec": 723.8872080051806,
+     "ocr": 1421.8059580016416
+    }
+   },
+   {
+    "id": "web_microsoft_02",
+    "app": "Microsoft",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 29,
+    "ms": {
+     "ocr.det": 511.74645900027826,
+     "ocr.rec": 357.2392499918351,
+     "ocr": 868.9857089921134
+    }
+   },
+   {
+    "id": "web_windy_01",
+    "app": "Windy",
+    "complexity": "busy",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 21,
+    "ms": {
+     "ocr.det": 408.0427909939317,
+     "ocr.rec": 206.90933299192693,
+     "ocr": 614.9521239858586
+    }
+   },
+   {
+    "id": "web_netlify_01",
+    "app": "Netlify",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 41,
+    "ms": {
+     "ocr.det": 439.7054579894757,
+     "ocr.rec": 617.926416991395,
+     "ocr": 1057.6318749808706
+    }
+   },
+   {
+    "id": "web_pandora_01",
+    "app": "Pandora",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 19,
+    "ms": {
+     "ocr.det": 494.5174169988604,
+     "ocr.rec": 269.25058400956914,
+     "ocr": 763.7680010084296
+    }
+   },
+   {
+    "id": "web_mailchimp_01",
+    "app": "Mailchimp",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 21,
+    "ms": {
+     "ocr.det": 469.92695800145157,
+     "ocr.rec": 276.4991669973824,
+     "ocr": 746.426124998834
+    }
+   },
+   {
+    "id": "web_costco_01",
+    "app": "Costco",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 45,
+    "ms": {
+     "ocr.det": 418.88166600256227,
+     "ocr.rec": 484.4964160001837,
+     "ocr": 903.3780820027459
+    }
+   },
+   {
+    "id": "web_mui_dashboard_02",
+    "app": "MUI Dashboard",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 27,
+    "ms": {
+     "ocr.det": 518.5035000031348,
+     "ocr.rec": 271.2052080023568,
+     "ocr": 789.7087080054916
+    }
+   },
+   {
+    "id": "web_mui_dashboard_03",
+    "app": "MUI Dashboard",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 19,
+    "ms": {
+     "ocr.det": 393.1382919981843,
+     "ocr.rec": 190.70525000279304,
+     "ocr": 583.8435420009773
+    }
+   },
+   {
+    "id": "web_netlify_02",
+    "app": "Netlify",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 14,
+    "ms": {
+     "ocr.det": 450.9918339899741,
+     "ocr.rec": 162.37316599290352,
+     "ocr": 613.3649999828776
+    }
+   },
+   {
+    "id": "gui360_word_1_105",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 54,
+    "ms": {
+     "ocr.det": 805.6195410026703,
+     "ocr.rec": 504.53595900035,
+     "ocr": 1310.1555000030203
+    }
+   },
+   {
+    "id": "gui360_word_1_11",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 85,
+    "ms": {
+     "ocr.det": 1110.050584000419,
+     "ocr.rec": 1191.0428749979474,
+     "ocr": 2301.0934589983663
+    }
+   },
+   {
+    "id": "gui360_word_1_161",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 59,
+    "ms": {
+     "ocr.det": 973.8385840028059,
+     "ocr.rec": 665.9669999935431,
+     "ocr": 1639.805583996349
+    }
+   },
+   {
+    "id": "gui360_word_1_175",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 78,
+    "ms": {
+     "ocr.det": 933.9452909916872,
+     "ocr.rec": 1309.9232500098879,
+     "ocr": 2243.868541001575
+    }
+   },
+   {
+    "id": "gui360_word_1_1",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 67,
+    "ms": {
+     "ocr.det": 977.9768330045044,
+     "ocr.rec": 815.1428340061102,
+     "ocr": 1793.1196670106146
+    }
+   },
+   {
+    "id": "gui360_word_1_219",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 79,
+    "ms": {
+     "ocr.det": 924.8754580039531,
+     "ocr.rec": 1256.1786669975845,
+     "ocr": 2181.0541250015376
+    }
+   },
+   {
+    "id": "gui360_word_1_22",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 72,
+    "ms": {
+     "ocr.det": 1015.1099590002559,
+     "ocr.rec": 754.621332991519,
+     "ocr": 1769.731291991775
+    }
+   },
+   {
+    "id": "gui360_word_1_65",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 106,
+    "ms": {
+     "ocr.det": 875.2559580025263,
+     "ocr.rec": 1263.8022500032093,
+     "ocr": 2139.0582080057357
+    }
+   },
+   {
+    "id": "gui360_word_1_95",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 77,
+    "ms": {
+     "ocr.det": 1219.7517909953604,
+     "ocr.rec": 1265.152541003772,
+     "ocr": 2484.9043319991324
+    }
+   },
+   {
+    "id": "gui360_word_2_118",
+    "app": "Word",
+    "complexity": "busy",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 62,
+    "ms": {
+     "ocr.det": 981.0820830025477,
+     "ocr.rec": 850.0950419984292,
+     "ocr": 1831.177125000977
+    }
+   },
+   {
+    "id": "gui360_word_2_147",
+    "app": "Word",
+    "complexity": "busy",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 62,
+    "ms": {
+     "ocr.det": 944.9658340017777,
+     "ocr.rec": 913.2743749942165,
+     "ocr": 1858.2402089959942
+    }
+   },
+   {
+    "id": "gui360_word_2_161",
+    "app": "Word",
+    "complexity": "busy",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 50,
+    "ms": {
+     "ocr.det": 939.9936249974417,
+     "ocr.rec": 681.2870419962564,
+     "ocr": 1621.280666993698
+    }
+   },
+   {
+    "id": "gui360_word_2_2",
+    "app": "Word",
+    "complexity": "busy",
+    "size": [
+     1040,
+     736
+    ],
+    "n_boxes": 83,
+    "ms": {
+     "ocr.det": 932.5917500100331,
+     "ocr.rec": 913.703042009729,
+     "ocr": 1846.294792019762
+    }
+   },
+   {
+    "id": "web_adminlte_06",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 80,
+    "ms": {
+     "ocr.det": 564.720042006229,
+     "ocr.rec": 783.0879999964964,
+     "ocr": 1347.8080420027254
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_06",
+    "app": "Bootstrap Examples",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 18,
+    "ms": {
+     "ocr.det": 568.9999580063159,
+     "ocr.rec": 165.76837499451358,
+     "ocr": 734.7683330008294
+    }
+   },
+   {
+    "id": "web_docker_hub_04",
+    "app": "Docker Hub",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 90,
+    "ms": {
+     "ocr.det": 574.7397080122028,
+     "ocr.rec": 1013.5132080031326,
+     "ocr": 1588.2529160153354
+    }
+   },
+   {
+    "id": "web_python_docs_03",
+    "app": "Python Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 112,
+    "ms": {
+     "ocr.det": 731.1092500021914,
+     "ocr.rec": 1089.0077910007676,
+     "ocr": 1820.117041002959
+    }
+   },
+   {
+    "id": "web_stripe_docs_03",
+    "app": "Stripe Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 100,
+    "ms": {
+     "ocr.det": 681.4013750117738,
+     "ocr.rec": 1262.2723750100704,
+     "ocr": 1943.6737500218442
+    }
+   },
+   {
+    "id": "web_hugging_face_04",
+    "app": "Hugging Face",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 107,
+    "ms": {
+     "ocr.det": 855.3666249936214,
+     "ocr.rec": 1264.4067500077654,
+     "ocr": 2119.7733750013867
+    }
+   }
+  ]
+ },
+ "reader_dynamic_int8": false,
+ "finder_metrics": {
+  "images": 150,
+  "gt_text_elements": 9151,
+  "boxes": 7140,
+  "text_recall": 0.6179652496994864,
+  "on_text_precision": 0.9908963585434174,
+  "ref_recall@0.5": 0.5100458615418214,
+  "ref_precision@0.5": 0.6542016806722689
+ },
+ "reader_metrics": {
+  "text_elements": 9151,
+  "chars": 119261,
+  "CER": 0.3482865312214387,
+  "CER_case_insensitive": 0.3474564191143794,
+  "text_recall": 0.6180745273740574
+ }
+}

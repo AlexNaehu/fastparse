@@ -13,6 +13,40 @@
    "deleted": 1,
    "retexted": 0,
    "added": 24
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 0
+  },
+  "review7": [
+   "named keyboard button, desmos logo and 'powered by desmos' badge; added 'powered by' text"
+  ],
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 6,
+   "reboxed": 1,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -39,8 +73,8 @@
     0.16319,
     0.04389
    ],
-   "interactable": true,
-   "text": "Save",
+   "interactable": false,
+   "caption": "Save",
    "source": "dom:button"
   },
   {
@@ -53,7 +87,7 @@
     0.045
    ],
    "interactable": true,
-   "text": "Log In",
+   "caption": "Log In",
    "source": "dom:button"
   },
   {
@@ -66,7 +100,7 @@
     0.045
    ],
    "interactable": true,
-   "text": "Sign Up",
+   "caption": "Sign Up",
    "source": "dom:button"
   },
   {
@@ -156,7 +190,7 @@
     0.1441,
     0.1
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Undo",
    "source": "dom:button"
   },
@@ -169,7 +203,7 @@
     0.17049,
     0.1
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Redo",
    "source": "dom:button"
   },
@@ -239,7 +273,7 @@
   },
   {
    "id": 17,
-   "type": "button",
+   "type": "link",
    "bbox": [
     0.09965,
     0.87889,
@@ -247,12 +281,12 @@
     0.91
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:button"
   },
   {
    "id": 18,
-   "type": "button",
+   "type": "link",
    "bbox": [
     0.14269,
     0.87889,
@@ -260,7 +294,7 @@
     0.91
    ],
    "interactable": true,
-   "text": "sign up",
+   "caption": "sign up",
    "source": "dom:button"
   },
   {
@@ -304,7 +338,7 @@
   },
   {
    "id": 22,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.00347,
     0.94778,
@@ -312,6 +346,7 @@
     0.99444
    ],
    "interactable": true,
+   "caption": "Toggle keyboard",
    "source": "dom:button"
   },
   {
@@ -324,18 +359,20 @@
     0.03446
    ],
    "interactable": false,
+   "caption": "desmos",
    "source": "dom:svg"
   },
   {
    "id": 24,
    "type": "image",
    "bbox": [
-    0.12743,
-    0.95,
-    0.1816,
-    1
+    0.12743055555555555,
+    0.9516666666666667,
+    0.18159722222222222,
+    0.9822222222222222
    ],
    "interactable": false,
+   "caption": "powered by desmos",
    "source": "dom:i"
   },
   {
@@ -738,6 +775,44 @@
    ],
    "interactable": false,
    "text": "-8",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.1326,
+    0.9489,
+    0.1778,
+    0.9661
+   ],
+   "interactable": false,
+   "text": "powered by"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.46319444444444446,
+    0.01,
+    0.5368055555555555,
+    0.034444444444444444
+   ],
+   "interactable": false,
+   "text": "desmos",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.12743055555555555,
+    0.9672222222222222,
+    0.18159722222222222,
+    0.9822222222222222
+   ],
+   "interactable": false,
+   "text": "desmos",
    "source": "review"
   }
  ]

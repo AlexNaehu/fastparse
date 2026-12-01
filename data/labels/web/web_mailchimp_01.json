@@ -13,6 +13,45 @@
    "deleted": 0,
    "retexted": 0,
    "added": 0
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 15,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 1,
+   "reboxed": 0,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 22
   }
  },
  "timings_ms": {},
@@ -32,7 +71,7 @@
   },
   {
    "id": 1,
-   "type": "button",
+   "type": "input",
    "bbox": [
     0.22135,
     0.39097,
@@ -40,7 +79,7 @@
     0.43171
    ],
    "interactable": true,
-   "text": "Select",
+   "caption": "Select",
    "source": "dom:button"
   },
   {
@@ -53,7 +92,7 @@
     0.58727
    ],
    "interactable": true,
-   "text": "sales",
+   "caption": "sales",
    "source": "dom:input"
   },
   {
@@ -66,7 +105,7 @@
     0.58727
    ],
    "interactable": true,
-   "text": "automation",
+   "caption": "automation",
    "source": "dom:input"
   },
   {
@@ -79,7 +118,7 @@
     0.62431
    ],
    "interactable": true,
-   "text": "customers",
+   "caption": "customers",
    "source": "dom:input"
   },
   {
@@ -92,7 +131,7 @@
     0.62431
    ],
    "interactable": true,
-   "text": "analytics",
+   "caption": "analytics",
    "source": "dom:input"
   },
   {
@@ -105,7 +144,7 @@
     0.66134
    ],
    "interactable": true,
-   "text": "sms",
+   "caption": "sms",
    "source": "dom:input"
   },
   {
@@ -118,7 +157,7 @@
     0.66134
    ],
    "interactable": true,
-   "text": "relationships",
+   "caption": "relationships",
    "source": "dom:input"
   },
   {
@@ -131,7 +170,7 @@
     0.69838
    ],
    "interactable": true,
-   "text": "email",
+   "caption": "email",
    "source": "dom:input"
   },
   {
@@ -144,7 +183,7 @@
     0.69838
    ],
    "interactable": true,
-   "text": "integrations",
+   "caption": "integrations",
    "source": "dom:input"
   },
   {
@@ -157,7 +196,7 @@
     0.73542
    ],
    "interactable": true,
-   "text": "support",
+   "caption": "support",
    "source": "dom:input"
   },
   {
@@ -170,7 +209,7 @@
     0.73542
    ],
    "interactable": true,
-   "text": "switch.tool",
+   "caption": "switch.tool",
    "source": "dom:input"
   },
   {
@@ -183,7 +222,7 @@
     0.82384
    ],
    "interactable": true,
-   "text": "No thank you",
+   "caption": "No thank you",
    "source": "dom:button"
   },
   {
@@ -196,7 +235,7 @@
     0.82234
    ],
    "interactable": true,
-   "text": "Customize my experience",
+   "caption": "Customize my experience",
    "source": "dom:button"
   },
   {
@@ -209,7 +248,7 @@
     0.97963
    ],
    "interactable": true,
-   "text": "Cookie Statement",
+   "caption": "Cookie Statement",
    "source": "dom:a"
   },
   {
@@ -222,7 +261,7 @@
     0.97917
    ],
    "interactable": true,
-   "text": "Customize settings",
+   "caption": "Customize settings",
    "source": "dom:button"
   },
   {
@@ -248,7 +287,7 @@
     0.53241
    ],
    "interactable": true,
-   "text": "Feedback",
+   "caption": "Feedback",
    "source": "dom:button"
   },
   {
@@ -292,19 +331,6 @@
    "id": 21,
    "type": "text",
    "bbox": [
-    0.01042,
-    0.96667,
-    0.1802,
-    0.97963
-   ],
-   "interactable": false,
-   "text": "changed at anytime. To learn more, read our Cookie Statement",
-   "source": "dom:text"
-  },
-  {
-   "id": 22,
-   "type": "text",
-   "bbox": [
     0.22135,
     0.17616,
     0.55991,
@@ -315,7 +341,7 @@
    "source": "dom:text"
   },
   {
-   "id": 23,
+   "id": 22,
    "type": "text",
    "bbox": [
     0.22135,
@@ -328,7 +354,7 @@
    "source": "dom:text"
   },
   {
-   "id": 24,
+   "id": 23,
    "type": "text",
    "bbox": [
     0.22135,
@@ -341,7 +367,7 @@
    "source": "dom:text"
   },
   {
-   "id": 25,
+   "id": 24,
    "type": "text",
    "bbox": [
     0.22135,
@@ -354,7 +380,7 @@
    "source": "dom:text"
   },
   {
-   "id": 26,
+   "id": 25,
    "type": "text",
    "bbox": [
     0.22135,
@@ -367,7 +393,7 @@
    "source": "dom:text"
   },
   {
-   "id": 27,
+   "id": 26,
    "type": "text",
    "bbox": [
     0.22135,
@@ -380,7 +406,7 @@
    "source": "dom:text"
   },
   {
-   "id": 28,
+   "id": 27,
    "type": "text",
    "bbox": [
     0.23021,
@@ -393,7 +419,7 @@
    "source": "dom:text"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "text",
    "bbox": [
     0.24219,
@@ -406,7 +432,7 @@
    "source": "dom:text"
   },
   {
-   "id": 30,
+   "id": 29,
    "type": "text",
    "bbox": [
     0.24219,
@@ -419,7 +445,7 @@
    "source": "dom:text"
   },
   {
-   "id": 31,
+   "id": 30,
    "type": "text",
    "bbox": [
     0.24219,
@@ -432,7 +458,7 @@
    "source": "dom:text"
   },
   {
-   "id": 32,
+   "id": 31,
    "type": "text",
    "bbox": [
     0.24219,
@@ -445,7 +471,7 @@
    "source": "dom:text"
   },
   {
-   "id": 33,
+   "id": 32,
    "type": "text",
    "bbox": [
     0.24219,
@@ -458,7 +484,7 @@
    "source": "dom:text"
   },
   {
-   "id": 34,
+   "id": 33,
    "type": "text",
    "bbox": [
     0.4151,
@@ -471,7 +497,7 @@
    "source": "dom:text"
   },
   {
-   "id": 35,
+   "id": 34,
    "type": "text",
    "bbox": [
     0.4151,
@@ -484,7 +510,7 @@
    "source": "dom:text"
   },
   {
-   "id": 36,
+   "id": 35,
    "type": "text",
    "bbox": [
     0.4151,
@@ -497,7 +523,7 @@
    "source": "dom:text"
   },
   {
-   "id": 37,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.4151,
@@ -510,7 +536,7 @@
    "source": "dom:text"
   },
   {
-   "id": 38,
+   "id": 37,
    "type": "text",
    "bbox": [
     0.4151,
@@ -523,7 +549,7 @@
    "source": "dom:text"
   },
   {
-   "id": 39,
+   "id": 38,
    "type": "text",
    "bbox": [
     0.59975,
@@ -536,7 +562,7 @@
    "source": "dom:text"
   },
   {
-   "id": 40,
+   "id": 39,
    "type": "text",
    "bbox": [
     0.67565,
@@ -549,7 +575,7 @@
    "source": "dom:text"
   },
   {
-   "id": 41,
+   "id": 40,
    "type": "text",
    "bbox": [
     0.90163,
@@ -562,7 +588,7 @@
    "source": "dom:text"
   },
   {
-   "id": 42,
+   "id": 41,
    "type": "text",
    "bbox": [
     0.9875,
@@ -573,6 +599,305 @@
    "interactable": false,
    "text": "Feedback",
    "source": "dom:text"
+  },
+  {
+   "id": 42,
+   "type": "text",
+   "bbox": [
+    0.010416666666666666,
+    0.9685185185185186,
+    0.18020833333333333,
+    0.9796296296296296
+   ],
+   "interactable": false,
+   "text": "changed at anytime. To learn more, read our Cookie Statement",
+   "source": "review"
+  },
+  {
+   "id": 43,
+   "type": "text",
+   "bbox": [
+    0.010416666666666666,
+    0.007407407407407408,
+    0.030208333333333334,
+    0.018518518518518517
+   ],
+   "interactable": false,
+   "text": "intuit",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.0515625,
+    0.010185185185185186,
+    0.07135416666666666,
+    0.017592592592592594
+   ],
+   "interactable": false,
+   "text": "turbotax",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.09375,
+    0.010185185185185186,
+    0.12239583333333333,
+    0.017592592592592594
+   ],
+   "interactable": false,
+   "text": "creditkarma",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.1390625,
+    0.008333333333333333,
+    0.17135416666666667,
+    0.019444444444444445
+   ],
+   "interactable": false,
+   "text": "quickbooks",
+   "source": "review"
+  },
+  {
+   "id": 47,
+   "type": "text",
+   "bbox": [
+    0.18802083333333333,
+    0.008333333333333333,
+    0.21770833333333334,
+    0.019444444444444445
+   ],
+   "interactable": false,
+   "text": "mailchimp",
+   "source": "review"
+  },
+  {
+   "id": 48,
+   "type": "text",
+   "bbox": [
+    0.371875,
+    0.040740740740740744,
+    0.628125,
+    0.053703703703703705
+   ],
+   "interactable": false,
+   "text": "Join Mailchimp with a free 14-day trial or save 15% off on 10,000+ contacts. Start today.",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.035416666666666666,
+    0.075,
+    0.0703125,
+    0.10185185185185185
+   ],
+   "interactable": false,
+   "text": "intuit",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.035416666666666666,
+    0.08888888888888889,
+    0.09270833333333334,
+    0.1175925925925926
+   ],
+   "interactable": false,
+   "text": "mailchimp",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.10520833333333333,
+    0.09074074074074075,
+    0.18177083333333333,
+    0.1
+   ],
+   "interactable": false,
+   "text": "Industries and Solutions",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.21041666666666667,
+    0.09074074074074075,
+    0.24895833333333334,
+    0.10277777777777777
+   ],
+   "interactable": false,
+   "text": "Integrations",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.27708333333333335,
+    0.09166666666666666,
+    0.309375,
+    0.1
+   ],
+   "interactable": false,
+   "text": "Resources",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.33697916666666666,
+    0.09074074074074075,
+    0.4015625,
+    0.10277777777777777
+   ],
+   "interactable": false,
+   "text": "Switch to Mailchimp",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.41822916666666665,
+    0.09074074074074075,
+    0.4395833333333333,
+    0.10277777777777777
+   ],
+   "interactable": false,
+   "text": "Pricing",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.7541666666666667,
+    0.09074074074074075,
+    0.8536458333333333,
+    0.10092592592592593
+   ],
+   "interactable": false,
+   "text": "Get a demo: +1 (855) 446-0699",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.8791666666666667,
+    0.09259259259259259,
+    0.8979166666666667,
+    0.1037037037037037
+   ],
+   "interactable": false,
+   "text": "Log In",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.93125,
+    0.09166666666666666,
+    0.9786458333333333,
+    0.10092592592592593
+   ],
+   "interactable": false,
+   "text": "Start Free Trial",
+   "source": "review"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.6015625,
+    0.3472222222222222,
+    0.6557291666666667,
+    0.3685185185185185
+   ],
+   "interactable": false,
+   "text": "Marketing dashboard",
+   "source": "review"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.6145833333333334,
+    0.43148148148148147,
+    0.6291666666666667,
+    0.4444444444444444
+   ],
+   "interactable": false,
+   "text": "$3.2M",
+   "source": "review"
+  },
+  {
+   "id": 61,
+   "type": "text",
+   "bbox": [
+    0.659375,
+    0.41388888888888886,
+    0.6786458333333333,
+    0.43333333333333335
+   ],
+   "interactable": false,
+   "text": "$385.23",
+   "source": "review"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.7114583333333333,
+    0.4074074074074074,
+    0.721875,
+    0.41759259259259257
+   ],
+   "interactable": false,
+   "text": "2.5%",
+   "source": "review"
+  },
+  {
+   "id": 63,
+   "type": "text",
+   "bbox": [
+    0.753125,
+    0.3962962962962963,
+    0.7661458333333333,
+    0.4074074074074074
+   ],
+   "interactable": false,
+   "text": "12.2%",
+   "source": "review"
+  },
+  {
+   "id": 64,
+   "type": "text",
+   "bbox": [
+    0.6171875,
+    0.5175925925925926,
+    0.6401041666666667,
+    0.5324074074074074
+   ],
+   "interactable": false,
+   "text": "$142.00",
+   "source": "review"
   }
  ]
 }

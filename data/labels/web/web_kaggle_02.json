@@ -13,6 +13,53 @@
    "deleted": 4,
    "retexted": 1,
    "added": 9
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 17,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 13,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -39,7 +86,7 @@
     0.12
    ],
    "interactable": true,
-   "text": "Create",
+   "caption": "Create",
    "source": "dom:button"
   },
   {
@@ -52,7 +99,7 @@
     0.18667
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:link"
   },
   {
@@ -65,7 +112,7 @@
     0.23556
    ],
    "interactable": true,
-   "text": "Competitions",
+   "caption": "Competitions",
    "source": "dom:link"
   },
   {
@@ -78,7 +125,7 @@
     0.28444
    ],
    "interactable": true,
-   "text": "Benchmarks",
+   "caption": "Benchmarks",
    "source": "dom:link"
   },
   {
@@ -91,7 +138,7 @@
     0.33333
    ],
    "interactable": true,
-   "text": "Arenas",
+   "caption": "Arenas",
    "source": "dom:link"
   },
   {
@@ -104,7 +151,7 @@
     0.38222
    ],
    "interactable": true,
-   "text": "Game Arena",
+   "caption": "Game Arena",
    "source": "dom:link"
   },
   {
@@ -117,7 +164,7 @@
     0.43111
    ],
    "interactable": true,
-   "text": "Data Hub",
+   "caption": "Data Hub",
    "source": "dom:link"
   },
   {
@@ -130,20 +177,20 @@
     0.48
    ],
    "interactable": true,
-   "text": "More",
+   "caption": "More",
    "source": "dom:link"
   },
   {
    "id": 9,
    "type": "input",
    "bbox": [
-    0.24839,
-    0.00604,
-    0.79637,
-    0.06507
+    0.21041666666666667,
+    0.008888888888888889,
+    0.8006944444444445,
+    0.06222222222222222
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:input"
   },
   {
@@ -156,7 +203,7 @@
     0.06
    ],
    "interactable": true,
-   "text": "Login",
+   "caption": "Login",
    "source": "dom:a"
   },
   {
@@ -169,7 +216,7 @@
     0.06
    ],
    "interactable": true,
-   "text": "Sign Up",
+   "caption": "Sign Up",
    "source": "dom:a"
   },
   {
@@ -182,7 +229,7 @@
     0.98667
    ],
    "interactable": true,
-   "text": "Learn more",
+   "caption": "Learn more",
    "source": "dom:a"
   },
   {
@@ -195,7 +242,7 @@
     0.30479
    ],
    "interactable": true,
-   "text": "documentation",
+   "caption": "documentation",
    "source": "dom:a"
   },
   {
@@ -208,7 +255,7 @@
     0.38035
    ],
    "interactable": true,
-   "text": "New Competition",
+   "caption": "New Competition",
    "source": "dom:button"
   },
   {
@@ -221,20 +268,20 @@
     0.38035
    ],
    "interactable": true,
-   "text": "Partner with us",
+   "caption": "Partner with us",
    "source": "dom:a"
   },
   {
    "id": 16,
    "type": "input",
    "bbox": [
-    0.24778,
-    0.48826,
-    0.88443,
-    0.54729
+    0.2111111111111111,
+    0.4911111111111111,
+    0.884375,
+    0.5444444444444444
    ],
    "interactable": true,
-   "text": "Search competitions",
+   "caption": "Search competitions",
    "source": "dom:input"
   },
   {
@@ -247,7 +294,7 @@
     0.54222
    ],
    "interactable": true,
-   "text": "Filters",
+   "caption": "Filters",
    "source": "dom:button"
   },
   {
@@ -314,10 +361,10 @@
    "id": 23,
    "type": "button",
    "bbox": [
-    0.89167,
-    0.56667,
-    0.96667,
-    0.66444
+    0.8916666666666667,
+    0.5666666666666667,
+    0.9416666666666667,
+    0.6644444444444444
    ],
    "interactable": true,
    "source": "dom:checkbox"
@@ -332,17 +379,17 @@
     0.74667
    ],
    "interactable": true,
-   "text": "See all",
+   "caption": "See all",
    "source": "dom:button"
   },
   {
    "id": 25,
    "type": "link",
    "bbox": [
-    0.21181,
-    0.81934,
-    0.38681,
-    1
+    0.2111111111111111,
+    0.8177777777777778,
+    0.3875,
+    0.9477777777777778
    ],
    "interactable": true,
    "source": "dom:a"
@@ -351,10 +398,10 @@
    "id": 26,
    "type": "link",
    "bbox": [
-    0.40486,
-    0.81934,
-    0.57986,
-    1
+    0.4041666666666667,
+    0.8177777777777778,
+    0.5805555555555556,
+    0.9477777777777778
    ],
    "interactable": true,
    "source": "dom:a"
@@ -363,10 +410,10 @@
    "id": 27,
    "type": "link",
    "bbox": [
-    0.59792,
-    0.81934,
-    0.77292,
-    1
+    0.5972222222222222,
+    0.8177777777777778,
+    0.7736111111111111,
+    0.9477777777777778
    ],
    "interactable": true,
    "source": "dom:a"
@@ -375,10 +422,10 @@
    "id": 28,
    "type": "link",
    "bbox": [
-    0.79097,
-    0.81934,
-    0.96597,
-    1
+    0.7902777777777777,
+    0.8177777777777778,
+    0.9666666666666667,
+    0.9477777777777778
    ],
    "interactable": true,
    "source": "dom:a"
@@ -501,10 +548,10 @@
    "id": 38,
    "type": "icon",
    "bbox": [
-    0.22292,
-    0.87378,
-    0.25625,
-    0.92712
+    0.22708333333333333,
+    0.88,
+    0.2520833333333333,
+    0.92
    ],
    "interactable": false,
    "source": "dom:svg"
@@ -525,10 +572,10 @@
    "id": 40,
    "type": "icon",
    "bbox": [
-    0.41597,
-    0.87378,
-    0.44931,
-    0.92712
+    0.4201388888888889,
+    0.88,
+    0.44513888888888886,
+    0.92
    ],
    "interactable": false,
    "source": "dom:svg"
@@ -549,10 +596,10 @@
    "id": 42,
    "type": "icon",
    "bbox": [
-    0.60903,
-    0.87378,
-    0.64236,
-    0.92712
+    0.6131944444444445,
+    0.88,
+    0.6381944444444444,
+    0.92
    ],
    "interactable": false,
    "source": "dom:svg"
@@ -573,10 +620,10 @@
    "id": 44,
    "type": "icon",
    "bbox": [
-    0.80208,
-    0.87378,
-    0.83542,
-    0.92712
+    0.80625,
+    0.88,
+    0.83125,
+    0.92
    ],
    "interactable": false,
    "source": "dom:svg"
@@ -1027,10 +1074,10 @@
    "id": 79,
    "type": "text",
    "bbox": [
-    0.90347,
-    0.58222,
-    0.9598,
-    0.60222
+    0.9038194444444444,
+    0.5861111111111111,
+    0.9413194444444445,
+    0.5983333333333334
    ],
    "interactable": false,
    "text": "Commu",
@@ -1103,32 +1150,19 @@
   },
   {
    "id": 85,
-   "type": "text",
-   "bbox": [
-    0.94079,
-    0.96556,
-    0.98333,
-    0.98222
-   ],
-   "interactable": false,
-   "text": "OK, Got it.",
-   "source": "dom:text"
-  },
-  {
-   "id": 86,
    "type": "button",
    "bbox": [
-    0.9409722222222222,
-    0.9683333333333334,
-    0.9829861111111111,
-    0.9805555555555555
+    0.9326388888888889,
+    0.9611111111111111,
+    0.9916666666666667,
+    0.9866666666666667
    ],
    "interactable": true,
-   "text": "OK, Got it.",
+   "caption": "OK, Got it.",
    "source": "review"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "icon",
    "bbox": [
     0.019097222222222224,
@@ -1141,7 +1175,7 @@
    "source": "review"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "icon",
    "bbox": [
     0.14791666666666667,
@@ -1154,7 +1188,7 @@
    "source": "review"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "icon",
    "bbox": [
     0.14791666666666667,
@@ -1167,7 +1201,7 @@
    "source": "review"
   },
   {
-   "id": 90,
+   "id": 89,
    "type": "icon",
    "bbox": [
     0.9513888888888888,
@@ -1180,7 +1214,7 @@
    "source": "review"
   },
   {
-   "id": 91,
+   "id": 90,
    "type": "icon",
    "bbox": [
     0.228125,
@@ -1193,7 +1227,7 @@
    "source": "review"
   },
   {
-   "id": 92,
+   "id": 91,
    "type": "icon",
    "bbox": [
     0.22881944444444444,
@@ -1206,7 +1240,7 @@
    "source": "review"
   },
   {
-   "id": 93,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.24895833333333334,
@@ -1219,7 +1253,7 @@
    "source": "review"
   },
   {
-   "id": 94,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.2482638888888889,
@@ -1229,6 +1263,32 @@
    ],
    "interactable": false,
    "text": "Search competitions",
+   "source": "review"
+  },
+  {
+   "id": 94,
+   "type": "text",
+   "bbox": [
+    0.9409722222222222,
+    0.9683333333333334,
+    0.9829861111111111,
+    0.9805555555555555
+   ],
+   "interactable": false,
+   "text": "OK, Got it.",
+   "source": "review"
+  },
+  {
+   "id": 95,
+   "type": "text",
+   "bbox": [
+    0.04583333333333333,
+    0.023333333333333334,
+    0.10277777777777777,
+    0.051111111111111114
+   ],
+   "interactable": false,
+   "text": "kaggle",
    "source": "review"
   }
  ]

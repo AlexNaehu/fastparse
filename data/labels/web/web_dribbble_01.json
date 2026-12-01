@@ -13,6 +13,37 @@
    "deleted": 1,
    "retexted": 14,
    "added": 1
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 18,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 0,
+   "reboxed": 1,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 21
   }
  },
  "timings_ms": {},
@@ -27,6 +58,7 @@
     0.06389
    ],
    "interactable": true,
+   "caption": "Dribbble",
    "source": "dom:a"
   },
   {
@@ -39,7 +71,7 @@
     0.08111
    ],
    "interactable": true,
-   "text": "What are you looking for?",
+   "caption": "What are you looking for?",
    "source": "dom:combobox"
   },
   {
@@ -52,7 +84,7 @@
     0.07333
    ],
    "interactable": true,
-   "text": "Shots",
+   "caption": "Shots",
    "source": "dom:button"
   },
   {
@@ -78,7 +110,7 @@
     0.06778
    ],
    "interactable": true,
-   "text": "Explore",
+   "caption": "Explore",
    "source": "dom:a"
   },
   {
@@ -91,7 +123,7 @@
     0.06778
    ],
    "interactable": true,
-   "text": "Hire Talent",
+   "caption": "Hire Talent",
    "source": "dom:a"
   },
   {
@@ -104,7 +136,7 @@
     0.06778
    ],
    "interactable": true,
-   "text": "Get Hired",
+   "caption": "Get Hired",
    "source": "dom:a"
   },
   {
@@ -117,7 +149,7 @@
     0.06778
    ],
    "interactable": true,
-   "text": "Community",
+   "caption": "Community",
    "source": "dom:a"
   },
   {
@@ -143,7 +175,7 @@
     0.07778
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:a"
   },
   {
@@ -156,7 +188,7 @@
     0.15444
    ],
    "interactable": true,
-   "text": "Get Started",
+   "caption": "Get Started",
    "source": "dom:a"
   },
   {
@@ -195,7 +227,7 @@
     0.23667
    ],
    "interactable": true,
-   "text": "Category",
+   "caption": "Category",
    "source": "dom:button"
   },
   {
@@ -208,7 +240,7 @@
     0.23667
    ],
    "interactable": true,
-   "text": "Tags",
+   "caption": "Tags",
    "source": "dom:button"
   },
   {
@@ -221,7 +253,7 @@
     0.23667
    ],
    "interactable": true,
-   "text": "Color",
+   "caption": "Color",
    "source": "dom:button"
   },
   {
@@ -234,7 +266,7 @@
     0.23667
    ],
    "interactable": true,
-   "text": "Timeframe",
+   "caption": "Timeframe",
    "source": "dom:button"
   },
   {
@@ -247,7 +279,7 @@
     0.23667
    ],
    "interactable": true,
-   "text": "Popular",
+   "caption": "Popular",
    "source": "dom:button"
   },
   {
@@ -346,7 +378,7 @@
     0.56639
    ],
    "interactable": true,
-   "text": "PRO",
+   "caption": "PRO",
    "source": "dom:a"
   },
   {
@@ -384,7 +416,7 @@
     0.56639
    ],
    "interactable": true,
-   "text": "PRO",
+   "caption": "PRO",
    "source": "dom:a"
   },
   {
@@ -422,7 +454,7 @@
     0.90278
    ],
    "interactable": true,
-   "text": "PRO",
+   "caption": "PRO",
    "source": "dom:a"
   },
   {
@@ -497,7 +529,7 @@
     0.90278
    ],
    "interactable": true,
-   "text": "PRO",
+   "caption": "PRO",
    "source": "dom:a"
   },
   {
@@ -535,7 +567,7 @@
     0.90278
    ],
    "interactable": true,
-   "text": "PRO",
+   "caption": "PRO",
    "source": "dom:a"
   },
   {
@@ -989,10 +1021,10 @@
    "id": 77,
    "type": "text",
    "bbox": [
-    0.29236,
-    0.88222,
-    0.36776,
-    0.90111
+    0.29305555555555557,
+    0.8861111111111111,
+    0.37569444444444444,
+    0.8994444444444445
    ],
    "interactable": false,
    "text": "Ronas IT | UI/UX ...",
@@ -1301,19 +1333,6 @@
    "id": 101,
    "type": "text",
    "bbox": [
-    0.86401,
-    0.04167,
-    0.89916,
-    0.06056
-   ],
-   "interactable": false,
-   "text": "Sign up",
-   "source": "dom:text"
-  },
-  {
-   "id": 102,
-   "type": "text",
-   "bbox": [
     0.87703,
     0.885,
     0.89091,
@@ -1324,7 +1343,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.91427,
@@ -1337,7 +1356,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.91947,
@@ -1350,7 +1369,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.92262,
@@ -1363,7 +1382,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.92764,
@@ -1376,7 +1395,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.95238,
@@ -1389,7 +1408,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.95526,
@@ -1402,7 +1421,7 @@
    "source": "dom:text"
   },
   {
-   "id": 109,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.13472222222222222,
@@ -1412,6 +1431,279 @@
    ],
    "interactable": false,
    "text": "What are you looking for?",
+   "source": "review"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.027777777777777776,
+    0.03666666666666667,
+    0.08958333333333333,
+    0.06444444444444444
+   ],
+   "interactable": false,
+   "text": "Dribbble",
+   "source": "review"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.7892361111111111,
+    0.3111111111111111,
+    0.8375,
+    0.3233333333333333
+   ],
+   "interactable": false,
+   "text": "Procare",
+   "source": "review"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.7916666666666666,
+    0.43722222222222223,
+    0.8510416666666667,
+    0.4577777777777778
+   ],
+   "interactable": false,
+   "text": "Procare",
+   "source": "review"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.32083333333333336,
+    0.3411111111111111,
+    0.4107638888888889,
+    0.36777777777777776
+   ],
+   "interactable": false,
+   "text": "Quotient",
+   "source": "review"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.44027777777777777,
+    0.38555555555555554,
+    0.47604166666666664,
+    0.42
+   ],
+   "interactable": false,
+   "text": "Aa",
+   "source": "review"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.33402777777777776,
+    0.4872222222222222,
+    0.38125,
+    0.495
+   ],
+   "interactable": false,
+   "text": "www.quotient.com",
+   "source": "review"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.4427083333333333,
+    0.6138888888888889,
+    0.4722222222222222,
+    0.6188888888888889
+   ],
+   "interactable": false,
+   "text": "#TRK-8492041",
+   "source": "review"
+  },
+  {
+   "id": 116,
+   "type": "text",
+   "bbox": [
+    0.36736111111111114,
+    0.6872222222222222,
+    0.39652777777777776,
+    0.6955555555555556
+   ],
+   "interactable": false,
+   "text": "#TRK-8492041",
+   "source": "review"
+  },
+  {
+   "id": 117,
+   "type": "text",
+   "bbox": [
+    0.7552083333333334,
+    0.6211111111111111,
+    0.7729166666666667,
+    0.6305555555555555
+   ],
+   "interactable": false,
+   "text": "magic.",
+   "source": "review"
+  },
+  {
+   "id": 118,
+   "type": "text",
+   "bbox": [
+    0.11840277777777777,
+    0.6622222222222223,
+    0.14027777777777778,
+    0.6666666666666666
+   ],
+   "interactable": false,
+   "text": "ORDIVA",
+   "source": "review"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.04375,
+    0.6844444444444444,
+    0.09375,
+    0.6927777777777778
+   ],
+   "interactable": false,
+   "text": "Discovery isn't one big",
+   "source": "review"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.04375,
+    0.6972222222222222,
+    0.06354166666666666,
+    0.7016666666666667
+   ],
+   "interactable": false,
+   "text": "moment.",
+   "source": "review"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.04375,
+    0.7166666666666667,
+    0.08958333333333333,
+    0.7227777777777777
+   ],
+   "interactable": false,
+   "text": "It's a thousand small",
+   "source": "review"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.043402777777777776,
+    0.7288888888888889,
+    0.05555555555555555,
+    0.7338888888888889
+   ],
+   "interactable": false,
+   "text": "ones.",
+   "source": "review"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.17777777777777778,
+    0.7127777777777777,
+    0.22708333333333333,
+    0.7205555555555555
+   ],
+   "interactable": false,
+   "text": "A healthier tomorrow,",
+   "source": "review"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.19131944444444443,
+    0.7238888888888889,
+    0.21354166666666666,
+    0.73
+   ],
+   "interactable": false,
+   "text": "in motion.",
+   "source": "review"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.2951388888888889,
+    0.7588888888888888,
+    0.33993055555555557,
+    0.7711111111111111
+   ],
+   "interactable": false,
+   "text": "Every package,",
+   "source": "review"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.29270833333333335,
+    0.765,
+    0.34375,
+    0.7788888888888889
+   ],
+   "interactable": false,
+   "text": "right on schedule",
+   "source": "review"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.7986111111111112,
+    0.7677777777777778,
+    0.85,
+    0.7788888888888889
+   ],
+   "interactable": false,
+   "text": "Find your somewhere.",
+   "source": "review"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.7986111111111112,
+    0.775,
+    0.8493055555555555,
+    0.7866666666666666
+   ],
+   "interactable": false,
+   "text": "Make it unforgettable.",
+   "source": "review"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.5222222222222223,
+    0.83,
+    0.5583333333333333,
+    0.84
+   ],
+   "interactable": false,
+   "text": "Objects of use",
    "source": "review"
   }
  ]

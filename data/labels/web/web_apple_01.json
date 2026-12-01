@@ -13,6 +13,33 @@
    "deleted": 15,
    "retexted": 0,
    "added": 17
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 4,
+   "retexted": 0,
+   "to_caption": 15,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 4,
+   "added": 4
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 5,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 2,
+   "reboxed": 0,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -27,7 +54,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "Store",
+   "caption": "Store",
    "source": "dom:a"
   },
   {
@@ -40,7 +67,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "Mac",
+   "caption": "Mac",
    "source": "dom:a"
   },
   {
@@ -53,7 +80,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "iPad",
+   "caption": "iPad",
    "source": "dom:a"
   },
   {
@@ -66,7 +93,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "iPhone",
+   "caption": "iPhone",
    "source": "dom:a"
   },
   {
@@ -79,7 +106,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "Watch",
+   "caption": "Watch",
    "source": "dom:a"
   },
   {
@@ -92,7 +119,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "Vision",
+   "caption": "Vision",
    "source": "dom:a"
   },
   {
@@ -105,7 +132,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "AirPods",
+   "caption": "AirPods",
    "source": "dom:a"
   },
   {
@@ -118,7 +145,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:a"
   },
   {
@@ -131,7 +158,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "Entertainment",
+   "caption": "Entertainment",
    "source": "dom:a"
   },
   {
@@ -144,7 +171,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "Accessories",
+   "caption": "Accessories",
    "source": "dom:a"
   },
   {
@@ -157,7 +184,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "Support",
+   "caption": "Support",
    "source": "dom:a"
   },
   {
@@ -195,7 +222,7 @@
     0.76955
    ],
    "interactable": true,
-   "text": "*",
+   "caption": "*",
    "source": "dom:a"
   },
   {
@@ -208,12 +235,12 @@
     0.81733
    ],
    "interactable": true,
-   "text": "\u25ca",
+   "caption": "\u25ca",
    "source": "dom:a"
   },
   {
    "id": 15,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.3185,
     0.86288,
@@ -221,7 +248,7 @@
     0.91177
    ],
    "interactable": true,
-   "text": "Learn more",
+   "caption": "Learn more",
    "source": "dom:a"
   },
   {
@@ -234,7 +261,7 @@
     0.95399
    ],
    "interactable": true,
-   "text": "Buy",
+   "caption": "Buy",
    "source": "dom:a"
   },
   {
@@ -259,7 +286,7 @@
     0.76955
    ],
    "interactable": true,
-   "text": "*",
+   "caption": "*",
    "source": "dom:a"
   },
   {
@@ -272,12 +299,12 @@
     0.81733
    ],
    "interactable": true,
-   "text": "\u25ca",
+   "caption": "\u25ca",
    "source": "dom:a"
   },
   {
    "id": 20,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.59072,
     0.86288,
@@ -285,7 +312,7 @@
     0.91177
    ],
    "interactable": true,
-   "text": "Learn more",
+   "caption": "Learn more",
    "source": "dom:a"
   },
   {
@@ -298,7 +325,7 @@
     0.95399
    ],
    "interactable": true,
-   "text": "Buy",
+   "caption": "Buy",
    "source": "dom:a"
   },
   {
@@ -342,19 +369,6 @@
    "id": 25,
    "type": "text",
    "bbox": [
-    0.27666,
-    0.75177,
-    0.45111,
-    0.76955
-   ],
-   "interactable": false,
-   "text": "From $2899 or $241.58/mo. for 12 mo. *",
-   "source": "dom:text"
-  },
-  {
-   "id": 26,
-   "type": "text",
-   "bbox": [
     0.27756,
     0.77955,
     0.45022,
@@ -365,7 +379,7 @@
    "source": "dom:text"
   },
   {
-   "id": 27,
+   "id": 26,
    "type": "text",
    "bbox": [
     0.27777,
@@ -378,7 +392,7 @@
    "source": "dom:text"
   },
   {
-   "id": 28,
+   "id": 27,
    "type": "text",
    "bbox": [
     0.30523,
@@ -391,7 +405,7 @@
    "source": "dom:text"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "text",
    "bbox": [
     0.30633,
@@ -404,20 +418,7 @@
    "source": "dom:text"
   },
   {
-   "id": 30,
-   "type": "text",
-   "bbox": [
-    0.32884,
-    0.79955,
-    0.39893,
-    0.81733
-   ],
-   "interactable": false,
-   "text": "Apple Upgrade \u25ca",
-   "source": "dom:text"
-  },
-  {
-   "id": 31,
+   "id": 29,
    "type": "text",
    "bbox": [
     0.33378,
@@ -430,7 +431,7 @@
    "source": "dom:text"
   },
   {
-   "id": 32,
+   "id": 30,
    "type": "text",
    "bbox": [
     0.34985,
@@ -443,7 +444,7 @@
    "source": "dom:text"
   },
   {
-   "id": 33,
+   "id": 31,
    "type": "text",
    "bbox": [
     0.35499,
@@ -456,7 +457,7 @@
    "source": "dom:text"
   },
   {
-   "id": 34,
+   "id": 32,
    "type": "text",
    "bbox": [
     0.52794,
@@ -469,20 +470,7 @@
    "source": "dom:text"
   },
   {
-   "id": 35,
-   "type": "text",
-   "bbox": [
-    0.54937,
-    0.75177,
-    0.72284,
-    0.76955
-   ],
-   "interactable": false,
-   "text": "From $1999 or $166.58/mo. for 12 mo. *",
-   "source": "dom:text"
-  },
-  {
-   "id": 36,
+   "id": 33,
    "type": "text",
    "bbox": [
     0.54964,
@@ -495,7 +483,7 @@
    "source": "dom:text"
   },
   {
-   "id": 37,
+   "id": 34,
    "type": "text",
    "bbox": [
     0.57855,
@@ -508,20 +496,7 @@
    "source": "dom:text"
   },
   {
-   "id": 38,
-   "type": "text",
-   "bbox": [
-    0.60106,
-    0.79955,
-    0.67115,
-    0.81733
-   ],
-   "interactable": false,
-   "text": "Apple Upgrade \u25ca",
-   "source": "dom:text"
-  },
-  {
-   "id": 39,
+   "id": 35,
    "type": "text",
    "bbox": [
     0.60213,
@@ -530,11 +505,11 @@
     0.59733
    ],
    "interactable": false,
-   "text": "New 14 \u201d with M6",
+   "text": "New 14\u201d with M6",
    "source": "dom:text"
   },
   {
-   "id": 40,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.606,
@@ -547,7 +522,7 @@
    "source": "dom:text"
   },
   {
-   "id": 41,
+   "id": 37,
    "type": "text",
    "bbox": [
     0.62207,
@@ -560,7 +535,7 @@
    "source": "dom:text"
   },
   {
-   "id": 42,
+   "id": 38,
    "type": "icon",
    "bbox": [
     0.16006944444444443,
@@ -573,7 +548,7 @@
    "source": "review"
   },
   {
-   "id": 43,
+   "id": 39,
    "type": "icon",
    "bbox": [
     0.8309027777777778,
@@ -586,7 +561,7 @@
    "source": "review"
   },
   {
-   "id": 44,
+   "id": 40,
    "type": "icon",
    "bbox": [
     0.35347222222222224,
@@ -599,7 +574,7 @@
    "source": "review"
   },
   {
-   "id": 45,
+   "id": 41,
    "type": "icon",
    "bbox": [
     0.3659722222222222,
@@ -612,7 +587,7 @@
    "source": "review"
   },
   {
-   "id": 46,
+   "id": 42,
    "type": "icon",
    "bbox": [
     0.6256944444444444,
@@ -625,7 +600,7 @@
    "source": "review"
   },
   {
-   "id": 47,
+   "id": 43,
    "type": "icon",
    "bbox": [
     0.6381944444444444,
@@ -638,7 +613,7 @@
    "source": "review"
   },
   {
-   "id": 48,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.19652777777777777,
@@ -651,7 +626,7 @@
    "source": "review"
   },
   {
-   "id": 49,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.24270833333333333,
@@ -664,7 +639,7 @@
    "source": "review"
   },
   {
-   "id": 50,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.28506944444444443,
@@ -677,7 +652,7 @@
    "source": "review"
   },
   {
-   "id": 51,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.32743055555555556,
@@ -690,7 +665,7 @@
    "source": "review"
   },
   {
-   "id": 52,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.3802083333333333,
@@ -703,7 +678,7 @@
    "source": "review"
   },
   {
-   "id": 53,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.4309027777777778,
@@ -716,7 +691,7 @@
    "source": "review"
   },
   {
-   "id": 54,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.4798611111111111,
@@ -729,7 +704,7 @@
    "source": "review"
   },
   {
-   "id": 55,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.5368055555555555,
@@ -742,7 +717,7 @@
    "source": "review"
   },
   {
-   "id": 56,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.5854166666666667,
@@ -755,7 +730,7 @@
    "source": "review"
   },
   {
-   "id": 57,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.6645833333333333,
@@ -768,7 +743,7 @@
    "source": "review"
   },
   {
-   "id": 58,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.7375,
@@ -778,6 +753,58 @@
    ],
    "interactable": false,
    "text": "Support",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.27743055555555557,
+    0.7544444444444445,
+    0.45069444444444445,
+    0.7694444444444445
+   ],
+   "interactable": false,
+   "text": "From $2899 or $241.58/mo. for 12 mo.*",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.32916666666666666,
+    0.8027777777777778,
+    0.39895833333333336,
+    0.8177777777777778
+   ],
+   "interactable": false,
+   "text": "Apple Upgrade\u25ca",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.55,
+    0.7544444444444445,
+    0.7222222222222222,
+    0.7694444444444445
+   ],
+   "interactable": false,
+   "text": "From $1999 or $166.58/mo. for 12 mo.*",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.6013888888888889,
+    0.8027777777777778,
+    0.6711805555555556,
+    0.8177777777777778
+   ],
+   "interactable": false,
+   "text": "Apple Upgrade\u25ca",
    "source": "review"
   }
  ]

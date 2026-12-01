@@ -13,6 +13,25 @@
    "deleted": 0,
    "retexted": 3,
    "added": 5
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 2,
+   "retexted": 0,
+   "to_caption": 30,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 20,
+   "reboxed": 0,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -39,7 +58,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:a"
   },
   {
@@ -52,7 +71,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Contact",
+   "caption": "Contact",
    "source": "dom:a"
   },
   {
@@ -69,7 +88,7 @@
   },
   {
    "id": 4,
-   "type": "link",
+   "type": "icon",
    "bbox": [
     0.8625,
     0.00889,
@@ -77,12 +96,12 @@
     0.05333
    ],
    "interactable": true,
-   "text": "3",
+   "caption": "3",
    "source": "dom:a"
   },
   {
    "id": 5,
-   "type": "link",
+   "type": "icon",
    "bbox": [
     0.89722,
     0.00889,
@@ -90,7 +109,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "15",
+   "caption": "15",
    "source": "dom:a"
   },
   {
@@ -127,7 +146,7 @@
     0.06333
    ],
    "interactable": true,
-   "text": "AdminLTE 3",
+   "caption": "AdminLTE 3",
    "source": "dom:a"
   },
   {
@@ -140,7 +159,7 @@
     0.11333
    ],
    "interactable": true,
-   "text": "Alexander Pierce",
+   "caption": "Alexander Pierce",
    "source": "dom:a"
   },
   {
@@ -170,7 +189,7 @@
   },
   {
    "id": 12,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.20667,
@@ -178,12 +197,12 @@
     0.25111
    ],
    "interactable": true,
-   "text": "Dashboard",
+   "caption": "Dashboard",
    "source": "dom:a"
   },
   {
    "id": 13,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.25465,
@@ -191,12 +210,12 @@
     0.2991
    ],
    "interactable": true,
-   "text": "Widgets",
+   "caption": "Widgets",
    "source": "dom:a"
   },
   {
    "id": 14,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.30264,
@@ -204,12 +223,12 @@
     0.34708
    ],
    "interactable": true,
-   "text": "Layout Options",
+   "caption": "Layout Options",
    "source": "dom:a"
   },
   {
    "id": 15,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.35063,
@@ -217,12 +236,12 @@
     0.39507
    ],
    "interactable": true,
-   "text": "Charts",
+   "caption": "Charts",
    "source": "dom:a"
   },
   {
    "id": 16,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.39861,
@@ -230,12 +249,12 @@
     0.44306
    ],
    "interactable": true,
-   "text": "UI Elements",
+   "caption": "UI Elements",
    "source": "dom:a"
   },
   {
    "id": 17,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.4466,
@@ -243,12 +262,12 @@
     0.49104
    ],
    "interactable": true,
-   "text": "Forms",
+   "caption": "Forms",
    "source": "dom:a"
   },
   {
    "id": 18,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.49458,
@@ -256,12 +275,12 @@
     0.53903
    ],
    "interactable": true,
-   "text": "Tables",
+   "caption": "Tables",
    "source": "dom:a"
   },
   {
    "id": 19,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.54257,
@@ -269,12 +288,12 @@
     0.58701
    ],
    "interactable": true,
-   "text": "Simple Tables",
+   "caption": "Simple Tables",
    "source": "dom:a"
   },
   {
    "id": 20,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.59056,
@@ -282,12 +301,12 @@
     0.635
    ],
    "interactable": true,
-   "text": "DataTables",
+   "caption": "DataTables",
    "source": "dom:a"
   },
   {
    "id": 21,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.63854,
@@ -295,12 +314,12 @@
     0.68299
    ],
    "interactable": true,
-   "text": "jsGrid",
+   "caption": "jsGrid",
    "source": "dom:a"
   },
   {
    "id": 22,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.72832,
@@ -308,12 +327,12 @@
     0.77276
    ],
    "interactable": true,
-   "text": "Calendar",
+   "caption": "Calendar",
    "source": "dom:a"
   },
   {
    "id": 23,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.7763,
@@ -321,12 +340,12 @@
     0.82075
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "dom:a"
   },
   {
    "id": 24,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.82429,
@@ -334,12 +353,12 @@
     0.86873
    ],
    "interactable": true,
-   "text": "Kanban Board",
+   "caption": "Kanban Board",
    "source": "dom:a"
   },
   {
    "id": 25,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.87227,
@@ -347,12 +366,12 @@
     0.91672
    ],
    "interactable": true,
-   "text": "Mailbox",
+   "caption": "Mailbox",
    "source": "dom:a"
   },
   {
    "id": 26,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.92026,
@@ -360,12 +379,12 @@
     0.9647
    ],
    "interactable": true,
-   "text": "Pages",
+   "caption": "Pages",
    "source": "dom:a"
   },
   {
    "id": 27,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.96825,
@@ -373,7 +392,7 @@
     1
    ],
    "interactable": true,
-   "text": "Extras",
+   "caption": "Extras",
    "source": "dom:a"
   },
   {
@@ -398,8 +417,8 @@
     0.79961,
     0.93406
    ],
-   "interactable": true,
-   "text": "Previous",
+   "interactable": false,
+   "caption": "Previous",
    "source": "dom:a"
   },
   {
@@ -412,7 +431,7 @@
     0.93406
    ],
    "interactable": true,
-   "text": "1",
+   "caption": "1",
    "source": "dom:a"
   },
   {
@@ -425,7 +444,7 @@
     0.93406
    ],
    "interactable": true,
-   "text": "2",
+   "caption": "2",
    "source": "dom:a"
   },
   {
@@ -438,7 +457,7 @@
     0.93406
    ],
    "interactable": true,
-   "text": "3",
+   "caption": "3",
    "source": "dom:a"
   },
   {
@@ -451,7 +470,7 @@
     0.93406
    ],
    "interactable": true,
-   "text": "4",
+   "caption": "4",
    "source": "dom:a"
   },
   {
@@ -464,7 +483,7 @@
     0.93406
    ],
    "interactable": true,
-   "text": "5",
+   "caption": "5",
    "source": "dom:a"
   },
   {
@@ -477,7 +496,7 @@
     0.93406
    ],
    "interactable": true,
-   "text": "6",
+   "caption": "6",
    "source": "dom:a"
   },
   {
@@ -490,12 +509,12 @@
     0.93406
    ],
    "interactable": true,
-   "text": "Next",
+   "caption": "Next",
    "source": "dom:a"
   },
   {
    "id": 37,
-   "type": "icon",
+   "type": "image",
    "bbox": [
     0.01444,
     0.08111,
@@ -835,19 +854,6 @@
    "id": 63,
    "type": "text",
    "bbox": [
-    0.19826,
-    0.98851,
-    0.3568,
-    1
-   ],
-   "interactable": false,
-   "text": "DataTable with default features",
-   "source": "dom:text"
-  },
-  {
-   "id": 64,
-   "type": "text",
-   "bbox": [
     0.20729,
     0.24184,
     0.29346,
@@ -858,7 +864,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.20729,
@@ -871,7 +877,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.20729,
@@ -884,7 +890,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.20729,
@@ -897,7 +903,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.20729,
@@ -910,7 +916,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.20729,
@@ -923,7 +929,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.20729,
@@ -936,7 +942,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.20729,
@@ -949,7 +955,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.20729,
@@ -962,7 +968,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.20729,
@@ -975,7 +981,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.20729,
@@ -988,7 +994,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.20729,
@@ -1001,7 +1007,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.22222,
@@ -1014,7 +1020,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.27244,
@@ -1027,7 +1033,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1040,7 +1046,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1053,7 +1059,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1066,7 +1072,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1079,7 +1085,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1092,7 +1098,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1105,7 +1111,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1118,7 +1124,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1131,7 +1137,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1144,7 +1150,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1157,7 +1163,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1170,7 +1176,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.37363,
@@ -1183,7 +1189,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1196,7 +1202,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1209,7 +1215,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1222,7 +1228,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1235,7 +1241,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1248,7 +1254,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1261,7 +1267,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1274,7 +1280,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1287,7 +1293,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1300,7 +1306,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1313,7 +1319,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1326,7 +1332,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.53923,
@@ -1339,7 +1345,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1352,7 +1358,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1365,7 +1371,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1378,7 +1384,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1391,7 +1397,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1404,7 +1410,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1417,7 +1423,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1430,7 +1436,7 @@
    "source": "dom:text"
   },
   {
-   "id": 109,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1443,7 +1449,7 @@
    "source": "dom:text"
   },
   {
-   "id": 110,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1456,7 +1462,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1469,7 +1475,7 @@
    "source": "dom:text"
   },
   {
-   "id": 112,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1482,7 +1488,7 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
+   "id": 112,
    "type": "text",
    "bbox": [
     0.72504,
@@ -1495,7 +1501,7 @@
    "source": "dom:text"
   },
   {
-   "id": 114,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.75034,
@@ -1508,7 +1514,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.80794,
@@ -1521,7 +1527,7 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.83083,
@@ -1534,7 +1540,7 @@
    "source": "dom:text"
   },
   {
-   "id": 117,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.85371,
@@ -1547,7 +1553,7 @@
    "source": "dom:text"
   },
   {
-   "id": 118,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1560,7 +1566,7 @@
    "source": "dom:text"
   },
   {
-   "id": 119,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1573,7 +1579,7 @@
    "source": "dom:text"
   },
   {
-   "id": 120,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1586,7 +1592,7 @@
    "source": "dom:text"
   },
   {
-   "id": 121,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1599,7 +1605,7 @@
    "source": "dom:text"
   },
   {
-   "id": 122,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1612,7 +1618,7 @@
    "source": "dom:text"
   },
   {
-   "id": 123,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1625,7 +1631,7 @@
    "source": "dom:text"
   },
   {
-   "id": 124,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1638,7 +1644,7 @@
    "source": "dom:text"
   },
   {
-   "id": 125,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1651,7 +1657,7 @@
    "source": "dom:text"
   },
   {
-   "id": 126,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1664,7 +1670,7 @@
    "source": "dom:text"
   },
   {
-   "id": 127,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1677,7 +1683,7 @@
    "source": "dom:text"
   },
   {
-   "id": 128,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1690,7 +1696,7 @@
    "source": "dom:text"
   },
   {
-   "id": 129,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.87122,
@@ -1703,7 +1709,7 @@
    "source": "dom:text"
   },
   {
-   "id": 130,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.8766,
@@ -1716,7 +1722,7 @@
    "source": "dom:text"
   },
   {
-   "id": 131,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.88777,
@@ -1729,20 +1735,7 @@
    "source": "dom:text"
   },
   {
-   "id": 132,
-   "type": "text",
-   "bbox": [
-    0.8952,
-    0.08444,
-    0.9232,
-    0.10667
-   ],
-   "interactable": false,
-   "text": "Home",
-   "source": "dom:text"
-  },
-  {
-   "id": 133,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.89948,
@@ -1755,7 +1748,7 @@
    "source": "dom:text"
   },
   {
-   "id": 134,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.91653,
@@ -1768,7 +1761,7 @@
    "source": "dom:text"
   },
   {
-   "id": 135,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.92236,
@@ -1781,7 +1774,7 @@
    "source": "dom:text"
   },
   {
-   "id": 136,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.93821,
@@ -1794,7 +1787,7 @@
    "source": "dom:text"
   },
   {
-   "id": 137,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.94525,
@@ -1807,7 +1800,7 @@
    "source": "dom:text"
   },
   {
-   "id": 138,
+   "id": 136,
    "type": "icon",
    "bbox": [
     0.346875,
@@ -1820,7 +1813,7 @@
    "source": "review"
   },
   {
-   "id": 139,
+   "id": 137,
    "type": "icon",
    "bbox": [
     0.5125,
@@ -1833,7 +1826,7 @@
    "source": "review"
   },
   {
-   "id": 140,
+   "id": 138,
    "type": "icon",
    "bbox": [
     0.6986111111111111,
@@ -1846,7 +1839,7 @@
    "source": "review"
   },
   {
-   "id": 141,
+   "id": 139,
    "type": "icon",
    "bbox": [
     0.8447916666666667,
@@ -1859,7 +1852,7 @@
    "source": "review"
   },
   {
-   "id": 142,
+   "id": 140,
    "type": "icon",
    "bbox": [
     0.9569444444444445,

@@ -13,6 +13,45 @@
    "deleted": 0,
    "retexted": 0,
    "added": 1
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 10,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 2,
+   "added": 0
+  },
+  "review9": {
+   "verdict": "fix",
+   "reason": "\"Sitemark\" logo text was unlabeled.",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -27,7 +66,7 @@
     0.04016
    ],
    "interactable": true,
-   "text": "Back to templates",
+   "caption": "Back to templates",
    "source": "dom:a"
   },
   {
@@ -66,7 +105,7 @@
     0.03935
    ],
    "interactable": true,
-   "text": "Custom Theme",
+   "caption": "Custom Theme",
    "source": "dom:combobox"
   },
   {
@@ -85,23 +124,23 @@
    "id": 5,
    "type": "input",
    "bbox": [
-    0.40677,
-    0.38309,
-    0.59323,
-    0.40172
+    0.4,
+    0.37407407407407406,
+    0.6,
+    0.4111111111111111
    ],
    "interactable": true,
-   "text": "your@email.com",
+   "caption": "your@email.com",
    "source": "dom:input"
   },
   {
    "id": 6,
    "type": "input",
    "bbox": [
-    0.40677,
-    0.46098,
-    0.59323,
-    0.47962
+    0.4,
+    0.45185185185185184,
+    0.6,
+    0.4888888888888889
    ],
    "interactable": true,
    "text": "\u2022\u2022\u2022\u2022\u2022\u2022",
@@ -117,7 +156,7 @@
     0.53048
    ],
    "interactable": true,
-   "text": "remember",
+   "caption": "remember",
    "source": "dom:input"
   },
   {
@@ -130,7 +169,7 @@
     0.59252
    ],
    "interactable": true,
-   "text": "Sign in",
+   "caption": "Sign in",
    "source": "dom:button"
   },
   {
@@ -143,7 +182,7 @@
     0.62587
    ],
    "interactable": true,
-   "text": "Forgot your password?",
+   "caption": "Forgot your password?",
    "source": "dom:button"
   },
   {
@@ -156,7 +195,7 @@
     0.71198
    ],
    "interactable": true,
-   "text": "Sign in with Google",
+   "caption": "Sign in with Google",
    "source": "dom:button"
   },
   {
@@ -169,7 +208,7 @@
     0.76383
    ],
    "interactable": true,
-   "text": "Sign in with Facebook",
+   "caption": "Sign in with Facebook",
    "source": "dom:button"
   },
   {
@@ -182,7 +221,7 @@
     0.79624
    ],
    "interactable": true,
-   "text": "Sign up",
+   "caption": "Sign up",
    "source": "dom:a"
   },
   {
@@ -195,7 +234,7 @@
     0.96944
    ],
    "interactable": true,
-   "text": "Allow analytics",
+   "caption": "Allow analytics",
    "source": "dom:button"
   },
   {
@@ -208,7 +247,7 @@
     0.96944
    ],
    "interactable": true,
-   "text": "Essential only",
+   "caption": "Essential only",
    "source": "dom:button"
   },
   {
@@ -328,19 +367,6 @@
    "id": 24,
    "type": "text",
    "bbox": [
-    0.44527,
-    0.7805,
-    0.55473,
-    0.79624
-   ],
-   "interactable": false,
-   "text": "Don't have an account? Sign up",
-   "source": "dom:text"
-  },
-  {
-   "id": 25,
-   "type": "text",
-   "bbox": [
     0.45999,
     0.60826,
     0.54001,
@@ -351,7 +377,7 @@
    "source": "dom:text"
   },
   {
-   "id": 26,
+   "id": 25,
    "type": "text",
    "bbox": [
     0.46803,
@@ -364,7 +390,7 @@
    "source": "dom:text"
   },
   {
-   "id": 27,
+   "id": 26,
    "type": "text",
    "bbox": [
     0.47267,
@@ -377,7 +403,7 @@
    "source": "dom:text"
   },
   {
-   "id": 28,
+   "id": 27,
    "type": "text",
    "bbox": [
     0.48819,
@@ -390,7 +416,7 @@
    "source": "dom:text"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "text",
    "bbox": [
     0.49662,
@@ -403,7 +429,7 @@
    "source": "dom:text"
   },
   {
-   "id": 30,
+   "id": 29,
    "type": "text",
    "bbox": [
     0.82344,
@@ -416,7 +442,7 @@
    "source": "dom:text"
   },
   {
-   "id": 31,
+   "id": 30,
    "type": "text",
    "bbox": [
     0.82344,
@@ -429,7 +455,7 @@
    "source": "dom:text"
   },
   {
-   "id": 32,
+   "id": 31,
    "type": "text",
    "bbox": [
     0.82344,
@@ -442,7 +468,7 @@
    "source": "dom:text"
   },
   {
-   "id": 33,
+   "id": 32,
    "type": "text",
    "bbox": [
     0.82344,
@@ -455,7 +481,7 @@
    "source": "dom:text"
   },
   {
-   "id": 34,
+   "id": 33,
    "type": "text",
    "bbox": [
     0.82917,
@@ -468,7 +494,7 @@
    "source": "dom:text"
   },
   {
-   "id": 35,
+   "id": 34,
    "type": "text",
    "bbox": [
     0.8875,
@@ -481,7 +507,7 @@
    "source": "dom:text"
   },
   {
-   "id": 36,
+   "id": 35,
    "type": "text",
    "bbox": [
     0.89114,
@@ -494,7 +520,7 @@
    "source": "dom:text"
   },
   {
-   "id": 37,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.40677083333333336,
@@ -504,6 +530,32 @@
    ],
    "interactable": false,
    "text": "your@email.com",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.44583333333333336,
+    0.7833333333333333,
+    0.5546875,
+    0.7962962962962963
+   ],
+   "interactable": false,
+   "text": "Don't have an account? Sign up",
+   "source": "review"
+  },
+  {
+   "id": 38,
+   "type": "text",
+   "bbox": [
+    0.4140625,
+    0.25462962962962965,
+    0.4505208333333333,
+    0.26666666666666666
+   ],
+   "interactable": false,
+   "text": "Sitemark",
    "source": "review"
   }
  ]

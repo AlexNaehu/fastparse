@@ -13,6 +13,45 @@
    "deleted": 3,
    "retexted": 1,
    "added": 4
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 15,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 3,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 3,
+   "reboxed": 3,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -21,10 +60,10 @@
    "id": 0,
    "type": "link",
    "bbox": [
-    0.01111,
-    0.02333,
-    0.0949,
-    0.04333
+    0.011111111111111112,
+    0.012222222222222223,
+    0.09479166666666666,
+    0.04
    ],
    "interactable": true,
    "source": "dom:a"
@@ -39,7 +78,7 @@
     0.04177
    ],
    "interactable": true,
-   "text": "Math Tools",
+   "caption": "Math Tools",
    "source": "dom:button"
   },
   {
@@ -52,7 +91,7 @@
     0.04177
    ],
    "interactable": true,
-   "text": "Resources",
+   "caption": "Resources",
    "source": "dom:button"
   },
   {
@@ -65,7 +104,7 @@
     0.04177
    ],
    "interactable": true,
-   "text": "Partnerships",
+   "caption": "Partnerships",
    "source": "dom:button"
   },
   {
@@ -78,7 +117,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "Log In",
+   "caption": "Log In",
    "source": "dom:button"
   },
   {
@@ -91,7 +130,7 @@
     0.04889
    ],
    "interactable": true,
-   "text": "Sign Up",
+   "caption": "Sign Up",
    "source": "dom:button"
   },
   {
@@ -130,7 +169,7 @@
     0.98889
    ],
    "interactable": true,
-   "text": "Terms of Service",
+   "caption": "Terms of Service",
    "source": "dom:a"
   },
   {
@@ -143,7 +182,7 @@
     0.98889
    ],
    "interactable": true,
-   "text": "Privacy Policy",
+   "caption": "Privacy Policy",
    "source": "dom:a"
   },
   {
@@ -156,7 +195,7 @@
     0.98889
    ],
    "interactable": true,
-   "text": "Help",
+   "caption": "Help",
    "source": "dom:a"
   },
   {
@@ -169,7 +208,7 @@
     0.61778
    ],
    "interactable": true,
-   "text": "main",
+   "caption": "main",
    "source": "dom:tab"
   },
   {
@@ -182,7 +221,7 @@
     0.61778
    ],
    "interactable": true,
-   "text": "abc",
+   "caption": "abc",
    "source": "dom:tab"
   },
   {
@@ -195,7 +234,7 @@
     0.61778
    ],
    "interactable": true,
-   "text": "func",
+   "caption": "func",
    "source": "dom:tab"
   },
   {
@@ -208,7 +247,7 @@
     0.61278
    ],
    "interactable": true,
-   "text": "RAD",
+   "caption": "RAD",
    "source": "dom:radio"
   },
   {
@@ -221,7 +260,7 @@
     0.61278
    ],
    "interactable": true,
-   "text": "DEG",
+   "caption": "DEG",
    "source": "dom:radio"
   },
   {
@@ -233,7 +272,7 @@
     0.54268,
     0.61667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Undo",
    "source": "dom:button"
   },
@@ -246,7 +285,7 @@
     0.58539,
     0.61667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Redo",
    "source": "dom:button"
   },
@@ -259,8 +298,8 @@
     0.64825,
     0.61667
    ],
-   "interactable": true,
-   "text": "clear all",
+   "interactable": false,
+   "caption": "clear all",
    "source": "dom:button"
   },
   {
@@ -491,7 +530,7 @@
     0.75333
    ],
    "interactable": true,
-   "text": "sin",
+   "caption": "sin",
    "source": "dom:button"
   },
   {
@@ -504,7 +543,7 @@
     0.75333
    ],
    "interactable": true,
-   "text": "cos",
+   "caption": "cos",
    "source": "dom:button"
   },
   {
@@ -517,7 +556,7 @@
     0.75333
    ],
    "interactable": true,
-   "text": "tan",
+   "caption": "tan",
    "source": "dom:button"
   },
   {
@@ -638,7 +677,7 @@
     0.79778
    ],
    "interactable": true,
-   "text": "ans",
+   "caption": "ans",
    "source": "dom:button"
   },
   {
@@ -890,19 +929,6 @@
    "id": 69,
    "type": "text",
    "bbox": [
-    0.40884,
-    0.97,
-    0.59115,
-    0.98889
-   ],
-   "interactable": false,
-   "text": "Terms of Service | Privacy Policy | Help",
-   "source": "dom:text"
-  },
-  {
-   "id": 70,
-   "type": "text",
-   "bbox": [
     0.44543,
     0.59056,
     0.4642,
@@ -913,7 +939,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.45503,
@@ -926,7 +952,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.45505,
@@ -939,7 +965,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.45505,
@@ -952,7 +978,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.45505,
@@ -965,7 +991,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.46325,
@@ -978,7 +1004,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.47504,
@@ -991,7 +1017,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.49706,
@@ -1004,7 +1030,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.49707,
@@ -1017,7 +1043,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.49707,
@@ -1030,7 +1056,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.49857,
@@ -1043,7 +1069,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.53396,
@@ -1056,7 +1082,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.53715,
@@ -1069,7 +1095,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.53908,
@@ -1082,7 +1108,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.5391,
@@ -1095,7 +1121,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.5391,
@@ -1108,7 +1134,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.57957,
@@ -1121,7 +1147,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.57958,
@@ -1134,7 +1160,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.57958,
@@ -1147,7 +1173,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.58081,
@@ -1160,7 +1186,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.60354,
@@ -1173,7 +1199,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.63773,
@@ -1186,7 +1212,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.68196,
@@ -1199,7 +1225,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.68196,
@@ -1212,7 +1238,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.83673,
@@ -1225,7 +1251,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.8888,
@@ -1238,7 +1264,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 95,
    "type": "input",
    "bbox": [
     0.29305555555555557,
@@ -1250,7 +1276,7 @@
    "source": "review"
   },
   {
-   "id": 97,
+   "id": 96,
    "type": "icon",
    "bbox": [
     0.6739583333333333,
@@ -1263,29 +1289,55 @@
    "source": "review"
   },
   {
-   "id": 98,
+   "id": 97,
    "type": "icon",
    "bbox": [
-    0.66875,
-    0.7272222222222222,
-    0.6795138888888889,
-    0.7394444444444445
+    0.64375,
+    0.7133333333333334,
+    0.7041666666666667,
+    0.7533333333333333
    ],
    "interactable": true,
    "caption": "backspace",
    "source": "review"
   },
   {
-   "id": 99,
+   "id": 98,
    "type": "icon",
    "bbox": [
-    0.6565972222222223,
-    0.7733333333333333,
-    0.6704861111111111,
-    0.7844444444444445
+    0.6229166666666667,
+    0.7577777777777778,
+    0.7041666666666667,
+    0.7977777777777778
    ],
    "interactable": true,
    "caption": "enter",
+   "source": "review"
+  },
+  {
+   "id": 99,
+   "type": "text",
+   "bbox": [
+    0.40868055555555555,
+    0.9727777777777777,
+    0.5909722222222222,
+    0.9888888888888889
+   ],
+   "interactable": false,
+   "text": "Terms of Service | Privacy Policy | Help",
+   "source": "review"
+  },
+  {
+   "id": 100,
+   "type": "text",
+   "bbox": [
+    0.011111111111111112,
+    0.012222222222222223,
+    0.09479166666666666,
+    0.04
+   ],
+   "interactable": false,
+   "text": "desmos",
    "source": "review"
   }
  ]

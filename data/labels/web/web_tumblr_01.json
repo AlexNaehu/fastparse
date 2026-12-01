@@ -13,6 +13,37 @@
    "deleted": 5,
    "retexted": 2,
    "added": 25
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 10,
+   "retexted": 0,
+   "to_caption": 22,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 4,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 8,
+   "reboxed": 4,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 5
   }
  },
  "timings_ms": {},
@@ -39,7 +70,7 @@
     0.12111
    ],
    "interactable": true,
-   "text": "Explore",
+   "caption": "Explore",
    "source": "dom:a"
   },
   {
@@ -52,7 +83,7 @@
     0.16667
    ],
    "interactable": true,
-   "text": "Communities",
+   "caption": "Communities",
    "source": "dom:a"
   },
   {
@@ -65,7 +96,7 @@
     0.21222
    ],
    "interactable": true,
-   "text": "Change palette",
+   "caption": "Change palette",
    "source": "dom:button"
   },
   {
@@ -78,7 +109,7 @@
     0.27
    ],
    "interactable": true,
-   "text": "Sign up",
+   "caption": "Sign up",
    "source": "dom:button"
   },
   {
@@ -91,7 +122,7 @@
     0.32333
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:button"
   },
   {
@@ -104,7 +135,7 @@
     0.98222
    ],
    "interactable": true,
-   "text": "Sign up",
+   "caption": "Sign up",
    "source": "dom:button"
   },
   {
@@ -117,7 +148,7 @@
     0.98222
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:button"
   },
   {
@@ -130,7 +161,7 @@
     0.05776
    ],
    "interactable": true,
-   "text": "Trending",
+   "caption": "Trending",
    "source": "dom:a"
   },
   {
@@ -143,7 +174,7 @@
     0.05776
    ],
    "interactable": true,
-   "text": "Staff Picks",
+   "caption": "Staff Picks",
    "source": "dom:a"
   },
   {
@@ -156,7 +187,7 @@
     0.05776
    ],
    "interactable": true,
-   "text": "Videos",
+   "caption": "Videos",
    "source": "dom:a"
   },
   {
@@ -169,7 +200,7 @@
     0.05776
    ],
    "interactable": true,
-   "text": "More",
+   "caption": "More",
    "source": "dom:button"
   },
   {
@@ -313,19 +344,7 @@
   },
   {
    "id": 23,
-   "type": "link",
-   "bbox": [
-    0.2566,
-    0.34556,
-    0.46493,
-    0.42111
-   ],
-   "interactable": true,
-   "source": "dom:a"
-  },
-  {
-   "id": 24,
-   "type": "icon",
+   "type": "image",
    "bbox": [
     0.26632,
     0.36111,
@@ -337,7 +356,7 @@
    "source": "dom:link"
   },
   {
-   "id": 25,
+   "id": 24,
    "type": "link",
    "bbox": [
     0.30243,
@@ -350,7 +369,7 @@
    "source": "dom:link"
   },
   {
-   "id": 26,
+   "id": 25,
    "type": "icon",
    "bbox": [
     0.42882,
@@ -363,8 +382,8 @@
    "source": "dom:button"
   },
   {
-   "id": 27,
-   "type": "button",
+   "id": 26,
+   "type": "image",
    "bbox": [
     0.26215,
     0.42111,
@@ -375,7 +394,7 @@
    "source": "dom:button"
   },
   {
-   "id": 28,
+   "id": 27,
    "type": "button",
    "bbox": [
     0.26215,
@@ -384,11 +403,11 @@
     0.63257
    ],
    "interactable": true,
-   "text": "42",
+   "caption": "42",
    "source": "dom:button"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "button",
    "bbox": [
     0.32141,
@@ -397,11 +416,11 @@
     0.63257
    ],
    "interactable": true,
-   "text": "19K",
+   "caption": "19K",
    "source": "dom:button"
   },
   {
-   "id": 30,
+   "id": 29,
    "type": "button",
    "bbox": [
     0.38066,
@@ -410,11 +429,11 @@
     0.63257
    ],
    "interactable": true,
-   "text": "30K",
+   "caption": "30K",
    "source": "dom:button"
   },
   {
-   "id": 31,
+   "id": 30,
    "type": "icon",
    "bbox": [
     0.43993,
@@ -427,20 +446,8 @@
    "source": "dom:button"
   },
   {
-   "id": 32,
-   "type": "link",
-   "bbox": [
-    0.2566,
-    0.66368,
-    0.46493,
-    0.73924
-   ],
-   "interactable": true,
-   "source": "dom:a"
-  },
-  {
-   "id": 33,
-   "type": "icon",
+   "id": 31,
+   "type": "image",
    "bbox": [
     0.26632,
     0.67924,
@@ -452,7 +459,7 @@
    "source": "dom:link"
   },
   {
-   "id": 34,
+   "id": 32,
    "type": "link",
    "bbox": [
     0.30243,
@@ -465,7 +472,7 @@
    "source": "dom:link"
   },
   {
-   "id": 35,
+   "id": 33,
    "type": "icon",
    "bbox": [
     0.42882,
@@ -478,32 +485,20 @@
    "source": "dom:button"
   },
   {
-   "id": 36,
-   "type": "button",
+   "id": 34,
+   "type": "image",
    "bbox": [
-    0.26215,
-    0.73924,
-    0.45937,
-    0.98043
+    0.2621527777777778,
+    0.7394444444444445,
+    0.459375,
+    0.8755555555555555
    ],
    "interactable": true,
    "source": "dom:button"
   },
   {
-   "id": 37,
-   "type": "link",
-   "bbox": [
-    0.47882,
-    0.34556,
-    0.68715,
-    0.42111
-   ],
-   "interactable": true,
-   "source": "dom:a"
-  },
-  {
-   "id": 38,
-   "type": "icon",
+   "id": 35,
+   "type": "image",
    "bbox": [
     0.48854,
     0.36111,
@@ -515,7 +510,7 @@
    "source": "dom:link"
   },
   {
-   "id": 39,
+   "id": 36,
    "type": "link",
    "bbox": [
     0.52465,
@@ -528,7 +523,7 @@
    "source": "dom:link"
   },
   {
-   "id": 40,
+   "id": 37,
    "type": "icon",
    "bbox": [
     0.65104,
@@ -541,7 +536,7 @@
    "source": "dom:button"
   },
   {
-   "id": 41,
+   "id": 38,
    "type": "button",
    "bbox": [
     0.48438,
@@ -550,11 +545,11 @@
     0.67778
    ],
    "interactable": true,
-   "text": "223",
+   "caption": "223",
    "source": "dom:button"
   },
   {
-   "id": 42,
+   "id": 39,
    "type": "button",
    "bbox": [
     0.54363,
@@ -563,11 +558,11 @@
     0.67778
    ],
    "interactable": true,
-   "text": "21K",
+   "caption": "21K",
    "source": "dom:button"
   },
   {
-   "id": 43,
+   "id": 40,
    "type": "button",
    "bbox": [
     0.60289,
@@ -576,11 +571,11 @@
     0.67778
    ],
    "interactable": true,
-   "text": "38K",
+   "caption": "38K",
    "source": "dom:button"
   },
   {
-   "id": 44,
+   "id": 41,
    "type": "icon",
    "bbox": [
     0.66215,
@@ -593,20 +588,8 @@
    "source": "dom:button"
   },
   {
-   "id": 45,
-   "type": "link",
-   "bbox": [
-    0.47882,
-    0.70889,
-    0.68715,
-    0.78444
-   ],
-   "interactable": true,
-   "source": "dom:a"
-  },
-  {
-   "id": 46,
-   "type": "icon",
+   "id": 42,
+   "type": "image",
    "bbox": [
     0.48854,
     0.72444,
@@ -618,8 +601,8 @@
    "source": "dom:link"
   },
   {
-   "id": 47,
-   "type": "icon",
+   "id": 43,
+   "type": "image",
    "bbox": [
     0.50521,
     0.74889,
@@ -631,7 +614,7 @@
    "source": "dom:link"
   },
   {
-   "id": 48,
+   "id": 44,
    "type": "link",
    "bbox": [
     0.52465,
@@ -644,7 +627,7 @@
    "source": "dom:link"
   },
   {
-   "id": 49,
+   "id": 45,
    "type": "link",
    "bbox": [
     0.5384,
@@ -657,7 +640,7 @@
    "source": "dom:link"
   },
   {
-   "id": 50,
+   "id": 46,
    "type": "icon",
    "bbox": [
     0.65104,
@@ -670,19 +653,19 @@
    "source": "dom:button"
   },
   {
-   "id": 51,
-   "type": "button",
+   "id": 47,
+   "type": "image",
    "bbox": [
-    0.48438,
-    0.78444,
-    0.6816,
-    1
+    0.484375,
+    0.7844444444444445,
+    0.6815972222222222,
+    0.8755555555555555
    ],
    "interactable": true,
    "source": "dom:button"
   },
   {
-   "id": 52,
+   "id": 48,
    "type": "input",
    "bbox": [
     0.73507,
@@ -695,7 +678,7 @@
    "source": "dom:input"
   },
   {
-   "id": 53,
+   "id": 49,
    "type": "link",
    "bbox": [
     0.70521,
@@ -707,7 +690,7 @@
    "source": "dom:link"
   },
   {
-   "id": 54,
+   "id": 50,
    "type": "button",
    "bbox": [
     0.85382,
@@ -716,11 +699,11 @@
     0.19498
    ],
    "interactable": true,
-   "text": "Follow",
+   "caption": "Follow",
    "source": "dom:button"
   },
   {
-   "id": 55,
+   "id": 51,
    "type": "icon",
    "bbox": [
     0.89896,
@@ -733,7 +716,7 @@
    "source": "dom:button"
   },
   {
-   "id": 56,
+   "id": 52,
    "type": "link",
    "bbox": [
     0.70521,
@@ -745,7 +728,7 @@
    "source": "dom:link"
   },
   {
-   "id": 57,
+   "id": 53,
    "type": "button",
    "bbox": [
     0.85382,
@@ -754,11 +737,11 @@
     0.26054
    ],
    "interactable": true,
-   "text": "Follow",
+   "caption": "Follow",
    "source": "dom:button"
   },
   {
-   "id": 58,
+   "id": 54,
    "type": "icon",
    "bbox": [
     0.89896,
@@ -771,7 +754,7 @@
    "source": "dom:button"
   },
   {
-   "id": 59,
+   "id": 55,
    "type": "link",
    "bbox": [
     0.70521,
@@ -783,7 +766,7 @@
    "source": "dom:link"
   },
   {
-   "id": 60,
+   "id": 56,
    "type": "button",
    "bbox": [
     0.85382,
@@ -792,11 +775,11 @@
     0.32609
    ],
    "interactable": true,
-   "text": "Follow",
+   "caption": "Follow",
    "source": "dom:button"
   },
   {
-   "id": 61,
+   "id": 57,
    "type": "icon",
    "bbox": [
     0.89896,
@@ -809,7 +792,7 @@
    "source": "dom:button"
   },
   {
-   "id": 62,
+   "id": 58,
    "type": "link",
    "bbox": [
     0.70521,
@@ -821,7 +804,7 @@
    "source": "dom:link"
   },
   {
-   "id": 63,
+   "id": 59,
    "type": "button",
    "bbox": [
     0.85382,
@@ -830,11 +813,11 @@
     0.39165
    ],
    "interactable": true,
-   "text": "Follow",
+   "caption": "Follow",
    "source": "dom:button"
   },
   {
-   "id": 64,
+   "id": 60,
    "type": "icon",
    "bbox": [
     0.89896,
@@ -847,7 +830,7 @@
    "source": "dom:button"
   },
   {
-   "id": 65,
+   "id": 61,
    "type": "button",
    "bbox": [
     0.70174,
@@ -856,11 +839,11 @@
     0.48556
    ],
    "interactable": true,
-   "text": "Show more blogs",
+   "caption": "Show more blogs",
    "source": "dom:button"
   },
   {
-   "id": 66,
+   "id": 62,
    "type": "icon",
    "bbox": [
     0.89618,
@@ -873,19 +856,19 @@
    "source": "dom:button"
   },
   {
-   "id": 67,
+   "id": 63,
    "type": "link",
    "bbox": [
-    0.70729,
-    0.53444,
-    0.91563,
-    1
+    0.7072916666666667,
+    0.5344444444444445,
+    0.915625,
+    0.8755555555555555
    ],
    "interactable": true,
    "source": "dom:a"
   },
   {
-   "id": 68,
+   "id": 64,
    "type": "icon",
    "bbox": [
     0.34296,
@@ -898,7 +881,7 @@
    "source": "dom:img"
   },
   {
-   "id": 69,
+   "id": 65,
    "type": "icon",
    "bbox": [
     0.35407,
@@ -911,7 +894,7 @@
    "source": "dom:img"
   },
   {
-   "id": 70,
+   "id": 66,
    "type": "icon",
    "bbox": [
     0.71562,
@@ -923,7 +906,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 71,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.1066,
@@ -936,7 +919,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.1066,
@@ -949,7 +932,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.1066,
@@ -962,7 +945,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.14237,
@@ -975,7 +958,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.14535,
@@ -988,7 +971,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.25382,
@@ -1001,7 +984,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.28232,
@@ -1014,7 +997,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.28299,
@@ -1027,59 +1010,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
-   "type": "text",
-   "bbox": [
-    0.29132,
-    0.27222,
-    0.36762,
-    0.29222
-   ],
-   "interactable": false,
-   "text": "#sidney crosby",
-   "source": "dom:text"
-  },
-  {
-   "id": 80,
-   "type": "text",
-   "bbox": [
-    0.29132,
-    0.29111,
-    0.36798,
-    0.31222
-   ],
-   "interactable": false,
-   "text": "#evgeni malkin",
-   "source": "dom:text"
-  },
-  {
-   "id": 81,
-   "type": "text",
-   "bbox": [
-    0.30243,
-    0.36111,
-    0.33949,
-    0.38222
-   ],
-   "interactable": false,
-   "text": "lelouch",
-   "source": "dom:text"
-  },
-  {
-   "id": 82,
-   "type": "text",
-   "bbox": [
-    0.30243,
-    0.67924,
-    0.33148,
-    0.70035
-   ],
-   "interactable": false,
-   "text": "feefal",
-   "source": "dom:text"
-  },
-  {
-   "id": 83,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.32738,
@@ -1092,7 +1023,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.34224,
@@ -1105,7 +1036,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.37138,
@@ -1118,7 +1049,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.4015,
@@ -1131,7 +1062,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.41198,
@@ -1144,7 +1075,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.47403,
@@ -1157,7 +1088,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.48993,
@@ -1170,7 +1101,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.48993,
@@ -1183,7 +1114,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.48993,
@@ -1196,7 +1127,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.48993,
@@ -1209,7 +1140,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.48993,
@@ -1222,7 +1153,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.48993,
@@ -1235,7 +1166,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.48993,
@@ -1248,7 +1179,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.50521,
@@ -1261,85 +1192,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
-   "type": "text",
-   "bbox": [
-    0.51354,
-    0.12333,
-    0.60152,
-    0.14333
-   ],
-   "interactable": false,
-   "text": "#hudson williams",
-   "source": "dom:text"
-  },
-  {
-   "id": 98,
-   "type": "text",
-   "bbox": [
-    0.51354,
-    0.14222,
-    0.59159,
-    0.16333
-   ],
-   "interactable": false,
-   "text": "#connor storrie",
-   "source": "dom:text"
-  },
-  {
-   "id": 99,
-   "type": "text",
-   "bbox": [
-    0.51354,
-    0.24556,
-    0.55043,
-    0.26556
-   ],
-   "interactable": false,
-   "text": "#oc art",
-   "source": "dom:text"
-  },
-  {
-   "id": 100,
-   "type": "text",
-   "bbox": [
-    0.52465,
-    0.36111,
-    0.59442,
-    0.38222
-   ],
-   "interactable": false,
-   "text": "maxknightley",
-   "source": "dom:text"
-  },
-  {
-   "id": 101,
-   "type": "text",
-   "bbox": [
-    0.52465,
-    0.72444,
-    0.56175,
-    0.74556
-   ],
-   "interactable": false,
-   "text": "polito0",
-   "source": "dom:text"
-  },
-  {
-   "id": 102,
-   "type": "text",
-   "bbox": [
-    0.5384,
-    0.75111,
-    0.58787,
-    0.76889
-   ],
-   "interactable": false,
-   "text": "perromago",
-   "source": "dom:text"
-  },
-  {
-   "id": 103,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.56446,
@@ -1352,7 +1205,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.59758,
@@ -1365,7 +1218,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.62372,
@@ -1378,7 +1231,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.70729,
@@ -1391,7 +1244,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.71215,
@@ -1404,7 +1257,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.7441,
@@ -1417,7 +1270,7 @@
    "source": "dom:text"
   },
   {
-   "id": 109,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.7441,
@@ -1430,7 +1283,7 @@
    "source": "dom:text"
   },
   {
-   "id": 110,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.7441,
@@ -1443,7 +1296,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.7441,
@@ -1456,7 +1309,7 @@
    "source": "dom:text"
   },
   {
-   "id": 112,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.7441,
@@ -1469,20 +1322,20 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
+   "id": 99,
    "type": "text",
    "bbox": [
-    0.7441,
-    0.31611,
-    0.81747,
-    0.33389
+    0.7440972222222222,
+    0.3161111111111111,
+    0.8243055555555555,
+    0.3338888888888889
    ],
    "interactable": false,
    "text": "ALL-AMERICAN...",
    "source": "dom:text"
   },
   {
-   "id": 114,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.7441,
@@ -1495,7 +1348,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.7441,
@@ -1508,7 +1361,7 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.76855,
@@ -1521,7 +1374,7 @@
    "source": "dom:text"
   },
   {
-   "id": 117,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.85984,
@@ -1534,7 +1387,7 @@
    "source": "dom:text"
   },
   {
-   "id": 118,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.85984,
@@ -1547,7 +1400,7 @@
    "source": "dom:text"
   },
   {
-   "id": 119,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.85984,
@@ -1560,7 +1413,7 @@
    "source": "dom:text"
   },
   {
-   "id": 120,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.85984,
@@ -1573,7 +1426,7 @@
    "source": "dom:text"
   },
   {
-   "id": 121,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.2916666666666667,
@@ -1586,7 +1439,7 @@
    "source": "review"
   },
   {
-   "id": 122,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.5142361111111111,
@@ -1599,7 +1452,7 @@
    "source": "review"
   },
   {
-   "id": 123,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.2920138888888889,
@@ -1612,7 +1465,7 @@
    "source": "review"
   },
   {
-   "id": 124,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.2920138888888889,
@@ -1625,7 +1478,7 @@
    "source": "review"
   },
   {
-   "id": 125,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.5138888888888888,
@@ -1638,7 +1491,7 @@
    "source": "review"
   },
   {
-   "id": 126,
+   "id": 112,
    "type": "text",
    "bbox": [
     0.2673611111111111,
@@ -1651,7 +1504,7 @@
    "source": "review"
   },
   {
-   "id": 127,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.2673611111111111,
@@ -1664,7 +1517,7 @@
    "source": "review"
   },
   {
-   "id": 128,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.4895833333333333,
@@ -1677,7 +1530,7 @@
    "source": "review"
   },
   {
-   "id": 129,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.4895833333333333,
@@ -1690,7 +1543,7 @@
    "source": "review"
   },
   {
-   "id": 130,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.30277777777777776,
@@ -1703,7 +1556,7 @@
    "source": "review"
   },
   {
-   "id": 131,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.525,
@@ -1716,7 +1569,7 @@
    "source": "review"
   },
   {
-   "id": 132,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.30277777777777776,
@@ -1729,7 +1582,7 @@
    "source": "review"
   },
   {
-   "id": 133,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.5253472222222222,
@@ -1742,7 +1595,7 @@
    "source": "review"
   },
   {
-   "id": 134,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.590625,
@@ -1755,7 +1608,7 @@
    "source": "review"
   },
   {
-   "id": 135,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.725,
@@ -1768,7 +1621,7 @@
    "source": "review"
   },
   {
-   "id": 136,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.7510416666666667,
@@ -1781,7 +1634,7 @@
    "source": "review"
   },
   {
-   "id": 137,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.7506944444444444,
@@ -1794,7 +1647,7 @@
    "source": "review"
   },
   {
-   "id": 138,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.7506944444444444,
@@ -1807,7 +1660,7 @@
    "source": "review"
   },
   {
-   "id": 139,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.29583333333333334,
@@ -1820,7 +1673,7 @@
    "source": "review"
   },
   {
-   "id": 140,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.29583333333333334,
@@ -1833,7 +1686,7 @@
    "source": "review"
   },
   {
-   "id": 141,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.4107638888888889,
@@ -1846,7 +1699,7 @@
    "source": "review"
   },
   {
-   "id": 142,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.2777777777777778,
@@ -1859,7 +1712,7 @@
    "source": "review"
   },
   {
-   "id": 143,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.2673611111111111,
@@ -1872,7 +1725,7 @@
    "source": "review"
   },
   {
-   "id": 144,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.2670138888888889,
@@ -1885,7 +1738,7 @@
    "source": "review"
   },
   {
-   "id": 145,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.2670138888888889,
@@ -1895,6 +1748,71 @@
    ],
    "interactable": false,
    "text": "8:10 p.m. \u2022 25 nov 26 \u2022 637K visualizaciones",
+   "source": "review"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.12569444444444444,
+    0.02666666666666667,
+    0.19375,
+    0.04888888888888889
+   ],
+   "interactable": false,
+   "text": "tumblr",
+   "source": "review"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.428125,
+    0.2461111111111111,
+    0.4552083333333333,
+    0.2811111111111111
+   ],
+   "interactable": false,
+   "text": "29",
+   "source": "review"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.7107638888888889,
+    0.36333333333333334,
+    0.7368055555555556,
+    0.3827777777777778
+   ],
+   "interactable": false,
+   "text": "NATIONAL ARCHIVES",
+   "source": "review"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.7135416666666666,
+    0.37722222222222224,
+    0.734375,
+    0.3927777777777778
+   ],
+   "interactable": false,
+   "text": "TODAY'S DOCUMENT",
+   "source": "review"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.3927083333333333,
+    0.7505555555555555,
+    0.44930555555555557,
+    0.7666666666666667
+   ],
+   "interactable": false,
+   "text": "Stegosaurus",
    "source": "review"
   }
  ]

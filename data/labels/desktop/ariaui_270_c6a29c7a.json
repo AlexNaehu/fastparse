@@ -16,13 +16,60 @@
    "deleted": 22,
    "retexted": 0,
    "added": 18
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 8,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 1,
+   "to_caption": 0,
+   "added": 0
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 15,
+   "reboxed": 3,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
  "elements": [
   {
    "id": 0,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.025,
@@ -35,7 +82,7 @@
   },
   {
    "id": 1,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.140625,
     0.025,
@@ -48,7 +95,7 @@
   },
   {
    "id": 2,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9052083333333333,
     0.025,
@@ -61,7 +108,7 @@
   },
   {
    "id": 3,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.946875,
     0.025,
@@ -74,7 +121,7 @@
   },
   {
    "id": 4,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9645833333333333,
     0.025,
@@ -87,7 +134,7 @@
   },
   {
    "id": 5,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9822916666666667,
     0.025,
@@ -100,7 +147,7 @@
   },
   {
    "id": 6,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.040625,
     0.06574074074074074,
@@ -113,7 +160,7 @@
   },
   {
    "id": 7,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.12135416666666667,
     0.0712962962962963,
@@ -139,7 +186,7 @@
   },
   {
    "id": 9,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.921875,
     0.06574074074074074,
@@ -152,7 +199,7 @@
   },
   {
    "id": 10,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.940625,
     0.06574074074074074,
@@ -165,7 +212,7 @@
   },
   {
    "id": 11,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.959375,
     0.06574074074074074,
@@ -178,7 +225,7 @@
   },
   {
    "id": 12,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.978125,
     0.06574074074074074,
@@ -186,7 +233,7 @@
     0.10277777777777777
    ],
    "interactable": true,
-   "caption": "Firefox",
+   "caption": "application menu",
    "source": "atspi:push-button"
   },
   {
@@ -212,12 +259,13 @@
     0.12777777777777777
    ],
    "interactable": true,
+   "text": "Getting Started",
    "caption": "Getting Started",
    "source": "atspi:push-button"
   },
   {
    "id": 15,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9708333333333333,
     0.15462962962962962,
@@ -238,7 +286,7 @@
     0.7324074074074074
    ],
    "interactable": true,
-   "text": "YouTube",
+   "caption": "YouTube",
    "source": "atspi:link"
   },
   {
@@ -251,12 +299,12 @@
     0.7324074074074074
    ],
    "interactable": true,
-   "text": "Facebook",
+   "caption": "Facebook",
    "source": "atspi:link"
   },
   {
    "id": 18,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.36302083333333335,
     0.5796296296296296,
@@ -342,7 +390,7 @@
     0.7324074074074074
    ],
    "interactable": true,
-   "text": "Twitter",
+   "caption": "Twitter",
    "source": "atspi:link"
   },
   {
@@ -355,7 +403,7 @@
     0.7324074074074074
    ],
    "interactable": true,
-   "text": "Add Shortcut",
+   "caption": "Add Shortcut",
    "source": "atspi:link"
   },
   {
@@ -381,12 +429,12 @@
     0.025
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
    "id": 28,
-   "type": "button",
+   "type": "menu",
    "bbox": [
     0.024479166666666666,
     0.028703703703703703,
@@ -394,7 +442,7 @@
     0.062037037037037036
    ],
    "interactable": true,
-   "text": "New Tab",
+   "caption": "New Tab",
    "source": "review"
   },
   {
@@ -440,23 +488,23 @@
    "id": 32,
    "type": "input",
    "bbox": [
-    0.31354166666666666,
-    0.5212962962962963,
-    0.6864583333333333,
+    0.3125,
+    0.5055555555555555,
+    0.6875,
     0.5537037037037037
    ],
    "interactable": true,
-   "text": "Search with Google or enter address",
+   "caption": "Search with Google or enter address",
    "source": "review"
   },
   {
    "id": 33,
    "type": "button",
    "bbox": [
-    0.009375,
-    0.007407407407407408,
-    0.041666666666666664,
-    0.017592592592592594
+    0.0,
+    0.0,
+    0.0515625,
+    0.025
    ],
    "interactable": true,
    "text": "Activities",
@@ -472,7 +520,7 @@
     0.019444444444444445
    ],
    "interactable": true,
-   "text": "Nov 4 04:42",
+   "caption": "Nov 4 04:42",
    "source": "review"
   },
   {
@@ -596,19 +644,6 @@
    "id": 44,
    "type": "text",
    "bbox": [
-    0.009375,
-    0.007407407407407408,
-    0.041666666666666664,
-    0.017592592592592594
-   ],
-   "interactable": false,
-   "text": "Activities",
-   "source": "review"
-  },
-  {
-   "id": 45,
-   "type": "text",
-   "bbox": [
     0.4796875,
     0.007407407407407408,
     0.5208333333333334,
@@ -616,6 +651,32 @@
    ],
    "interactable": false,
    "text": "Nov 4 04:42",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.0171875,
+    0.11018518518518519,
+    0.08802083333333334,
+    0.12407407407407407
+   ],
+   "interactable": false,
+   "text": "Import bookmarks...",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.490625,
+    0.4083333333333333,
+    0.5598958333333334,
+    0.43796296296296294
+   ],
+   "interactable": false,
+   "text": "Firefox",
    "source": "review"
   }
  ]
