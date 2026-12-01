@@ -13,6 +13,45 @@
    "deleted": 4,
    "retexted": 0,
    "added": 25
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 6,
+   "retexted": 0,
+   "to_caption": 39,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 3,
+   "added": 3
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 6,
+   "retexted": 6,
+   "to_caption": 2,
+   "recaptioned": 0,
+   "retyped": 4,
+   "reboxed": 8,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -64,12 +103,12 @@
     0.06222
    ],
    "interactable": true,
-   "text": "EN",
+   "caption": "EN",
    "source": "dom:a"
   },
   {
    "id": 4,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.76909,
     0.04,
@@ -93,7 +132,7 @@
   },
   {
    "id": 6,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.86532,
     0.04056,
@@ -137,7 +176,7 @@
     0.11
    ],
    "interactable": true,
-   "text": "All",
+   "caption": "All",
    "source": "dom:button"
   },
   {
@@ -150,7 +189,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Cyber Monday",
+   "caption": "Cyber Monday",
    "source": "dom:a"
   },
   {
@@ -163,12 +202,12 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Prime",
+   "caption": "Prime",
    "source": "dom:a"
   },
   {
    "id": 12,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.16453,
     0.08667,
@@ -188,7 +227,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Whole Foods",
+   "caption": "Whole Foods",
    "source": "dom:a"
   },
   {
@@ -201,7 +240,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Pharmacy",
+   "caption": "Pharmacy",
    "source": "dom:a"
   },
   {
@@ -214,7 +253,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Music",
+   "caption": "Music",
    "source": "dom:a"
   },
   {
@@ -227,7 +266,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Audible",
+   "caption": "Audible",
    "source": "dom:a"
   },
   {
@@ -240,12 +279,12 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Groceries",
+   "caption": "Groceries",
    "source": "dom:a"
   },
   {
    "id": 18,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.44055,
     0.08667,
@@ -265,7 +304,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Registry",
+   "caption": "Registry",
    "source": "dom:a"
   },
   {
@@ -278,7 +317,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Beauty & Personal Care",
+   "caption": "Beauty & Personal Care",
    "source": "dom:a"
   },
   {
@@ -291,7 +330,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "New Releases",
+   "caption": "New Releases",
    "source": "dom:a"
   },
   {
@@ -304,7 +343,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Fashion",
+   "caption": "Fashion",
    "source": "dom:a"
   },
   {
@@ -317,7 +356,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Amazon Haul",
+   "caption": "Amazon Haul",
    "source": "dom:a"
   },
   {
@@ -330,7 +369,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Automotive",
+   "caption": "Automotive",
    "source": "dom:a"
   },
   {
@@ -343,7 +382,7 @@
     0.10333
    ],
    "interactable": true,
-   "text": "Best Sellers",
+   "caption": "Best Sellers",
    "source": "dom:a"
   },
   {
@@ -368,7 +407,7 @@
     0.27556
    ],
    "interactable": true,
-   "text": "Anker USB C Hub, 7in1 Multi-Port USB Adapter, 4K@60Hz USBC to HDMI Splitter",
+   "caption": "Anker USB C Hub, 7in1 Multi-Port USB Adapter, 4K@60Hz USBC to HDMI Splitter",
    "source": "dom:a"
   },
   {
@@ -381,7 +420,7 @@
     0.32889
    ],
    "interactable": true,
-   "text": "4.6 out of 5 stars",
+   "caption": "4.6 out of 5 stars",
    "source": "dom:button"
   },
   {
@@ -401,13 +440,13 @@
    "id": 30,
    "type": "link",
    "bbox": [
-    0.40958,
-    0.37,
-    0.49526,
-    0.38778
+    0.4097222222222222,
+    0.35555555555555557,
+    0.4951388888888889,
+    0.3844444444444444
    ],
    "interactable": true,
-   "text": "Cyber Monday Deal",
+   "caption": "Cyber Monday Deal",
    "source": "dom:a"
   },
   {
@@ -432,7 +471,7 @@
     0.61111
    ],
    "interactable": true,
-   "text": "(3+ used & new offers)",
+   "caption": "(3+ used & new offers)",
    "source": "dom:a"
   },
   {
@@ -457,7 +496,7 @@
     0.66889
    ],
    "interactable": true,
-   "text": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display",
+   "caption": "Anker USB C Hub, 5-in-1 USBC to HDMI Splitter with 4K Display",
    "source": "dom:a"
   },
   {
@@ -470,7 +509,7 @@
     0.72222
    ],
    "interactable": true,
-   "text": "4.4 out of 5 stars",
+   "caption": "4.4 out of 5 stars",
    "source": "dom:button"
   },
   {
@@ -490,13 +529,13 @@
    "id": 37,
    "type": "link",
    "bbox": [
-    0.40958,
-    0.76333,
-    0.49526,
-    0.78111
+    0.4097222222222222,
+    0.7488888888888889,
+    0.4951388888888889,
+    0.7777777777777778
    ],
    "interactable": true,
-   "text": "Cyber Monday Deal",
+   "caption": "Cyber Monday Deal",
    "source": "dom:a"
   },
   {
@@ -509,7 +548,7 @@
     0.94
    ],
    "interactable": true,
-   "text": "Carbon impact",
+   "caption": "Carbon impact",
    "source": "dom:button"
   },
   {
@@ -559,7 +598,7 @@
     0.43012
    ],
    "interactable": true,
-   "text": "Anker",
+   "caption": "Anker",
    "source": "dom:link"
   },
   {
@@ -572,7 +611,7 @@
     0.45681
    ],
    "interactable": true,
-   "text": "UGREEN",
+   "caption": "UGREEN",
    "source": "dom:link"
   },
   {
@@ -585,7 +624,7 @@
     0.48349
    ],
    "interactable": true,
-   "text": "Satechi",
+   "caption": "Satechi",
    "source": "dom:link"
   },
   {
@@ -598,7 +637,7 @@
     0.51017
    ],
    "interactable": true,
-   "text": "SABRENT",
+   "caption": "SABRENT",
    "source": "dom:link"
   },
   {
@@ -611,7 +650,7 @@
     0.53686
    ],
    "interactable": true,
-   "text": "Plugable",
+   "caption": "Plugable",
    "source": "dom:link"
   },
   {
@@ -624,7 +663,7 @@
     0.56354
    ],
    "interactable": true,
-   "text": "MOKiN",
+   "caption": "MOKiN",
    "source": "dom:link"
   },
   {
@@ -637,7 +676,7 @@
     0.59023
    ],
    "interactable": true,
-   "text": "Dell",
+   "caption": "Dell",
    "source": "dom:link"
   },
   {
@@ -650,7 +689,7 @@
     0.61691
    ],
    "interactable": true,
-   "text": "See more",
+   "caption": "See more",
    "source": "dom:button"
   },
   {
@@ -663,7 +702,7 @@
     0.69248
    ],
    "interactable": true,
-   "text": "USB Type C",
+   "caption": "USB Type C",
    "source": "dom:link"
   },
   {
@@ -676,7 +715,7 @@
     0.71917
    ],
    "interactable": true,
-   "text": "USB 3.0",
+   "caption": "USB 3.0",
    "source": "dom:link"
   },
   {
@@ -689,7 +728,7 @@
     0.74585
    ],
    "interactable": true,
-   "text": "Ethernet",
+   "caption": "Ethernet",
    "source": "dom:link"
   },
   {
@@ -702,7 +741,7 @@
     0.77253
    ],
    "interactable": true,
-   "text": "HDMI",
+   "caption": "HDMI",
    "source": "dom:link"
   },
   {
@@ -715,7 +754,7 @@
     0.79922
    ],
    "interactable": true,
-   "text": "MicroSD",
+   "caption": "MicroSD",
    "source": "dom:link"
   },
   {
@@ -728,7 +767,7 @@
     0.8259
    ],
    "interactable": true,
-   "text": "Thunderbolt",
+   "caption": "Thunderbolt",
    "source": "dom:link"
   },
   {
@@ -741,7 +780,7 @@
     0.85259
    ],
    "interactable": true,
-   "text": "USB",
+   "caption": "USB",
    "source": "dom:link"
   },
   {
@@ -754,7 +793,7 @@
     0.87927
    ],
    "interactable": true,
-   "text": "See more",
+   "caption": "See more",
    "source": "dom:button"
   },
   {
@@ -848,19 +887,6 @@
    "type": "text",
    "bbox": [
     0.0139,
-    0.21446,
-    0.10307,
-    0.23224
-   ],
-   "interactable": false,
-   "text": "Cyber Monday deals",
-   "source": "dom:text"
-  },
-  {
-   "id": 66,
-   "type": "text",
-   "bbox": [
-    0.0139,
     0.25448,
     0.13166,
     0.27226
@@ -870,7 +896,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.0139,
@@ -883,7 +909,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.0139,
@@ -896,7 +922,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.0139,
@@ -909,7 +935,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.0139,
@@ -922,7 +948,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.0139,
@@ -935,7 +961,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.0139,
@@ -948,7 +974,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.02458,
@@ -961,7 +987,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.02458,
@@ -974,7 +1000,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.02917,
@@ -987,7 +1013,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1000,7 +1026,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1013,7 +1039,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1026,7 +1052,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1039,7 +1065,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1052,7 +1078,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1065,7 +1091,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1078,7 +1104,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1091,7 +1117,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1104,7 +1130,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1117,7 +1143,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1130,7 +1156,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1143,7 +1169,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1156,7 +1182,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1169,7 +1195,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.03057,
@@ -1182,7 +1208,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.05479,
@@ -1195,7 +1221,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.08327,
@@ -1208,7 +1234,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.10625,
@@ -1221,7 +1247,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.10625,
@@ -1234,7 +1260,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.13567,
@@ -1247,7 +1273,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.1805,
@@ -1260,7 +1286,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.21,
@@ -1273,7 +1299,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.21,
@@ -1286,7 +1312,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.21625,
@@ -1299,7 +1325,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.25167,
@@ -1312,7 +1338,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.30933,
@@ -1325,7 +1351,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.34861,
@@ -1338,7 +1364,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.39493,
@@ -1351,7 +1377,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1364,20 +1390,20 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 104,
    "type": "text",
    "bbox": [
-    0.40958,
-    0.27778,
-    0.95407,
-    0.29556
+    0.4097222222222222,
+    0.2777777777777778,
+    0.9628472222222222,
+    0.29555555555555557
    ],
    "interactable": false,
-   "text": "85W Max PD, 2 USB 3.0 & 1 USBC Data Ports, SD/TF Card Reader, for Laptops/Mac and Other Type C Devices (Charger Not",
+   "text": "85W Max PD, 2 USB 3.0 & 1 USBC Data Ports, SD/TF Card Reader, for Laptops/Mac and Other Type C Devices (Charger Not\u2026",
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1390,7 +1416,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1403,33 +1429,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
-   "type": "text",
-   "bbox": [
-    0.40958,
-    0.39361,
-    0.41461,
-    0.41028
-   ],
-   "interactable": false,
-   "text": "$",
-   "source": "dom:text"
-  },
-  {
-   "id": 109,
-   "type": "text",
-   "bbox": [
-    0.40958,
-    0.43333,
-    0.59383,
-    0.45111
-   ],
-   "interactable": false,
-   "text": "Join Prime to get FREE delivery Mon, Nov",
-   "source": "dom:text"
-  },
-  {
-   "id": 110,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1442,7 +1442,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1455,7 +1455,7 @@
    "source": "dom:text"
   },
   {
-   "id": 112,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1468,7 +1468,7 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1481,20 +1481,7 @@
    "source": "dom:text"
   },
   {
-   "id": 114,
-   "type": "text",
-   "bbox": [
-    0.40958,
-    0.59333,
-    0.54096,
-    0.61111
-   ],
-   "interactable": false,
-   "text": "$17.09 (3+ used & new offers)",
-   "source": "dom:text"
-  },
-  {
-   "id": 115,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1507,20 +1494,20 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 112,
    "type": "text",
    "bbox": [
-    0.40958,
-    0.67111,
-    0.97263,
-    0.68889
+    0.4097222222222222,
+    0.6711111111111111,
+    0.9815972222222222,
+    0.6888888888888889
    ],
    "interactable": false,
-   "text": "85W Max PD, 1 Powered USB-C 5Gbps & 2 Powered USB-A 3.0 5Gbps Data Ports, for MacBook Pro, MacBook Air, Dell and More",
+   "text": "85W Max PD, 1 Powered USB-C 5Gbps & 2 Powered USB-A 3.0 5Gbps Data Ports, for MacBook Pro, MacBook Air, Dell and More\u2026",
    "source": "dom:text"
   },
   {
-   "id": 117,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1533,7 +1520,7 @@
    "source": "dom:text"
   },
   {
-   "id": 118,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1546,33 +1533,7 @@
    "source": "dom:text"
   },
   {
-   "id": 119,
-   "type": "text",
-   "bbox": [
-    0.40958,
-    0.78694,
-    0.41461,
-    0.80361
-   ],
-   "interactable": false,
-   "text": "$",
-   "source": "dom:text"
-  },
-  {
-   "id": 120,
-   "type": "text",
-   "bbox": [
-    0.40958,
-    0.82667,
-    0.59383,
-    0.84444
-   ],
-   "interactable": false,
-   "text": "Join Prime to get FREE delivery Mon, Nov",
-   "source": "dom:text"
-  },
-  {
-   "id": 121,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1585,7 +1546,7 @@
    "source": "dom:text"
   },
   {
-   "id": 122,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1598,7 +1559,7 @@
    "source": "dom:text"
   },
   {
-   "id": 123,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1611,7 +1572,7 @@
    "source": "dom:text"
   },
   {
-   "id": 124,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.40958,
@@ -1624,7 +1585,7 @@
    "source": "dom:text"
   },
   {
-   "id": 125,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.41375,
@@ -1637,7 +1598,7 @@
    "source": "dom:text"
   },
   {
-   "id": 126,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.41375,
@@ -1650,33 +1611,33 @@
    "source": "dom:text"
   },
   {
-   "id": 127,
+   "id": 121,
    "type": "text",
    "bbox": [
-    0.41461,
-    0.39,
-    0.43624,
-    0.42444
+    0.4097222222222222,
+    0.395,
+    0.4461805555555556,
+    0.41833333333333333
    ],
    "interactable": false,
-   "text": "18",
+   "text": "$18.99",
    "source": "dom:text"
   },
   {
-   "id": 128,
+   "id": 122,
    "type": "text",
    "bbox": [
-    0.41461,
-    0.78333,
-    0.43624,
-    0.81778
+    0.4097222222222222,
+    0.7883333333333333,
+    0.4461805555555556,
+    0.8111111111111111
    ],
    "interactable": false,
-   "text": "17",
+   "text": "$17.99",
    "source": "dom:text"
   },
   {
-   "id": 129,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.42756,
@@ -1689,59 +1650,33 @@
    "source": "dom:text"
   },
   {
-   "id": 130,
+   "id": 124,
    "type": "text",
    "bbox": [
-    0.43624,
-    0.39361,
-    0.44629,
-    0.41028
+    0.4496527777777778,
+    0.4061111111111111,
+    0.49722222222222223,
+    0.41944444444444445
    ],
    "interactable": false,
-   "text": "99",
+   "text": "List: $25.99",
    "source": "dom:text"
   },
   {
-   "id": 131,
+   "id": 125,
    "type": "text",
    "bbox": [
-    0.43624,
-    0.78694,
-    0.44629,
-    0.80361
+    0.4496527777777778,
+    0.7994444444444444,
+    0.49722222222222223,
+    0.8127777777777778
    ],
    "interactable": false,
-   "text": "99",
+   "text": "List: $24.99",
    "source": "dom:text"
   },
   {
-   "id": 132,
-   "type": "text",
-   "bbox": [
-    0.44899,
-    0.40333,
-    0.46683,
-    0.42111
-   ],
-   "interactable": false,
-   "text": "List:",
-   "source": "dom:text"
-  },
-  {
-   "id": 133,
-   "type": "text",
-   "bbox": [
-    0.44899,
-    0.79667,
-    0.46683,
-    0.81444
-   ],
-   "interactable": false,
-   "text": "List:",
-   "source": "dom:text"
-  },
-  {
-   "id": 134,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.45652,
@@ -1754,33 +1689,7 @@
    "source": "dom:text"
   },
   {
-   "id": 135,
-   "type": "text",
-   "bbox": [
-    0.47558,
-    0.30778,
-    0.49827,
-    0.32333
-   ],
-   "interactable": false,
-   "text": "(6.3K)",
-   "source": "dom:text"
-  },
-  {
-   "id": 136,
-   "type": "text",
-   "bbox": [
-    0.47558,
-    0.70111,
-    0.50291,
-    0.71667
-   ],
-   "interactable": false,
-   "text": "(19.3K)",
-   "source": "dom:text"
-  },
-  {
-   "id": 137,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.50608,
@@ -1793,7 +1702,7 @@
    "source": "dom:text"
   },
   {
-   "id": 138,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.62427,
@@ -1806,7 +1715,7 @@
    "source": "dom:text"
   },
   {
-   "id": 139,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.70085,
@@ -1819,7 +1728,7 @@
    "source": "dom:text"
   },
   {
-   "id": 140,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.74933,
@@ -1832,7 +1741,7 @@
    "source": "dom:text"
   },
   {
-   "id": 141,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.75419,
@@ -1845,7 +1754,7 @@
    "source": "dom:text"
   },
   {
-   "id": 142,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.78784,
@@ -1858,7 +1767,7 @@
    "source": "dom:text"
   },
   {
-   "id": 143,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.78784,
@@ -1871,7 +1780,7 @@
    "source": "dom:text"
   },
   {
-   "id": 144,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.82158,
@@ -1884,7 +1793,7 @@
    "source": "dom:text"
   },
   {
-   "id": 145,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.88411,
@@ -1897,7 +1806,7 @@
    "source": "dom:text"
   },
   {
-   "id": 146,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.88477,
@@ -1910,7 +1819,7 @@
    "source": "dom:text"
   },
   {
-   "id": 147,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.88477,
@@ -1923,7 +1832,7 @@
    "source": "dom:text"
   },
   {
-   "id": 148,
+   "id": 138,
    "type": "text",
    "bbox": [
     0.90458,
@@ -1936,7 +1845,7 @@
    "source": "dom:text"
   },
   {
-   "id": 149,
+   "id": 139,
    "type": "text",
    "bbox": [
     0.9528,
@@ -1949,7 +1858,7 @@
    "source": "dom:text"
   },
   {
-   "id": 150,
+   "id": 140,
    "type": "text",
    "bbox": [
     0.96666,
@@ -1962,7 +1871,7 @@
    "source": "dom:text"
   },
   {
-   "id": 151,
+   "id": 141,
    "type": "button",
    "bbox": [
     0.23680555555555555,
@@ -1971,11 +1880,11 @@
     0.05444444444444444
    ],
    "interactable": true,
-   "text": "All",
+   "caption": "All",
    "source": "review"
   },
   {
-   "id": 152,
+   "id": 142,
    "type": "icon",
    "bbox": [
     0.6965277777777777,
@@ -1988,7 +1897,7 @@
    "source": "review"
   },
   {
-   "id": 153,
+   "id": 143,
    "type": "link",
    "bbox": [
     0.409375,
@@ -1997,11 +1906,11 @@
     0.45
    ],
    "interactable": true,
-   "text": "Join Prime",
+   "caption": "Join Prime",
    "source": "review"
   },
   {
-   "id": 154,
+   "id": 144,
    "type": "link",
    "bbox": [
     0.409375,
@@ -2010,11 +1919,11 @@
     0.8433333333333334
    ],
    "interactable": true,
-   "text": "Join Prime",
+   "caption": "Join Prime",
    "source": "review"
   },
   {
-   "id": 155,
+   "id": 145,
    "type": "button",
    "bbox": [
     0.8965277777777778,
@@ -2023,11 +1932,11 @@
     0.14666666666666667
    ],
    "interactable": true,
-   "text": "Sort by: Featured",
+   "caption": "Sort by: Featured",
    "source": "review"
   },
   {
-   "id": 156,
+   "id": 146,
    "type": "text",
    "bbox": [
     0.48125,
@@ -2040,7 +1949,7 @@
    "source": "review"
   },
   {
-   "id": 157,
+   "id": 147,
    "type": "text",
    "bbox": [
     0.48125,
@@ -2053,7 +1962,7 @@
    "source": "review"
   },
   {
-   "id": 158,
+   "id": 148,
    "type": "text",
    "bbox": [
     0.2454861111111111,
@@ -2066,33 +1975,7 @@
    "source": "review"
   },
   {
-   "id": 159,
-   "type": "text",
-   "bbox": [
-    0.46944444444444444,
-    0.4061111111111111,
-    0.49722222222222223,
-    0.41944444444444445
-   ],
-   "interactable": false,
-   "text": "$25.99",
-   "source": "review"
-  },
-  {
-   "id": 160,
-   "type": "text",
-   "bbox": [
-    0.46944444444444444,
-    0.7994444444444444,
-    0.49722222222222223,
-    0.8127777777777778
-   ],
-   "interactable": false,
-   "text": "$24.99",
-   "source": "review"
-  },
-  {
-   "id": 161,
+   "id": 149,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2104,7 +1987,7 @@
    "source": "review"
   },
   {
-   "id": 162,
+   "id": 150,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2116,7 +1999,7 @@
    "source": "review"
   },
   {
-   "id": 163,
+   "id": 151,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2128,7 +2011,7 @@
    "source": "review"
   },
   {
-   "id": 164,
+   "id": 152,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2140,7 +2023,7 @@
    "source": "review"
   },
   {
-   "id": 165,
+   "id": 153,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2152,7 +2035,7 @@
    "source": "review"
   },
   {
-   "id": 166,
+   "id": 154,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2164,7 +2047,7 @@
    "source": "review"
   },
   {
-   "id": 167,
+   "id": 155,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2176,7 +2059,7 @@
    "source": "review"
   },
   {
-   "id": 168,
+   "id": 156,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2188,7 +2071,7 @@
    "source": "review"
   },
   {
-   "id": 169,
+   "id": 157,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2200,7 +2083,7 @@
    "source": "review"
   },
   {
-   "id": 170,
+   "id": 158,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2212,7 +2095,7 @@
    "source": "review"
   },
   {
-   "id": 171,
+   "id": 159,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2224,7 +2107,7 @@
    "source": "review"
   },
   {
-   "id": 172,
+   "id": 160,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2236,7 +2119,7 @@
    "source": "review"
   },
   {
-   "id": 173,
+   "id": 161,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2248,7 +2131,7 @@
    "source": "review"
   },
   {
-   "id": 174,
+   "id": 162,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2260,7 +2143,7 @@
    "source": "review"
   },
   {
-   "id": 175,
+   "id": 163,
    "type": "checkbox",
    "bbox": [
     0.013888888888888888,
@@ -2269,6 +2152,58 @@
     0.8455555555555555
    ],
    "interactable": true,
+   "source": "review"
+  },
+  {
+   "id": 164,
+   "type": "text",
+   "bbox": [
+    0.409375,
+    0.4361111111111111,
+    0.59375,
+    0.45111111111111113
+   ],
+   "interactable": false,
+   "text": "Join Prime to get FREE delivery Mon, Nov",
+   "source": "review"
+  },
+  {
+   "id": 165,
+   "type": "text",
+   "bbox": [
+    0.4097222222222222,
+    0.595,
+    0.5409722222222222,
+    0.6111111111111112
+   ],
+   "interactable": false,
+   "text": "$17.09 (3+ used & new offers)",
+   "source": "review"
+  },
+  {
+   "id": 166,
+   "type": "text",
+   "bbox": [
+    0.409375,
+    0.8294444444444444,
+    0.59375,
+    0.8444444444444444
+   ],
+   "interactable": false,
+   "text": "Join Prime to get FREE delivery Mon, Nov",
+   "source": "review"
+  },
+  {
+   "id": 167,
+   "type": "text",
+   "bbox": [
+    0.012847222222222222,
+    0.01888888888888889,
+    0.07951388888888888,
+    0.055
+   ],
+   "interactable": false,
+   "text": "amazon",
    "source": "review"
   }
  ]

@@ -13,13 +13,52 @@
    "deleted": 6,
    "retexted": 3,
    "added": 13
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 11,
+   "retexted": 0,
+   "to_caption": 7,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 4,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "recaptioned": 0,
+   "retyped": 7,
+   "reboxed": 7,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 9
   }
  },
  "timings_ms": {},
  "elements": [
   {
    "id": 0,
-   "type": "link",
+   "type": "icon",
    "bbox": [
     0.13542,
     0.13889,
@@ -155,7 +194,7 @@
     0.24444
    ],
    "interactable": true,
-   "text": "Free Movies",
+   "caption": "Free Movies",
    "source": "dom:a"
   },
   {
@@ -168,7 +207,7 @@
     0.24444
    ],
    "interactable": true,
-   "text": "What to Watch",
+   "caption": "What to Watch",
    "source": "dom:a"
   },
   {
@@ -181,7 +220,7 @@
     0.24444
    ],
    "interactable": true,
-   "text": "Seen on the Screen",
+   "caption": "Seen on the Screen",
    "source": "dom:a"
   },
   {
@@ -194,7 +233,7 @@
     0.24444
    ],
    "interactable": true,
-   "text": "Rotten Tomatoes App",
+   "caption": "Rotten Tomatoes App",
    "source": "dom:a"
   },
   {
@@ -202,9 +241,9 @@
    "type": "icon",
    "bbox": [
     0.775,
-    0.22889,
-    0.78472,
-    0.25172
+    0.2288888888888889,
+    0.7847222222222222,
+    0.24444444444444444
    ],
    "interactable": true,
    "caption": "Facebook",
@@ -214,10 +253,10 @@
    "id": 15,
    "type": "icon",
    "bbox": [
-    0.79306,
-    0.22889,
-    0.80278,
-    0.25172
+    0.7930555555555555,
+    0.2288888888888889,
+    0.8027777777777778,
+    0.24444444444444444
    ],
    "interactable": true,
    "caption": "X (formerly Twitter)",
@@ -227,10 +266,10 @@
    "id": 16,
    "type": "icon",
    "bbox": [
-    0.81111,
-    0.22889,
-    0.82083,
-    0.25172
+    0.8114583333333333,
+    0.2288888888888889,
+    0.8204861111111111,
+    0.24333333333333335
    ],
    "interactable": true,
    "caption": "Instagram",
@@ -240,10 +279,10 @@
    "id": 17,
    "type": "icon",
    "bbox": [
-    0.82917,
-    0.22889,
-    0.83889,
-    0.25172
+    0.8291666666666667,
+    0.2288888888888889,
+    0.8388888888888889,
+    0.24666666666666667
    ],
    "interactable": true,
    "caption": "TikTok",
@@ -253,10 +292,10 @@
    "id": 18,
    "type": "icon",
    "bbox": [
-    0.84722,
-    0.22889,
-    0.85694,
-    0.25172
+    0.8472222222222222,
+    0.2311111111111111,
+    0.8569444444444444,
+    0.24222222222222223
    ],
    "interactable": true,
    "caption": "Youtube",
@@ -266,10 +305,10 @@
    "id": 19,
    "type": "icon",
    "bbox": [
-    0.86528,
-    0.22889,
+    0.8652777777777778,
+    0.23,
     0.875,
-    0.25172
+    0.24333333333333335
    ],
    "interactable": true,
    "caption": "Bluesky",
@@ -339,13 +378,13 @@
    "id": 25,
    "type": "link",
    "bbox": [
-    0.24417,
-    0.64,
-    0.38442,
-    0.68444
+    0.24479166666666666,
+    0.645,
+    0.384375,
+    0.6672222222222223
    ],
    "interactable": true,
-   "text": "Brought to you by",
+   "caption": "Brought to you by",
    "source": "dom:a"
   },
   {
@@ -358,7 +397,7 @@
     0.66222
    ],
    "interactable": true,
-   "text": "VIEW ALL",
+   "caption": "VIEW ALL",
    "source": "dom:a"
   },
   {
@@ -371,7 +410,7 @@
     0.89104
    ],
    "interactable": true,
-   "text": "Versant",
+   "caption": "Versant",
    "source": "dom:a"
   },
   {
@@ -384,7 +423,7 @@
     0.89104
    ],
    "interactable": true,
-   "text": "Terms",
+   "caption": "Terms",
    "source": "dom:a"
   },
   {
@@ -397,7 +436,7 @@
     0.89104
    ],
    "interactable": true,
-   "text": "Privacy Policy",
+   "caption": "Privacy Policy",
    "source": "dom:a"
   },
   {
@@ -410,7 +449,7 @@
     0.91273
    ],
    "interactable": true,
-   "text": "Your Rights",
+   "caption": "Your Rights",
    "source": "dom:a"
   },
   {
@@ -423,7 +462,7 @@
     0.94697
    ],
    "interactable": true,
-   "text": "Your Privacy Choices",
+   "caption": "Your Privacy Choices",
    "source": "dom:button"
   },
   {
@@ -436,23 +475,11 @@
     0.94697
    ],
    "interactable": true,
-   "text": "Continue",
+   "caption": "Continue",
    "source": "dom:button"
   },
   {
    "id": 33,
-   "type": "image",
-   "bbox": [
-    0.13542,
-    0.13889,
-    0.24722,
-    0.19444
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 34,
    "type": "icon",
    "bbox": [
     0.27639,
@@ -464,43 +491,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 35,
-   "type": "image",
-   "bbox": [
-    0.11806,
-    0.25111,
-    0.49931,
-    0.59556
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 36,
-   "type": "image",
-   "bbox": [
-    0.5,
-    0.25111,
-    0.69063,
-    0.59556
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 37,
-   "type": "image",
-   "bbox": [
-    0.69132,
-    0.25111,
-    0.88194,
-    0.59556
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 38,
+   "id": 34,
    "type": "image",
    "bbox": [
     0.32192,
@@ -512,7 +503,7 @@
    "source": "dom:img"
   },
   {
-   "id": 39,
+   "id": 35,
    "type": "text",
    "bbox": [
     0.02222,
@@ -525,7 +516,7 @@
    "source": "dom:text"
   },
   {
-   "id": 40,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.02222,
@@ -538,7 +529,7 @@
    "source": "dom:text"
   },
   {
-   "id": 41,
+   "id": 37,
    "type": "text",
    "bbox": [
     0.02222,
@@ -551,7 +542,7 @@
    "source": "dom:text"
   },
   {
-   "id": 42,
+   "id": 38,
    "type": "text",
    "bbox": [
     0.02222,
@@ -564,7 +555,7 @@
    "source": "dom:text"
   },
   {
-   "id": 43,
+   "id": 39,
    "type": "text",
    "bbox": [
     0.125,
@@ -577,7 +568,7 @@
    "source": "dom:text"
   },
   {
-   "id": 44,
+   "id": 40,
    "type": "text",
    "bbox": [
     0.12847,
@@ -590,7 +581,7 @@
    "source": "dom:text"
   },
   {
-   "id": 45,
+   "id": 41,
    "type": "text",
    "bbox": [
     0.12847,
@@ -603,7 +594,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
+   "id": 42,
    "type": "text",
    "bbox": [
     0.1375,
@@ -616,7 +607,7 @@
    "source": "dom:text"
   },
   {
-   "id": 47,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.1375,
@@ -629,7 +620,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.20224,
@@ -642,7 +633,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.26161,
@@ -655,7 +646,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.33158,
@@ -668,7 +659,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.42307,
@@ -681,7 +672,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.51944,
@@ -694,7 +685,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.51944,
@@ -707,46 +698,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
-   "type": "text",
-   "bbox": [
-    0.58968,
-    0.17655,
-    0.6222,
-    0.19432
-   ],
-   "interactable": false,
-   "text": "MOVIES",
-   "source": "dom:text"
-  },
-  {
-   "id": 55,
-   "type": "text",
-   "bbox": [
-    0.62171,
-    0.12568,
-    0.73084,
-    0.14123
-   ],
-   "interactable": false,
-   "text": "About Rotten Tomatoes\u00ae",
-   "source": "dom:text"
-  },
-  {
-   "id": 56,
-   "type": "text",
-   "bbox": [
-    0.64461,
-    0.17655,
-    0.68996,
-    0.19432
-   ],
-   "interactable": false,
-   "text": "TV SHOWS",
-   "source": "dom:text"
-  },
-  {
-   "id": 57,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.67447,
@@ -759,7 +711,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.71076,
@@ -772,7 +724,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.71076,
@@ -785,7 +737,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.71237,
@@ -798,7 +750,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.73189,
@@ -811,46 +763,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
-   "type": "text",
-   "bbox": [
-    0.75167,
-    0.12568,
-    0.77856,
-    0.14123
-   ],
-   "interactable": false,
-   "text": "Critics",
-   "source": "dom:text"
-  },
-  {
-   "id": 63,
-   "type": "text",
-   "bbox": [
-    0.76547,
-    0.17655,
-    0.79055,
-    0.19432
-   ],
-   "interactable": false,
-   "text": "NEWS",
-   "source": "dom:text"
-  },
-  {
-   "id": 64,
-   "type": "text",
-   "bbox": [
-    0.79939,
-    0.12568,
-    0.86458,
-    0.14123
-   ],
-   "interactable": false,
-   "text": "LOGIN/SIGNUP",
-   "source": "dom:text"
-  },
-  {
-   "id": 65,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.80252,
@@ -863,20 +776,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
-   "type": "text",
-   "bbox": [
-    0.81296,
-    0.17655,
-    0.86528,
-    0.19432
-   ],
-   "interactable": false,
-   "text": "SHOWTIMES",
-   "source": "dom:text"
-  },
-  {
-   "id": 67,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.83034,
@@ -889,7 +789,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 57,
    "type": "icon",
    "bbox": [
     0.24791666666666667,
@@ -902,7 +802,7 @@
    "source": "review"
   },
   {
-   "id": 69,
+   "id": 58,
    "type": "icon",
    "bbox": [
     0.2673611111111111,
@@ -915,7 +815,7 @@
    "source": "review"
   },
   {
-   "id": 70,
+   "id": 59,
    "type": "icon",
    "bbox": [
     0.28680555555555554,
@@ -928,7 +828,7 @@
    "source": "review"
   },
   {
-   "id": 71,
+   "id": 60,
    "type": "icon",
    "bbox": [
     0.3055555555555556,
@@ -941,7 +841,7 @@
    "source": "review"
   },
   {
-   "id": 72,
+   "id": 61,
    "type": "icon",
    "bbox": [
     0.325,
@@ -954,7 +854,7 @@
    "source": "review"
   },
   {
-   "id": 73,
+   "id": 62,
    "type": "icon",
    "bbox": [
     0.3451388888888889,
@@ -967,7 +867,7 @@
    "source": "review"
   },
   {
-   "id": 74,
+   "id": 63,
    "type": "icon",
    "bbox": [
     0.3645833333333333,
@@ -980,7 +880,7 @@
    "source": "review"
   },
   {
-   "id": 75,
+   "id": 64,
    "type": "image",
    "bbox": [
     0.1284722222222222,
@@ -988,12 +888,12 @@
     0.2423611111111111,
     0.85
    ],
-   "interactable": false,
+   "interactable": true,
    "caption": "movie poster",
    "source": "review"
   },
   {
-   "id": 76,
+   "id": 65,
    "type": "image",
    "bbox": [
     0.2513888888888889,
@@ -1001,12 +901,12 @@
     0.3611111111111111,
     0.85
    ],
-   "interactable": false,
+   "interactable": true,
    "caption": "Focker In-Law poster",
    "source": "review"
   },
   {
-   "id": 77,
+   "id": 66,
    "type": "image",
    "bbox": [
     0.3701388888888889,
@@ -1014,12 +914,12 @@
     0.4840277777777778,
     0.85
    ],
-   "interactable": false,
+   "interactable": true,
    "caption": "movie poster",
    "source": "review"
   },
   {
-   "id": 78,
+   "id": 67,
    "type": "image",
    "bbox": [
     0.4909722222222222,
@@ -1027,12 +927,12 @@
     0.6048611111111111,
     0.85
    ],
-   "interactable": false,
+   "interactable": true,
    "caption": "movie poster",
    "source": "review"
   },
   {
-   "id": 79,
+   "id": 68,
    "type": "image",
    "bbox": [
     0.6118055555555556,
@@ -1040,12 +940,12 @@
     0.7256944444444444,
     0.85
    ],
-   "interactable": false,
+   "interactable": true,
    "caption": "movie poster",
    "source": "review"
   },
   {
-   "id": 80,
+   "id": 69,
    "type": "image",
    "bbox": [
     0.7326388888888888,
@@ -1053,8 +953,125 @@
     0.8465277777777778,
     0.85
    ],
-   "interactable": false,
+   "interactable": true,
    "caption": "Hershey poster",
+   "source": "review"
+  },
+  {
+   "id": 70,
+   "type": "text",
+   "bbox": [
+    0.14895833333333333,
+    0.14277777777777778,
+    0.22430555555555556,
+    0.17277777777777778
+   ],
+   "interactable": false,
+   "text": "Rotten",
+   "source": "review"
+  },
+  {
+   "id": 71,
+   "type": "text",
+   "bbox": [
+    0.13819444444444445,
+    0.15722222222222224,
+    0.24444444444444444,
+    0.19
+   ],
+   "interactable": false,
+   "text": "Tomatoes",
+   "source": "review"
+  },
+  {
+   "id": 72,
+   "type": "text",
+   "bbox": [
+    0.3315972222222222,
+    0.6516666666666666,
+    0.3840277777777778,
+    0.6611111111111111
+   ],
+   "interactable": false,
+   "text": "FANDANGO",
+   "source": "review"
+  },
+  {
+   "id": 73,
+   "type": "text",
+   "bbox": [
+    0.25972222222222224,
+    0.7422222222222222,
+    0.2791666666666667,
+    0.7494444444444445
+   ],
+   "interactable": false,
+   "text": "De Niro",
+   "source": "review"
+  },
+  {
+   "id": 74,
+   "type": "text",
+   "bbox": [
+    0.3347222222222222,
+    0.7427777777777778,
+    0.3527777777777778,
+    0.7494444444444445
+   ],
+   "interactable": false,
+   "text": "Grande",
+   "source": "review"
+  },
+  {
+   "id": 75,
+   "type": "text",
+   "bbox": [
+    0.5138888888888888,
+    0.7394444444444445,
+    0.5819444444444445,
+    0.7511111111111111
+   ],
+   "interactable": false,
+   "text": "A FILM BY ALMOD\u00d3VAR",
+   "source": "review"
+  },
+  {
+   "id": 76,
+   "type": "text",
+   "bbox": [
+    0.27361111111111114,
+    0.7594444444444445,
+    0.3388888888888889,
+    0.7988888888888889
+   ],
+   "interactable": false,
+   "text": "Focker",
+   "source": "review"
+  },
+  {
+   "id": 77,
+   "type": "text",
+   "bbox": [
+    0.27361111111111114,
+    0.7861111111111111,
+    0.3368055555555556,
+    0.82
+   ],
+   "interactable": false,
+   "text": "In-Law",
+   "source": "review"
+  },
+  {
+   "id": 78,
+   "type": "text",
+   "bbox": [
+    0.7364583333333333,
+    0.7788888888888889,
+    0.8423611111111111,
+    0.8361111111111111
+   ],
+   "interactable": false,
+   "text": "HERSHEY",
    "source": "review"
   }
  ]

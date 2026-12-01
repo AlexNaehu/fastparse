@@ -16,13 +16,40 @@
    "deleted": 16,
    "retexted": 1,
    "added": 30
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 23,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 2,
+   "to_caption": 0,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 14,
+   "reboxed": 25,
+   "added": 0
   }
  },
  "timings_ms": {},
  "elements": [
   {
    "id": 0,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.025,
@@ -35,7 +62,7 @@
   },
   {
    "id": 1,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2578125,
     0.025,
@@ -48,7 +75,7 @@
   },
   {
    "id": 2,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9052083333333333,
     0.025,
@@ -61,7 +88,7 @@
   },
   {
    "id": 3,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.946875,
     0.025,
@@ -74,7 +101,7 @@
   },
   {
    "id": 4,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9645833333333333,
     0.025,
@@ -87,7 +114,7 @@
   },
   {
    "id": 5,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9822916666666667,
     0.025,
@@ -100,7 +127,7 @@
   },
   {
    "id": 6,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.040625,
     0.06574074074074074,
@@ -147,12 +174,13 @@
     0.09722222222222222
    ],
    "interactable": true,
+   "text": "about:preferences",
    "caption": "about:preferences",
    "source": "atspi:entry"
   },
   {
    "id": 10,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.8453125,
     0.0712962962962963,
@@ -165,7 +193,7 @@
   },
   {
    "id": 11,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.921875,
     0.06574074074074074,
@@ -178,7 +206,7 @@
   },
   {
    "id": 12,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.940625,
     0.06574074074074074,
@@ -191,7 +219,7 @@
   },
   {
    "id": 13,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.959375,
     0.06574074074074074,
@@ -204,7 +232,7 @@
   },
   {
    "id": 14,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.978125,
     0.06574074074074074,
@@ -212,7 +240,7 @@
     0.10277777777777777
    ],
    "interactable": true,
-   "caption": "Firefox",
+   "caption": "application menu",
    "source": "atspi:push-button"
   },
   {
@@ -225,17 +253,17 @@
     0.21388888888888888
    ],
    "interactable": true,
-   "text": "General",
+   "caption": "General",
    "source": "atspi:list-item"
   },
   {
    "id": 16,
    "type": "text",
    "bbox": [
-    0.036458333333333336,
-    0.1814814814814815,
-    0.13958333333333334,
-    0.20185185185185187
+    0.041666666666666664,
+    0.18425925925925926,
+    0.07083333333333333,
+    0.19722222222222222
    ],
    "interactable": false,
    "text": "General",
@@ -251,17 +279,17 @@
     0.25833333333333336
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "atspi:list-item"
   },
   {
    "id": 18,
    "type": "text",
    "bbox": [
-    0.036458333333333336,
-    0.22592592592592592,
-    0.13958333333333334,
-    0.2462962962962963
+    0.041666666666666664,
+    0.23055555555555557,
+    0.06354166666666666,
+    0.24166666666666667
    ],
    "interactable": false,
    "text": "Home",
@@ -277,17 +305,17 @@
     0.30277777777777776
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "atspi:list-item"
   },
   {
    "id": 20,
    "type": "text",
    "bbox": [
-    0.036458333333333336,
-    0.27037037037037037,
-    0.13958333333333334,
-    0.29074074074074074
+    0.04114583333333333,
+    0.2740740740740741,
+    0.06614583333333333,
+    0.2861111111111111
    ],
    "interactable": false,
    "text": "Search",
@@ -303,17 +331,17 @@
     0.3472222222222222
    ],
    "interactable": true,
-   "text": "Privacy & Security",
+   "caption": "Privacy & Security",
    "source": "atspi:list-item"
   },
   {
    "id": 22,
    "type": "text",
    "bbox": [
-    0.036458333333333336,
-    0.3148148148148148,
-    0.13958333333333334,
-    0.3351851851851852
+    0.041666666666666664,
+    0.31851851851851853,
+    0.10833333333333334,
+    0.3333333333333333
    ],
    "interactable": false,
    "text": "Privacy & Security",
@@ -329,17 +357,17 @@
     0.39166666666666666
    ],
    "interactable": true,
-   "text": "Sync",
+   "caption": "Sync",
    "source": "atspi:list-item"
   },
   {
    "id": 24,
    "type": "text",
    "bbox": [
-    0.036458333333333336,
-    0.3592592592592593,
-    0.13958333333333334,
-    0.37962962962962965
+    0.04114583333333333,
+    0.3638888888888889,
+    0.058333333333333334,
+    0.37777777777777777
    ],
    "interactable": false,
    "text": "Sync",
@@ -355,17 +383,17 @@
     0.4361111111111111
    ],
    "interactable": true,
-   "text": "Firefox Labs",
+   "caption": "Firefox Labs",
    "source": "atspi:list-item"
   },
   {
    "id": 26,
    "type": "text",
    "bbox": [
-    0.036458333333333336,
-    0.40370370370370373,
-    0.13958333333333334,
-    0.42407407407407405
+    0.041666666666666664,
+    0.4074074074074074,
+    0.08697916666666666,
+    0.41944444444444445
    ],
    "interactable": false,
    "text": "Firefox Labs",
@@ -381,17 +409,17 @@
     0.48055555555555557
    ],
    "interactable": true,
-   "text": "More from Mozilla",
+   "caption": "More from Mozilla",
    "source": "atspi:list-item"
   },
   {
    "id": 28,
    "type": "text",
    "bbox": [
-    0.036458333333333336,
-    0.44814814814814813,
-    0.13958333333333334,
-    0.4685185185185185
+    0.041666666666666664,
+    0.45092592592592595,
+    0.11041666666666666,
+    0.4638888888888889
    ],
    "interactable": false,
    "text": "More from Mozilla",
@@ -407,17 +435,17 @@
     0.9314814814814815
    ],
    "interactable": true,
-   "text": "Extensions & Themes",
+   "caption": "Extensions & Themes",
    "source": "atspi:link"
   },
   {
    "id": 30,
    "type": "text",
    "bbox": [
-    0.040625,
-    0.9064814814814814,
-    0.14322916666666666,
-    0.9212962962962963
+    0.04114583333333333,
+    0.9092592592592592,
+    0.10833333333333334,
+    0.9185185185185185
    ],
    "interactable": false,
    "text": "Extensions & Themes",
@@ -433,17 +461,17 @@
     0.9666666666666667
    ],
    "interactable": true,
-   "text": "Firefox Support",
+   "caption": "Firefox Support",
    "source": "atspi:link"
   },
   {
    "id": 32,
    "type": "text",
    "bbox": [
-    0.040625,
-    0.9416666666666667,
-    0.14322916666666666,
-    0.9564814814814815
+    0.04114583333333333,
+    0.9444444444444444,
+    0.090625,
+    0.9555555555555556
    ],
    "interactable": false,
    "text": "Firefox Support",
@@ -453,12 +481,13 @@
    "id": 33,
    "type": "input",
    "bbox": [
-    0.4005208333333333,
-    0.125,
-    0.5015625,
-    0.14814814814814814
+    0.3854166666666667,
+    0.12129629629629629,
+    0.5067708333333333,
+    0.1527777777777778
    ],
    "interactable": true,
+   "text": "Find in Settings",
    "caption": "Find in Settings",
    "source": "atspi:entry"
   },
@@ -480,9 +509,9 @@
    "type": "text",
    "bbox": [
     0.16041666666666668,
-    0.22037037037037038,
-    0.50625,
-    0.2388888888888889
+    0.22407407407407406,
+    0.1921875,
+    0.23796296296296296
    ],
    "interactable": false,
    "text": "Startup",
@@ -494,11 +523,11 @@
    "bbox": [
     0.16041666666666668,
     0.25,
-    0.50625,
+    0.28958333333333336,
     0.26851851851851855
    ],
    "interactable": true,
-   "text": "Open previous windows and tabs",
+   "caption": "Open previous windows and tabs",
    "source": "atspi:check-box"
   },
   {
@@ -507,21 +536,21 @@
    "bbox": [
     0.16041666666666668,
     0.2833333333333333,
-    0.50625,
+    0.33697916666666666,
     0.30185185185185187
    ],
    "interactable": true,
-   "text": "Always check if Firefox is your default browser",
+   "caption": "Always check if Firefox is your default browser",
    "source": "atspi:check-box"
   },
   {
    "id": 38,
    "type": "text",
    "bbox": [
-    0.17291666666666666,
-    0.3175925925925926,
-    0.428125,
-    0.3388888888888889
+    0.18802083333333333,
+    0.32407407407407407,
+    0.3171875,
+    0.33796296296296297
    ],
    "interactable": false,
    "text": "Firefox is not your default browser",
@@ -544,10 +573,10 @@
    "id": 40,
    "type": "text",
    "bbox": [
-    0.16041666666666668,
-    0.3861111111111111,
-    0.50625,
-    0.4046296296296296
+    0.1609375,
+    0.38981481481481484,
+    0.24791666666666667,
+    0.40370370370370373
    ],
    "interactable": false,
    "text": "Import Browser Data",
@@ -557,9 +586,9 @@
    "id": 41,
    "type": "text",
    "bbox": [
-    0.16041666666666668,
-    0.4185185185185185,
-    0.428125,
+    0.1609375,
+    0.4203703703703704,
+    0.4015625,
     0.43425925925925923
    ],
    "interactable": false,
@@ -584,9 +613,9 @@
    "type": "text",
    "bbox": [
     0.16041666666666668,
-    0.4842592592592593,
-    0.50625,
-    0.5027777777777778
+    0.48703703703703705,
+    0.1796875,
+    0.49907407407407406
    ],
    "interactable": false,
    "text": "Tabs",
@@ -598,11 +627,11 @@
    "bbox": [
     0.16041666666666668,
     0.5138888888888888,
-    0.50625,
+    0.353125,
     0.5324074074074074
    ],
    "interactable": true,
-   "text": "Ctrl+Tab cycles through tabs in recently used order",
+   "caption": "Ctrl+Tab cycles through tabs in recently used order",
    "source": "atspi:check-box"
   },
   {
@@ -611,11 +640,11 @@
    "bbox": [
     0.16041666666666668,
     0.5472222222222223,
-    0.50625,
+    0.3229166666666667,
     0.5657407407407408
    ],
    "interactable": true,
-   "text": "Open links in tabs instead of new windows",
+   "caption": "Open links in tabs instead of new windows",
    "source": "atspi:check-box"
   },
   {
@@ -624,11 +653,11 @@
    "bbox": [
     0.16041666666666668,
     0.5805555555555556,
-    0.50625,
+    0.4401041666666667,
     0.5990740740740741
    ],
    "interactable": true,
-   "text": "When you open a link, image or media in a new tab, switch to it immediately",
+   "caption": "When you open a link, image or media in a new tab, switch to it immediately",
    "source": "atspi:check-box"
   },
   {
@@ -637,11 +666,11 @@
    "bbox": [
     0.16041666666666668,
     0.6138888888888889,
-    0.50625,
+    0.3020833333333333,
     0.6324074074074074
    ],
    "interactable": true,
-   "text": "Confirm before closing multiple tabs",
+   "caption": "Confirm before closing multiple tabs",
    "source": "atspi:check-box"
   },
   {
@@ -650,11 +679,11 @@
    "bbox": [
     0.16041666666666668,
     0.6472222222222223,
-    0.50625,
+    0.3,
     0.6657407407407407
    ],
    "interactable": true,
-   "text": "Confirm before quitting with Ctrl+Q",
+   "caption": "Confirm before quitting with Ctrl+Q",
    "source": "atspi:check-box"
   },
   {
@@ -663,11 +692,11 @@
    "bbox": [
     0.16041666666666668,
     0.6805555555555556,
-    0.50625,
+    0.34427083333333336,
     0.6990740740740741
    ],
    "interactable": true,
-   "text": "Show an image preview when you hover on a tab",
+   "caption": "Show an image preview when you hover on a tab",
    "source": "atspi:check-box"
   },
   {
@@ -688,9 +717,9 @@
    "type": "text",
    "bbox": [
     0.16041666666666668,
-    0.8055555555555556,
-    0.50625,
-    0.8240740740740741
+    0.8083333333333333,
+    0.24583333333333332,
+    0.8231481481481482
    ],
    "interactable": false,
    "text": "Website appearance",
@@ -706,7 +735,7 @@
     0.9574074074074074
    ],
    "interactable": true,
-   "text": "Automatic",
+   "caption": "Automatic",
    "source": "atspi:radio-button"
   },
   {
@@ -719,7 +748,7 @@
     0.9574074074074074
    ],
    "interactable": true,
-   "text": "Light",
+   "caption": "Light",
    "source": "atspi:radio-button"
   },
   {
@@ -732,7 +761,7 @@
     0.9574074074074074
    ],
    "interactable": true,
-   "text": "Dark",
+   "caption": "Dark",
    "source": "atspi:radio-button"
   },
   {
@@ -771,12 +800,12 @@
     0.025
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
    "id": 58,
-   "type": "button",
+   "type": "menu",
    "bbox": [
     0.0296875,
     0.03796296296296296,
@@ -784,12 +813,12 @@
     0.053703703703703705
    ],
    "interactable": true,
-   "text": "Add-ons Manager",
+   "caption": "Add-ons Manager",
    "source": "review"
   },
   {
    "id": 59,
-   "type": "button",
+   "type": "menu",
    "bbox": [
     0.14166666666666666,
     0.028703703703703703,
@@ -797,7 +826,7 @@
     0.06388888888888888
    ],
    "interactable": true,
-   "text": "Settings",
+   "caption": "Settings",
    "source": "review"
   },
   {
@@ -856,10 +885,10 @@
    "id": 64,
    "type": "button",
    "bbox": [
-    0.009375,
-    0.007407407407407408,
-    0.041666666666666664,
-    0.017592592592592594
+    0.0,
+    0.0,
+    0.0515625,
+    0.025
    ],
    "interactable": true,
    "text": "Activities",

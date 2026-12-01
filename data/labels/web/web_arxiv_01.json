@@ -13,6 +13,53 @@
    "deleted": 0,
    "retexted": 0,
    "added": 0
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 18,
+   "retexted": 0,
+   "to_caption": 4,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 24,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 43,
+   "added": 12
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 0,
+   "reboxed": 0,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -27,6 +74,7 @@
     0.05
    ],
    "interactable": true,
+   "caption": "arXiv",
    "source": "dom:a"
   },
   {
@@ -39,7 +87,7 @@
     0.04444
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:a"
   },
   {
@@ -52,7 +100,7 @@
     0.04444
    ],
    "interactable": true,
-   "text": "Submit",
+   "caption": "Submit",
    "source": "dom:a"
   },
   {
@@ -65,7 +113,7 @@
     0.04444
    ],
    "interactable": true,
-   "text": "Donate",
+   "caption": "Donate",
    "source": "dom:a"
   },
   {
@@ -78,7 +126,7 @@
     0.04444
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:a"
   },
   {
@@ -156,7 +204,7 @@
     0.29422
    ],
    "interactable": true,
-   "text": "new",
+   "caption": "new",
    "source": "dom:a"
   },
   {
@@ -169,7 +217,7 @@
     0.32639
    ],
    "interactable": true,
-   "text": "51-100",
+   "caption": "51-100",
    "source": "dom:a"
   },
   {
@@ -182,7 +230,7 @@
     0.32639
    ],
    "interactable": true,
-   "text": "101-150",
+   "caption": "101-150",
    "source": "dom:a"
   },
   {
@@ -195,7 +243,7 @@
     0.32639
    ],
    "interactable": true,
-   "text": "151-200",
+   "caption": "151-200",
    "source": "dom:a"
   },
   {
@@ -208,7 +256,7 @@
     0.32639
    ],
    "interactable": true,
-   "text": "1451-1468",
+   "caption": "1451-1468",
    "source": "dom:a"
   },
   {
@@ -221,7 +269,7 @@
     0.34417
    ],
    "interactable": true,
-   "text": "fewer",
+   "caption": "fewer",
    "source": "dom:a"
   },
   {
@@ -234,7 +282,7 @@
     0.34417
    ],
    "interactable": true,
-   "text": "more",
+   "caption": "more",
    "source": "dom:a"
   },
   {
@@ -247,7 +295,7 @@
     0.34417
    ],
    "interactable": true,
-   "text": "all",
+   "caption": "all",
    "source": "dom:a"
   },
   {
@@ -260,7 +308,7 @@
     0.41563
    ],
    "interactable": true,
-   "text": "arXiv:2611.34944",
+   "caption": "arXiv:2611.34944",
    "source": "dom:a"
   },
   {
@@ -273,7 +321,7 @@
     0.41563
    ],
    "interactable": true,
-   "text": "pdf",
+   "caption": "pdf",
    "source": "dom:a"
   },
   {
@@ -286,7 +334,7 @@
     0.41563
    ],
    "interactable": true,
-   "text": "html",
+   "caption": "html",
    "source": "dom:a"
   },
   {
@@ -299,7 +347,7 @@
     0.41563
    ],
    "interactable": true,
-   "text": "other",
+   "caption": "other",
    "source": "dom:a"
   },
   {
@@ -312,7 +360,7 @@
     0.4624
    ],
    "interactable": true,
-   "text": "Weijie Lyu",
+   "caption": "Weijie Lyu",
    "source": "dom:a"
   },
   {
@@ -325,7 +373,7 @@
     0.4624
    ],
    "interactable": true,
-   "text": "Zhixin Shu",
+   "caption": "Zhixin Shu",
    "source": "dom:a"
   },
   {
@@ -338,7 +386,7 @@
     0.4624
    ],
    "interactable": true,
-   "text": "Yuntian Ke",
+   "caption": "Yuntian Ke",
    "source": "dom:a"
   },
   {
@@ -351,7 +399,7 @@
     0.4624
    ],
    "interactable": true,
-   "text": "Ming-Hsuan Yang",
+   "caption": "Ming-Hsuan Yang",
    "source": "dom:a"
   },
   {
@@ -364,7 +412,7 @@
     0.47889
    ],
    "interactable": true,
-   "text": "this https URL",
+   "caption": "this https URL",
    "source": "dom:a"
   },
   {
@@ -377,7 +425,7 @@
     0.53293
    ],
    "interactable": true,
-   "text": "arXiv:2611.34943",
+   "caption": "arXiv:2611.34943",
    "source": "dom:a"
   },
   {
@@ -390,7 +438,7 @@
     0.53293
    ],
    "interactable": true,
-   "text": "pdf",
+   "caption": "pdf",
    "source": "dom:a"
   },
   {
@@ -403,7 +451,7 @@
     0.53293
    ],
    "interactable": true,
-   "text": "html",
+   "caption": "html",
    "source": "dom:a"
   },
   {
@@ -416,7 +464,7 @@
     0.53293
    ],
    "interactable": true,
-   "text": "other",
+   "caption": "other",
    "source": "dom:a"
   },
   {
@@ -429,7 +477,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Xuweiyi Chen",
+   "caption": "Xuweiyi Chen",
    "source": "dom:a"
   },
   {
@@ -442,7 +490,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Jin Yao",
+   "caption": "Jin Yao",
    "source": "dom:a"
   },
   {
@@ -455,7 +503,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Linzhan Mou",
+   "caption": "Linzhan Mou",
    "source": "dom:a"
   },
   {
@@ -468,7 +516,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Lei Gong",
+   "caption": "Lei Gong",
    "source": "dom:a"
   },
   {
@@ -481,7 +529,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Di Liu",
+   "caption": "Di Liu",
    "source": "dom:a"
   },
   {
@@ -494,7 +542,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Cheng Zhang",
+   "caption": "Cheng Zhang",
    "source": "dom:a"
   },
   {
@@ -507,7 +555,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Ziqiao Ma",
+   "caption": "Ziqiao Ma",
    "source": "dom:a"
   },
   {
@@ -520,7 +568,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Sihan Xu",
+   "caption": "Sihan Xu",
    "source": "dom:a"
   },
   {
@@ -533,7 +581,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Adam W. Harley",
+   "caption": "Adam W. Harley",
    "source": "dom:a"
   },
   {
@@ -546,7 +594,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Shengyi Qian",
+   "caption": "Shengyi Qian",
    "source": "dom:a"
   },
   {
@@ -559,7 +607,7 @@
     0.5797
    ],
    "interactable": true,
-   "text": "Zezhou Cheng",
+   "caption": "Zezhou Cheng",
    "source": "dom:a"
   },
   {
@@ -572,7 +620,7 @@
     0.5962
    ],
    "interactable": true,
-   "text": "this https URL",
+   "caption": "this https URL",
    "source": "dom:a"
   },
   {
@@ -585,7 +633,7 @@
     0.65024
    ],
    "interactable": true,
-   "text": "arXiv:2611.34941",
+   "caption": "arXiv:2611.34941",
    "source": "dom:a"
   },
   {
@@ -598,7 +646,7 @@
     0.65024
    ],
    "interactable": true,
-   "text": "pdf",
+   "caption": "pdf",
    "source": "dom:a"
   },
   {
@@ -611,7 +659,7 @@
     0.65024
    ],
    "interactable": true,
-   "text": "html",
+   "caption": "html",
    "source": "dom:a"
   },
   {
@@ -624,7 +672,7 @@
     0.65024
    ],
    "interactable": true,
-   "text": "other",
+   "caption": "other",
    "source": "dom:a"
   },
   {
@@ -637,7 +685,7 @@
     0.69701
    ],
    "interactable": true,
-   "text": "Ji Xie",
+   "caption": "Ji Xie",
    "source": "dom:a"
   },
   {
@@ -650,7 +698,7 @@
     0.69701
    ],
    "interactable": true,
-   "text": "Yanhao Jia",
+   "caption": "Yanhao Jia",
    "source": "dom:a"
   },
   {
@@ -663,7 +711,7 @@
     0.69701
    ],
    "interactable": true,
-   "text": "Xiangpeng Yang",
+   "caption": "Xiangpeng Yang",
    "source": "dom:a"
   },
   {
@@ -676,7 +724,7 @@
     0.69701
    ],
    "interactable": true,
-   "text": "Martin Q. Ma",
+   "caption": "Martin Q. Ma",
    "source": "dom:a"
   },
   {
@@ -689,7 +737,7 @@
     0.69701
    ],
    "interactable": true,
-   "text": "Sihan Xu",
+   "caption": "Sihan Xu",
    "source": "dom:a"
   },
   {
@@ -702,7 +750,7 @@
     0.69701
    ],
    "interactable": true,
-   "text": "Erik Cambria",
+   "caption": "Erik Cambria",
    "source": "dom:a"
   },
   {
@@ -715,7 +763,7 @@
     0.69701
    ],
    "interactable": true,
-   "text": "Louis-Philippe Morency",
+   "caption": "Louis-Philippe Morency",
    "source": "dom:a"
   },
   {
@@ -728,7 +776,7 @@
     0.74884
    ],
    "interactable": true,
-   "text": "arXiv:2611.34940",
+   "caption": "arXiv:2611.34940",
    "source": "dom:a"
   },
   {
@@ -741,7 +789,7 @@
     0.74884
    ],
    "interactable": true,
-   "text": "pdf",
+   "caption": "pdf",
    "source": "dom:a"
   },
   {
@@ -754,7 +802,7 @@
     0.74884
    ],
    "interactable": true,
-   "text": "html",
+   "caption": "html",
    "source": "dom:a"
   },
   {
@@ -767,7 +815,7 @@
     0.74884
    ],
    "interactable": true,
-   "text": "other",
+   "caption": "other",
    "source": "dom:a"
   },
   {
@@ -780,7 +828,7 @@
     0.79561
    ],
    "interactable": true,
-   "text": "Yipengjing Sun",
+   "caption": "Yipengjing Sun",
    "source": "dom:a"
   },
   {
@@ -793,7 +841,7 @@
     0.79561
    ],
    "interactable": true,
-   "text": "Chenyang Wang",
+   "caption": "Chenyang Wang",
    "source": "dom:a"
   },
   {
@@ -806,7 +854,7 @@
     0.79561
    ],
    "interactable": true,
-   "text": "Boyao Zhou",
+   "caption": "Boyao Zhou",
    "source": "dom:a"
   },
   {
@@ -819,7 +867,7 @@
     0.79561
    ],
    "interactable": true,
-   "text": "Jiapeng Zhu",
+   "caption": "Jiapeng Zhu",
    "source": "dom:a"
   },
   {
@@ -832,7 +880,7 @@
     0.79561
    ],
    "interactable": true,
-   "text": "Ka Leong Cheng",
+   "caption": "Ka Leong Cheng",
    "source": "dom:a"
   },
   {
@@ -845,7 +893,7 @@
     0.79561
    ],
    "interactable": true,
-   "text": "Shengping Zhang",
+   "caption": "Shengping Zhang",
    "source": "dom:a"
   },
   {
@@ -858,7 +906,7 @@
     0.8121
    ],
    "interactable": true,
-   "text": "this https URL",
+   "caption": "this https URL",
    "source": "dom:a"
   },
   {
@@ -871,7 +919,7 @@
     0.86615
    ],
    "interactable": true,
-   "text": "arXiv:2611.34939",
+   "caption": "arXiv:2611.34939",
    "source": "dom:a"
   },
   {
@@ -884,7 +932,7 @@
     0.86615
    ],
    "interactable": true,
-   "text": "pdf",
+   "caption": "pdf",
    "source": "dom:a"
   },
   {
@@ -897,7 +945,7 @@
     0.86615
    ],
    "interactable": true,
-   "text": "html",
+   "caption": "html",
    "source": "dom:a"
   },
   {
@@ -910,7 +958,7 @@
     0.86615
    ],
    "interactable": true,
-   "text": "other",
+   "caption": "other",
    "source": "dom:a"
   },
   {
@@ -923,7 +971,7 @@
     0.91292
    ],
    "interactable": true,
-   "text": "Roy Or-El",
+   "caption": "Roy Or-El",
    "source": "dom:a"
   },
   {
@@ -936,7 +984,7 @@
     0.91292
    ],
    "interactable": true,
-   "text": "Jeong Joon Park",
+   "caption": "Jeong Joon Park",
    "source": "dom:a"
   },
   {
@@ -949,7 +997,7 @@
     0.91292
    ],
    "interactable": true,
-   "text": "Ira Kemelmacher-Shlizerman",
+   "caption": "Ira Kemelmacher-Shlizerman",
    "source": "dom:a"
   },
   {
@@ -962,7 +1010,7 @@
     0.92941
    ],
    "interactable": true,
-   "text": "this https URL",
+   "caption": "this https URL",
    "source": "dom:a"
   },
   {
@@ -975,7 +1023,7 @@
     0.98345
    ],
    "interactable": true,
-   "text": "arXiv:2611.34931",
+   "caption": "arXiv:2611.34931",
    "source": "dom:a"
   },
   {
@@ -988,7 +1036,7 @@
     0.98345
    ],
    "interactable": true,
-   "text": "pdf",
+   "caption": "pdf",
    "source": "dom:a"
   },
   {
@@ -1001,7 +1049,7 @@
     0.98345
    ],
    "interactable": true,
-   "text": "html",
+   "caption": "html",
    "source": "dom:a"
   },
   {
@@ -1014,23 +1062,11 @@
     0.98345
    ],
    "interactable": true,
-   "text": "other",
+   "caption": "other",
    "source": "dom:a"
   },
   {
    "id": 77,
-   "type": "image",
-   "bbox": [
-    0.01667,
-    0.00667,
-    0.07686,
-    0.05
-   ],
-   "interactable": false,
-   "source": "dom:img"
-  },
-  {
-   "id": 78,
    "type": "text",
    "bbox": [
     0.01329,
@@ -1043,7 +1079,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.01329,
@@ -1056,46 +1092,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
-   "type": "text",
-   "bbox": [
-    0.01329,
-    0.27644,
-    0.12109,
-    0.29422
-   ],
-   "interactable": false,
-   "text": "See today's new changes",
-   "source": "dom:text"
-  },
-  {
-   "id": 81,
-   "type": "text",
-   "bbox": [
-    0.01329,
-    0.30861,
-    0.32222,
-    0.32639
-   ],
-   "interactable": false,
-   "text": "Total of 1468 entries : 1-50 51-100 101-150 151-200 ... 1451-1468",
-   "source": "dom:text"
-  },
-  {
-   "id": 82,
-   "type": "text",
-   "bbox": [
-    0.01329,
-    0.32639,
-    0.24466,
-    0.34417
-   ],
-   "interactable": false,
-   "text": "Showing up to 50 entries per page: fewer | more | all",
-   "source": "dom:text"
-  },
-  {
-   "id": 83,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.01329,
@@ -1108,7 +1105,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.01329,
@@ -1121,7 +1118,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.01329,
@@ -1134,7 +1131,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.01329,
@@ -1147,7 +1144,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.01329,
@@ -1160,7 +1157,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.01329,
@@ -1173,7 +1170,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.01329,
@@ -1186,72 +1183,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.17316,
-    0.12031,
-    0.19094
-   ],
-   "interactable": false,
-   "text": "Thu, 26 Nov 2026",
-   "source": "dom:text"
-  },
-  {
-   "id": 91,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.19094,
-    0.12182,
-    0.20872
-   ],
-   "interactable": false,
-   "text": "Wed, 25 Nov 2026",
-   "source": "dom:text"
-  },
-  {
-   "id": 92,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.20872,
-    0.11974,
-    0.22649
-   ],
-   "interactable": false,
-   "text": "Tue, 24 Nov 2026",
-   "source": "dom:text"
-  },
-  {
-   "id": 93,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.22649,
-    0.12231,
-    0.24427
-   ],
-   "interactable": false,
-   "text": "Mon, 23 Nov 2026",
-   "source": "dom:text"
-  },
-  {
-   "id": 94,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.24427,
-    0.11455,
-    0.26205
-   ],
-   "interactable": false,
-   "text": "Fri, 20 Nov 2026",
-   "source": "dom:text"
-  },
-  {
-   "id": 95,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1264,33 +1196,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.44351,
-    0.29693,
-    0.4624
-   ],
-   "interactable": false,
-   "text": "Weijie Lyu, Zhixin Shu, Yuntian Ke, Ming-Hsuan Yang",
-   "source": "dom:text"
-  },
-  {
-   "id": 97,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.46444,
-    0.19732,
-    0.47889
-   ],
-   "interactable": false,
-   "text": "Comments: Project page: this https URL",
-   "source": "dom:text"
-  },
-  {
-   "id": 98,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1303,7 +1209,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1316,33 +1222,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.56082,
-    0.69236,
-    0.5797
-   ],
-   "interactable": false,
-   "text": "Xuweiyi Chen, Jin Yao, Linzhan Mou, Lei Gong, Di Liu, Cheng Zhang, Ziqiao Ma, Sihan Xu, Adam W. Harley, Shengyi Qian, Zezhou Cheng",
-   "source": "dom:text"
-  },
-  {
-   "id": 101,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.58175,
-    0.19732,
-    0.5962
-   ],
-   "interactable": false,
-   "text": "Comments: Project page: this https URL",
-   "source": "dom:text"
-  },
-  {
-   "id": 102,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1355,7 +1235,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1368,20 +1248,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.67812,
-    0.50785,
-    0.69701
-   ],
-   "interactable": false,
-   "text": "Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma, Sihan Xu, Erik Cambria, Louis-Philippe Morency",
-   "source": "dom:text"
-  },
-  {
-   "id": 105,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1394,7 +1261,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1407,33 +1274,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.77672,
-    0.49616,
-    0.79561
-   ],
-   "interactable": false,
-   "text": "Yipengjing Sun, Chenyang Wang, Boyao Zhou, Jiapeng Zhu, Ka Leong Cheng, Shengping Zhang",
-   "source": "dom:text"
-  },
-  {
-   "id": 108,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.79766,
-    0.19732,
-    0.8121
-   ],
-   "interactable": false,
-   "text": "Comments: Project page: this https URL",
-   "source": "dom:text"
-  },
-  {
-   "id": 109,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1446,7 +1287,7 @@
    "source": "dom:text"
   },
   {
-   "id": 110,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1459,33 +1300,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.89403,
-    0.3149,
-    0.91292
-   ],
-   "interactable": false,
-   "text": "Roy Or-El, Jeong Joon Park, Ira Kemelmacher-Shlizerman",
-   "source": "dom:text"
-  },
-  {
-   "id": 112,
-   "type": "text",
-   "bbox": [
-    0.04107,
-    0.91497,
-    0.19732,
-    0.92941
-   ],
-   "interactable": false,
-   "text": "Comments: Project page: this https URL",
-   "source": "dom:text"
-  },
-  {
-   "id": 113,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1498,7 +1313,7 @@
    "source": "dom:text"
   },
   {
-   "id": 114,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.04107,
@@ -1511,7 +1326,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.79439,
@@ -1524,7 +1339,7 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.8418,
@@ -1537,7 +1352,7 @@
    "source": "dom:text"
   },
   {
-   "id": 117,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.89087,
@@ -1550,7 +1365,7 @@
    "source": "dom:text"
   },
   {
-   "id": 118,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.95183,
@@ -1561,6 +1376,175 @@
    "interactable": false,
    "text": "Log in",
    "source": "dom:text"
+  },
+  {
+   "id": 101,
+   "type": "text",
+   "bbox": [
+    0.013541666666666667,
+    0.27944444444444444,
+    0.12048611111111111,
+    0.29444444444444445
+   ],
+   "interactable": false,
+   "text": "See today's new changes",
+   "source": "review"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.013194444444444444,
+    0.31166666666666665,
+    0.321875,
+    0.3238888888888889
+   ],
+   "interactable": false,
+   "text": "Total of 1468 entries : 1-50 51-100 101-150 151-200 ... 1451-1468",
+   "source": "review"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.013541666666666667,
+    0.32944444444444443,
+    0.24409722222222222,
+    0.34444444444444444
+   ],
+   "interactable": false,
+   "text": "Showing up to 50 entries per page: fewer | more | all",
+   "source": "review"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.04097222222222222,
+    0.44333333333333336,
+    0.29618055555555556,
+    0.4622222222222222
+   ],
+   "interactable": false,
+   "text": "Weijie Lyu, Zhixin Shu, Yuntian Ke, Ming-Hsuan Yang",
+   "source": "review"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.04131944444444444,
+    0.4661111111111111,
+    0.19722222222222222,
+    0.47944444444444445
+   ],
+   "interactable": false,
+   "text": "Comments: Project page: this https URL",
+   "source": "review"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.04097222222222222,
+    0.5605555555555556,
+    0.6916666666666667,
+    0.58
+   ],
+   "interactable": false,
+   "text": "Xuweiyi Chen, Jin Yao, Linzhan Mou, Lei Gong, Di Liu, Cheng Zhang, Ziqiao Ma, Sihan Xu, Adam W. Harley, Shengyi Qian, Zezhou Cheng",
+   "source": "review"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.04131944444444444,
+    0.5838888888888889,
+    0.19722222222222222,
+    0.5966666666666667
+   ],
+   "interactable": false,
+   "text": "Comments: Project page: this https URL",
+   "source": "review"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.04097222222222222,
+    0.6777777777777778,
+    0.5079861111111111,
+    0.6966666666666667
+   ],
+   "interactable": false,
+   "text": "Ji Xie, Yanhao Jia, Xiangpeng Yang, Martin Q. Ma, Sihan Xu, Erik Cambria, Louis-Philippe Morency",
+   "source": "review"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.04097222222222222,
+    0.7794444444444445,
+    0.4954861111111111,
+    0.7955555555555556
+   ],
+   "interactable": false,
+   "text": "Yipengjing Sun, Chenyang Wang, Boyao Zhou, Jiapeng Zhu, Ka Leong Cheng, Shengping Zhang",
+   "source": "review"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.04131944444444444,
+    0.7994444444444444,
+    0.19722222222222222,
+    0.8122222222222222
+   ],
+   "interactable": false,
+   "text": "Comments: Project page: this https URL",
+   "source": "review"
+  },
+  {
+   "id": 111,
+   "type": "text",
+   "bbox": [
+    0.041666666666666664,
+    0.8972222222222223,
+    0.3142361111111111,
+    0.9133333333333333
+   ],
+   "interactable": false,
+   "text": "Roy Or-El, Jeong Joon Park, Ira Kemelmacher-Shlizerman",
+   "source": "review"
+  },
+  {
+   "id": 112,
+   "type": "text",
+   "bbox": [
+    0.04131944444444444,
+    0.9161111111111111,
+    0.19722222222222222,
+    0.9294444444444444
+   ],
+   "interactable": false,
+   "text": "Comments: Project page: this https URL",
+   "source": "review"
+  },
+  {
+   "id": 113,
+   "type": "text",
+   "bbox": [
+    0.016666666666666666,
+    0.006666666666666667,
+    0.07708333333333334,
+    0.05
+   ],
+   "interactable": false,
+   "text": "arXiv",
+   "source": "review"
   }
  ]
 }

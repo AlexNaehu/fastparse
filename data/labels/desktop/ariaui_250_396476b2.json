@@ -16,13 +16,48 @@
    "deleted": 14,
    "retexted": 1,
    "added": 20
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 3,
+   "retexted": 0,
+   "to_caption": 3,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 2
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 3,
+   "to_caption": 0,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 16,
+   "reboxed": 2,
+   "added": 0
   }
  },
  "timings_ms": {},
  "elements": [
   {
    "id": 0,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.025,
@@ -35,7 +70,7 @@
   },
   {
    "id": 1,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2578125,
     0.025,
@@ -48,7 +83,7 @@
   },
   {
    "id": 2,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9052083333333333,
     0.025,
@@ -61,7 +96,7 @@
   },
   {
    "id": 3,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.946875,
     0.025,
@@ -74,7 +109,7 @@
   },
   {
    "id": 4,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9645833333333333,
     0.025,
@@ -87,7 +122,7 @@
   },
   {
    "id": 5,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9822916666666667,
     0.025,
@@ -100,7 +135,7 @@
   },
   {
    "id": 6,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.040625,
     0.06574074074074074,
@@ -147,12 +182,13 @@
     0.09722222222222222
    ],
    "interactable": true,
+   "text": "about:logins",
    "caption": "about:logins",
    "source": "atspi:entry"
   },
   {
    "id": 10,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.8453125,
     0.0712962962962963,
@@ -165,7 +201,7 @@
   },
   {
    "id": 11,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.921875,
     0.06574074074074074,
@@ -178,7 +214,7 @@
   },
   {
    "id": 12,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.940625,
     0.06574074074074074,
@@ -191,7 +227,7 @@
   },
   {
    "id": 13,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.959375,
     0.06574074074074074,
@@ -204,7 +240,7 @@
   },
   {
    "id": 14,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.978125,
     0.06574074074074074,
@@ -212,7 +248,7 @@
     0.10277777777777777
    ],
    "interactable": true,
-   "caption": "Firefox",
+   "caption": "application menu",
    "source": "atspi:push-button"
   },
   {
@@ -225,12 +261,13 @@
     0.14629629629629629
    ],
    "interactable": true,
+   "text": "Sign in to sync",
    "caption": "Sign in to sync",
    "source": "atspi:push-button"
   },
   {
    "id": 16,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9713541666666666,
     0.11666666666666667,
@@ -251,12 +288,13 @@
     0.14814814814814814
    ],
    "interactable": true,
+   "text": "Search Passwords",
    "caption": "Search Passwords",
    "source": "atspi:entry"
   },
   {
    "id": 18,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1328125,
     0.11851851851851852,
@@ -284,9 +322,9 @@
    "id": 20,
    "type": "text",
    "bbox": [
-    0.0078125,
-    0.2361111111111111,
-    0.15833333333333333,
+    0.04791666666666667,
+    0.23796296296296296,
+    0.11822916666666666,
     0.2518518518518518
    ],
    "interactable": false,
@@ -308,19 +346,6 @@
   },
   {
    "id": 22,
-   "type": "text",
-   "bbox": [
-    0.35208333333333336,
-    0.4777777777777778,
-    0.8145833333333333,
-    0.5055555555555555
-   ],
-   "interactable": false,
-   "text": "All passwords you save to Firefox are encrypted. Plus, we watch out for breaches and alert you if you\u2019re affected. Learn more",
-   "source": "atspi:paragraph"
-  },
-  {
-   "id": 23,
    "type": "link",
    "bbox": [
     0.7723958333333333,
@@ -329,11 +354,11 @@
     0.5
    ],
    "interactable": true,
-   "text": "Learn more",
+   "caption": "Learn more",
    "source": "atspi:link"
   },
   {
-   "id": 24,
+   "id": 23,
    "type": "link",
    "bbox": [
     0.390625,
@@ -342,11 +367,11 @@
     0.5972222222222222
    ],
    "interactable": true,
-   "text": "passwords support",
+   "caption": "passwords support",
    "source": "atspi:link"
   },
   {
-   "id": 25,
+   "id": 24,
    "type": "menu",
    "bbox": [
     0.0515625,
@@ -359,7 +384,7 @@
    "source": "atspi:menu"
   },
   {
-   "id": 26,
+   "id": 25,
    "type": "menu",
    "bbox": [
     0.9447916666666667,
@@ -368,12 +393,12 @@
     0.025
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
-   "id": 27,
-   "type": "button",
+   "id": 26,
+   "type": "menu",
    "bbox": [
     0.028645833333333332,
     0.03796296296296296,
@@ -381,12 +406,12 @@
     0.05277777777777778
    ],
    "interactable": true,
-   "text": "New Tab",
+   "caption": "New Tab",
    "source": "review"
   },
   {
-   "id": 28,
-   "type": "button",
+   "id": 27,
+   "type": "menu",
    "bbox": [
     0.14166666666666666,
     0.028703703703703703,
@@ -394,11 +419,11 @@
     0.06388888888888888
    ],
    "interactable": true,
-   "text": "Passwords",
+   "caption": "Passwords",
    "source": "review"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "icon",
    "bbox": [
     0.12916666666666668,
@@ -411,7 +436,7 @@
    "source": "review"
   },
   {
-   "id": 30,
+   "id": 29,
    "type": "icon",
    "bbox": [
     0.24635416666666668,
@@ -424,7 +449,7 @@
    "source": "review"
   },
   {
-   "id": 31,
+   "id": 30,
    "type": "icon",
    "bbox": [
     0.008854166666666666,
@@ -437,7 +462,7 @@
    "source": "review"
   },
   {
-   "id": 32,
+   "id": 31,
    "type": "icon",
    "bbox": [
     0.027604166666666666,
@@ -450,20 +475,20 @@
    "source": "review"
   },
   {
-   "id": 33,
+   "id": 32,
    "type": "button",
    "bbox": [
-    0.009375,
-    0.007407407407407408,
-    0.041666666666666664,
-    0.017592592592592594
+    0.0,
+    0.0,
+    0.0515625,
+    0.025
    ],
    "interactable": true,
    "text": "Activities",
    "source": "review"
   },
   {
-   "id": 34,
+   "id": 33,
    "type": "text",
    "bbox": [
     0.04010416666666667,
@@ -476,7 +501,7 @@
    "source": "review"
   },
   {
-   "id": 35,
+   "id": 34,
    "type": "text",
    "bbox": [
     0.15729166666666666,
@@ -489,7 +514,7 @@
    "source": "review"
   },
   {
-   "id": 36,
+   "id": 35,
    "type": "text",
    "bbox": [
     0.008333333333333333,
@@ -502,7 +527,7 @@
    "source": "review"
   },
   {
-   "id": 37,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.03697916666666667,
@@ -515,7 +540,7 @@
    "source": "review"
   },
   {
-   "id": 38,
+   "id": 37,
    "type": "text",
    "bbox": [
     0.1203125,
@@ -528,7 +553,7 @@
    "source": "review"
   },
   {
-   "id": 39,
+   "id": 38,
    "type": "text",
    "bbox": [
     0.009895833333333333,
@@ -541,7 +566,7 @@
    "source": "review"
   },
   {
-   "id": 40,
+   "id": 39,
    "type": "text",
    "bbox": [
     0.07083333333333333,
@@ -554,7 +579,7 @@
    "source": "review"
   },
   {
-   "id": 41,
+   "id": 40,
    "type": "text",
    "bbox": [
     0.7635416666666667,
@@ -567,7 +592,7 @@
    "source": "review"
   },
   {
-   "id": 42,
+   "id": 41,
    "type": "text",
    "bbox": [
     0.3734375,
@@ -580,33 +605,7 @@
    "source": "review"
   },
   {
-   "id": 43,
-   "type": "text",
-   "bbox": [
-    0.3734375,
-    0.5555555555555556,
-    0.6713541666666667,
-    0.5685185185185185
-   ],
-   "interactable": false,
-   "text": "Go to Settings > Sync > Turn on syncing\u2026 Select the Logins and passwords checkbox.",
-   "source": "review"
-  },
-  {
-   "id": 44,
-   "type": "text",
-   "bbox": [
-    0.3729166666666667,
-    0.5833333333333334,
-    0.509375,
-    0.5962962962962963
-   ],
-   "interactable": false,
-   "text": "Visit passwords support for more help.",
-   "source": "review"
-  },
-  {
-   "id": 45,
+   "id": 42,
    "type": "text",
    "bbox": [
     0.47760416666666666,
@@ -619,7 +618,7 @@
    "source": "review"
   },
   {
-   "id": 46,
+   "id": 43,
    "type": "image",
    "bbox": [
     0.5239583333333333,
@@ -629,6 +628,45 @@
    ],
    "interactable": false,
    "caption": "password manager illustration",
+   "source": "review"
+  },
+  {
+   "id": 44,
+   "type": "text",
+   "bbox": [
+    0.35208333333333336,
+    0.4861111111111111,
+    0.8145833333333333,
+    0.5
+   ],
+   "interactable": false,
+   "text": "All passwords you save to Firefox are encrypted. Plus, we watch out for breaches and alert you if you\u2019re affected. Learn more",
+   "source": "review"
+  },
+  {
+   "id": 45,
+   "type": "text",
+   "bbox": [
+    0.3729166666666667,
+    0.5833333333333334,
+    0.509375,
+    0.5962962962962963
+   ],
+   "interactable": false,
+   "text": "Visit passwords support for more help.",
+   "source": "review"
+  },
+  {
+   "id": 46,
+   "type": "text",
+   "bbox": [
+    0.3734375,
+    0.5555555555555556,
+    0.6713541666666667,
+    0.5722222222222222
+   ],
+   "interactable": false,
+   "text": "Go to Settings > Sync > Turn on syncing\u2026 Select the Logins and passwords checkbox.",
    "source": "review"
   }
  ]

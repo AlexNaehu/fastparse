@@ -13,6 +13,45 @@
    "deleted": 9,
    "retexted": 1,
    "added": 13
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 24,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 8,
+   "reboxed": 0,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -39,7 +78,7 @@
     0.05
    ],
    "interactable": true,
-   "text": "Microsoft 365",
+   "caption": "Microsoft 365",
    "source": "dom:a"
   },
   {
@@ -52,7 +91,7 @@
     0.05
    ],
    "interactable": true,
-   "text": "Products",
+   "caption": "Products",
    "source": "dom:button"
   },
   {
@@ -65,7 +104,7 @@
     0.05
    ],
    "interactable": true,
-   "text": "Plans and pricing",
+   "caption": "Plans and pricing",
    "source": "dom:a"
   },
   {
@@ -78,7 +117,7 @@
     0.05
    ],
    "interactable": true,
-   "text": "Resources",
+   "caption": "Resources",
    "source": "dom:button"
   },
   {
@@ -91,7 +130,7 @@
     0.05
    ],
    "interactable": true,
-   "text": "Support",
+   "caption": "Support",
    "source": "dom:button"
   },
   {
@@ -104,12 +143,12 @@
     0.05
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:button"
   },
   {
    "id": 7,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.82804,
     0.01065,
@@ -117,7 +156,7 @@
     0.03935
    ],
    "interactable": true,
-   "text": "Buy now",
+   "caption": "Buy now",
    "source": "dom:a"
   },
   {
@@ -143,7 +182,7 @@
     0.04167
    ],
    "interactable": true,
-   "text": "ME",
+   "caption": "ME",
    "source": "dom:button"
   },
   {
@@ -156,7 +195,7 @@
     0.0838
    ],
    "interactable": true,
-   "text": "See offer >",
+   "caption": "See offer >",
    "source": "dom:a"
   },
   {
@@ -169,7 +208,7 @@
     0.43981
    ],
    "interactable": true,
-   "text": "2",
+   "caption": "2",
    "source": "dom:a"
   },
   {
@@ -182,12 +221,12 @@
     0.46204
    ],
    "interactable": true,
-   "text": "1",
+   "caption": "1",
    "source": "dom:a"
   },
   {
    "id": 13,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.41323,
     0.52222,
@@ -195,12 +234,12 @@
     0.57037
    ],
    "interactable": true,
-   "text": "See offer",
+   "caption": "See offer",
    "source": "dom:a"
   },
   {
    "id": 14,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.46641,
     0.52222,
@@ -208,12 +247,12 @@
     0.57037
    ],
    "interactable": true,
-   "text": "See plans and pricing",
+   "caption": "See plans and pricing",
    "source": "dom:a"
   },
   {
    "id": 15,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.225,
     0.66111,
@@ -221,12 +260,12 @@
     0.72963
    ],
    "interactable": true,
-   "text": "For individuals",
+   "caption": "For individuals",
    "source": "dom:a"
   },
   {
    "id": 16,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.36198,
     0.66111,
@@ -234,12 +273,12 @@
     0.72963
    ],
    "interactable": true,
-   "text": "For business",
+   "caption": "For business",
    "source": "dom:a"
   },
   {
    "id": 17,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.49896,
     0.66111,
@@ -247,12 +286,12 @@
     0.72963
    ],
    "interactable": true,
-   "text": "For enterprise",
+   "caption": "For enterprise",
    "source": "dom:a"
   },
   {
    "id": 18,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.63594,
     0.66111,
@@ -260,7 +299,7 @@
     0.72963
    ],
    "interactable": true,
-   "text": "For education",
+   "caption": "For education",
    "source": "dom:a"
   },
   {
@@ -273,7 +312,7 @@
     0.9
    ],
    "interactable": true,
-   "text": "How it works",
+   "caption": "How it works",
    "source": "dom:link"
   },
   {
@@ -286,7 +325,7 @@
     0.9
    ],
    "interactable": true,
-   "text": "Features",
+   "caption": "Features",
    "source": "dom:link"
   },
   {
@@ -299,7 +338,7 @@
     0.9
    ],
    "interactable": true,
-   "text": "News",
+   "caption": "News",
    "source": "dom:link"
   },
   {
@@ -312,7 +351,7 @@
     0.9
    ],
    "interactable": true,
-   "text": "What\u2019s included",
+   "caption": "What\u2019s included",
    "source": "dom:link"
   },
   {
@@ -325,7 +364,7 @@
     0.9
    ],
    "interactable": true,
-   "text": "Plans",
+   "caption": "Plans",
    "source": "dom:link"
   },
   {
@@ -338,7 +377,7 @@
     0.9
    ],
    "interactable": true,
-   "text": "Get started",
+   "caption": "Get started",
    "source": "dom:link"
   },
   {
@@ -351,12 +390,12 @@
     0.9
    ],
    "interactable": true,
-   "text": "FAQs",
+   "caption": "FAQs",
    "source": "dom:link"
   },
   {
    "id": 26,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.75881,
     0.86111,
@@ -364,7 +403,7 @@
     0.89444
    ],
    "interactable": true,
-   "text": "See plans and pricing",
+   "caption": "See plans and pricing",
    "source": "dom:a"
   },
   {
@@ -377,7 +416,7 @@
     0.98148
    ],
    "interactable": true,
-   "text": "Feedback",
+   "caption": "Feedback",
    "source": "dom:button"
   },
   {
@@ -643,19 +682,6 @@
    "id": 48,
    "type": "text",
    "bbox": [
-    0.87336,
-    0.01713,
-    0.89375,
-    0.03287
-   ],
-   "interactable": false,
-   "text": "Sign in",
-   "source": "dom:text"
-  },
-  {
-   "id": 49,
-   "type": "text",
-   "bbox": [
     0.90217,
     0.0162,
     0.91241,
@@ -666,7 +692,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 49,
    "type": "icon",
    "bbox": [
     0.8317708333333333,
@@ -679,7 +705,7 @@
    "source": "review"
   },
   {
-   "id": 51,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.36770833333333336,
@@ -692,7 +718,7 @@
    "source": "review"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.26197916666666665,
@@ -705,7 +731,7 @@
    "source": "review"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.4005208333333333,
@@ -718,7 +744,7 @@
    "source": "review"
   },
   {
-   "id": 54,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.534375,
@@ -731,7 +757,7 @@
    "source": "review"
   },
   {
-   "id": 55,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.671875,
@@ -744,7 +770,7 @@
    "source": "review"
   },
   {
-   "id": 56,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.15677083333333333,
@@ -757,7 +783,7 @@
    "source": "review"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.225,
@@ -770,7 +796,7 @@
    "source": "review"
   },
   {
-   "id": 58,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.2796875,
@@ -783,7 +809,7 @@
    "source": "review"
   },
   {
-   "id": 59,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.3234375,
@@ -796,7 +822,7 @@
    "source": "review"
   },
   {
-   "id": 60,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.4015625,
@@ -809,7 +835,7 @@
    "source": "review"
   },
   {
-   "id": 61,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.50625,
@@ -822,7 +848,7 @@
    "source": "review"
   },
   {
-   "id": 62,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.1546875,
@@ -832,6 +858,19 @@
    ],
    "interactable": false,
    "text": "HOW IT WORKS",
+   "source": "review"
+  },
+  {
+   "id": 62,
+   "type": "text",
+   "bbox": [
+    0.10260416666666666,
+    0.014814814814814815,
+    0.14739583333333334,
+    0.03611111111111111
+   ],
+   "interactable": false,
+   "text": "Microsoft",
    "source": "review"
   }
  ]

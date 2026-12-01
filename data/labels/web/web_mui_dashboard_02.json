@@ -13,6 +13,37 @@
    "deleted": 0,
    "retexted": 0,
    "added": 8
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 14,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 0,
+   "reboxed": 8,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -27,7 +58,7 @@
     0.04016
    ],
    "interactable": true,
-   "text": "Back to templates",
+   "caption": "Back to templates",
    "source": "dom:a"
   },
   {
@@ -66,7 +97,7 @@
     0.03935
    ],
    "interactable": true,
-   "text": "Custom Theme",
+   "caption": "Custom Theme",
    "source": "dom:combobox"
   },
   {
@@ -85,104 +116,104 @@
    "id": 5,
    "type": "input",
    "bbox": [
-    0.38176,
-    0.29728,
-    0.51822,
-    0.31591
+    0.375,
+    0.2898148148148148,
+    0.525,
+    0.32314814814814813
    ],
    "interactable": true,
-   "text": "John",
+   "caption": "John",
    "source": "dom:input"
   },
   {
    "id": 6,
    "type": "input",
    "bbox": [
-    0.54426,
-    0.29728,
-    0.68072,
-    0.31591
+    0.5375,
+    0.2898148148148148,
+    0.6875,
+    0.32314814814814813
    ],
    "interactable": true,
-   "text": "Snow",
+   "caption": "Snow",
    "source": "dom:input"
   },
   {
    "id": 7,
    "type": "input",
    "bbox": [
-    0.38176,
-    0.37888,
-    0.68072,
-    0.39751
+    0.375,
+    0.3712962962962963,
+    0.6875,
+    0.4046296296296296
    ],
    "interactable": true,
-   "text": "Street name and number",
+   "caption": "Street name and number",
    "source": "dom:input"
   },
   {
    "id": 8,
    "type": "input",
    "bbox": [
-    0.38176,
-    0.46047,
-    0.68072,
-    0.47911
+    0.375,
+    0.4527777777777778,
+    0.6875,
+    0.4861111111111111
    ],
    "interactable": true,
-   "text": "Apartment, suite, unit, etc. (optional)",
+   "caption": "Apartment, suite, unit, etc. (optional)",
    "source": "dom:input"
   },
   {
    "id": 9,
    "type": "input",
    "bbox": [
-    0.38176,
-    0.54207,
-    0.51822,
-    0.56071
+    0.375,
+    0.5351851851851852,
+    0.525,
+    0.5685185185185185
    ],
    "interactable": true,
-   "text": "New York",
+   "caption": "New York",
    "source": "dom:input"
   },
   {
    "id": 10,
    "type": "input",
    "bbox": [
-    0.54426,
-    0.54207,
-    0.68072,
-    0.56071
+    0.5375,
+    0.5351851851851852,
+    0.6875,
+    0.5685185185185185
    ],
    "interactable": true,
-   "text": "NY",
+   "caption": "NY",
    "source": "dom:input"
   },
   {
    "id": 11,
    "type": "input",
    "bbox": [
-    0.38176,
-    0.62367,
-    0.51822,
-    0.6423
+    0.375,
+    0.6166666666666667,
+    0.525,
+    0.65
    ],
    "interactable": true,
-   "text": "12345",
+   "caption": "12345",
    "source": "dom:input"
   },
   {
    "id": 12,
    "type": "input",
    "bbox": [
-    0.54426,
-    0.62367,
-    0.68072,
-    0.6423
+    0.5375,
+    0.6166666666666667,
+    0.6875,
+    0.65
    ],
    "interactable": true,
-   "text": "United States",
+   "caption": "United States",
    "source": "dom:input"
   },
   {
@@ -195,7 +226,7 @@
     0.69873
    ],
    "interactable": true,
-   "text": "yes",
+   "caption": "Use this address for payment details",
    "source": "dom:input"
   },
   {
@@ -208,7 +239,7 @@
     0.875
    ],
    "interactable": true,
-   "text": "Next",
+   "caption": "Next",
    "source": "dom:button"
   },
   {
@@ -221,7 +252,7 @@
     0.96944
    ],
    "interactable": true,
-   "text": "Allow analytics",
+   "caption": "Allow analytics",
    "source": "dom:button"
   },
   {
@@ -234,7 +265,7 @@
     0.96944
    ],
    "interactable": true,
-   "text": "Essential only",
+   "caption": "Essential only",
    "source": "dom:button"
   },
   {
@@ -857,6 +888,19 @@
    ],
    "interactable": false,
    "text": "United States",
+   "source": "review"
+  },
+  {
+   "id": 65,
+   "type": "text",
+   "bbox": [
+    0.052083333333333336,
+    0.17962962962962964,
+    0.09322916666666667,
+    0.1925925925925926
+   ],
+   "interactable": false,
+   "text": "Sitemark",
    "source": "review"
   }
  ]

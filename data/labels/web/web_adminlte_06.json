@@ -13,6 +13,25 @@
    "deleted": 0,
    "retexted": 3,
    "added": 1
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 21,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 1,
+   "retexted": 1,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 22,
+   "reboxed": 1,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -39,7 +58,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:a"
   },
   {
@@ -52,7 +71,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Contact",
+   "caption": "Contact",
    "source": "dom:a"
   },
   {
@@ -69,7 +88,7 @@
   },
   {
    "id": 4,
-   "type": "link",
+   "type": "icon",
    "bbox": [
     0.8625,
     0.00889,
@@ -77,12 +96,12 @@
     0.05333
    ],
    "interactable": true,
-   "text": "3",
+   "caption": "3",
    "source": "dom:a"
   },
   {
    "id": 5,
-   "type": "link",
+   "type": "icon",
    "bbox": [
     0.89722,
     0.00889,
@@ -90,7 +109,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "15",
+   "caption": "15",
    "source": "dom:a"
   },
   {
@@ -127,7 +146,7 @@
     0.06333
    ],
    "interactable": true,
-   "text": "AdminLTE 3",
+   "caption": "AdminLTE 3",
    "source": "dom:a"
   },
   {
@@ -140,7 +159,7 @@
     0.11333
    ],
    "interactable": true,
-   "text": "Alexander Pierce",
+   "caption": "Alexander Pierce",
    "source": "dom:a"
   },
   {
@@ -170,7 +189,7 @@
   },
   {
    "id": 12,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.20667,
@@ -178,12 +197,12 @@
     0.25111
    ],
    "interactable": true,
-   "text": "Dashboard",
+   "caption": "Dashboard",
    "source": "dom:a"
   },
   {
    "id": 13,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.25465,
@@ -191,12 +210,12 @@
     0.2991
    ],
    "interactable": true,
-   "text": "Widgets",
+   "caption": "Widgets",
    "source": "dom:a"
   },
   {
    "id": 14,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.30264,
@@ -204,12 +223,12 @@
     0.34708
    ],
    "interactable": true,
-   "text": "Layout Options",
+   "caption": "Layout Options",
    "source": "dom:a"
   },
   {
    "id": 15,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.35063,
@@ -217,12 +236,12 @@
     0.39507
    ],
    "interactable": true,
-   "text": "Charts",
+   "caption": "Charts",
    "source": "dom:a"
   },
   {
    "id": 16,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.39861,
@@ -230,12 +249,12 @@
     0.44306
    ],
    "interactable": true,
-   "text": "UI Elements",
+   "caption": "UI Elements",
    "source": "dom:a"
   },
   {
    "id": 17,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.4466,
@@ -243,12 +262,12 @@
     0.49104
    ],
    "interactable": true,
-   "text": "Forms",
+   "caption": "Forms",
    "source": "dom:a"
   },
   {
    "id": 18,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.49458,
@@ -256,12 +275,12 @@
     0.53903
    ],
    "interactable": true,
-   "text": "Tables",
+   "caption": "Tables",
    "source": "dom:a"
   },
   {
    "id": 19,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.58436,
@@ -269,12 +288,12 @@
     0.6288
    ],
    "interactable": true,
-   "text": "Calendar",
+   "caption": "Calendar",
    "source": "dom:a"
   },
   {
    "id": 20,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.63234,
@@ -282,12 +301,12 @@
     0.67679
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "dom:a"
   },
   {
    "id": 21,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.68033,
@@ -295,12 +314,12 @@
     0.72477
    ],
    "interactable": true,
-   "text": "Kanban Board",
+   "caption": "Kanban Board",
    "source": "dom:a"
   },
   {
    "id": 22,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.72832,
@@ -308,12 +327,12 @@
     0.77276
    ],
    "interactable": true,
-   "text": "Mailbox",
+   "caption": "Mailbox",
    "source": "dom:a"
   },
   {
    "id": 23,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.7763,
@@ -321,12 +340,12 @@
     0.82075
    ],
    "interactable": true,
-   "text": "Pages",
+   "caption": "Pages",
    "source": "dom:a"
   },
   {
    "id": 24,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.82429,
@@ -334,12 +353,12 @@
     0.86873
    ],
    "interactable": true,
-   "text": "Extras",
+   "caption": "Extras",
    "source": "dom:a"
   },
   {
    "id": 25,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.87227,
@@ -347,12 +366,12 @@
     0.91672
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:a"
   },
   {
    "id": 26,
-   "type": "link",
+   "type": "menu",
    "bbox": [
     0.00556,
     0.96205,
@@ -360,7 +379,7 @@
     1
    ],
    "interactable": true,
-   "text": "Tabbed IFrame Plugin",
+   "caption": "Tabbed IFrame Plugin",
    "source": "dom:a"
   },
   {
@@ -391,7 +410,7 @@
   },
   {
    "id": 29,
-   "type": "icon",
+   "type": "image",
    "bbox": [
     0.01444,
     0.08111,
@@ -596,7 +615,7 @@
   },
   {
    "id": 46,
-   "type": "image",
+   "type": "icon",
    "bbox": [
     0.31267,
     0.93592,
@@ -608,7 +627,7 @@
   },
   {
    "id": 47,
-   "type": "image",
+   "type": "icon",
    "bbox": [
     0.53776,
     0.93592,
@@ -620,7 +639,7 @@
   },
   {
    "id": 48,
-   "type": "image",
+   "type": "icon",
    "bbox": [
     0.71424,
     0.93592,
@@ -632,7 +651,7 @@
   },
   {
    "id": 49,
-   "type": "image",
+   "type": "icon",
    "bbox": [
     0.92717,
     0.93592,
@@ -1192,13 +1211,13 @@
    "id": 92,
    "type": "text",
    "bbox": [
-    0.39514,
-    0.92259,
-    0.42095,
-    0.97259
+    0.3954861111111111,
+    0.935,
+    0.4326388888888889,
+    0.9616666666666667
    ],
    "interactable": false,
-   "text": "53",
+   "text": "53%",
    "source": "dom:text"
   },
   {
@@ -1218,19 +1237,6 @@
    "id": 94,
    "type": "text",
    "bbox": [
-    0.42095,
-    0.92814,
-    0.43286,
-    0.95592
-   ],
-   "interactable": false,
-   "text": "%",
-   "source": "dom:text"
-  },
-  {
-   "id": 95,
-   "type": "text",
-   "bbox": [
     0.44931,
     0.19417,
     0.50221,
@@ -1241,7 +1247,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.44931,
@@ -1254,7 +1260,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.44931,
@@ -1267,7 +1273,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.44931,
@@ -1280,7 +1286,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.44931,
@@ -1293,7 +1299,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.44931,
@@ -1306,7 +1312,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.44931,
@@ -1319,7 +1325,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.44931,
@@ -1332,7 +1338,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.44931,
@@ -1345,7 +1351,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.44931,
@@ -1358,7 +1364,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.59896,
@@ -1371,7 +1377,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.59896,
@@ -1384,7 +1390,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.65312,
@@ -1397,7 +1403,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.65312,
@@ -1410,7 +1416,7 @@
    "source": "dom:text"
   },
   {
-   "id": 109,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.65312,
@@ -1423,7 +1429,7 @@
    "source": "dom:text"
   },
   {
-   "id": 110,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.65312,
@@ -1436,7 +1442,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.65312,
@@ -1449,7 +1455,7 @@
    "source": "dom:text"
   },
   {
-   "id": 112,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.65312,
@@ -1462,7 +1468,7 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
+   "id": 112,
    "type": "text",
    "bbox": [
     0.65312,
@@ -1475,7 +1481,7 @@
    "source": "dom:text"
   },
   {
-   "id": 114,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.65312,
@@ -1488,7 +1494,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.65312,
@@ -1501,7 +1507,7 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.65312,
@@ -1514,7 +1520,7 @@
    "source": "dom:text"
   },
   {
-   "id": 117,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.80278,
@@ -1527,7 +1533,7 @@
    "source": "dom:text"
   },
   {
-   "id": 118,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.80278,
@@ -1540,7 +1546,7 @@
    "source": "dom:text"
   },
   {
-   "id": 119,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.85694,
@@ -1553,7 +1559,7 @@
    "source": "dom:text"
   },
   {
-   "id": 120,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.85694,
@@ -1566,7 +1572,7 @@
    "source": "dom:text"
   },
   {
-   "id": 121,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.85694,
@@ -1579,7 +1585,7 @@
    "source": "dom:text"
   },
   {
-   "id": 122,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.85694,
@@ -1592,7 +1598,7 @@
    "source": "dom:text"
   },
   {
-   "id": 123,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.85694,
@@ -1605,7 +1611,7 @@
    "source": "dom:text"
   },
   {
-   "id": 124,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.85694,
@@ -1618,7 +1624,7 @@
    "source": "dom:text"
   },
   {
-   "id": 125,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.85694,
@@ -1631,7 +1637,7 @@
    "source": "dom:text"
   },
   {
-   "id": 126,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.85694,
@@ -1644,7 +1650,7 @@
    "source": "dom:text"
   },
   {
-   "id": 127,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.85694,
@@ -1657,7 +1663,7 @@
    "source": "dom:text"
   },
   {
-   "id": 128,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.85694,
@@ -1670,7 +1676,7 @@
    "source": "dom:text"
   },
   {
-   "id": 129,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.88777,
@@ -1683,20 +1689,7 @@
    "source": "dom:text"
   },
   {
-   "id": 130,
-   "type": "text",
-   "bbox": [
-    0.90945,
-    0.08444,
-    0.93745,
-    0.10667
-   ],
-   "interactable": false,
-   "text": "Home",
-   "source": "dom:text"
-  },
-  {
-   "id": 131,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.91653,
@@ -1709,7 +1702,7 @@
    "source": "dom:text"
   },
   {
-   "id": 132,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.95245,
@@ -1722,7 +1715,7 @@
    "source": "dom:text"
   },
   {
-   "id": 133,
+   "id": 131,
    "type": "icon",
    "bbox": [
     0.014583333333333334,

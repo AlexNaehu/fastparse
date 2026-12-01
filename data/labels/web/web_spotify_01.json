@@ -13,6 +13,53 @@
    "deleted": 0,
    "retexted": 4,
    "added": 9
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 23,
+   "retexted": 0,
+   "to_caption": 14,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 6,
+   "added": 3
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 1,
+   "retexted": 3,
+   "to_caption": 2,
+   "recaptioned": 2,
+   "retyped": 0,
+   "reboxed": 9,
+   "added": 1
+  },
+  "review9": {
+   "verdict": "fix",
+   "reason": "Plain album-art text (GRAND THEFT AUTO, DELUXE EDITION, 6LACK, VAULT 6) and the clipped \"Artis\" subtitle were unlabeled (stylized VI / The Album logo left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 5
   }
  },
  "timings_ms": {},
@@ -66,7 +113,7 @@
     0.06222
    ],
    "interactable": true,
-   "text": "What do you want to play?",
+   "caption": "What do you want to play?",
    "source": "dom:combobox"
   },
   {
@@ -131,7 +178,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Install App",
+   "caption": "Install App",
    "source": "dom:a"
   },
   {
@@ -144,7 +191,7 @@
     0.05333
    ],
    "interactable": true,
-   "text": "Sign up",
+   "caption": "Sign up",
    "source": "dom:button"
   },
   {
@@ -157,7 +204,7 @@
     0.06222
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:button"
   },
   {
@@ -183,7 +230,7 @@
     0.30333
    ],
    "interactable": true,
-   "text": "Create playlist",
+   "caption": "Create playlist",
    "source": "dom:button"
   },
   {
@@ -196,7 +243,7 @@
     0.47889
    ],
    "interactable": true,
-   "text": "Browse podcasts",
+   "caption": "Browse podcasts",
    "source": "dom:a"
   },
   {
@@ -307,13 +354,13 @@
    "id": 22,
    "type": "link",
    "bbox": [
-    0.02222,
-    0.77778,
-    0.06391,
-    0.80222
+    0.022222222222222223,
+    0.7822222222222223,
+    0.05277777777777778,
+    0.8011111111111111
    ],
    "interactable": true,
-   "text": "Cookies",
+   "caption": "Cookies",
    "source": "dom:a"
   },
   {
@@ -326,7 +373,7 @@
     0.87333
    ],
    "interactable": true,
-   "text": "English",
+   "caption": "English",
    "source": "dom:button"
   },
   {
@@ -339,7 +386,7 @@
     0.98333
    ],
    "interactable": true,
-   "text": "Sign up free",
+   "caption": "Sign up free",
    "source": "dom:button"
   },
   {
@@ -359,13 +406,13 @@
    "id": 26,
    "type": "link",
    "bbox": [
-    0.8958,
-    0.07667,
-    0.93333,
-    0.13
+    0.8958333333333334,
+    0.10555555555555556,
+    0.9333333333333333,
+    0.12777777777777777
    ],
    "interactable": true,
-   "text": "Show all",
+   "caption": "Show all",
    "source": "dom:a"
   },
   {
@@ -403,7 +450,7 @@
     0.40337
    ],
    "interactable": true,
-   "text": "Kanye West",
+   "caption": "Kanye West",
    "source": "dom:a"
   },
   {
@@ -416,7 +463,7 @@
     0.40337
    ],
    "interactable": true,
-   "text": "Ye",
+   "caption": "Ye",
    "source": "dom:a"
   },
   {
@@ -479,7 +526,7 @@
     0.39944
    ],
    "interactable": true,
-   "text": "Burn This Shit Down (from GTAVI: The Album)",
+   "caption": "Burn This Shit Down (from GTAVI: The Album)",
    "source": "dom:a"
   },
   {
@@ -492,19 +539,20 @@
     0.42781
    ],
    "interactable": true,
-   "text": "Travis Scott",
+   "caption": "Travis Scott",
    "source": "dom:a"
   },
   {
    "id": 37,
    "type": "link",
    "bbox": [
-    0.54028,
-    0.40559,
-    0.6573,
-    0.45174
+    0.6055555555555555,
+    0.40555555555555556,
+    0.6572916666666667,
+    0.42777777777777776
    ],
    "interactable": true,
+   "caption": "Grand Theft Auto VI",
    "source": "dom:a"
   },
   {
@@ -542,7 +590,7 @@
     0.40337
    ],
    "interactable": true,
-   "text": "Pz'",
+   "caption": "Pz'",
    "source": "dom:a"
   },
   {
@@ -555,7 +603,7 @@
     0.40337
    ],
    "interactable": true,
-   "text": "Don Toliver",
+   "caption": "Don Toliver",
    "source": "dom:a"
   },
   {
@@ -580,7 +628,7 @@
     0.39944
    ],
    "interactable": true,
-   "text": "Moves (with Jhen\u00e9 Aiko)",
+   "caption": "Moves (with Jhen\u00e9 Aiko)",
    "source": "dom:a"
   },
   {
@@ -593,7 +641,7 @@
     0.42781
    ],
    "interactable": true,
-   "text": "6LACK",
+   "caption": "6LACK",
    "source": "dom:a"
   },
   {
@@ -606,7 +654,7 @@
     0.42781
    ],
    "interactable": true,
-   "text": "Jhen\u00e9 Aiko",
+   "caption": "Jhen\u00e9 Aiko",
    "source": "dom:a"
   },
   {
@@ -631,7 +679,7 @@
     0.375
    ],
    "interactable": true,
-   "text": "Run Away With Me",
+   "caption": "Run Away With Me",
    "source": "dom:a"
   },
   {
@@ -644,7 +692,7 @@
     0.40337
    ],
    "interactable": true,
-   "text": "Carly Rae Jepsen",
+   "caption": "Carly Rae Jepsen",
    "source": "dom:a"
   },
   {
@@ -664,13 +712,13 @@
    "id": 50,
    "type": "link",
    "bbox": [
-    0.8958,
-    0.49285,
-    0.93333,
-    0.54618
+    0.8958333333333334,
+    0.5216666666666666,
+    0.9333333333333333,
+    0.5438888888888889
    ],
    "interactable": true,
-   "text": "Show all",
+   "caption": "Show all",
    "source": "dom:a"
   },
   {
@@ -820,7 +868,8 @@
     0.79118
    ],
    "interactable": true,
-   "text": "Rihanna",
+   "text": "Riha",
+   "caption": "Rihanna",
    "source": "dom:a"
   },
   {
@@ -840,13 +889,13 @@
    "id": 64,
    "type": "link",
    "bbox": [
-    0.8958,
-    0.85896,
-    0.93333,
-    0.90889
+    0.8958333333333334,
+    0.8877777777777778,
+    0.9333333333333333,
+    0.9088888888888889
    ],
    "interactable": true,
-   "text": "Show all",
+   "caption": "Show all",
    "source": "dom:a"
   },
   {
@@ -919,45 +968,6 @@
    "type": "text",
    "bbox": [
     0.02222,
-    0.69444,
-    0.04288,
-    0.71333
-   ],
-   "interactable": false,
-   "text": "Legal",
-   "source": "dom:text"
-  },
-  {
-   "id": 71,
-   "type": "text",
-   "bbox": [
-    0.02222,
-    0.72222,
-    0.0528,
-    0.74111
-   ],
-   "interactable": false,
-   "text": "Cookies",
-   "source": "dom:text"
-  },
-  {
-   "id": 72,
-   "type": "text",
-   "bbox": [
-    0.02222,
-    0.75,
-    0.09612,
-    0.76889
-   ],
-   "interactable": false,
-   "text": "Notice at Collection",
-   "source": "dom:text"
-  },
-  {
-   "id": 73,
-   "type": "text",
-   "bbox": [
-    0.02222,
     0.78222,
     0.0528,
     0.80111
@@ -967,7 +977,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.025,
@@ -980,7 +990,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.025,
@@ -993,7 +1003,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.025,
@@ -1006,7 +1016,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.025,
@@ -1019,7 +1029,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.03611,
@@ -1032,7 +1042,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.03611,
@@ -1045,7 +1055,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.04792,
@@ -1058,189 +1068,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
-   "type": "text",
-   "bbox": [
-    0.05399,
-    0.69444,
-    0.14192,
-    0.71333
-   ],
-   "interactable": false,
-   "text": "Safety & Privacy Center",
-   "source": "dom:text"
-  },
-  {
-   "id": 82,
-   "type": "text",
-   "bbox": [
-    0.06391,
-    0.72222,
-    0.10379,
-    0.74111
-   ],
-   "interactable": false,
-   "text": "About Ads",
-   "source": "dom:text"
-  },
-  {
-   "id": 83,
-   "type": "text",
-   "bbox": [
-    0.10723,
-    0.75,
-    0.18436,
-    0.76889
-   ],
-   "interactable": false,
-   "text": "Your Privacy Choices",
-   "source": "dom:text"
-  },
-  {
-   "id": 84,
-   "type": "text",
-   "bbox": [
-    0.1149,
-    0.72222,
-    0.16204,
-    0.74111
-   ],
-   "interactable": false,
-   "text": "Accessibility",
-   "source": "dom:text"
-  },
-  {
-   "id": 85,
-   "type": "text",
-   "bbox": [
-    0.15303,
-    0.69444,
-    0.20393,
-    0.71333
-   ],
-   "interactable": false,
-   "text": "Privacy Policy",
-   "source": "dom:text"
-  },
-  {
-   "id": 86,
-   "type": "text",
-   "bbox": [
-    0.26875,
-    0.09667,
-    0.38133,
-    0.12889
-   ],
-   "interactable": false,
-   "text": "Trending songs",
-   "source": "dom:text"
-  },
-  {
-   "id": 87,
-   "type": "text",
-   "bbox": [
-    0.26875,
-    0.35056,
-    0.35839,
-    0.375
-   ],
-   "interactable": false,
-   "text": "OUT OF MY MIND",
-   "source": "dom:text"
-  },
-  {
-   "id": 88,
-   "type": "text",
-   "bbox": [
-    0.26875,
-    0.38115,
-    0.33584,
-    0.40337
-   ],
-   "interactable": false,
-   "text": "Kanye West, Ye",
-   "source": "dom:text"
-  },
-  {
-   "id": 89,
-   "type": "text",
-   "bbox": [
-    0.26875,
-    0.51285,
-    0.37605,
-    0.54507
-   ],
-   "interactable": false,
-   "text": "Popular artists",
-   "source": "dom:text"
-  },
-  {
-   "id": 90,
-   "type": "text",
-   "bbox": [
-    0.26875,
-    0.76674,
-    0.34749,
-    0.79118
-   ],
-   "interactable": false,
-   "text": "Kendrick Lamar",
-   "source": "dom:text"
-  },
-  {
-   "id": 91,
-   "type": "text",
-   "bbox": [
-    0.26875,
-    0.87896,
-    0.46771,
-    0.90889
-   ],
-   "interactable": false,
-   "text": "Popular albums and singles",
-   "source": "dom:text"
-  },
-  {
-   "id": 92,
-   "type": "text",
-   "bbox": [
-    0.40451,
-    0.35056,
-    0.44265,
-    0.375
-   ],
-   "interactable": false,
-   "text": "Bichote",
-   "source": "dom:text"
-  },
-  {
-   "id": 93,
-   "type": "text",
-   "bbox": [
-    0.40451,
-    0.76674,
-    0.43465,
-    0.79118
-   ],
-   "interactable": false,
-   "text": "Drake",
-   "source": "dom:text"
-  },
-  {
-   "id": 94,
-   "type": "text",
-   "bbox": [
-    0.41563,
-    0.38115,
-    0.45665,
-    0.40337
-   ],
-   "interactable": false,
-   "text": "Anuel AA",
-   "source": "dom:text"
-  },
-  {
-   "id": 95,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.54028,
@@ -1253,20 +1081,20 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 79,
    "type": "text",
    "bbox": [
-    0.54028,
-    0.375,
-    0.62477,
-    0.39944
+    0.540625,
+    0.3811111111111111,
+    0.6319444444444444,
+    0.3972222222222222
    ],
    "interactable": false,
-   "text": "(from GTAVI: The",
+   "text": "(from GTAVI: The\u2026",
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.54028,
@@ -1279,20 +1107,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
-   "type": "text",
-   "bbox": [
-    0.54028,
-    0.76674,
-    0.6037,
-    0.79118
-   ],
-   "interactable": false,
-   "text": "The Weeknd",
-   "source": "dom:text"
-  },
-  {
-   "id": 99,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.55139,
@@ -1305,59 +1120,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
-   "type": "text",
-   "bbox": [
-    0.59161,
-    0.02333,
-    0.74517,
-    0.04778
-   ],
-   "interactable": false,
-   "text": "Premium Support Download",
-   "source": "dom:text"
-  },
-  {
-   "id": 101,
-   "type": "text",
-   "bbox": [
-    0.67604,
-    0.35056,
-    0.73375,
-    0.375
-   ],
-   "interactable": false,
-   "text": "Subliminals",
-   "source": "dom:text"
-  },
-  {
-   "id": 102,
-   "type": "text",
-   "bbox": [
-    0.67604,
-    0.38115,
-    0.74174,
-    0.40337
-   ],
-   "interactable": false,
-   "text": "Pz', Don Toliver",
-   "source": "dom:text"
-  },
-  {
-   "id": 103,
-   "type": "text",
-   "bbox": [
-    0.67604,
-    0.76674,
-    0.75215,
-    0.79118
-   ],
-   "interactable": false,
-   "text": "Morgan Wallen",
-   "source": "dom:text"
-  },
-  {
-   "id": 104,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.8042,
@@ -1370,7 +1133,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.81181,
@@ -1383,7 +1146,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.81181,
@@ -1396,33 +1159,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
-   "type": "text",
-   "bbox": [
-    0.81181,
-    0.76674,
-    0.87374,
-    0.79118
-   ],
-   "interactable": false,
-   "text": "Post Malone",
-   "source": "dom:text"
-  },
-  {
-   "id": 108,
-   "type": "text",
-   "bbox": [
-    0.82292,
-    0.40559,
-    0.90642,
-    0.42781
-   ],
-   "interactable": false,
-   "text": "6LACK, Jhen\u00e9 Aiko",
-   "source": "dom:text"
-  },
-  {
-   "id": 109,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.87458,
@@ -1435,7 +1172,7 @@
    "source": "dom:text"
   },
   {
-   "id": 110,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.89376,
@@ -1448,7 +1185,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.8958,
@@ -1461,7 +1198,7 @@
    "source": "dom:text"
   },
   {
-   "id": 112,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.8958,
@@ -1474,7 +1211,7 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.8958,
@@ -1487,7 +1224,7 @@
    "source": "dom:text"
   },
   {
-   "id": 114,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.94146,
@@ -1500,7 +1237,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.94757,
@@ -1513,7 +1250,7 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.94757,
@@ -1522,50 +1259,50 @@
     0.40337
    ],
    "interactable": false,
-   "text": "Carly",
+   "text": "Carl",
    "source": "dom:text"
   },
   {
-   "id": 117,
+   "id": 93,
    "type": "icon",
    "bbox": [
-    0.4079861111111111,
-    0.3877777777777778,
-    0.41215277777777776,
-    0.3977777777777778
+    0.4048611111111111,
+    0.38333333333333336,
+    0.41597222222222224,
+    0.4011111111111111
    ],
    "interactable": false,
    "caption": "explicit",
    "source": "review"
   },
   {
-   "id": 118,
+   "id": 94,
    "type": "icon",
    "bbox": [
-    0.54375,
-    0.4122222222222222,
-    0.5479166666666667,
-    0.4222222222222222
+    0.5402777777777777,
+    0.4077777777777778,
+    0.5513888888888889,
+    0.4255555555555556
    ],
    "interactable": false,
    "caption": "explicit",
    "source": "review"
   },
   {
-   "id": 119,
+   "id": 95,
    "type": "icon",
    "bbox": [
-    0.8152777777777778,
-    0.4122222222222222,
-    0.8194444444444444,
-    0.4222222222222222
+    0.8118055555555556,
+    0.4077777777777778,
+    0.8229166666666666,
+    0.4255555555555556
    ],
    "interactable": false,
    "caption": "explicit",
    "source": "review"
   },
   {
-   "id": 120,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.13368055555555555,
@@ -1578,7 +1315,7 @@
    "source": "review"
   },
   {
-   "id": 121,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.2690972222222222,
@@ -1591,7 +1328,7 @@
    "source": "review"
   },
   {
-   "id": 122,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.4048611111111111,
@@ -1604,7 +1341,7 @@
    "source": "review"
   },
   {
-   "id": 123,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.5402777777777777,
@@ -1617,7 +1354,7 @@
    "source": "review"
   },
   {
-   "id": 124,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.6763888888888889,
@@ -1630,7 +1367,7 @@
    "source": "review"
   },
   {
-   "id": 125,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.8118055555555556,
@@ -1640,6 +1377,123 @@
    ],
    "interactable": false,
    "text": "Artist",
+   "source": "review"
+  },
+  {
+   "id": 102,
+   "type": "text",
+   "bbox": [
+    0.26944444444444443,
+    0.38666666666666666,
+    0.33541666666666664,
+    0.4011111111111111
+   ],
+   "interactable": false,
+   "text": "Kanye West, Ye",
+   "source": "review"
+  },
+  {
+   "id": 103,
+   "type": "text",
+   "bbox": [
+    0.6767361111111111,
+    0.38666666666666666,
+    0.7416666666666667,
+    0.40055555555555555
+   ],
+   "interactable": false,
+   "text": "Pz', Don Toliver",
+   "source": "review"
+  },
+  {
+   "id": 104,
+   "type": "text",
+   "bbox": [
+    0.8232638888888889,
+    0.41055555555555556,
+    0.90625,
+    0.425
+   ],
+   "interactable": false,
+   "text": "6LACK, Jhen\u00e9 Aiko",
+   "source": "review"
+  },
+  {
+   "id": 105,
+   "type": "link",
+   "bbox": [
+    0.5402777777777777,
+    0.42944444444444446,
+    0.5725694444444445,
+    0.45166666666666666
+   ],
+   "interactable": true,
+   "caption": "Grand Theft Auto VI",
+   "source": "review"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.5614583333333333,
+    0.1738888888888889,
+    0.6388888888888888,
+    0.17944444444444443
+   ],
+   "interactable": false,
+   "text": "GRAND THEFT AUTO",
+   "source": "review"
+  },
+  {
+   "id": 107,
+   "type": "text",
+   "bbox": [
+    0.56875,
+    0.2861111111111111,
+    0.6315972222222223,
+    0.2927777777777778
+   ],
+   "interactable": false,
+   "text": "DELUXE EDITION",
+   "source": "review"
+  },
+  {
+   "id": 108,
+   "type": "text",
+   "bbox": [
+    0.8138888888888889,
+    0.24333333333333335,
+    0.840625,
+    0.25055555555555553
+   ],
+   "interactable": false,
+   "text": "6LACK",
+   "source": "review"
+  },
+  {
+   "id": 109,
+   "type": "text",
+   "bbox": [
+    0.8965277777777778,
+    0.24333333333333335,
+    0.9295138888888889,
+    0.25
+   ],
+   "interactable": false,
+   "text": "VAULT 6",
+   "source": "review"
+  },
+  {
+   "id": 110,
+   "type": "text",
+   "bbox": [
+    0.9479166666666666,
+    0.8022222222222222,
+    0.9666666666666667,
+    0.8133333333333334
+   ],
+   "interactable": false,
+   "text": "Artis",
    "source": "review"
   }
  ]

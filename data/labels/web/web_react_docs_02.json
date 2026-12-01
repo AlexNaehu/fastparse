@@ -13,13 +13,48 @@
    "deleted": 0,
    "retexted": 1,
    "added": 0
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 28,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 14,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 1,
+   "reboxed": 3,
+   "added": 0
   }
  },
  "timings_ms": {},
  "elements": [
   {
    "id": 0,
-   "type": "link",
+   "type": "icon",
    "bbox": [
     0.01111,
     0.00889,
@@ -39,7 +74,7 @@
     0.06111
    ],
    "interactable": true,
-   "text": "v19.3",
+   "caption": "v19.3",
    "source": "dom:a"
   },
   {
@@ -64,7 +99,7 @@
     0.05889
    ],
    "interactable": true,
-   "text": "Learn",
+   "caption": "Learn",
    "source": "dom:a"
   },
   {
@@ -77,7 +112,7 @@
     0.05889
    ],
    "interactable": true,
-   "text": "Reference",
+   "caption": "Reference",
    "source": "dom:a"
   },
   {
@@ -90,7 +125,7 @@
     0.05889
    ],
    "interactable": true,
-   "text": "Community",
+   "caption": "Community",
    "source": "dom:a"
   },
   {
@@ -103,17 +138,17 @@
     0.05889
    ],
    "interactable": true,
-   "text": "Blog",
+   "caption": "Blog",
    "source": "dom:a"
   },
   {
    "id": 7,
    "type": "icon",
    "bbox": [
-    0.88611,
-    0.00889,
-    0.91944,
-    0.06222
+    0.8958333333333334,
+    0.023333333333333334,
+    0.909375,
+    0.04777777777777778
    ],
    "interactable": true,
    "caption": "Use Dark Mode",
@@ -123,10 +158,10 @@
    "id": 8,
    "type": "icon",
    "bbox": [
-    0.91944,
-    0.00889,
-    0.95278,
-    0.06222
+    0.9284722222222223,
+    0.024444444444444446,
+    0.94375,
+    0.04666666666666667
    ],
    "interactable": true,
    "caption": "Translations",
@@ -136,10 +171,10 @@
    "id": 9,
    "type": "icon",
    "bbox": [
-    0.95278,
-    0.00889,
-    0.98611,
-    0.06222
+    0.9625,
+    0.024444444444444446,
+    0.9763888888888889,
+    0.04611111111111111
    ],
    "interactable": true,
    "caption": "Open on GitHub",
@@ -155,7 +190,7 @@
     0.13111
    ],
    "interactable": true,
-   "text": "Overview",
+   "caption": "Overview",
    "source": "dom:a"
   },
   {
@@ -168,7 +203,7 @@
     0.18222
    ],
    "interactable": true,
-   "text": "Hooks",
+   "caption": "Hooks",
    "source": "dom:a"
   },
   {
@@ -181,7 +216,7 @@
     0.23333
    ],
    "interactable": true,
-   "text": "useActionState",
+   "caption": "useActionState",
    "source": "dom:a"
   },
   {
@@ -194,7 +229,7 @@
     0.28444
    ],
    "interactable": true,
-   "text": "useCallback",
+   "caption": "useCallback",
    "source": "dom:a"
   },
   {
@@ -207,7 +242,7 @@
     0.33556
    ],
    "interactable": true,
-   "text": "useContext",
+   "caption": "useContext",
    "source": "dom:a"
   },
   {
@@ -220,7 +255,7 @@
     0.38667
    ],
    "interactable": true,
-   "text": "useDebugValue",
+   "caption": "useDebugValue",
    "source": "dom:a"
   },
   {
@@ -233,7 +268,7 @@
     0.43778
    ],
    "interactable": true,
-   "text": "useDeferredValue",
+   "caption": "useDeferredValue",
    "source": "dom:a"
   },
   {
@@ -246,7 +281,7 @@
     0.48889
    ],
    "interactable": true,
-   "text": "useEffect",
+   "caption": "useEffect",
    "source": "dom:a"
   },
   {
@@ -259,7 +294,7 @@
     0.54
    ],
    "interactable": true,
-   "text": "useEffectEvent",
+   "caption": "useEffectEvent",
    "source": "dom:a"
   },
   {
@@ -272,7 +307,7 @@
     0.59111
    ],
    "interactable": true,
-   "text": "useId",
+   "caption": "useId",
    "source": "dom:a"
   },
   {
@@ -285,7 +320,7 @@
     0.64222
    ],
    "interactable": true,
-   "text": "useImperativeHandle",
+   "caption": "useImperativeHandle",
    "source": "dom:a"
   },
   {
@@ -298,7 +333,7 @@
     0.69333
    ],
    "interactable": true,
-   "text": "useInsertionEffect",
+   "caption": "useInsertionEffect",
    "source": "dom:a"
   },
   {
@@ -311,7 +346,7 @@
     0.74444
    ],
    "interactable": true,
-   "text": "useLayoutEffect",
+   "caption": "useLayoutEffect",
    "source": "dom:a"
   },
   {
@@ -324,7 +359,7 @@
     0.79556
    ],
    "interactable": true,
-   "text": "useMemo",
+   "caption": "useMemo",
    "source": "dom:a"
   },
   {
@@ -337,7 +372,7 @@
     0.84667
    ],
    "interactable": true,
-   "text": "useOptimistic",
+   "caption": "useOptimistic",
    "source": "dom:a"
   },
   {
@@ -350,7 +385,7 @@
     0.89778
    ],
    "interactable": true,
-   "text": "useReducer",
+   "caption": "useReducer",
    "source": "dom:a"
   },
   {
@@ -363,7 +398,7 @@
     0.94889
    ],
    "interactable": true,
-   "text": "useRef",
+   "caption": "useRef",
    "source": "dom:a"
   },
   {
@@ -376,7 +411,7 @@
     1
    ],
    "interactable": true,
-   "text": "useState",
+   "caption": "useState",
    "source": "dom:a"
   },
   {
@@ -389,7 +424,7 @@
     0.12222
    ],
    "interactable": true,
-   "text": "API REFERENCE",
+   "caption": "API REFERENCE",
    "source": "dom:a"
   },
   {
@@ -402,7 +437,7 @@
     0.12222
    ],
    "interactable": true,
-   "text": "HOOKS",
+   "caption": "HOOKS",
    "source": "dom:a"
   },
   {
@@ -415,7 +450,7 @@
     0.12694
    ],
    "interactable": true,
-   "text": "Copy page",
+   "caption": "Copy page",
    "source": "dom:button"
   },
   {
@@ -428,7 +463,7 @@
     0.24111
    ],
    "interactable": true,
-   "text": "state variable",
+   "caption": "state variable",
    "source": "dom:a"
   },
   {
@@ -441,7 +476,7 @@
     0.41056
    ],
    "interactable": true,
-   "text": "Reference",
+   "caption": "Reference",
    "source": "dom:a"
   },
   {
@@ -454,7 +489,7 @@
     0.45458
    ],
    "interactable": true,
-   "text": "useState(initialState)",
+   "caption": "useState(initialState)",
    "source": "dom:a"
   },
   {
@@ -467,7 +502,7 @@
     0.48972
    ],
    "interactable": true,
-   "text": "set functions, like setSomething(nextState)",
+   "caption": "set functions, like setSomething(nextState)",
    "source": "dom:a"
   },
   {
@@ -480,7 +515,7 @@
     0.53375
    ],
    "interactable": true,
-   "text": "Usage",
+   "caption": "Usage",
    "source": "dom:a"
   },
   {
@@ -493,7 +528,7 @@
     0.57778
    ],
    "interactable": true,
-   "text": "Adding state to a component",
+   "caption": "Adding state to a component",
    "source": "dom:a"
   },
   {
@@ -506,7 +541,7 @@
     0.61292
    ],
    "interactable": true,
-   "text": "Updating state based on the previous state",
+   "caption": "Updating state based on the previous state",
    "source": "dom:a"
   },
   {
@@ -519,7 +554,7 @@
     0.64806
    ],
    "interactable": true,
-   "text": "Updating objects and arrays in state",
+   "caption": "Updating objects and arrays in state",
    "source": "dom:a"
   },
   {
@@ -532,7 +567,7 @@
     0.68319
    ],
    "interactable": true,
-   "text": "Avoiding recreating the initial state",
+   "caption": "Avoiding recreating the initial state",
    "source": "dom:a"
   },
   {
@@ -545,7 +580,7 @@
     0.71833
    ],
    "interactable": true,
-   "text": "Resetting state with a key",
+   "caption": "Resetting state with a key",
    "source": "dom:a"
   },
   {
@@ -558,7 +593,7 @@
     0.75347
    ],
    "interactable": true,
-   "text": "Storing information from previous renders",
+   "caption": "Storing information from previous renders",
    "source": "dom:a"
   },
   {
@@ -571,7 +606,7 @@
     0.7975
    ],
    "interactable": true,
-   "text": "Troubleshooting",
+   "caption": "Troubleshooting",
    "source": "dom:a"
   },
   {
@@ -584,7 +619,7 @@
     0.84153
    ],
    "interactable": true,
-   "text": "I\u2019ve updated the state, but logging gives me the old value",
+   "caption": "I\u2019ve updated the state, but logging gives me the old value",
    "source": "dom:a"
   },
   {
@@ -597,7 +632,7 @@
     0.87667
    ],
    "interactable": true,
-   "text": "I\u2019ve updated the state, but the screen doesn\u2019t update",
+   "caption": "I\u2019ve updated the state, but the screen doesn\u2019t update",
    "source": "dom:a"
   },
   {
@@ -610,7 +645,7 @@
     0.91181
    ],
    "interactable": true,
-   "text": "I\u2019m getting an error: \u201cToo many re-renders\u201d",
+   "caption": "I\u2019m getting an error: \u201cToo many re-renders\u201d",
    "source": "dom:a"
   },
   {
@@ -623,7 +658,7 @@
     0.94694
    ],
    "interactable": true,
-   "text": "My initializer or updater function runs twice",
+   "caption": "My initializer or updater function runs twice",
    "source": "dom:a"
   },
   {
@@ -636,7 +671,7 @@
     0.98208
    ],
    "interactable": true,
-   "text": "I\u2019m trying to set state to a function, but it gets called instead",
+   "caption": "I\u2019m trying to set state to a function, but it gets called instead",
    "source": "dom:a"
   },
   {
@@ -965,19 +1000,6 @@
    "id": 73,
    "type": "text",
    "bbox": [
-    0.25833,
-    0.21222,
-    0.77122,
-    0.24
-   ],
-   "interactable": false,
-   "text": "useState is a React Hook that lets you add a state variable to your component.",
-   "source": "dom:text"
-  },
-  {
-   "id": 74,
-   "type": "text",
-   "bbox": [
     0.26944,
     0.30278,
     0.58952,
@@ -988,7 +1010,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.27222,
@@ -1001,7 +1023,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.27222,
@@ -1014,7 +1036,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.27222,
@@ -1027,7 +1049,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1040,7 +1062,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1053,7 +1075,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1066,7 +1088,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1079,7 +1101,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1092,7 +1114,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1105,7 +1127,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1118,7 +1140,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1131,7 +1153,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1144,7 +1166,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1157,7 +1179,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.28889,
@@ -1170,7 +1192,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.29167,
@@ -1183,7 +1205,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.29167,
@@ -1196,7 +1218,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.35403,
@@ -1209,7 +1231,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.58416,
@@ -1222,7 +1244,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.60082,
@@ -1235,7 +1257,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.64201,
@@ -1248,7 +1270,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.69145,
@@ -1261,7 +1283,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.76367,
@@ -1274,7 +1296,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.82053,
@@ -1287,7 +1309,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.84341,
@@ -1298,6 +1320,19 @@
    "interactable": false,
    "text": "Blog",
    "source": "dom:text"
+  },
+  {
+   "id": 98,
+   "type": "text",
+   "bbox": [
+    0.2590277777777778,
+    0.21777777777777776,
+    0.7704861111111111,
+    0.23944444444444443
+   ],
+   "interactable": false,
+   "text": "useState is a React Hook that lets you add a state variable to your component.",
+   "source": "review"
   }
  ]
 }

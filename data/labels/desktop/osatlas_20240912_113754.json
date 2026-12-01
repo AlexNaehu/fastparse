@@ -16,6 +16,41 @@
    "deleted": 9,
    "retexted": 0,
    "added": 22
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 7,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 2
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 1,
+   "to_caption": 0,
+   "recaptioned": 2,
+   "retyped": 61,
+   "reboxed": 7,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -61,7 +96,7 @@
   },
   {
    "id": 3,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.28125,
     0.09027777777777778,
@@ -74,7 +109,7 @@
   },
   {
    "id": 4,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4765625,
     0.06319444444444444,
@@ -87,7 +122,7 @@
   },
   {
    "id": 5,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.3506944444444444,
@@ -100,7 +135,7 @@
   },
   {
    "id": 6,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.11458333333333333,
@@ -113,7 +148,7 @@
   },
   {
    "id": 7,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.24305555555555555,
@@ -121,7 +156,7 @@
     0.2652777777777778
    ],
    "interactable": true,
-   "text": "Navigator",
+   "caption": "Navigator",
    "source": "atspi:radio-button"
   },
   {
@@ -198,13 +233,13 @@
     0.257421875,
     0.37916666666666665
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Activation Order...",
    "source": "atspi:menu-item"
   },
   {
    "id": 14,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.44765625,
     0.06319444444444444,
@@ -217,7 +252,7 @@
   },
   {
    "id": 15,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.3034722222222222,
@@ -243,7 +278,7 @@
   },
   {
    "id": 17,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.39296875,
     0.06319444444444444,
@@ -256,7 +291,7 @@
   },
   {
    "id": 18,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2546875,
     0.06319444444444444,
@@ -269,7 +304,7 @@
   },
   {
    "id": 19,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.405859375,
     0.06319444444444444,
@@ -282,7 +317,7 @@
   },
   {
    "id": 20,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.33046875,
     0.09027777777777778,
@@ -295,7 +330,7 @@
   },
   {
    "id": 21,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.25625,
@@ -315,13 +350,13 @@
     0.257421875,
     0.34375
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Form Properties...",
    "source": "atspi:menu-item"
   },
   {
    "id": 23,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.460546875,
     0.06319444444444444,
@@ -347,7 +382,7 @@
   },
   {
    "id": 25,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.30078125,
     0.06319444444444444,
@@ -360,7 +395,7 @@
   },
   {
    "id": 26,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.40546875,
     0.09027777777777778,
@@ -373,7 +408,7 @@
   },
   {
    "id": 27,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.21875,
@@ -381,7 +416,7 @@
     0.24097222222222223
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "atspi:radio-button"
   },
   {
@@ -399,7 +434,7 @@
   },
   {
    "id": 29,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.359765625,
     0.06319444444444444,
@@ -425,7 +460,7 @@
   },
   {
    "id": 31,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3296875,
     0.06319444444444444,
@@ -445,7 +480,7 @@
     0.257421875,
     0.3263888888888889
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Control Properties...",
    "source": "atspi:menu-item"
   },
@@ -464,7 +499,7 @@
   },
   {
    "id": 34,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.380078125,
     0.06319444444444444,
@@ -477,7 +512,7 @@
   },
   {
    "id": 35,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.14583333333333334,
@@ -485,7 +520,7 @@
     0.16805555555555557
    ],
    "interactable": true,
-   "text": "Properties",
+   "caption": "Properties",
    "source": "atspi:radio-button"
   },
   {
@@ -503,7 +538,7 @@
   },
   {
    "id": 37,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.342578125,
     0.06319444444444444,
@@ -524,7 +559,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -555,7 +590,7 @@
   },
   {
    "id": 41,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0890625,
     0.09027777777777778,
@@ -568,7 +603,7 @@
   },
   {
    "id": 42,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.101953125,
     0.09027777777777778,
@@ -620,7 +655,7 @@
   },
   {
    "id": 46,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.471875,
     0.09027777777777778,
@@ -646,7 +681,7 @@
   },
   {
    "id": 48,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.389453125,
     0.09027777777777778,
@@ -659,7 +694,7 @@
   },
   {
    "id": 49,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.9359375,
     0.0,
@@ -667,12 +702,12 @@
     0.01875
    ],
    "interactable": true,
-   "text": "org.kde.StatusNotifierItem-14077-1",
+   "caption": "keyboard tray icon",
    "source": "atspi:menu"
   },
   {
    "id": 50,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.06736111111111111,
@@ -685,7 +720,7 @@
   },
   {
    "id": 51,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.41875,
     0.06319444444444444,
@@ -698,7 +733,7 @@
   },
   {
    "id": 52,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.35078125,
     0.09027777777777778,
@@ -711,7 +746,7 @@
   },
   {
    "id": 53,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.313671875,
     0.06319444444444444,
@@ -724,7 +759,7 @@
   },
   {
    "id": 54,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.268359375,
     0.09027777777777778,
@@ -737,7 +772,7 @@
   },
   {
    "id": 55,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.19444444444444445,
@@ -745,12 +780,12 @@
     0.21666666666666667
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "atspi:radio-button"
   },
   {
    "id": 56,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.506640625,
     0.06319444444444444,
@@ -763,20 +798,20 @@
   },
   {
    "id": 57,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.129296875,
     0.06319444444444444,
     0.1421875,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Cut",
    "source": "atspi:push-button"
   },
   {
    "id": 58,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.25234375,
     0.09027777777777778,
@@ -789,7 +824,7 @@
   },
   {
    "id": 59,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0875,
     0.06319444444444444,
@@ -802,7 +837,7 @@
   },
   {
    "id": 60,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.270703125,
     0.06319444444444444,
@@ -815,7 +850,7 @@
   },
   {
    "id": 61,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.489453125,
     0.06319444444444444,
@@ -841,20 +876,20 @@
   },
   {
    "id": 63,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.501953125,
     0.09027777777777778,
     0.51484375,
     0.11458333333333333
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Decrease",
    "source": "atspi:push-button"
   },
   {
    "id": 64,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0671875,
     0.06319444444444444,
@@ -880,7 +915,7 @@
   },
   {
    "id": 66,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.9527777777777777,
@@ -906,7 +941,7 @@
   },
   {
    "id": 68,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.431640625,
     0.06319444444444444,
@@ -919,7 +954,7 @@
   },
   {
    "id": 69,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.100390625,
     0.06319444444444444,
@@ -932,7 +967,7 @@
   },
   {
    "id": 70,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.9203125,
     0.0,
@@ -940,12 +975,12 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.72/StatusNotifierItem",
+   "caption": "blue shield tray icon",
    "source": "atspi:menu"
   },
   {
    "id": 71,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.42265625,
     0.09027777777777778,
@@ -984,7 +1019,7 @@
   },
   {
    "id": 74,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.363671875,
     0.09027777777777778,
@@ -997,7 +1032,7 @@
   },
   {
    "id": 75,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.297265625,
     0.09027777777777778,
@@ -1023,7 +1058,7 @@
   },
   {
    "id": 77,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.1701388888888889,
@@ -1031,12 +1066,12 @@
     0.19236111111111112
    ],
    "interactable": true,
-   "text": "Page",
+   "caption": "Page",
    "source": "atspi:radio-button"
   },
   {
    "id": 78,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3765625,
     0.09027777777777778,
@@ -1075,7 +1110,7 @@
   },
   {
    "id": 81,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.287890625,
     0.06319444444444444,
@@ -1101,7 +1136,7 @@
   },
   {
    "id": 83,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4890625,
     0.09027777777777778,
@@ -1114,20 +1149,20 @@
   },
   {
    "id": 84,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.155078125,
     0.06319444444444444,
     0.172265625,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Paste",
    "source": "atspi:push-button"
   },
   {
    "id": 85,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.31328125,
     0.09027777777777778,
@@ -1140,7 +1175,7 @@
   },
   {
    "id": 86,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.05,
     0.06319444444444444,
@@ -1153,7 +1188,7 @@
   },
   {
    "id": 87,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.16180555555555556,
@@ -1166,7 +1201,7 @@
   },
   {
    "id": 88,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.20902777777777778,
@@ -1192,7 +1227,7 @@
   },
   {
    "id": 90,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.11328125,
     0.06319444444444444,
@@ -1205,14 +1240,14 @@
   },
   {
    "id": 91,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1421875,
     0.06319444444444444,
     0.155078125,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Copy",
    "source": "atspi:push-button"
   },
@@ -1220,10 +1255,10 @@
    "id": 92,
    "type": "menu",
    "bbox": [
-    0.17265625,
-    0.06597222222222222,
-    0.21484375,
-    0.0763888888888889
+    0.16953125,
+    0.06180555555555556,
+    0.257421875,
+    0.07916666666666666
    ],
    "interactable": true,
    "text": "Design Mode",
@@ -1233,8 +1268,8 @@
    "id": 93,
    "type": "menu",
    "bbox": [
-    0.180859375,
-    0.22430555555555556,
+    0.16953125,
+    0.22013888888888888,
     0.257421875,
     0.2375
    ],
@@ -1246,10 +1281,10 @@
    "id": 94,
    "type": "menu",
    "bbox": [
-    0.18125,
-    0.34930555555555554,
-    0.22578125,
-    0.3590277777777778
+    0.16953125,
+    0.34444444444444444,
+    0.257421875,
+    0.36180555555555555
    ],
    "interactable": true,
    "text": "Form Navigator...",
@@ -1259,10 +1294,10 @@
    "id": 95,
    "type": "menu",
    "bbox": [
-    0.268359375,
-    0.24166666666666667,
-    0.294140625,
-    0.25
+    0.256640625,
+    0.2375,
+    0.3203125,
+    0.2548611111111111
    ],
    "interactable": true,
    "text": "Date Field",
@@ -1272,10 +1307,10 @@
    "id": 96,
    "type": "menu",
    "bbox": [
-    0.26796875,
-    0.2590277777777778,
-    0.29453125,
-    0.2673611111111111
+    0.256640625,
+    0.2548611111111111,
+    0.3203125,
+    0.2722222222222222
    ],
    "interactable": true,
    "text": "Time Field",
@@ -1285,10 +1320,10 @@
    "id": 97,
    "type": "menu",
    "bbox": [
-    0.268359375,
-    0.3111111111111111,
-    0.3015625,
-    0.3194444444444444
+    0.256640625,
+    0.30694444444444446,
+    0.3203125,
+    0.32430555555555557
    ],
    "interactable": true,
    "text": "Pattern Field",
@@ -1324,7 +1359,7 @@
    "id": 100,
    "type": "icon",
    "bbox": [
-    0.0015625,
+    0.005078125,
     0.027083333333333334,
     0.023046875,
     0.059027777777777776
@@ -1434,7 +1469,7 @@
     0.014583333333333334
    ],
    "interactable": false,
-   "text": "Sep 12  11:37",
+   "text": "Sep 12 11:37",
    "source": "review"
   },
   {
@@ -1500,6 +1535,58 @@
    ],
    "interactable": false,
    "text": "100%",
+   "source": "review"
+  },
+  {
+   "id": 114,
+   "type": "text",
+   "bbox": [
+    0.0375,
+    0.09722222222222222,
+    0.071484375,
+    0.1076388888888889
+   ],
+   "interactable": false,
+   "text": "Default Style",
+   "source": "review"
+  },
+  {
+   "id": 115,
+   "type": "text",
+   "bbox": [
+    0.12265625,
+    0.09722222222222222,
+    0.157421875,
+    0.10555555555555556
+   ],
+   "interactable": false,
+   "text": "Liberation Se",
+   "source": "review"
+  },
+  {
+   "id": 116,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.0,
+    0.03359375,
+    0.01875
+   ],
+   "interactable": true,
+   "caption": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 117,
+   "type": "button",
+   "bbox": [
+    0.492578125,
+    0.0,
+    0.544140625,
+    0.01875
+   ],
+   "interactable": true,
+   "caption": "clock",
    "source": "review"
   }
  ]

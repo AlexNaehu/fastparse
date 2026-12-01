@@ -13,6 +13,37 @@
    "deleted": 1,
    "retexted": 0,
    "added": 10
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 2,
+   "retexted": 0,
+   "to_caption": 14,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 1,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 0,
+   "reboxed": 6,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 12
   }
  },
  "timings_ms": {},
@@ -27,58 +58,59 @@
     0.06111
    ],
    "interactable": true,
+   "caption": "SQUARESPACE",
    "source": "dom:a"
   },
   {
    "id": 1,
    "type": "button",
    "bbox": [
-    0.37333,
-    0,
-    0.44032,
-    0.08889
+    0.3732638888888889,
+    0.034444444444444444,
+    0.44027777777777777,
+    0.05444444444444444
    ],
    "interactable": true,
-   "text": "PRODUCTS",
+   "caption": "PRODUCTS",
    "source": "dom:button"
   },
   {
    "id": 2,
    "type": "button",
    "bbox": [
-    0.46254,
-    0,
-    0.53217,
-    0.08889
+    0.4625,
+    0.034444444444444444,
+    0.5322916666666667,
+    0.05444444444444444
    ],
    "interactable": true,
-   "text": "SOLUTIONS",
+   "caption": "SOLUTIONS",
    "source": "dom:button"
   },
   {
    "id": 3,
    "type": "button",
    "bbox": [
-    0.55439,
-    0,
-    0.62666,
-    0.08889
+    0.5545138888888889,
+    0.034444444444444444,
+    0.6267361111111112,
+    0.05444444444444444
    ],
    "interactable": true,
-   "text": "RESOURCES",
+   "caption": "RESOURCES",
    "source": "dom:button"
   },
   {
    "id": 4,
    "type": "link",
    "bbox": [
-    0.80146,
-    0.01111,
-    0.83455,
-    0.07778
+    0.8013888888888889,
+    0.034444444444444444,
+    0.8347222222222223,
+    0.05444444444444444
    ],
    "interactable": true,
-   "text": "LOG IN",
+   "caption": "LOG IN",
    "source": "dom:a"
   },
   {
@@ -116,7 +148,7 @@
     0.56979
    ],
    "interactable": true,
-   "text": "TRY BLUEPRINT AI BUILDER",
+   "caption": "TRY BLUEPRINT AI BUILDER",
    "source": "dom:button"
   },
   {
@@ -157,18 +189,6 @@
   },
   {
    "id": 11,
-   "type": "image",
-   "bbox": [
-    0.02778,
-    0.02778,
-    0.17222,
-    0.06111
-   ],
-   "interactable": false,
-   "source": "dom:svg"
-  },
-  {
-   "id": 12,
    "type": "icon",
    "bbox": [
     0.42921,
@@ -180,7 +200,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 13,
+   "id": 12,
    "type": "icon",
    "bbox": [
     0.52106,
@@ -192,7 +212,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 14,
+   "id": 13,
    "type": "icon",
    "bbox": [
     0.61555,
@@ -204,7 +224,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 15,
+   "id": 14,
    "type": "icon",
    "bbox": [
     0.28193,
@@ -216,7 +236,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 16,
+   "id": 15,
    "type": "image",
    "bbox": [
     0.19051,
@@ -228,7 +248,7 @@
    "source": "dom:img"
   },
   {
-   "id": 17,
+   "id": 16,
    "type": "image",
    "bbox": [
     0.46056,
@@ -240,7 +260,7 @@
    "source": "dom:img"
   },
   {
-   "id": 18,
+   "id": 17,
    "type": "image",
    "bbox": [
     0.73062,
@@ -252,7 +272,7 @@
    "source": "dom:img"
   },
   {
-   "id": 19,
+   "id": 18,
    "type": "text",
    "bbox": [
     0.02778,
@@ -265,7 +285,7 @@
    "source": "dom:text"
   },
   {
-   "id": 20,
+   "id": 19,
    "type": "text",
    "bbox": [
     0.02778,
@@ -278,20 +298,7 @@
    "source": "dom:text"
   },
   {
-   "id": 21,
-   "type": "text",
-   "bbox": [
-    0.02778,
-    0.99646,
-    0.05112,
-    1
-   ],
-   "interactable": false,
-   "text": "Topic",
-   "source": "dom:text"
-  },
-  {
-   "id": 22,
+   "id": 20,
    "type": "text",
    "bbox": [
     0.05069,
@@ -304,7 +311,7 @@
    "source": "dom:text"
   },
   {
-   "id": 23,
+   "id": 21,
    "type": "text",
    "bbox": [
     0.05069,
@@ -317,7 +324,7 @@
    "source": "dom:text"
   },
   {
-   "id": 24,
+   "id": 22,
    "type": "text",
    "bbox": [
     0.05069,
@@ -330,7 +337,7 @@
    "source": "dom:text"
   },
   {
-   "id": 25,
+   "id": 23,
    "type": "text",
    "bbox": [
     0.05069,
@@ -343,7 +350,7 @@
    "source": "dom:text"
   },
   {
-   "id": 26,
+   "id": 24,
    "type": "text",
    "bbox": [
     0.05069,
@@ -356,7 +363,7 @@
    "source": "dom:text"
   },
   {
-   "id": 27,
+   "id": 25,
    "type": "text",
    "bbox": [
     0.05069,
@@ -369,7 +376,7 @@
    "source": "dom:text"
   },
   {
-   "id": 28,
+   "id": 26,
    "type": "text",
    "bbox": [
     0.05069,
@@ -382,7 +389,7 @@
    "source": "dom:text"
   },
   {
-   "id": 29,
+   "id": 27,
    "type": "text",
    "bbox": [
     0.05069,
@@ -395,7 +402,7 @@
    "source": "dom:text"
   },
   {
-   "id": 30,
+   "id": 28,
    "type": "text",
    "bbox": [
     0.05069,
@@ -408,7 +415,7 @@
    "source": "dom:text"
   },
   {
-   "id": 31,
+   "id": 29,
    "type": "text",
    "bbox": [
     0.18981,
@@ -421,20 +428,20 @@
    "source": "dom:text"
   },
   {
-   "id": 32,
+   "id": 30,
    "type": "text",
    "bbox": [
-    0.28761,
-    0.20556,
-    0.71236,
-    0.28111
+    0.28854166666666664,
+    0.22055555555555556,
+    0.7114583333333333,
+    0.2772222222222222
    ],
    "interactable": false,
    "text": "template yours with ease.",
    "source": "dom:text"
   },
   {
-   "id": 33,
+   "id": 31,
    "type": "text",
    "bbox": [
     0.34622,
@@ -443,24 +450,24 @@
     0.33333
    ],
    "interactable": false,
-   "text": "Explore customizable website templates or get tailored, AI-powered",
+   "text": "Explore customizable website templates or get tailored, AI-",
    "source": "dom:text"
   },
   {
-   "id": 34,
+   "id": 32,
    "type": "text",
    "bbox": [
-    0.34942,
-    0.14333,
-    0.65054,
-    0.21889
+    0.3527777777777778,
+    0.15833333333333333,
+    0.6506944444444445,
+    0.215
    ],
    "interactable": false,
    "text": "Make any website",
    "source": "dom:text"
   },
   {
-   "id": 35,
+   "id": 33,
    "type": "text",
    "bbox": [
     0.37333,
@@ -473,7 +480,7 @@
    "source": "dom:text"
   },
   {
-   "id": 36,
+   "id": 34,
    "type": "text",
    "bbox": [
     0.46254,
@@ -486,7 +493,7 @@
    "source": "dom:text"
   },
   {
-   "id": 37,
+   "id": 35,
    "type": "text",
    "bbox": [
     0.55439,
@@ -499,7 +506,7 @@
    "source": "dom:text"
   },
   {
-   "id": 38,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.80146,
@@ -512,7 +519,7 @@
    "source": "dom:text"
   },
   {
-   "id": 39,
+   "id": 37,
    "type": "text",
    "bbox": [
     0.84578,
@@ -525,7 +532,7 @@
    "source": "dom:text"
   },
   {
-   "id": 40,
+   "id": 38,
    "type": "text",
    "bbox": [
     0.88247,
@@ -538,7 +545,7 @@
    "source": "dom:text"
   },
   {
-   "id": 41,
+   "id": 39,
    "type": "checkbox",
    "bbox": [
     0.029861111111111113,
@@ -547,11 +554,11 @@
     0.7155555555555555
    ],
    "interactable": true,
-   "text": "Online Store",
+   "caption": "Online Store",
    "source": "review"
   },
   {
-   "id": 42,
+   "id": 40,
    "type": "checkbox",
    "bbox": [
     0.029861111111111113,
@@ -560,11 +567,11 @@
     0.7455555555555555
    ],
    "interactable": true,
-   "text": "Portfolio",
+   "caption": "Portfolio",
    "source": "review"
   },
   {
-   "id": 43,
+   "id": 41,
    "type": "checkbox",
    "bbox": [
     0.029861111111111113,
@@ -573,11 +580,11 @@
     0.7755555555555556
    ],
    "interactable": true,
-   "text": "Memberships",
+   "caption": "Memberships",
    "source": "review"
   },
   {
-   "id": 44,
+   "id": 42,
    "type": "checkbox",
    "bbox": [
     0.029861111111111113,
@@ -586,11 +593,11 @@
     0.8055555555555556
    ],
    "interactable": true,
-   "text": "Blog",
+   "caption": "Blog",
    "source": "review"
   },
   {
-   "id": 45,
+   "id": 43,
    "type": "checkbox",
    "bbox": [
     0.029861111111111113,
@@ -599,11 +606,11 @@
     0.8355555555555556
    ],
    "interactable": true,
-   "text": "Scheduling",
+   "caption": "Scheduling",
    "source": "review"
   },
   {
-   "id": 46,
+   "id": 44,
    "type": "checkbox",
    "bbox": [
     0.029861111111111113,
@@ -612,11 +619,11 @@
     0.8655555555555555
    ],
    "interactable": true,
-   "text": "One Page",
+   "caption": "One Page",
    "source": "review"
   },
   {
-   "id": 47,
+   "id": 45,
    "type": "checkbox",
    "bbox": [
     0.029861111111111113,
@@ -625,11 +632,11 @@
     0.8955555555555555
    ],
    "interactable": true,
-   "text": "Courses",
+   "caption": "Courses",
    "source": "review"
   },
   {
-   "id": 48,
+   "id": 46,
    "type": "checkbox",
    "bbox": [
     0.029861111111111113,
@@ -638,11 +645,11 @@
     0.9255555555555556
    ],
    "interactable": true,
-   "text": "Services",
+   "caption": "Services",
    "source": "review"
   },
   {
-   "id": 49,
+   "id": 47,
    "type": "checkbox",
    "bbox": [
     0.029861111111111113,
@@ -651,11 +658,11 @@
     0.9555555555555556
    ],
    "interactable": true,
-   "text": "Donations",
+   "caption": "Donations",
    "source": "review"
   },
   {
-   "id": 50,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.34131944444444445,
@@ -665,6 +672,162 @@
    ],
    "interactable": false,
    "text": "powered guidance to shape your site\u2019s content and structure.",
+   "source": "review"
+  },
+  {
+   "id": 49,
+   "type": "text",
+   "bbox": [
+    0.059375,
+    0.035555555555555556,
+    0.171875,
+    0.05444444444444444
+   ],
+   "interactable": false,
+   "text": "SQUARESPACE",
+   "source": "review"
+  },
+  {
+   "id": 50,
+   "type": "text",
+   "bbox": [
+    0.8371527777777777,
+    0.7138888888888889,
+    0.865625,
+    0.7188888888888889
+   ],
+   "interactable": false,
+   "text": "Little Comets Academy",
+   "source": "review"
+  },
+  {
+   "id": 51,
+   "type": "text",
+   "bbox": [
+    0.559375,
+    0.7188888888888889,
+    0.6024305555555556,
+    0.7238888888888889
+   ],
+   "interactable": false,
+   "text": "WELLNESS BY MYHRA",
+   "source": "review"
+  },
+  {
+   "id": 52,
+   "type": "text",
+   "bbox": [
+    0.29791666666666666,
+    0.7205555555555555,
+    0.3236111111111111,
+    0.7305555555555555
+   ],
+   "interactable": false,
+   "text": "Alta Loma",
+   "source": "review"
+  },
+  {
+   "id": 53,
+   "type": "text",
+   "bbox": [
+    0.8027777777777778,
+    0.7383333333333333,
+    0.8993055555555556,
+    0.765
+   ],
+   "interactable": false,
+   "text": "Begin your at-home",
+   "source": "review"
+  },
+  {
+   "id": 54,
+   "type": "text",
+   "bbox": [
+    0.8041666666666667,
+    0.7561111111111111,
+    0.896875,
+    0.7838888888888889
+   ],
+   "interactable": false,
+   "text": "learning adventure",
+   "source": "review"
+  },
+  {
+   "id": 55,
+   "type": "text",
+   "bbox": [
+    0.5510416666666667,
+    0.7916666666666666,
+    0.6107638888888889,
+    0.7988888888888889
+   ],
+   "interactable": false,
+   "text": "MINDFUL NUTRITION",
+   "source": "review"
+  },
+  {
+   "id": 56,
+   "type": "text",
+   "bbox": [
+    0.55625,
+    0.805,
+    0.6048611111111111,
+    0.8122222222222222
+   ],
+   "interactable": false,
+   "text": "AS A WAY OF LIFE",
+   "source": "review"
+  },
+  {
+   "id": 57,
+   "type": "text",
+   "bbox": [
+    0.19652777777777777,
+    0.825,
+    0.2607638888888889,
+    0.8627777777777778
+   ],
+   "interactable": false,
+   "text": "Soap for",
+   "source": "review"
+  },
+  {
+   "id": 58,
+   "type": "text",
+   "bbox": [
+    0.19583333333333333,
+    0.85,
+    0.271875,
+    0.8877777777777778
+   ],
+   "interactable": false,
+   "text": "every body",
+   "source": "review"
+  },
+  {
+   "id": 59,
+   "type": "text",
+   "bbox": [
+    0.8225694444444445,
+    0.8677777777777778,
+    0.8774305555555556,
+    0.8783333333333333
+   ],
+   "interactable": false,
+   "text": "Only $20/month, cancel anytime",
+   "source": "review"
+  },
+  {
+   "id": 60,
+   "type": "text",
+   "bbox": [
+    0.2076388888888889,
+    0.9138888888888889,
+    0.22916666666666666,
+    0.9183333333333333
+   ],
+   "interactable": false,
+   "text": "SHOP NOW",
    "source": "review"
   }
  ]

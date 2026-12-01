@@ -13,6 +13,53 @@
    "deleted": 3,
    "retexted": 0,
    "added": 5
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 16,
+   "retexted": 0,
+   "to_caption": 35,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 13,
+   "added": 11
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 1,
+   "retexted": 2,
+   "to_caption": 5,
+   "recaptioned": 6,
+   "retyped": 1,
+   "reboxed": 2,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -27,11 +74,12 @@
     0.04
    ],
    "interactable": true,
+   "caption": "stripe API",
    "source": "dom:a"
   },
   {
    "id": 1,
-   "type": "icon",
+   "type": "checkbox",
    "bbox": [
     0.16181,
     0.01889,
@@ -63,7 +111,7 @@
     0.09167
    ],
    "interactable": true,
-   "text": "Ask AI",
+   "caption": "Ask AI",
    "source": "dom:button"
   },
   {
@@ -76,7 +124,7 @@
     0.14111
    ],
    "interactable": true,
-   "text": "Introduction",
+   "caption": "Introduction",
    "source": "dom:a"
   },
   {
@@ -89,7 +137,7 @@
     0.17667
    ],
    "interactable": true,
-   "text": "Authentication",
+   "caption": "Authentication",
    "source": "dom:a"
   },
   {
@@ -102,7 +150,7 @@
     0.21222
    ],
    "interactable": true,
-   "text": "Errors",
+   "caption": "Errors",
    "source": "dom:a"
   },
   {
@@ -115,7 +163,7 @@
     0.24778
    ],
    "interactable": true,
-   "text": "Expanding Responses",
+   "caption": "Expanding Responses",
    "source": "dom:a"
   },
   {
@@ -128,7 +176,7 @@
     0.28333
    ],
    "interactable": true,
-   "text": "Idempotent requests",
+   "caption": "Idempotent requests",
    "source": "dom:a"
   },
   {
@@ -141,7 +189,7 @@
     0.34111
    ],
    "interactable": true,
-   "text": "Include-dependent response values (API v2)",
+   "caption": "Include-dependent response values (API v2)",
    "source": "dom:a"
   },
   {
@@ -154,7 +202,7 @@
     0.37667
    ],
    "interactable": true,
-   "text": "Metadata",
+   "caption": "Metadata",
    "source": "dom:a"
   },
   {
@@ -167,7 +215,7 @@
     0.41222
    ],
    "interactable": true,
-   "text": "Pagination",
+   "caption": "Pagination",
    "source": "dom:a"
   },
   {
@@ -180,7 +228,7 @@
     0.44778
    ],
    "interactable": true,
-   "text": "Request IDs",
+   "caption": "Request IDs",
    "source": "dom:a"
   },
   {
@@ -193,7 +241,7 @@
     0.48333
    ],
    "interactable": true,
-   "text": "Connected Accounts",
+   "caption": "Connected Accounts",
    "source": "dom:a"
   },
   {
@@ -206,7 +254,7 @@
     0.51889
    ],
    "interactable": true,
-   "text": "Versioning",
+   "caption": "Versioning",
    "source": "dom:a"
   },
   {
@@ -219,7 +267,7 @@
     0.55444
    ],
    "interactable": true,
-   "text": "Enums",
+   "caption": "Enums",
    "source": "dom:a"
   },
   {
@@ -232,7 +280,7 @@
     0.64778
    ],
    "interactable": true,
-   "text": "Accountsv2",
+   "caption": "Accounts v2",
    "source": "dom:a"
   },
   {
@@ -245,7 +293,7 @@
     0.68333
    ],
    "interactable": true,
-   "text": "Account Linksv2",
+   "caption": "Account Links v2",
    "source": "dom:a"
   },
   {
@@ -258,7 +306,7 @@
     0.71889
    ],
    "interactable": true,
-   "text": "Account Tokensv2",
+   "caption": "Account Tokens v2",
    "source": "dom:a"
   },
   {
@@ -271,7 +319,7 @@
     0.75444
    ],
    "interactable": true,
-   "text": "US Bank Accountsv2",
+   "caption": "US Bank Accounts v2",
    "source": "dom:a"
   },
   {
@@ -284,7 +332,7 @@
     0.79
    ],
    "interactable": true,
-   "text": "GB Bank Accountsv2",
+   "caption": "GB Bank Accounts v2",
    "source": "dom:a"
   },
   {
@@ -297,7 +345,7 @@
     0.82556
    ],
    "interactable": true,
-   "text": "Balances",
+   "caption": "Balances",
    "source": "dom:a"
   },
   {
@@ -310,7 +358,7 @@
     0.86111
    ],
    "interactable": true,
-   "text": "Balance Transactions",
+   "caption": "Balance Transactions",
    "source": "dom:a"
   },
   {
@@ -323,7 +371,7 @@
     0.89667
    ],
    "interactable": true,
-   "text": "Charges",
+   "caption": "Charges",
    "source": "dom:a"
   },
   {
@@ -336,7 +384,7 @@
     0.93222
    ],
    "interactable": true,
-   "text": "Customers",
+   "caption": "Customers",
    "source": "dom:a"
   },
   {
@@ -349,7 +397,7 @@
     0.96778
    ],
    "interactable": true,
-   "text": "Customer Sessions",
+   "caption": "Customer Sessions",
    "source": "dom:a"
   },
   {
@@ -362,7 +410,7 @@
     1
    ],
    "interactable": true,
-   "text": "Disputes",
+   "caption": "Disputes",
    "source": "dom:a"
   },
   {
@@ -375,7 +423,7 @@
     0.04167
    ],
    "interactable": true,
-   "text": "2026-11-18.endive",
+   "caption": "2026-11-18.endive",
    "source": "dom:button"
   },
   {
@@ -388,7 +436,7 @@
     0.04
    ],
    "interactable": true,
-   "text": "API Reference",
+   "caption": "API Reference",
    "source": "dom:button"
   },
   {
@@ -453,7 +501,7 @@
     0.17668
    ],
    "interactable": true,
-   "text": "Ask about this section",
+   "caption": "Ask about this section",
    "source": "dom:button"
   },
   {
@@ -466,7 +514,7 @@
     0.17668
    ],
    "interactable": true,
-   "text": "Copy for LLM",
+   "caption": "Copy for LLM",
    "source": "dom:button"
   },
   {
@@ -479,7 +527,7 @@
     0.17667
    ],
    "interactable": true,
-   "text": "View as Markdown",
+   "caption": "View as Markdown",
    "source": "dom:button"
   },
   {
@@ -492,7 +540,7 @@
     0.23556
    ],
    "interactable": true,
-   "text": "REST",
+   "caption": "REST",
    "source": "dom:a"
   },
   {
@@ -505,7 +553,7 @@
     0.26
    ],
    "interactable": true,
-   "text": "form-encoded",
+   "caption": "form-encoded",
    "source": "dom:a"
   },
   {
@@ -518,7 +566,7 @@
     0.34889
    ],
    "interactable": true,
-   "text": "sandboxes",
+   "caption": "sandboxes",
    "source": "dom:a"
   },
   {
@@ -531,7 +579,7 @@
     0.37333
    ],
    "interactable": true,
-   "text": "authenticate",
+   "caption": "authenticate",
    "source": "dom:a"
   },
   {
@@ -544,7 +592,7 @@
     0.44667
    ],
    "interactable": true,
-   "text": "v2 APIs",
+   "caption": "v2 APIs",
    "source": "dom:a"
   },
   {
@@ -557,7 +605,7 @@
     0.55111
    ],
    "interactable": true,
-   "text": "versions",
+   "caption": "versions",
    "source": "dom:a"
   },
   {
@@ -570,7 +618,7 @@
     0.57556
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:a"
   },
   {
@@ -609,7 +657,7 @@
     0.26
    ],
    "interactable": true,
-   "text": "development quickstart",
+   "caption": "development quickstart",
    "source": "dom:a"
   },
   {
@@ -622,7 +670,7 @@
     0.34222
    ],
    "interactable": true,
-   "text": "no-code options",
+   "caption": "no-code options",
    "source": "dom:a"
   },
   {
@@ -635,7 +683,7 @@
     0.34222
    ],
    "interactable": true,
-   "text": "our partners",
+   "caption": "our partners",
    "source": "dom:a"
   },
   {
@@ -672,7 +720,7 @@
     0.60844
    ],
    "interactable": true,
-   "text": "Ruby",
+   "caption": "Ruby",
    "source": "dom:button"
   },
   {
@@ -685,7 +733,7 @@
     0.60844
    ],
    "interactable": true,
-   "text": "Python",
+   "caption": "Python",
    "source": "dom:button"
   },
   {
@@ -698,7 +746,7 @@
     0.60844
    ],
    "interactable": true,
-   "text": "PHP",
+   "caption": "PHP",
    "source": "dom:button"
   },
   {
@@ -711,7 +759,7 @@
     0.60844
    ],
    "interactable": true,
-   "text": "Java",
+   "caption": "Java",
    "source": "dom:button"
   },
   {
@@ -724,7 +772,7 @@
     0.60844
    ],
    "interactable": true,
-   "text": "Node.js",
+   "caption": "Node.js",
    "source": "dom:button"
   },
   {
@@ -737,7 +785,7 @@
     0.60844
    ],
    "interactable": true,
-   "text": "Go",
+   "caption": "Go",
    "source": "dom:button"
   },
   {
@@ -750,7 +798,7 @@
     0.60844
    ],
    "interactable": true,
-   "text": ".NET",
+   "caption": ".NET",
    "source": "dom:button"
   },
   {
@@ -763,7 +811,7 @@
     0.66955
    ],
    "interactable": true,
-   "text": "client libraries",
+   "caption": "client libraries",
    "source": "dom:a"
   },
   {
@@ -789,7 +837,7 @@
     0.87401
    ],
    "interactable": true,
-   "text": "Ask about this section",
+   "caption": "Ask about this section",
    "source": "dom:button"
   },
   {
@@ -802,7 +850,7 @@
     0.87401
    ],
    "interactable": true,
-   "text": "Copy for LLM",
+   "caption": "Copy for LLM",
    "source": "dom:button"
   },
   {
@@ -815,7 +863,7 @@
     0.87399
    ],
    "interactable": true,
-   "text": "View as Markdown",
+   "caption": "View as Markdown",
    "source": "dom:button"
   },
   {
@@ -828,7 +876,7 @@
     0.93288
    ],
    "interactable": true,
-   "text": "API keys",
+   "caption": "API keys",
    "source": "dom:a"
   },
   {
@@ -841,7 +889,7 @@
     0.95733
    ],
    "interactable": true,
-   "text": "the Stripe Dashboard",
+   "caption": "the Stripe Dashboard",
    "source": "dom:a"
   },
   {
@@ -854,7 +902,7 @@
     0.93288
    ],
    "interactable": true,
-   "text": "cURL",
+   "caption": "cURL",
    "source": "dom:button"
   },
   {
@@ -1359,19 +1407,6 @@
    "type": "text",
    "bbox": [
     0.23333,
-    0.15222,
-    0.34293,
-    0.18333
-   ],
-   "interactable": false,
-   "text": "API Reference",
-   "source": "dom:text"
-  },
-  {
-   "id": 105,
-   "type": "text",
-   "bbox": [
-    0.23333,
     0.21667,
     0.57334,
     0.23556
@@ -1381,33 +1416,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
-   "type": "text",
-   "bbox": [
-    0.23333,
-    0.24111,
-    0.54683,
-    0.26
-   ],
-   "interactable": false,
-   "text": "oriented URLs, accepts form-encoded request bodies, returns JSON-",
-   "source": "dom:text"
-  },
-  {
-   "id": 107,
-   "type": "text",
-   "bbox": [
-    0.23333,
-    0.26556,
-    0.51487,
-    0.28444
-   ],
-   "interactable": false,
-   "text": "encoded responses, and uses standard HTTP response codes,",
-   "source": "dom:text"
-  },
-  {
-   "id": 108,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.23333,
@@ -1420,33 +1429,7 @@
    "source": "dom:text"
   },
   {
-   "id": 109,
-   "type": "text",
-   "bbox": [
-    0.23333,
-    0.33,
-    0.56688,
-    0.34889
-   ],
-   "interactable": false,
-   "text": "You can use the Stripe API in sandboxes without affecting your live data or",
-   "source": "dom:text"
-  },
-  {
-   "id": 110,
-   "type": "text",
-   "bbox": [
-    0.23333,
-    0.35444,
-    0.57246,
-    0.37333
-   ],
-   "interactable": false,
-   "text": "interacting with banking networks. The API key that you use to authenticate",
-   "source": "dom:text"
-  },
-  {
-   "id": 111,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.23333,
@@ -1459,7 +1442,7 @@
    "source": "dom:text"
   },
   {
-   "id": 112,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.23333,
@@ -1472,20 +1455,7 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
-   "type": "text",
-   "bbox": [
-    0.23333,
-    0.42778,
-    0.27049,
-    0.44667
-   ],
-   "interactable": false,
-   "text": "v2 APIs.",
-   "source": "dom:text"
-  },
-  {
-   "id": 114,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.23333,
@@ -1498,7 +1468,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.23333,
@@ -1511,72 +1481,20 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 110,
    "type": "text",
    "bbox": [
-    0.23333,
-    0.53222,
-    0.57974,
-    0.55111
+    0.23333333333333334,
+    0.6166666666666667,
+    0.3472222222222222,
+    0.6355555555555555
    ],
    "interactable": false,
-   "text": "The Stripe API differs for every account as we release new versions and tailor",
+   "text": "Was this section helpful?",
    "source": "dom:text"
   },
   {
-   "id": 117,
-   "type": "text",
-   "bbox": [
-    0.23333,
-    0.55667,
-    0.50197,
-    0.57556
-   ],
-   "interactable": false,
-   "text": "functionality. Log in to see docs with your test key and data.",
-   "source": "dom:text"
-  },
-  {
-   "id": 118,
-   "type": "text",
-   "bbox": [
-    0.23333,
-    0.61667,
-    0.3878,
-    0.63556
-   ],
-   "interactable": false,
-   "text": "Was this section helpful? Yes No",
-   "source": "dom:text"
-  },
-  {
-   "id": 119,
-   "type": "text",
-   "bbox": [
-    0.23333,
-    0.84955,
-    0.34862,
-    0.88066
-   ],
-   "interactable": false,
-   "text": "Authentication",
-   "source": "dom:text"
-  },
-  {
-   "id": 120,
-   "type": "text",
-   "bbox": [
-    0.23333,
-    0.91399,
-    0.55767,
-    0.93288
-   ],
-   "interactable": false,
-   "text": "The Stripe API uses API keys to authenticate requests. You can view and",
-   "source": "dom:text"
-  },
-  {
-   "id": 121,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.23333,
@@ -1589,33 +1507,20 @@
    "source": "dom:text"
   },
   {
-   "id": 122,
+   "id": 112,
    "type": "text",
    "bbox": [
-    0.23333,
-    0.97844,
-    0.37865,
-    0.99733
+    0.23333333333333334,
+    0.9783333333333334,
+    0.5736111111111111,
+    0.9972222222222222
    ],
    "interactable": false,
-   "text": "Test mode secret keys start with",
+   "text": "Test mode secret keys start with sk_test_ and have unrestricted access to",
    "source": "dom:text"
   },
   {
-   "id": 123,
-   "type": "text",
-   "bbox": [
-    0.38474,
-    0.97844,
-    0.57367,
-    0.99733
-   ],
-   "interactable": false,
-   "text": "sk_test_ and have unrestricted access to",
-   "source": "dom:text"
-  },
-  {
-   "id": 124,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.61181,
@@ -1628,20 +1533,7 @@
    "source": "dom:text"
   },
   {
-   "id": 125,
-   "type": "text",
-   "bbox": [
-    0.61181,
-    0.24111,
-    0.81638,
-    0.26
-   ],
-   "interactable": false,
-   "text": "Check out our development quickstart guide.",
-   "source": "dom:text"
-  },
-  {
-   "id": 126,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.61181,
@@ -1654,20 +1546,7 @@
    "source": "dom:text"
   },
   {
-   "id": 127,
-   "type": "text",
-   "bbox": [
-    0.61181,
-    0.32333,
-    0.94804,
-    0.34222
-   ],
-   "interactable": false,
-   "text": "Use Stripe\u2019s no-code options or apps from our partners to get started with",
-   "source": "dom:text"
-  },
-  {
-   "id": 128,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.61181,
@@ -1680,7 +1559,7 @@
    "source": "dom:text"
   },
   {
-   "id": 129,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.62083,
@@ -1693,7 +1572,7 @@
    "source": "dom:text"
   },
   {
-   "id": 130,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.62083,
@@ -1706,7 +1585,7 @@
    "source": "dom:text"
   },
   {
-   "id": 131,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.62083,
@@ -1719,20 +1598,7 @@
    "source": "dom:text"
   },
   {
-   "id": 132,
-   "type": "text",
-   "bbox": [
-    0.62083,
-    0.65066,
-    0.94214,
-    0.66955
-   ],
-   "interactable": false,
-   "text": "API over HTTP. Select one of our official client libraries to see examples",
-   "source": "dom:text"
-  },
-  {
-   "id": 133,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.62083,
@@ -1745,7 +1611,7 @@
    "source": "dom:text"
   },
   {
-   "id": 134,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.62083,
@@ -1758,7 +1624,7 @@
    "source": "dom:text"
   },
   {
-   "id": 135,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.62361,
@@ -1771,7 +1637,7 @@
    "source": "dom:text"
   },
   {
-   "id": 136,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.62989,
@@ -1784,7 +1650,7 @@
    "source": "dom:text"
   },
   {
-   "id": 137,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.63715,
@@ -1797,7 +1663,7 @@
    "source": "dom:text"
   },
   {
-   "id": 138,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.63715,
@@ -1810,7 +1676,7 @@
    "source": "dom:text"
   },
   {
-   "id": 139,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.64329,
@@ -1823,7 +1689,7 @@
    "source": "dom:text"
   },
   {
-   "id": 140,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.64718,
@@ -1836,7 +1702,7 @@
    "source": "dom:text"
   },
   {
-   "id": 141,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.66987,
@@ -1849,7 +1715,7 @@
    "source": "dom:text"
   },
   {
-   "id": 142,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.66987,
@@ -1862,7 +1728,7 @@
    "source": "dom:text"
   },
   {
-   "id": 143,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.68381,
@@ -1875,7 +1741,7 @@
    "source": "dom:text"
   },
   {
-   "id": 144,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.73368,
@@ -1888,7 +1754,7 @@
    "source": "dom:text"
   },
   {
-   "id": 145,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.74303,
@@ -1901,7 +1767,7 @@
    "source": "dom:text"
   },
   {
-   "id": 146,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.77758,
@@ -1914,7 +1780,7 @@
    "source": "dom:text"
   },
   {
-   "id": 147,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.79357,
@@ -1927,7 +1793,7 @@
    "source": "dom:text"
   },
   {
-   "id": 148,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.79357,
@@ -1940,7 +1806,7 @@
    "source": "dom:text"
   },
   {
-   "id": 149,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.81607,
@@ -1953,33 +1819,7 @@
    "source": "dom:text"
   },
   {
-   "id": 150,
-   "type": "text",
-   "bbox": [
-    0.83411,
-    0.02111,
-    0.85781,
-    0.04
-   ],
-   "interactable": false,
-   "text": "Docs",
-   "source": "dom:text"
-  },
-  {
-   "id": 151,
-   "type": "text",
-   "bbox": [
-    0.86892,
-    0.02111,
-    0.90688,
-    0.04
-   ],
-   "interactable": false,
-   "text": "Support",
-   "source": "dom:text"
-  },
-  {
-   "id": 152,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.86981,
@@ -1992,7 +1832,7 @@
    "source": "dom:text"
   },
   {
-   "id": 153,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.87632,
@@ -2005,7 +1845,7 @@
    "source": "dom:text"
   },
   {
-   "id": 154,
+   "id": 138,
    "type": "text",
    "bbox": [
     0.88483,
@@ -2018,7 +1858,7 @@
    "source": "dom:text"
   },
   {
-   "id": 155,
+   "id": 139,
    "type": "text",
    "bbox": [
     0.88483,
@@ -2031,7 +1871,7 @@
    "source": "dom:text"
   },
   {
-   "id": 156,
+   "id": 140,
    "type": "text",
    "bbox": [
     0.91041,
@@ -2044,20 +1884,7 @@
    "source": "dom:text"
   },
   {
-   "id": 157,
-   "type": "text",
-   "bbox": [
-    0.91799,
-    0.02111,
-    0.96111,
-    0.04
-   ],
-   "interactable": false,
-   "text": "Sign in \u2192",
-   "source": "dom:text"
-  },
-  {
-   "id": 158,
+   "id": 141,
    "type": "link",
    "bbox": [
     0.528125,
@@ -2066,11 +1893,11 @@
     0.25722222222222224
    ],
    "interactable": true,
-   "text": "JSON-",
+   "caption": "JSON-",
    "source": "review"
   },
   {
-   "id": 159,
+   "id": 142,
    "type": "link",
    "bbox": [
     0.23368055555555556,
@@ -2079,11 +1906,11 @@
     0.2816666666666667
    ],
    "interactable": true,
-   "text": "encoded",
+   "caption": "encoded",
    "source": "review"
   },
   {
-   "id": 160,
+   "id": 143,
    "type": "text",
    "bbox": [
     0.6246527777777777,
@@ -2096,7 +1923,7 @@
    "source": "review"
   },
   {
-   "id": 161,
+   "id": 144,
    "type": "text",
    "bbox": [
     0.6243055555555556,
@@ -2109,7 +1936,7 @@
    "source": "review"
   },
   {
-   "id": 162,
+   "id": 145,
    "type": "text",
    "bbox": [
     0.6243055555555556,
@@ -2119,6 +1946,162 @@
    ],
    "interactable": false,
    "text": "3",
+   "source": "review"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.23368055555555556,
+    0.245,
+    0.5461805555555556,
+    0.2594444444444444
+   ],
+   "interactable": false,
+   "text": "oriented URLs, accepts form-encoded request bodies, returns JSON-",
+   "source": "review"
+  },
+  {
+   "id": 147,
+   "type": "text",
+   "bbox": [
+    0.23368055555555556,
+    0.26944444444444443,
+    0.5142361111111111,
+    0.2838888888888889
+   ],
+   "interactable": false,
+   "text": "encoded responses, and uses standard HTTP response codes,",
+   "source": "review"
+  },
+  {
+   "id": 148,
+   "type": "text",
+   "bbox": [
+    0.23368055555555556,
+    0.3338888888888889,
+    0.5670138888888889,
+    0.3488888888888889
+   ],
+   "interactable": false,
+   "text": "You can use the Stripe API in sandboxes without affecting your live data or",
+   "source": "review"
+  },
+  {
+   "id": 149,
+   "type": "text",
+   "bbox": [
+    0.23402777777777778,
+    0.35833333333333334,
+    0.5722222222222222,
+    0.37333333333333335
+   ],
+   "interactable": false,
+   "text": "interacting with banking networks. The API key that you use to authenticate",
+   "source": "review"
+  },
+  {
+   "id": 150,
+   "type": "text",
+   "bbox": [
+    0.23368055555555556,
+    0.43222222222222223,
+    0.26979166666666665,
+    0.4438888888888889
+   ],
+   "interactable": false,
+   "text": "v2 APIs.",
+   "source": "review"
+  },
+  {
+   "id": 151,
+   "type": "text",
+   "bbox": [
+    0.23368055555555556,
+    0.5361111111111111,
+    0.5798611111111112,
+    0.5511111111111111
+   ],
+   "interactable": false,
+   "text": "The Stripe API differs for every account as we release new versions and tailor",
+   "source": "review"
+  },
+  {
+   "id": 152,
+   "type": "text",
+   "bbox": [
+    0.23333333333333334,
+    0.5605555555555556,
+    0.5013888888888889,
+    0.5755555555555556
+   ],
+   "interactable": false,
+   "text": "functionality. Log in to see docs with your test key and data.",
+   "source": "review"
+  },
+  {
+   "id": 153,
+   "type": "text",
+   "bbox": [
+    0.23368055555555556,
+    0.9183333333333333,
+    0.5569444444444445,
+    0.9333333333333333
+   ],
+   "interactable": false,
+   "text": "The Stripe API uses API keys to authenticate requests. You can view and",
+   "source": "review"
+  },
+  {
+   "id": 154,
+   "type": "text",
+   "bbox": [
+    0.6121527777777778,
+    0.245,
+    0.815625,
+    0.26
+   ],
+   "interactable": false,
+   "text": "Check out our development quickstart guide.",
+   "source": "review"
+  },
+  {
+   "id": 155,
+   "type": "text",
+   "bbox": [
+    0.6125,
+    0.32722222222222225,
+    0.9475694444444445,
+    0.3422222222222222
+   ],
+   "interactable": false,
+   "text": "Use Stripe\u2019s no-code options or apps from our partners to get started with",
+   "source": "review"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.6211805555555555,
+    0.655,
+    0.9416666666666667,
+    0.6694444444444444
+   ],
+   "interactable": false,
+   "text": "API over HTTP. Select one of our official client libraries to see examples",
+   "source": "review"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.011111111111111112,
+    0.017777777777777778,
+    0.06319444444444444,
+    0.04
+   ],
+   "interactable": false,
+   "text": "stripe API",
    "source": "review"
   }
  ]

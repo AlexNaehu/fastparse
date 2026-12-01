@@ -12,6 +12,7 @@ import numpy as np
 from PIL import Image
 
 from fastparse.components.base import OCR, Captioner, Detector
+from fastparse.components.omniparser_v2 import YoloDetector
 from fastparse.schema import Element, ParseResult
 from fastparse.timing import StageTimer
 
@@ -77,8 +78,15 @@ class Pipeline:
             with timer.stage("annotate"):
                 annotate_som(image, np.array([e.bbox for e in elements], dtype=np.float32).reshape(-1, 4))
 
+        # Every stage's raw output, for tools/view_parses.py. Built after timing, so it costs no measured time.
+        stages = {"ocr": [{"bbox": [round(float(v), 5) for v in t.bbox], "text": t.text,
+                           "score": round(float(t.score), 4)} for t in texts],
+                  "detector": {"boxes": np.round(dets.boxes.astype(float), 5).tolist(),
+                               "scores": np.round(dets.scores.astype(float), 4).tolist()},
+                  "captioned": [e.id for e in elements if e.source == "detector+caption"],
+                  "merge_iou": self.merge_iou}
         return ParseResult(elements=elements, width=w, height=h, timings_ms=timer.as_dict(),
-                           meta={"pipeline": self.name})
+                           meta={"pipeline": self.name, "stages": stages})
 
     def model_files(self) -> dict[str, list[Path]]:
         return {k: c.model_files() for k, c in self.components().items() if c is not None}
@@ -154,9 +162,44 @@ def _distilled_yolo(device: str = "cpu", **kw) -> Pipeline:
     from fastparse import paths
     from fastparse.components.omniparser_v2 import EasyOCRFullScreen, Florence2Captioner, YoloDetector
 
-    DISTILL_WEIGHTS = paths.WEIGHTS / "distill" / "yolo11s_640" / "best.pt"
-    det = YoloDetector(DISTILL_WEIGHTS, device=device, imgsz=640, name="distilled_yolo11s_640")
+    # Point to the OpenVINO INT8 folder (not a single file inside it)
+    DISTILL_WEIGHTS = paths.WEIGHTS / "distill" / "yolo11s_1280_kd_v1" / "best_int8_openvino_model"
+    det = YoloDetector(DISTILL_WEIGHTS, device=device, imgsz=1280, name="distilled_yolo11s_1280_int8")
     return Pipeline("distilled_yolo", det, EasyOCRFullScreen(device=device),
+                    Florence2Captioner(device=device, resize_crops=False), device=device, merge_iou=0.7, **kw)
+
+
+@register("yolo_prune")
+def _yolo_prune(device: str = "cpu", **kw) -> Pipeline:
+    """YOLO-prune finalist: OmniParser V2's YOLO11-m with 50% of its FLOPs removed by Wanda-sp structured channel
+    pruning, recovered by distilling the unpruned model's outputs, then INT8 (ONNX Runtime static PTQ), at 1280 px.
+    OCR and captioner exactly as ``omniparser_v2``. Code and results: experiments/YOLO-prune/ (PLAN.md §13).
+
+    Fetch the weights first: ``python scripts/fetch_weights.py yolo_prune``. The detector always runs on CPU
+    (ONNX Runtime CPU kernels), whatever ``device`` the rest of the pipeline uses.
+    """
+    from fastparse import paths
+    from fastparse.components.omniparser_v2 import EasyOCRFullScreen, Florence2Captioner, YoloDetector
+
+    w = paths.WEIGHTS / "yolo_prune" / "final" / "wanda_sp_50_ft_int8.onnx"
+    det = YoloDetector(w, device="cpu", imgsz=1280, name="yolo11m_wanda50_int8")
+    return Pipeline("yolo_prune", det, EasyOCRFullScreen(device=device),
+                    Florence2Captioner(device=device, resize_crops=False), device=device, merge_iou=0.7, **kw)
+
+
+@register("omniparser_v2_onnx")
+def _omniparser_v2_onnx(device: str = "cpu", **kw) -> Pipeline:
+    """Reference for ``yolo_prune``: the unpruned YOLO11-m exported to ONNX FP32 and run by ONNX Runtime on CPU.
+    Separates the speed-up from the runtime switch (PyTorch -> ONNX Runtime) from pruning + INT8.
+
+    Fetch the weights first: ``python scripts/fetch_weights.py yolo_prune``.
+    """
+    from fastparse import paths
+    from fastparse.components.omniparser_v2 import EasyOCRFullScreen, Florence2Captioner, YoloDetector
+
+    w = paths.WEIGHTS / "yolo_prune" / "final" / "baseline_fp32.onnx"
+    det = YoloDetector(w, device="cpu", imgsz=1280, name="yolo11m_onnx_fp32")
+    return Pipeline("omniparser_v2_onnx", det, EasyOCRFullScreen(device=device),
                     Florence2Captioner(device=device, resize_crops=False), device=device, merge_iou=0.7, **kw)
 
 

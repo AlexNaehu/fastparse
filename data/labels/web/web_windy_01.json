@@ -13,6 +13,37 @@
    "deleted": 8,
    "retexted": 2,
    "added": 12
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 1,
+   "retexted": 1,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 18,
+   "reboxed": 1,
+   "added": 0
+  },
+  "review9": {
+   "verdict": "fix",
+   "reason": "Map text was unlabeled: every city name and temperature, state/province/lake/gulf names, Vila do Corvo, and the Windy.com wordmark (text half-hidden by the popup, play button or timeline left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 237
   }
  },
  "timings_ms": {},
@@ -27,7 +58,7 @@
     0.87355
    ],
    "interactable": true,
-   "text": "pressure",
+   "caption": "pressure",
    "source": "dom:checkbox"
   },
   {
@@ -40,7 +71,7 @@
     0.87355
    ],
    "interactable": true,
-   "text": "particles animation",
+   "caption": "particles animation",
    "source": "dom:checkbox"
   },
   {
@@ -53,7 +84,7 @@
     0.04074
    ],
    "interactable": true,
-   "text": "Cambridge",
+   "caption": "Cambridge",
    "source": "dom:input"
   },
   {
@@ -77,7 +108,7 @@
     0.03125,
     0.99259
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -233,7 +264,7 @@
     0.99271,
     0.13315
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -245,7 +276,7 @@
     0.99271,
     0.16981
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -257,7 +288,7 @@
     0.99271,
     0.20647
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -269,7 +300,7 @@
     0.99271,
     0.24313
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -281,7 +312,7 @@
     0.99271,
     0.27979
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -293,7 +324,7 @@
     0.99271,
     0.31645
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -305,7 +336,7 @@
     0.99271,
     0.35311
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -317,7 +348,7 @@
     0.99271,
     0.38977
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -329,7 +360,7 @@
     0.99271,
     0.42643
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -341,7 +372,7 @@
     0.99271,
     0.46309
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -353,7 +384,7 @@
     0.99271,
     0.53708
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -365,7 +396,7 @@
     0.96736,
     0.90226
    ],
-   "interactable": false,
+   "interactable": true,
    "caption": "\ue03c",
    "source": "dom:a"
   },
@@ -378,7 +409,7 @@
     0.99583,
     0.90226
    ],
-   "interactable": false,
+   "interactable": true,
    "caption": "\ue03f",
    "source": "dom:a"
   },
@@ -391,7 +422,7 @@
     0.87833,
     0.93223
    ],
-   "interactable": false,
+   "interactable": true,
    "caption": "\ue008",
    "source": "dom:a"
   },
@@ -404,7 +435,7 @@
     0.99219,
     0.92726
    ],
-   "interactable": false,
+   "interactable": true,
    "caption": "\ue02d",
    "source": "dom:span"
   },
@@ -417,7 +448,7 @@
     0.20104,
     0.03981
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
@@ -553,20 +584,20 @@
     0.20833,
     0.15741
    ],
-   "interactable": false,
+   "interactable": true,
    "source": "dom:div"
   },
   {
    "id": 44,
    "type": "text",
    "bbox": [
-    0.00894,
-    0.0419,
-    0.0474,
-    0.11597
+    0.008854166666666666,
+    0.041666666666666664,
+    0.05364583333333333,
+    0.11574074074074074
    ],
    "interactable": false,
-   "text": "47",
+   "text": "47\u00b0",
    "source": "dom:text"
   },
   {
@@ -586,19 +617,6 @@
    "id": 46,
    "type": "text",
    "bbox": [
-    0.0474,
-    0.05363,
-    0.05355,
-    0.08696
-   ],
-   "interactable": false,
-   "text": "\u00b0",
-   "source": "dom:text"
-  },
-  {
-   "id": 47,
-   "type": "text",
-   "bbox": [
     0.05987,
     0.98148,
     0.09559,
@@ -609,7 +627,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.0599,
@@ -622,7 +640,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.0599,
@@ -635,7 +653,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.06204,
@@ -648,7 +666,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.07013,
@@ -661,7 +679,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.09794,
@@ -674,7 +692,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.10235,
@@ -687,7 +705,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.10549,
@@ -700,7 +718,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.13506,
@@ -713,7 +731,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.13966,
@@ -726,7 +744,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.14157,
@@ -739,7 +757,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.17165,
@@ -752,7 +770,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.17953,
@@ -765,7 +783,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.20858,
@@ -778,7 +796,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.26366,
@@ -791,7 +809,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.31357,
@@ -804,7 +822,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.3613,
@@ -817,7 +835,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.40533,
@@ -830,7 +848,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.4465,
@@ -843,7 +861,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.48784,
@@ -856,7 +874,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.52948,
@@ -869,7 +887,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.57249,
@@ -882,7 +900,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.61347,
@@ -895,7 +913,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.65516,
@@ -908,7 +926,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.69976,
@@ -921,7 +939,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.74041,
@@ -934,7 +952,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.78174,
@@ -947,7 +965,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.83381,
@@ -960,7 +978,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.83675,
@@ -973,7 +991,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.8422,
@@ -986,7 +1004,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.85814,
@@ -999,7 +1017,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.85845,
@@ -1012,7 +1030,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.87931,
@@ -1025,7 +1043,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.87987,
@@ -1038,7 +1056,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.88423,
@@ -1051,7 +1069,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.89315,
@@ -1064,7 +1082,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.89341,
@@ -1077,7 +1095,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.89867,
@@ -1090,7 +1108,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.90189,
@@ -1103,7 +1121,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.9137,
@@ -1116,7 +1134,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.9137,
@@ -1129,7 +1147,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.91669,
@@ -1142,7 +1160,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.91906,
@@ -1155,7 +1173,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.92008,
@@ -1168,7 +1186,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.92013,
@@ -1181,7 +1199,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.92377,
@@ -1194,7 +1212,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.92681,
@@ -1207,7 +1225,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.92903,
@@ -1220,7 +1238,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.93673,
@@ -1233,7 +1251,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.93982,
@@ -1246,7 +1264,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.94149,
@@ -1259,7 +1277,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.94349,
@@ -1272,7 +1290,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.94508,
@@ -1285,7 +1303,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.94594,
@@ -1298,7 +1316,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.94865,
@@ -1311,7 +1329,7 @@
    "source": "dom:text"
   },
   {
-   "id": 102,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.95014,
@@ -1324,7 +1342,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.95493,
@@ -1337,7 +1355,7 @@
    "source": "dom:text"
   },
   {
-   "id": 104,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.9606,
@@ -1350,7 +1368,7 @@
    "source": "dom:text"
   },
   {
-   "id": 105,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.96188,
@@ -1363,7 +1381,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.96823,
@@ -1376,7 +1394,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.98145,
@@ -1389,7 +1407,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
+   "id": 107,
    "type": "button",
    "bbox": [
     0.8869791666666667,
@@ -1398,11 +1416,11 @@
     0.03518518518518519
    ],
    "interactable": true,
-   "text": "Go Premium",
+   "caption": "Go Premium",
    "source": "review"
   },
   {
-   "id": 109,
+   "id": 108,
    "type": "button",
    "bbox": [
     0.9526041666666667,
@@ -1411,11 +1429,11 @@
     0.03518518518518519
    ],
    "interactable": true,
-   "text": "Login",
+   "caption": "Login",
    "source": "review"
   },
   {
-   "id": 110,
+   "id": 109,
    "type": "icon",
    "bbox": [
     0.9729166666666667,
@@ -1428,7 +1446,7 @@
    "source": "review"
   },
   {
-   "id": 111,
+   "id": 110,
    "type": "icon",
    "bbox": [
     0.8369791666666667,
@@ -1441,7 +1459,7 @@
    "source": "review"
   },
   {
-   "id": 112,
+   "id": 111,
    "type": "icon",
    "bbox": [
     0.865625,
@@ -1454,7 +1472,7 @@
    "source": "review"
   },
   {
-   "id": 113,
+   "id": 112,
    "type": "icon",
    "bbox": [
     0.9244791666666666,
@@ -1467,7 +1485,7 @@
    "source": "review"
   },
   {
-   "id": 114,
+   "id": 113,
    "type": "icon",
    "bbox": [
     0.8354166666666667,
@@ -1480,7 +1498,7 @@
    "source": "review"
   },
   {
-   "id": 115,
+   "id": 114,
    "type": "icon",
    "bbox": [
     0.89375,
@@ -1493,7 +1511,7 @@
    "source": "review"
   },
   {
-   "id": 116,
+   "id": 115,
    "type": "icon",
    "bbox": [
     0.921875,
@@ -1506,7 +1524,7 @@
    "source": "review"
   },
   {
-   "id": 117,
+   "id": 116,
    "type": "icon",
    "bbox": [
     0.9442708333333333,
@@ -1519,7 +1537,7 @@
    "source": "review"
   },
   {
-   "id": 118,
+   "id": 117,
    "type": "icon",
    "bbox": [
     0.014583333333333334,
@@ -1532,7 +1550,7 @@
    "source": "review"
   },
   {
-   "id": 119,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.027604166666666666,
@@ -1542,6 +1560,3087 @@
    ],
    "interactable": false,
    "text": "Cambridge",
+   "source": "review"
+  },
+  {
+   "id": 119,
+   "type": "text",
+   "bbox": [
+    0.28958333333333336,
+    0.053703703703703705,
+    0.31875,
+    0.06018518518518518
+   ],
+   "interactable": false,
+   "text": "Fort Severn",
+   "source": "review"
+  },
+  {
+   "id": 120,
+   "type": "text",
+   "bbox": [
+    0.2359375,
+    0.058333333333333334,
+    0.26666666666666666,
+    0.06481481481481481
+   ],
+   "interactable": false,
+   "text": "Shamattawa",
+   "source": "review"
+  },
+  {
+   "id": 121,
+   "type": "text",
+   "bbox": [
+    0.24739583333333334,
+    0.07037037037037037,
+    0.2552083333333333,
+    0.07685185185185185
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 122,
+   "type": "text",
+   "bbox": [
+    0.3,
+    0.06574074074074074,
+    0.30833333333333335,
+    0.07222222222222222
+   ],
+   "interactable": false,
+   "text": "32\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 123,
+   "type": "text",
+   "bbox": [
+    0.6046875,
+    0.05648148148148148,
+    0.6322916666666667,
+    0.06296296296296296
+   ],
+   "interactable": false,
+   "text": "Natuashish",
+   "source": "review"
+  },
+  {
+   "id": 124,
+   "type": "text",
+   "bbox": [
+    0.528125,
+    0.09537037037037037,
+    0.575,
+    0.10185185185185185
+   ],
+   "interactable": false,
+   "text": "Kawawachikamach",
+   "source": "review"
+  },
+  {
+   "id": 125,
+   "type": "text",
+   "bbox": [
+    0.20989583333333334,
+    0.13240740740740742,
+    0.24010416666666667,
+    0.1388888888888889
+   ],
+   "interactable": false,
+   "text": "heresa Point",
+   "source": "review"
+  },
+  {
+   "id": 126,
+   "type": "text",
+   "bbox": [
+    0.3963541666666667,
+    0.13425925925925927,
+    0.41875,
+    0.14074074074074075
+   ],
+   "interactable": false,
+   "text": "Chisasibi",
+   "source": "review"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.21458333333333332,
+    0.14444444444444443,
+    0.22291666666666668,
+    0.15092592592592594
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.4036458333333333,
+    0.14629629629629629,
+    0.4119791666666667,
+    0.1527777777777778
+   ],
+   "interactable": false,
+   "text": "34\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.5328125,
+    0.1638888888888889,
+    0.5666666666666667,
+    0.17222222222222222
+   ],
+   "interactable": false,
+   "text": "Labrador City",
+   "source": "review"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.06458333333333334,
+    0.19166666666666668,
+    0.09270833333333334,
+    0.19907407407407407
+   ],
+   "interactable": false,
+   "text": "Saskatoon",
+   "source": "review"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.28125,
+    0.1712962962962963,
+    0.30572916666666666,
+    0.17777777777777778
+   ],
+   "interactable": false,
+   "text": "Nibinamik",
+   "source": "review"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.28958333333333336,
+    0.18333333333333332,
+    0.29791666666666666,
+    0.18981481481481483
+   ],
+   "interactable": false,
+   "text": "32\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.3421875,
+    0.18703703703703703,
+    0.4078125,
+    0.1935185185185185
+   ],
+   "interactable": false,
+   "text": "Kashechewan First Nation",
+   "source": "review"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.5473958333333333,
+    0.17592592592592593,
+    0.5520833333333334,
+    0.1824074074074074
+   ],
+   "interactable": false,
+   "text": "3\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 135,
+   "type": "text",
+   "bbox": [
+    0.07395833333333333,
+    0.20555555555555555,
+    0.08333333333333333,
+    0.21296296296296297
+   ],
+   "interactable": false,
+   "text": "25\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 136,
+   "type": "text",
+   "bbox": [
+    0.37083333333333335,
+    0.19907407407407407,
+    0.37916666666666665,
+    0.20555555555555555
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 137,
+   "type": "text",
+   "bbox": [
+    0.6692708333333334,
+    0.21851851851851853,
+    0.6984375,
+    0.22685185185185186
+   ],
+   "interactable": false,
+   "text": "St. Anthony",
+   "source": "review"
+  },
+  {
+   "id": 138,
+   "type": "text",
+   "bbox": [
+    0.09375,
+    0.24814814814814815,
+    0.11197916666666667,
+    0.2564814814814815
+   ],
+   "interactable": false,
+   "text": "Regina",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.6796875,
+    0.23055555555555557,
+    0.6880208333333333,
+    0.23703703703703705
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.0005208333333333333,
+    0.27314814814814814,
+    0.0203125,
+    0.2824074074074074
+   ],
+   "interactable": false,
+   "text": "nbridge",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.0984375,
+    0.262037037037037,
+    0.10729166666666666,
+    0.26944444444444443
+   ],
+   "interactable": false,
+   "text": "28\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.146875,
+    0.2675925925925926,
+    0.16927083333333334,
+    0.275
+   ],
+   "interactable": false,
+   "text": "Brandon",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.17864583333333334,
+    0.26666666666666666,
+    0.20416666666666666,
+    0.275
+   ],
+   "interactable": false,
+   "text": "Winnipeg",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "text",
+   "bbox": [
+    0.21354166666666666,
+    0.27037037037037037,
+    0.23229166666666667,
+    0.2777777777777778
+   ],
+   "interactable": false,
+   "text": "Kenora",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.54375,
+    0.2564814814814815,
+    0.5682291666666667,
+    0.2657407407407407
+   ],
+   "interactable": false,
+   "text": "Sept-\u00celes",
+   "source": "review"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.5515625,
+    0.27037037037037037,
+    0.5604166666666667,
+    0.2777777777777778
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 147,
+   "type": "text",
+   "bbox": [
+    0.0010416666666666667,
+    0.28703703703703703,
+    0.009895833333333333,
+    0.29444444444444445
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 148,
+   "type": "text",
+   "bbox": [
+    0.15364583333333334,
+    0.2814814814814815,
+    0.1625,
+    0.28888888888888886
+   ],
+   "interactable": false,
+   "text": "32\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 149,
+   "type": "text",
+   "bbox": [
+    0.18697916666666667,
+    0.28055555555555556,
+    0.19583333333333333,
+    0.287962962962963
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 150,
+   "type": "text",
+   "bbox": [
+    0.21822916666666667,
+    0.28425925925925927,
+    0.22760416666666666,
+    0.2916666666666667
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 151,
+   "type": "text",
+   "bbox": [
+    0.6395833333333333,
+    0.2972222222222222,
+    0.6723958333333333,
+    0.3037037037037037
+   ],
+   "interactable": false,
+   "text": "Corner Brook",
+   "source": "review"
+  },
+  {
+   "id": 152,
+   "type": "text",
+   "bbox": [
+    0.035416666666666666,
+    0.30925925925925923,
+    0.050520833333333334,
+    0.31666666666666665
+   ],
+   "interactable": false,
+   "text": "Havre",
+   "source": "review"
+  },
+  {
+   "id": 153,
+   "type": "text",
+   "bbox": [
+    0.03854166666666667,
+    0.32314814814814813,
+    0.04739583333333333,
+    0.33055555555555555
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 154,
+   "type": "text",
+   "bbox": [
+    0.103125,
+    0.32222222222222224,
+    0.12604166666666666,
+    0.3296296296296296
+   ],
+   "interactable": false,
+   "text": "Williston",
+   "source": "review"
+  },
+  {
+   "id": 155,
+   "type": "text",
+   "bbox": [
+    0.2677083333333333,
+    0.3148148148148148,
+    0.3020833333333333,
+    0.32407407407407407
+   ],
+   "interactable": false,
+   "text": "Thunder Bay",
+   "source": "review"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.28020833333333334,
+    0.3287037037037037,
+    0.28958333333333336,
+    0.33611111111111114
+   ],
+   "interactable": false,
+   "text": "35\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.3307291666666667,
+    0.3277777777777778,
+    0.34479166666666666,
+    0.33425925925925926
+   ],
+   "interactable": false,
+   "text": "Wawa",
+   "source": "review"
+  },
+  {
+   "id": 158,
+   "type": "text",
+   "bbox": [
+    0.3848958333333333,
+    0.3194444444444444,
+    0.4276041666666667,
+    0.3287037037037037
+   ],
+   "interactable": false,
+   "text": "Rouyn-Noranda",
+   "source": "review"
+  },
+  {
+   "id": 159,
+   "type": "text",
+   "bbox": [
+    0.4869791666666667,
+    0.31574074074074077,
+    0.5135416666666667,
+    0.32407407407407407
+   ],
+   "interactable": false,
+   "text": "Saguenay",
+   "source": "review"
+  },
+  {
+   "id": 160,
+   "type": "text",
+   "bbox": [
+    0.49583333333333335,
+    0.3287037037037037,
+    0.5052083333333334,
+    0.33611111111111114
+   ],
+   "interactable": false,
+   "text": "34\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 161,
+   "type": "text",
+   "bbox": [
+    0.6520833333333333,
+    0.30925925925925923,
+    0.6598958333333333,
+    0.31574074074074077
+   ],
+   "interactable": false,
+   "text": "32\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 162,
+   "type": "text",
+   "bbox": [
+    0.10989583333333333,
+    0.33611111111111114,
+    0.11927083333333334,
+    0.3435185185185185
+   ],
+   "interactable": false,
+   "text": "35\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 163,
+   "type": "text",
+   "bbox": [
+    0.23072916666666668,
+    0.3453703703703704,
+    0.2515625,
+    0.35462962962962963
+   ],
+   "interactable": false,
+   "text": "Hibbing",
+   "source": "review"
+  },
+  {
+   "id": 164,
+   "type": "text",
+   "bbox": [
+    0.23697916666666666,
+    0.3592592592592593,
+    0.24583333333333332,
+    0.36666666666666664
+   ],
+   "interactable": false,
+   "text": "32\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 165,
+   "type": "text",
+   "bbox": [
+    0.3338541666666667,
+    0.3398148148148148,
+    0.3421875,
+    0.34629629629629627
+   ],
+   "interactable": false,
+   "text": "37\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 166,
+   "type": "text",
+   "bbox": [
+    0.4015625,
+    0.3333333333333333,
+    0.4109375,
+    0.34074074074074073
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 167,
+   "type": "text",
+   "bbox": [
+    0.7046875,
+    0.34074074074074073,
+    0.7317708333333334,
+    0.34814814814814815
+   ],
+   "interactable": false,
+   "text": "St. John's",
+   "source": "review"
+  },
+  {
+   "id": 168,
+   "type": "text",
+   "bbox": [
+    0.7135416666666666,
+    0.35462962962962963,
+    0.7229166666666667,
+    0.36203703703703705
+   ],
+   "interactable": false,
+   "text": "43\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 169,
+   "type": "text",
+   "bbox": [
+    0.005729166666666666,
+    0.3712962962962963,
+    0.023958333333333335,
+    0.3787037037037037
+   ],
+   "interactable": false,
+   "text": "Helena",
+   "source": "review"
+  },
+  {
+   "id": 170,
+   "type": "text",
+   "bbox": [
+    0.010416666666666666,
+    0.3851851851851852,
+    0.019270833333333334,
+    0.3925925925925926
+   ],
+   "interactable": false,
+   "text": "26\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 171,
+   "type": "text",
+   "bbox": [
+    0.1359375,
+    0.3638888888888889,
+    0.16041666666666668,
+    0.3712962962962963
+   ],
+   "interactable": false,
+   "text": "Bismarck",
+   "source": "review"
+  },
+  {
+   "id": 172,
+   "type": "text",
+   "bbox": [
+    0.14375,
+    0.37777777777777777,
+    0.15260416666666668,
+    0.3851851851851852
+   ],
+   "interactable": false,
+   "text": "35\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 173,
+   "type": "text",
+   "bbox": [
+    0.18802083333333333,
+    0.36203703703703705,
+    0.203125,
+    0.3712962962962963
+   ],
+   "interactable": false,
+   "text": "Fargo",
+   "source": "review"
+  },
+  {
+   "id": 174,
+   "type": "text",
+   "bbox": [
+    0.19114583333333332,
+    0.37592592592592594,
+    0.2,
+    0.38333333333333336
+   ],
+   "interactable": false,
+   "text": "35\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 175,
+   "type": "text",
+   "bbox": [
+    0.29322916666666665,
+    0.37222222222222223,
+    0.32083333333333336,
+    0.3814814814814815
+   ],
+   "interactable": false,
+   "text": "Marquette",
+   "source": "review"
+  },
+  {
+   "id": 176,
+   "type": "text",
+   "bbox": [
+    0.3026041666666667,
+    0.3861111111111111,
+    0.31145833333333334,
+    0.39351851851851855
+   ],
+   "interactable": false,
+   "text": "37\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 177,
+   "type": "text",
+   "bbox": [
+    0.37135416666666665,
+    0.37407407407407406,
+    0.39427083333333335,
+    0.38333333333333336
+   ],
+   "interactable": false,
+   "text": "Sudbury",
+   "source": "review"
+  },
+  {
+   "id": 178,
+   "type": "text",
+   "bbox": [
+    0.378125,
+    0.38796296296296295,
+    0.3875,
+    0.39537037037037037
+   ],
+   "interactable": false,
+   "text": "34\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 179,
+   "type": "text",
+   "bbox": [
+    0.48854166666666665,
+    0.3638888888888889,
+    0.5088541666666667,
+    0.37222222222222223
+   ],
+   "interactable": false,
+   "text": "Quebec",
+   "source": "review"
+  },
+  {
+   "id": 180,
+   "type": "text",
+   "bbox": [
+    0.4942708333333333,
+    0.37777777777777777,
+    0.503125,
+    0.3851851851851852
+   ],
+   "interactable": false,
+   "text": "34\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 181,
+   "type": "text",
+   "bbox": [
+    0.575,
+    0.3814814814814815,
+    0.6140625,
+    0.3888888888888889
+   ],
+   "interactable": false,
+   "text": "Charlottetown",
+   "source": "review"
+  },
+  {
+   "id": 182,
+   "type": "text",
+   "bbox": [
+    0.04739583333333333,
+    0.39537037037037037,
+    0.06666666666666667,
+    0.40370370370370373
+   ],
+   "interactable": false,
+   "text": "Billings",
+   "source": "review"
+  },
+  {
+   "id": 183,
+   "type": "text",
+   "bbox": [
+    0.05260416666666667,
+    0.40925925925925927,
+    0.06145833333333333,
+    0.4166666666666667
+   ],
+   "interactable": false,
+   "text": "32\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 184,
+   "type": "text",
+   "bbox": [
+    0.4359375,
+    0.4064814814814815,
+    0.4552083333333333,
+    0.41388888888888886
+   ],
+   "interactable": false,
+   "text": "Ottawa",
+   "source": "review"
+  },
+  {
+   "id": 185,
+   "type": "text",
+   "bbox": [
+    0.5375,
+    0.38981481481481484,
+    0.5682291666666667,
+    0.3972222222222222
+   ],
+   "interactable": false,
+   "text": "Fredericton",
+   "source": "review"
+  },
+  {
+   "id": 186,
+   "type": "text",
+   "bbox": [
+    0.5484375,
+    0.40370370370370373,
+    0.5572916666666666,
+    0.4111111111111111
+   ],
+   "interactable": false,
+   "text": "34\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 187,
+   "type": "text",
+   "bbox": [
+    0.5901041666666667,
+    0.39537037037037037,
+    0.5989583333333334,
+    0.4027777777777778
+   ],
+   "interactable": false,
+   "text": "39\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 188,
+   "type": "text",
+   "bbox": [
+    0.14583333333333334,
+    0.43796296296296294,
+    0.16145833333333334,
+    0.44537037037037036
+   ],
+   "interactable": false,
+   "text": "Pierre",
+   "source": "review"
+  },
+  {
+   "id": 189,
+   "type": "text",
+   "bbox": [
+    0.22604166666666667,
+    0.4203703703703704,
+    0.2526041666666667,
+    0.42777777777777776
+   ],
+   "interactable": false,
+   "text": "Saint Paul",
+   "source": "review"
+  },
+  {
+   "id": 190,
+   "type": "text",
+   "bbox": [
+    0.23489583333333333,
+    0.43425925925925923,
+    0.24375,
+    0.44166666666666665
+   ],
+   "interactable": false,
+   "text": "37\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 191,
+   "type": "text",
+   "bbox": [
+    0.44114583333333335,
+    0.4203703703703704,
+    0.45,
+    0.42777777777777776
+   ],
+   "interactable": false,
+   "text": "35\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 192,
+   "type": "text",
+   "bbox": [
+    0.46822916666666664,
+    0.44074074074074077,
+    0.4973958333333333,
+    0.45
+   ],
+   "interactable": false,
+   "text": "Montpelier",
+   "source": "review"
+  },
+  {
+   "id": 193,
+   "type": "text",
+   "bbox": [
+    0.5046875,
+    0.4398148148148148,
+    0.5265625,
+    0.44907407407407407
+   ],
+   "interactable": false,
+   "text": "Augusta",
+   "source": "review"
+  },
+  {
+   "id": 194,
+   "type": "text",
+   "bbox": [
+    0.5802083333333333,
+    0.42962962962962964,
+    0.5984375,
+    0.43703703703703706
+   ],
+   "interactable": false,
+   "text": "Halifax",
+   "source": "review"
+  },
+  {
+   "id": 195,
+   "type": "text",
+   "bbox": [
+    0.584375,
+    0.44351851851851853,
+    0.59375,
+    0.45092592592592595
+   ],
+   "interactable": false,
+   "text": "43\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 196,
+   "type": "text",
+   "bbox": [
+    0.10572916666666667,
+    0.4462962962962963,
+    0.13333333333333333,
+    0.45555555555555555
+   ],
+   "interactable": false,
+   "text": "Rapid City",
+   "source": "review"
+  },
+  {
+   "id": 197,
+   "type": "text",
+   "bbox": [
+    0.11458333333333333,
+    0.4601851851851852,
+    0.12395833333333334,
+    0.4675925925925926
+   ],
+   "interactable": false,
+   "text": "35\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 198,
+   "type": "text",
+   "bbox": [
+    0.14895833333333333,
+    0.45185185185185184,
+    0.15729166666666666,
+    0.45925925925925926
+   ],
+   "interactable": false,
+   "text": "41\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 199,
+   "type": "text",
+   "bbox": [
+    0.39166666666666666,
+    0.4583333333333333,
+    0.4119791666666667,
+    0.46574074074074073
+   ],
+   "interactable": false,
+   "text": "Toronto",
+   "source": "review"
+  },
+  {
+   "id": 200,
+   "type": "text",
+   "bbox": [
+    0.478125,
+    0.4546296296296296,
+    0.4869791666666667,
+    0.462037037037037
+   ],
+   "interactable": false,
+   "text": "34\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 201,
+   "type": "text",
+   "bbox": [
+    0.5114583333333333,
+    0.4537037037037037,
+    0.5197916666666667,
+    0.46111111111111114
+   ],
+   "interactable": false,
+   "text": "41\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 202,
+   "type": "text",
+   "bbox": [
+    0.021354166666666667,
+    0.4861111111111111,
+    0.034375,
+    0.4925925925925926
+   ],
+   "interactable": false,
+   "text": "Afton",
+   "source": "review"
+  },
+  {
+   "id": 203,
+   "type": "text",
+   "bbox": [
+    0.024479166666666666,
+    0.4981481481481482,
+    0.03177083333333333,
+    0.5046296296296297
+   ],
+   "interactable": false,
+   "text": "16\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 204,
+   "type": "text",
+   "bbox": [
+    0.27239583333333334,
+    0.4759259259259259,
+    0.2947916666666667,
+    0.48333333333333334
+   ],
+   "interactable": false,
+   "text": "Madison",
+   "source": "review"
+  },
+  {
+   "id": 205,
+   "type": "text",
+   "bbox": [
+    0.2786458333333333,
+    0.4898148148148148,
+    0.28802083333333334,
+    0.49722222222222223
+   ],
+   "interactable": false,
+   "text": "39\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 206,
+   "type": "text",
+   "bbox": [
+    0.3302083333333333,
+    0.48518518518518516,
+    0.35104166666666664,
+    0.49444444444444446
+   ],
+   "interactable": false,
+   "text": "Lansing",
+   "source": "review"
+  },
+  {
+   "id": 207,
+   "type": "text",
+   "bbox": [
+    0.3359375,
+    0.49907407407407406,
+    0.3453125,
+    0.5064814814814815
+   ],
+   "interactable": false,
+   "text": "39\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 208,
+   "type": "text",
+   "bbox": [
+    0.39739583333333334,
+    0.4722222222222222,
+    0.40677083333333336,
+    0.47962962962962963
+   ],
+   "interactable": false,
+   "text": "43\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 209,
+   "type": "text",
+   "bbox": [
+    0.459375,
+    0.487962962962963,
+    0.47760416666666666,
+    0.49722222222222223
+   ],
+   "interactable": false,
+   "text": "Albany",
+   "source": "review"
+  },
+  {
+   "id": 210,
+   "type": "text",
+   "bbox": [
+    0.49114583333333334,
+    0.4962962962962963,
+    0.5098958333333333,
+    0.5037037037037037
+   ],
+   "interactable": false,
+   "text": "Boston",
+   "source": "review"
+  },
+  {
+   "id": 211,
+   "type": "text",
+   "bbox": [
+    0.21770833333333334,
+    0.5175925925925926,
+    0.24895833333333334,
+    0.525
+   ],
+   "interactable": false,
+   "text": "Des Moines",
+   "source": "review"
+  },
+  {
+   "id": 212,
+   "type": "text",
+   "bbox": [
+    0.4640625,
+    0.5018518518518519,
+    0.4734375,
+    0.5092592592592593
+   ],
+   "interactable": false,
+   "text": "44\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 213,
+   "type": "text",
+   "bbox": [
+    0.49583333333333335,
+    0.5101851851851852,
+    0.5052083333333334,
+    0.5175925925925926
+   ],
+   "interactable": false,
+   "text": "46\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 214,
+   "type": "text",
+   "bbox": [
+    0.0,
+    0.5407407407407407,
+    0.035416666666666666,
+    0.55
+   ],
+   "interactable": false,
+   "text": "Salt Lake City",
+   "source": "review"
+  },
+  {
+   "id": 215,
+   "type": "text",
+   "bbox": [
+    0.011979166666666667,
+    0.5546296296296296,
+    0.021354166666666667,
+    0.562037037037037
+   ],
+   "interactable": false,
+   "text": "30\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 216,
+   "type": "text",
+   "bbox": [
+    0.08697916666666666,
+    0.5305555555555556,
+    0.1140625,
+    0.5398148148148149
+   ],
+   "interactable": false,
+   "text": "Cheyenne",
+   "source": "review"
+  },
+  {
+   "id": 217,
+   "type": "text",
+   "bbox": [
+    0.09583333333333334,
+    0.5444444444444444,
+    0.10520833333333333,
+    0.5518518518518518
+   ],
+   "interactable": false,
+   "text": "26\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 218,
+   "type": "text",
+   "bbox": [
+    0.18697916666666667,
+    0.5398148148148149,
+    0.20625,
+    0.5472222222222223
+   ],
+   "interactable": false,
+   "text": "Lincoln",
+   "source": "review"
+  },
+  {
+   "id": 219,
+   "type": "text",
+   "bbox": [
+    0.1921875,
+    0.5537037037037037,
+    0.20052083333333334,
+    0.5611111111111111
+   ],
+   "interactable": false,
+   "text": "41\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 220,
+   "type": "text",
+   "bbox": [
+    0.22864583333333333,
+    0.5314814814814814,
+    0.2375,
+    0.5388888888888889
+   ],
+   "interactable": false,
+   "text": "43\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 221,
+   "type": "text",
+   "bbox": [
+    0.4171875,
+    0.5546296296296296,
+    0.44583333333333336,
+    0.5638888888888889
+   ],
+   "interactable": false,
+   "text": "Harrisburg",
+   "source": "review"
+  },
+  {
+   "id": 222,
+   "type": "text",
+   "bbox": [
+    0.453125,
+    0.5425925925925926,
+    0.478125,
+    0.55
+   ],
+   "interactable": false,
+   "text": "New York",
+   "source": "review"
+  },
+  {
+   "id": 223,
+   "type": "text",
+   "bbox": [
+    0.0890625,
+    0.5694444444444444,
+    0.1078125,
+    0.5768518518518518
+   ],
+   "interactable": false,
+   "text": "Denver",
+   "source": "review"
+  },
+  {
+   "id": 224,
+   "type": "text",
+   "bbox": [
+    0.265625,
+    0.5675925925925925,
+    0.2947916666666667,
+    0.5768518518518518
+   ],
+   "interactable": false,
+   "text": "Springfield",
+   "source": "review"
+  },
+  {
+   "id": 225,
+   "type": "text",
+   "bbox": [
+    0.2755208333333333,
+    0.5814814814814815,
+    0.28489583333333335,
+    0.5888888888888889
+   ],
+   "interactable": false,
+   "text": "44\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 226,
+   "type": "text",
+   "bbox": [
+    0.30520833333333336,
+    0.5685185185185185,
+    0.3380208333333333,
+    0.5777777777777777
+   ],
+   "interactable": false,
+   "text": "Indianapolis",
+   "source": "review"
+  },
+  {
+   "id": 227,
+   "type": "text",
+   "bbox": [
+    0.3171875,
+    0.5824074074074074,
+    0.3255208333333333,
+    0.5898148148148148
+   ],
+   "interactable": false,
+   "text": "41\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 228,
+   "type": "text",
+   "bbox": [
+    0.3453125,
+    0.562962962962963,
+    0.3723958333333333,
+    0.5703703703703704
+   ],
+   "interactable": false,
+   "text": "Columbus",
+   "source": "review"
+  },
+  {
+   "id": 229,
+   "type": "text",
+   "bbox": [
+    0.3546875,
+    0.5768518518518518,
+    0.36302083333333335,
+    0.5842592592592593
+   ],
+   "interactable": false,
+   "text": "41\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 230,
+   "type": "text",
+   "bbox": [
+    0.4270833333333333,
+    0.5685185185185185,
+    0.4354166666666667,
+    0.575925925925926
+   ],
+   "interactable": false,
+   "text": "41\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 231,
+   "type": "text",
+   "bbox": [
+    0.4609375,
+    0.5564814814814815,
+    0.4703125,
+    0.5638888888888889
+   ],
+   "interactable": false,
+   "text": "44\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 232,
+   "type": "text",
+   "bbox": [
+    0.09427083333333333,
+    0.5833333333333334,
+    0.103125,
+    0.5907407407407408
+   ],
+   "interactable": false,
+   "text": "37\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 233,
+   "type": "text",
+   "bbox": [
+    0.1984375,
+    0.587037037037037,
+    0.21822916666666667,
+    0.5972222222222222
+   ],
+   "interactable": false,
+   "text": "Topeka",
+   "source": "review"
+  },
+  {
+   "id": 234,
+   "type": "text",
+   "bbox": [
+    0.20416666666666666,
+    0.6018518518518519,
+    0.21354166666666666,
+    0.6092592592592593
+   ],
+   "interactable": false,
+   "text": "44\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 235,
+   "type": "text",
+   "bbox": [
+    0.23072916666666668,
+    0.600925925925926,
+    0.26927083333333335,
+    0.6101851851851852
+   ],
+   "interactable": false,
+   "text": "Jefferson City",
+   "source": "review"
+  },
+  {
+   "id": 236,
+   "type": "text",
+   "bbox": [
+    0.36041666666666666,
+    0.6064814814814815,
+    0.39010416666666664,
+    0.6138888888888889
+   ],
+   "interactable": false,
+   "text": "Charleston",
+   "source": "review"
+  },
+  {
+   "id": 237,
+   "type": "text",
+   "bbox": [
+    0.41354166666666664,
+    0.5925925925925926,
+    0.44583333333333336,
+    0.6018518518518519
+   ],
+   "interactable": false,
+   "text": "Washington",
+   "source": "review"
+  },
+  {
+   "id": 238,
+   "type": "text",
+   "bbox": [
+    0.425,
+    0.6064814814814815,
+    0.434375,
+    0.6138888888888889
+   ],
+   "interactable": false,
+   "text": "44\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 239,
+   "type": "text",
+   "bbox": [
+    0.11822916666666666,
+    0.6138888888888889,
+    0.13489583333333333,
+    0.6212962962962963
+   ],
+   "interactable": false,
+   "text": "Lamar",
+   "source": "review"
+  },
+  {
+   "id": 240,
+   "type": "text",
+   "bbox": [
+    0.121875,
+    0.6277777777777778,
+    0.13125,
+    0.6351851851851852
+   ],
+   "interactable": false,
+   "text": "39\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 241,
+   "type": "text",
+   "bbox": [
+    0.24583333333333332,
+    0.6148148148148148,
+    0.2552083333333333,
+    0.6222222222222222
+   ],
+   "interactable": false,
+   "text": "46\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 242,
+   "type": "text",
+   "bbox": [
+    0.32447916666666665,
+    0.6111111111111112,
+    0.3494791666666667,
+    0.6185185185185185
+   ],
+   "interactable": false,
+   "text": "Frankfort",
+   "source": "review"
+  },
+  {
+   "id": 243,
+   "type": "text",
+   "bbox": [
+    0.33229166666666665,
+    0.625,
+    0.3416666666666667,
+    0.6324074074074074
+   ],
+   "interactable": false,
+   "text": "44\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 244,
+   "type": "text",
+   "bbox": [
+    0.37083333333333335,
+    0.6203703703703703,
+    0.37916666666666665,
+    0.6277777777777778
+   ],
+   "interactable": false,
+   "text": "41\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 245,
+   "type": "text",
+   "bbox": [
+    0.4114583333333333,
+    0.6287037037037037,
+    0.43854166666666666,
+    0.6361111111111111
+   ],
+   "interactable": false,
+   "text": "Richmond",
+   "source": "review"
+  },
+  {
+   "id": 246,
+   "type": "text",
+   "bbox": [
+    0.0,
+    0.6416666666666667,
+    0.0109375,
+    0.649074074074074
+   ],
+   "interactable": false,
+   "text": "orge",
+   "source": "review"
+  },
+  {
+   "id": 247,
+   "type": "text",
+   "bbox": [
+    0.3020833333333333,
+    0.6648148148148149,
+    0.3265625,
+    0.6722222222222223
+   ],
+   "interactable": false,
+   "text": "Nashville",
+   "source": "review"
+  },
+  {
+   "id": 248,
+   "type": "text",
+   "bbox": [
+    0.4203125,
+    0.6425925925925926,
+    0.4296875,
+    0.65
+   ],
+   "interactable": false,
+   "text": "48\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 249,
+   "type": "text",
+   "bbox": [
+    0.0453125,
+    0.6814814814814815,
+    0.0625,
+    0.6888888888888889
+   ],
+   "interactable": false,
+   "text": "Gallup",
+   "source": "review"
+  },
+  {
+   "id": 250,
+   "type": "text",
+   "bbox": [
+    0.07552083333333333,
+    0.6768518518518518,
+    0.09895833333333333,
+    0.6842592592592592
+   ],
+   "interactable": false,
+   "text": "Santa Fe",
+   "source": "review"
+  },
+  {
+   "id": 251,
+   "type": "text",
+   "bbox": [
+    0.0828125,
+    0.6907407407407408,
+    0.09166666666666666,
+    0.6981481481481482
+   ],
+   "interactable": false,
+   "text": "37\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 252,
+   "type": "text",
+   "bbox": [
+    0.12447916666666667,
+    0.6898148148148148,
+    0.146875,
+    0.6972222222222222
+   ],
+   "interactable": false,
+   "text": "Amarillo",
+   "source": "review"
+  },
+  {
+   "id": 253,
+   "type": "text",
+   "bbox": [
+    0.1671875,
+    0.6824074074074075,
+    0.20677083333333332,
+    0.6916666666666667
+   ],
+   "interactable": false,
+   "text": "Oklahoma City",
+   "source": "review"
+  },
+  {
+   "id": 254,
+   "type": "text",
+   "bbox": [
+    0.3098958333333333,
+    0.6787037037037037,
+    0.31875,
+    0.6861111111111111
+   ],
+   "interactable": false,
+   "text": "50\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 255,
+   "type": "text",
+   "bbox": [
+    0.4010416666666667,
+    0.675,
+    0.42083333333333334,
+    0.6833333333333333
+   ],
+   "interactable": false,
+   "text": "Raleigh",
+   "source": "review"
+  },
+  {
+   "id": 256,
+   "type": "text",
+   "bbox": [
+    0.40572916666666664,
+    0.6888888888888889,
+    0.415625,
+    0.6962962962962963
+   ],
+   "interactable": false,
+   "text": "48\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 257,
+   "type": "text",
+   "bbox": [
+    0.049479166666666664,
+    0.6953703703703704,
+    0.058333333333333334,
+    0.7027777777777777
+   ],
+   "interactable": false,
+   "text": "39\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 258,
+   "type": "text",
+   "bbox": [
+    0.13125,
+    0.7037037037037037,
+    0.14010416666666667,
+    0.7111111111111111
+   ],
+   "interactable": false,
+   "text": "53\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 259,
+   "type": "text",
+   "bbox": [
+    0.23489583333333333,
+    0.7018518518518518,
+    0.2630208333333333,
+    0.7092592592592593
+   ],
+   "interactable": false,
+   "text": "Little Rock",
+   "source": "review"
+  },
+  {
+   "id": 260,
+   "type": "text",
+   "bbox": [
+    0.3697916666666667,
+    0.7203703703703703,
+    0.39479166666666665,
+    0.7277777777777777
+   ],
+   "interactable": false,
+   "text": "Columbia",
+   "source": "review"
+  },
+  {
+   "id": 261,
+   "type": "text",
+   "bbox": [
+    0.004166666666666667,
+    0.7342592592592593,
+    0.025,
+    0.7416666666666667
+   ],
+   "interactable": false,
+   "text": "Phoenix",
+   "source": "review"
+  },
+  {
+   "id": 262,
+   "type": "text",
+   "bbox": [
+    0.009895833333333333,
+    0.7481481481481481,
+    0.019270833333333334,
+    0.7555555555555555
+   ],
+   "interactable": false,
+   "text": "64\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 263,
+   "type": "text",
+   "bbox": [
+    0.12395833333333334,
+    0.7314814814814815,
+    0.14739583333333334,
+    0.7388888888888889
+   ],
+   "interactable": false,
+   "text": "Lubbock",
+   "source": "review"
+  },
+  {
+   "id": 264,
+   "type": "text",
+   "bbox": [
+    0.13125,
+    0.7453703703703703,
+    0.14010416666666667,
+    0.7527777777777778
+   ],
+   "interactable": false,
+   "text": "62\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 265,
+   "type": "text",
+   "bbox": [
+    0.3328125,
+    0.7268518518518519,
+    0.35208333333333336,
+    0.7342592592592593
+   ],
+   "interactable": false,
+   "text": "Atlanta",
+   "source": "review"
+  },
+  {
+   "id": 266,
+   "type": "text",
+   "bbox": [
+    0.3380208333333333,
+    0.7407407407407407,
+    0.34739583333333335,
+    0.7481481481481481
+   ],
+   "interactable": false,
+   "text": "46\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 267,
+   "type": "text",
+   "bbox": [
+    0.3776041666666667,
+    0.7342592592592593,
+    0.38697916666666665,
+    0.7416666666666667
+   ],
+   "interactable": false,
+   "text": "48\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 268,
+   "type": "text",
+   "bbox": [
+    0.190625,
+    0.7657407407407407,
+    0.2,
+    0.7731481481481481
+   ],
+   "interactable": false,
+   "text": "64\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 269,
+   "type": "text",
+   "bbox": [
+    0.2625,
+    0.762962962962963,
+    0.28489583333333335,
+    0.7703703703703704
+   ],
+   "interactable": false,
+   "text": "Jackson",
+   "source": "review"
+  },
+  {
+   "id": 270,
+   "type": "text",
+   "bbox": [
+    0.3026041666666667,
+    0.7611111111111111,
+    0.33697916666666666,
+    0.7703703703703704
+   ],
+   "interactable": false,
+   "text": "Montgomery",
+   "source": "review"
+  },
+  {
+   "id": 271,
+   "type": "text",
+   "bbox": [
+    0.3151041666666667,
+    0.775,
+    0.32447916666666665,
+    0.7824074074074074
+   ],
+   "interactable": false,
+   "text": "50\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 272,
+   "type": "text",
+   "bbox": [
+    0.5630208333333333,
+    0.7638888888888888,
+    0.5869791666666667,
+    0.7712962962962963
+   ],
+   "interactable": false,
+   "text": "Hamilton",
+   "source": "review"
+  },
+  {
+   "id": 273,
+   "type": "text",
+   "bbox": [
+    0.06197916666666667,
+    0.7787037037037037,
+    0.10104166666666667,
+    0.7861111111111111
+   ],
+   "interactable": false,
+   "text": "Ciudad Ju\u00e1rez",
+   "source": "review"
+  },
+  {
+   "id": 274,
+   "type": "text",
+   "bbox": [
+    0.0765625,
+    0.7925925925925926,
+    0.0859375,
+    0.8
+   ],
+   "interactable": false,
+   "text": "66\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 275,
+   "type": "text",
+   "bbox": [
+    0.5703125,
+    0.7777777777777778,
+    0.5791666666666667,
+    0.7851851851851852
+   ],
+   "interactable": false,
+   "text": "75\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 276,
+   "type": "text",
+   "bbox": [
+    0.17552083333333332,
+    0.812962962962963,
+    0.19270833333333334,
+    0.8203703703703704
+   ],
+   "interactable": false,
+   "text": "Austin",
+   "source": "review"
+  },
+  {
+   "id": 277,
+   "type": "text",
+   "bbox": [
+    0.18020833333333333,
+    0.8268518518518518,
+    0.18854166666666666,
+    0.8342592592592593
+   ],
+   "interactable": false,
+   "text": "61\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 278,
+   "type": "text",
+   "bbox": [
+    0.24479166666666666,
+    0.8092592592592592,
+    0.2791666666666667,
+    0.8175925925925925
+   ],
+   "interactable": false,
+   "text": "Baton Rouge",
+   "source": "review"
+  },
+  {
+   "id": 279,
+   "type": "text",
+   "bbox": [
+    0.328125,
+    0.8092592592592592,
+    0.359375,
+    0.8166666666666667
+   ],
+   "interactable": false,
+   "text": "Tallahassee",
+   "source": "review"
+  },
+  {
+   "id": 280,
+   "type": "text",
+   "bbox": [
+    0.33958333333333335,
+    0.8231481481481482,
+    0.3484375,
+    0.8305555555555556
+   ],
+   "interactable": false,
+   "text": "53\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 281,
+   "type": "text",
+   "bbox": [
+    0.013020833333333334,
+    0.8416666666666667,
+    0.0421875,
+    0.8490740740740741
+   ],
+   "interactable": false,
+   "text": "Hermosillo",
+   "source": "review"
+  },
+  {
+   "id": 282,
+   "type": "text",
+   "bbox": [
+    0.0234375,
+    0.8555555555555555,
+    0.03125,
+    0.8629629629629629
+   ],
+   "interactable": false,
+   "text": "71\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 283,
+   "type": "text",
+   "bbox": [
+    0.06458333333333334,
+    0.8527777777777777,
+    0.10625,
+    0.862037037037037
+   ],
+   "interactable": false,
+   "text": "Chihuahua City",
+   "source": "review"
+  },
+  {
+   "id": 284,
+   "type": "text",
+   "bbox": [
+    0.08125,
+    0.8666666666666667,
+    0.09010416666666667,
+    0.8740740740740741
+   ],
+   "interactable": false,
+   "text": "59\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 285,
+   "type": "text",
+   "bbox": [
+    0.058333333333333334,
+    0.9435185185185185,
+    0.08125,
+    0.950925925925926
+   ],
+   "interactable": false,
+   "text": "Culiac\u00e1n",
+   "source": "review"
+  },
+  {
+   "id": 286,
+   "type": "text",
+   "bbox": [
+    0.14010416666666667,
+    0.9231481481481482,
+    0.16770833333333332,
+    0.9324074074074075
+   ],
+   "interactable": false,
+   "text": "Monterrey",
+   "source": "review"
+  },
+  {
+   "id": 287,
+   "type": "text",
+   "bbox": [
+    0.14947916666666666,
+    0.937037037037037,
+    0.1578125,
+    0.9444444444444444
+   ],
+   "interactable": false,
+   "text": "61\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 288,
+   "type": "text",
+   "bbox": [
+    0.384375,
+    0.9203703703703704,
+    0.4,
+    0.9277777777777778
+   ],
+   "interactable": false,
+   "text": "Miami",
+   "source": "review"
+  },
+  {
+   "id": 289,
+   "type": "text",
+   "bbox": [
+    0.3875,
+    0.9342592592592592,
+    0.396875,
+    0.9416666666666667
+   ],
+   "interactable": false,
+   "text": "66\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 290,
+   "type": "text",
+   "bbox": [
+    0.4166666666666667,
+    0.937037037037037,
+    0.4359375,
+    0.9444444444444444
+   ],
+   "interactable": false,
+   "text": "Nassau",
+   "source": "review"
+  },
+  {
+   "id": 291,
+   "type": "text",
+   "bbox": [
+    0.0265625,
+    0.9583333333333334,
+    0.04375,
+    0.9657407407407408
+   ],
+   "interactable": false,
+   "text": "La Paz",
+   "source": "review"
+  },
+  {
+   "id": 292,
+   "type": "text",
+   "bbox": [
+    0.06510416666666667,
+    0.9574074074074074,
+    0.07447916666666667,
+    0.9648148148148148
+   ],
+   "interactable": false,
+   "text": "73\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 293,
+   "type": "text",
+   "bbox": [
+    0.6161458333333333,
+    0.06851851851851852,
+    0.6208333333333333,
+    0.075
+   ],
+   "interactable": false,
+   "text": "3\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 294,
+   "type": "text",
+   "bbox": [
+    0.5479166666666667,
+    0.10740740740740741,
+    0.5552083333333333,
+    0.11296296296296296
+   ],
+   "interactable": false,
+   "text": "-4\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 295,
+   "type": "text",
+   "bbox": [
+    0.421875,
+    0.950925925925926,
+    0.43020833333333336,
+    0.9583333333333334
+   ],
+   "interactable": false,
+   "text": "77\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 296,
+   "type": "text",
+   "bbox": [
+    0.18229166666666666,
+    0.6962962962962963,
+    0.19166666666666668,
+    0.7037037037037037
+   ],
+   "interactable": false,
+   "text": "55\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 297,
+   "type": "text",
+   "bbox": [
+    0.24427083333333333,
+    0.7157407407407408,
+    0.25364583333333335,
+    0.7231481481481481
+   ],
+   "interactable": false,
+   "text": "59\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 298,
+   "type": "text",
+   "bbox": [
+    0.26927083333333335,
+    0.7768518518518519,
+    0.2786458333333333,
+    0.7842592592592592
+   ],
+   "interactable": false,
+   "text": "55\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 299,
+   "type": "text",
+   "bbox": [
+    0.25729166666666664,
+    0.8231481481481482,
+    0.26666666666666666,
+    0.8305555555555556
+   ],
+   "interactable": false,
+   "text": "59\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 300,
+   "type": "text",
+   "bbox": [
+    0.1875,
+    0.7518518518518519,
+    0.20364583333333333,
+    0.7592592592592593
+   ],
+   "interactable": false,
+   "text": "Dallas",
+   "source": "review"
+  },
+  {
+   "id": 301,
+   "type": "text",
+   "bbox": [
+    0.9572916666666667,
+    0.5712962962962963,
+    0.990625,
+    0.5787037037037037
+   ],
+   "interactable": false,
+   "text": "Vila do Corvo",
+   "source": "review"
+  },
+  {
+   "id": 302,
+   "type": "text",
+   "bbox": [
+    0.9697916666666667,
+    0.5842592592592593,
+    0.978125,
+    0.5907407407407408
+   ],
+   "interactable": false,
+   "text": "64\u00b0",
+   "source": "review"
+  },
+  {
+   "id": 303,
+   "type": "text",
+   "bbox": [
+    0.48541666666666666,
+    0.013888888888888888,
+    0.5401041666666667,
+    0.03888888888888889
+   ],
+   "interactable": false,
+   "text": "Windy.com",
+   "source": "review"
+  },
+  {
+   "id": 304,
+   "type": "text",
+   "bbox": [
+    0.39427083333333335,
+    0.019444444444444445,
+    0.4166666666666667,
+    0.026851851851851852
+   ],
+   "interactable": false,
+   "text": "BELCHER",
+   "source": "review"
+  },
+  {
+   "id": 305,
+   "type": "text",
+   "bbox": [
+    0.39479166666666665,
+    0.03611111111111111,
+    0.4161458333333333,
+    0.04259259259259259
+   ],
+   "interactable": false,
+   "text": "ISLANDS",
+   "source": "review"
+  },
+  {
+   "id": 306,
+   "type": "text",
+   "bbox": [
+    0.4739583333333333,
+    0.17962962962962964,
+    0.5067708333333333,
+    0.18611111111111112
+   ],
+   "interactable": false,
+   "text": "QUEBEC",
+   "source": "review"
+  },
+  {
+   "id": 307,
+   "type": "text",
+   "bbox": [
+    0.5807291666666666,
+    0.125,
+    0.6510416666666666,
+    0.13148148148148148
+   ],
+   "interactable": false,
+   "text": "NEWFOUNDLAND",
+   "source": "review"
+  },
+  {
+   "id": 308,
+   "type": "text",
+   "bbox": [
+    0.5828125,
+    0.1398148148148148,
+    0.6489583333333333,
+    0.14629629629629629
+   ],
+   "interactable": false,
+   "text": "AND LABRADOR",
+   "source": "review"
+  },
+  {
+   "id": 309,
+   "type": "text",
+   "bbox": [
+    0.5817708333333333,
+    0.2712962962962963,
+    0.6088541666666667,
+    0.27870370370370373
+   ],
+   "interactable": false,
+   "text": "ANTICOSTI",
+   "source": "review"
+  },
+  {
+   "id": 310,
+   "type": "text",
+   "bbox": [
+    0.5864583333333333,
+    0.287962962962963,
+    0.6046875,
+    0.29444444444444445
+   ],
+   "interactable": false,
+   "text": "ISLAND",
+   "source": "review"
+  },
+  {
+   "id": 311,
+   "type": "text",
+   "bbox": [
+    0.022395833333333334,
+    0.3472222222222222,
+    0.0625,
+    0.3537037037037037
+   ],
+   "interactable": false,
+   "text": "MONTANA",
+   "source": "review"
+  },
+  {
+   "id": 312,
+   "type": "text",
+   "bbox": [
+    0.13177083333333334,
+    0.3388888888888889,
+    0.17083333333333334,
+    0.3453703703703704
+   ],
+   "interactable": false,
+   "text": "NORTH DAKOTA",
+   "source": "review"
+  },
+  {
+   "id": 313,
+   "type": "text",
+   "bbox": [
+    0.13958333333333334,
+    0.4166666666666667,
+    0.17864583333333334,
+    0.42314814814814816
+   ],
+   "interactable": false,
+   "text": "SOUTH DAKOTA",
+   "source": "review"
+  },
+  {
+   "id": 314,
+   "type": "text",
+   "bbox": [
+    0.05572916666666667,
+    0.47314814814814815,
+    0.08020833333333334,
+    0.47962962962962963
+   ],
+   "interactable": false,
+   "text": "WYOMING",
+   "source": "review"
+  },
+  {
+   "id": 315,
+   "type": "text",
+   "bbox": [
+    0.30416666666666664,
+    0.26296296296296295,
+    0.340625,
+    0.26944444444444443
+   ],
+   "interactable": false,
+   "text": "ONTARIO",
+   "source": "review"
+  },
+  {
+   "id": 316,
+   "type": "text",
+   "bbox": [
+    0.275,
+    0.3398148148148148,
+    0.3098958333333333,
+    0.3472222222222222
+   ],
+   "interactable": false,
+   "text": "LAKE SUPERIOR",
+   "source": "review"
+  },
+  {
+   "id": 317,
+   "type": "text",
+   "bbox": [
+    0.20677083333333332,
+    0.38981481481481484,
+    0.2359375,
+    0.3962962962962963
+   ],
+   "interactable": false,
+   "text": "MINNESOTA",
+   "source": "review"
+  },
+  {
+   "id": 318,
+   "type": "text",
+   "bbox": [
+    0.2989583333333333,
+    0.4185185185185185,
+    0.33489583333333334,
+    0.42592592592592593
+   ],
+   "interactable": false,
+   "text": "LAKE MICHIGAN",
+   "source": "review"
+  },
+  {
+   "id": 319,
+   "type": "text",
+   "bbox": [
+    0.353125,
+    0.4185185185185185,
+    0.3828125,
+    0.42592592592592593
+   ],
+   "interactable": false,
+   "text": "LAKE HURON",
+   "source": "review"
+  },
+  {
+   "id": 320,
+   "type": "text",
+   "bbox": [
+    0.265625,
+    0.4361111111111111,
+    0.29375,
+    0.4425925925925926
+   ],
+   "interactable": false,
+   "text": "WISCONSIN",
+   "source": "review"
+  },
+  {
+   "id": 321,
+   "type": "text",
+   "bbox": [
+    0.3265625,
+    0.4601851851851852,
+    0.3515625,
+    0.4666666666666667
+   ],
+   "interactable": false,
+   "text": "MICHIGAN",
+   "source": "review"
+  },
+  {
+   "id": 322,
+   "type": "text",
+   "bbox": [
+    0.22552083333333334,
+    0.49444444444444446,
+    0.23854166666666668,
+    0.5009259259259259
+   ],
+   "interactable": false,
+   "text": "IOWA",
+   "source": "review"
+  },
+  {
+   "id": 323,
+   "type": "text",
+   "bbox": [
+    0.575,
+    0.3351851851851852,
+    0.6354166666666666,
+    0.3425925925925926
+   ],
+   "interactable": false,
+   "text": "GULF OF SAINT LAWRENCE",
+   "source": "review"
+  },
+  {
+   "id": 324,
+   "type": "text",
+   "bbox": [
+    0.5401041666666667,
+    0.35,
+    0.5833333333333334,
+    0.35648148148148145
+   ],
+   "interactable": false,
+   "text": "NEW BRUNSWICK",
+   "source": "review"
+  },
+  {
+   "id": 325,
+   "type": "text",
+   "bbox": [
+    0.5098958333333333,
+    0.39814814814814814,
+    0.525,
+    0.4046296296296296
+   ],
+   "interactable": false,
+   "text": "MAINE",
+   "source": "review"
+  },
+  {
+   "id": 326,
+   "type": "text",
+   "bbox": [
+    0.5770833333333333,
+    0.4064814814814815,
+    0.6109375,
+    0.412962962962963
+   ],
+   "interactable": false,
+   "text": "NOVA SCOTIA",
+   "source": "review"
+  },
+  {
+   "id": 327,
+   "type": "text",
+   "bbox": [
+    0.41822916666666665,
+    0.4583333333333333,
+    0.4510416666666667,
+    0.46574074074074073
+   ],
+   "interactable": false,
+   "text": "LAKE ONTARIO",
+   "source": "review"
+  },
+  {
+   "id": 328,
+   "type": "text",
+   "bbox": [
+    0.41458333333333336,
+    0.47314814814814815,
+    0.4421875,
+    0.47962962962962963
+   ],
+   "interactable": false,
+   "text": "NEW YORK",
+   "source": "review"
+  },
+  {
+   "id": 329,
+   "type": "text",
+   "bbox": [
+    0.653125,
+    0.33425925925925926,
+    0.6963541666666667,
+    0.3416666666666667
+   ],
+   "interactable": false,
+   "text": "NEWFOUNDLAND",
+   "source": "review"
+  },
+  {
+   "id": 330,
+   "type": "text",
+   "bbox": [
+    0.011979166666666667,
+    0.5777777777777777,
+    0.025,
+    0.5842592592592593
+   ],
+   "interactable": false,
+   "text": "UTAH",
+   "source": "review"
+  },
+  {
+   "id": 331,
+   "type": "text",
+   "bbox": [
+    0.14895833333333333,
+    0.5138888888888888,
+    0.17552083333333332,
+    0.5203703703703704
+   ],
+   "interactable": false,
+   "text": "NEBRASKA",
+   "source": "review"
+  },
+  {
+   "id": 332,
+   "type": "text",
+   "bbox": [
+    0.13385416666666666,
+    0.562037037037037,
+    0.20052083333333334,
+    0.5685185185185185
+   ],
+   "interactable": false,
+   "text": "UNITED STATES",
+   "source": "review"
+  },
+  {
+   "id": 333,
+   "type": "text",
+   "bbox": [
+    0.07708333333333334,
+    0.5972222222222222,
+    0.10625,
+    0.6037037037037037
+   ],
+   "interactable": false,
+   "text": "COLORADO",
+   "source": "review"
+  },
+  {
+   "id": 334,
+   "type": "text",
+   "bbox": [
+    0.16458333333333333,
+    0.6092592592592593,
+    0.184375,
+    0.6157407407407407
+   ],
+   "interactable": false,
+   "text": "KANSAS",
+   "source": "review"
+  },
+  {
+   "id": 335,
+   "type": "text",
+   "bbox": [
+    0.1734375,
+    0.6564814814814814,
+    0.20260416666666667,
+    0.662962962962963
+   ],
+   "interactable": false,
+   "text": "OKLAHOMA",
+   "source": "review"
+  },
+  {
+   "id": 336,
+   "type": "text",
+   "bbox": [
+    0.0703125,
+    0.7055555555555556,
+    0.10260416666666666,
+    0.712037037037037
+   ],
+   "interactable": false,
+   "text": "NEW MEXICO",
+   "source": "review"
+  },
+  {
+   "id": 337,
+   "type": "text",
+   "bbox": [
+    0.0067708333333333336,
+    0.7101851851851851,
+    0.029166666666666667,
+    0.7166666666666667
+   ],
+   "interactable": false,
+   "text": "ARIZONA",
+   "source": "review"
+  },
+  {
+   "id": 338,
+   "type": "text",
+   "bbox": [
+    0.36875,
+    0.5018518518518519,
+    0.39114583333333336,
+    0.5092592592592593
+   ],
+   "interactable": false,
+   "text": "LAKE ERIE",
+   "source": "review"
+  },
+  {
+   "id": 339,
+   "type": "text",
+   "bbox": [
+    0.27708333333333335,
+    0.5453703703703704,
+    0.29739583333333336,
+    0.5518518518518518
+   ],
+   "interactable": false,
+   "text": "ILLINOIS",
+   "source": "review"
+  },
+  {
+   "id": 340,
+   "type": "text",
+   "bbox": [
+    0.3109375,
+    0.5462962962962963,
+    0.33177083333333335,
+    0.5527777777777778
+   ],
+   "interactable": false,
+   "text": "INDIANA",
+   "source": "review"
+  },
+  {
+   "id": 341,
+   "type": "text",
+   "bbox": [
+    0.3541666666666667,
+    0.5351851851851852,
+    0.36666666666666664,
+    0.5416666666666666
+   ],
+   "interactable": false,
+   "text": "OHIO",
+   "source": "review"
+  },
+  {
+   "id": 342,
+   "type": "text",
+   "bbox": [
+    0.40260416666666665,
+    0.5287037037037037,
+    0.4401041666666667,
+    0.5351851851851852
+   ],
+   "interactable": false,
+   "text": "PENNSYLVANIA",
+   "source": "review"
+  },
+  {
+   "id": 343,
+   "type": "text",
+   "bbox": [
+    0.22916666666666666,
+    0.6259259259259259,
+    0.2552083333333333,
+    0.6324074074074074
+   ],
+   "interactable": false,
+   "text": "MISSOURI",
+   "source": "review"
+  },
+  {
+   "id": 344,
+   "type": "text",
+   "bbox": [
+    0.31979166666666664,
+    0.6351851851851852,
+    0.346875,
+    0.6416666666666667
+   ],
+   "interactable": false,
+   "text": "KENTUCKY",
+   "source": "review"
+  },
+  {
+   "id": 345,
+   "type": "text",
+   "bbox": [
+    0.3854166666666667,
+    0.6351851851851852,
+    0.40729166666666666,
+    0.6416666666666667
+   ],
+   "interactable": false,
+   "text": "VIRGINIA",
+   "source": "review"
+  },
+  {
+   "id": 346,
+   "type": "text",
+   "bbox": [
+    0.3145833333333333,
+    0.6888888888888889,
+    0.34322916666666664,
+    0.6953703703703704
+   ],
+   "interactable": false,
+   "text": "TENNESSEE",
+   "source": "review"
+  },
+  {
+   "id": 347,
+   "type": "text",
+   "bbox": [
+    0.234375,
+    0.6787037037037037,
+    0.2609375,
+    0.6851851851851852
+   ],
+   "interactable": false,
+   "text": "ARKANSAS",
+   "source": "review"
+  },
+  {
+   "id": 348,
+   "type": "text",
+   "bbox": [
+    0.4005208333333333,
+    0.700925925925926,
+    0.44479166666666664,
+    0.7074074074074074
+   ],
+   "interactable": false,
+   "text": "NORTH CAROLINA",
+   "source": "review"
+  },
+  {
+   "id": 349,
+   "type": "text",
+   "bbox": [
+    0.26458333333333334,
+    0.7398148148148148,
+    0.2942708333333333,
+    0.7462962962962963
+   ],
+   "interactable": false,
+   "text": "MISSISSIPPI",
+   "source": "review"
+  },
+  {
+   "id": 350,
+   "type": "text",
+   "bbox": [
+    0.3015625,
+    0.7398148148148148,
+    0.3260416666666667,
+    0.7462962962962963
+   ],
+   "interactable": false,
+   "text": "ALABAMA",
+   "source": "review"
+  },
+  {
+   "id": 351,
+   "type": "text",
+   "bbox": [
+    0.16197916666666667,
+    0.7898148148148149,
+    0.1875,
+    0.7962962962962963
+   ],
+   "interactable": false,
+   "text": "TEXAS",
+   "source": "review"
+  },
+  {
+   "id": 352,
+   "type": "text",
+   "bbox": [
+    0.23125,
+    0.774074074074074,
+    0.25885416666666666,
+    0.7805555555555556
+   ],
+   "interactable": false,
+   "text": "LOUISIANA",
+   "source": "review"
+  },
+  {
+   "id": 353,
+   "type": "text",
+   "bbox": [
+    0.3463541666666667,
+    0.762962962962963,
+    0.36875,
+    0.7694444444444445
+   ],
+   "interactable": false,
+   "text": "GEORGIA",
+   "source": "review"
+  },
+  {
+   "id": 354,
+   "type": "text",
+   "bbox": [
+    0.36666666666666664,
+    0.8740740740740741,
+    0.3875,
+    0.8805555555555555
+   ],
+   "interactable": false,
+   "text": "FLORIDA",
+   "source": "review"
+  },
+  {
+   "id": 355,
+   "type": "text",
+   "bbox": [
+    0.2578125,
+    0.9324074074074075,
+    0.296875,
+    0.9398148148148148
+   ],
+   "interactable": false,
+   "text": "GULF OF MEXICO",
    "source": "review"
   }
  ]

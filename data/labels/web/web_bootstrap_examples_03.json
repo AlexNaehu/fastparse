@@ -13,13 +13,32 @@
    "deleted": 5,
    "retexted": 1,
    "added": 8
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 24,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 1,
+   "reboxed": 1,
+   "added": 0
   }
  },
  "timings_ms": {},
  "elements": [
   {
    "id": 0,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.95133,
     0.93556,
@@ -27,7 +46,7 @@
     0.98222
    ],
    "interactable": true,
-   "text": "Toggle theme",
+   "caption": "Toggle theme",
    "source": "dom:button"
   },
   {
@@ -40,7 +59,7 @@
     0.05778
    ],
    "interactable": true,
-   "text": "Sidebar",
+   "caption": "Sidebar",
    "source": "dom:a"
   },
   {
@@ -53,7 +72,7 @@
     0.13889
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:a"
   },
   {
@@ -66,7 +85,7 @@
     0.18333
    ],
    "interactable": true,
-   "text": "Dashboard",
+   "caption": "Dashboard",
    "source": "dom:a"
   },
   {
@@ -79,7 +98,7 @@
     0.22778
    ],
    "interactable": true,
-   "text": "Orders",
+   "caption": "Orders",
    "source": "dom:a"
   },
   {
@@ -92,7 +111,7 @@
     0.27222
    ],
    "interactable": true,
-   "text": "Products",
+   "caption": "Products",
    "source": "dom:a"
   },
   {
@@ -105,7 +124,7 @@
     0.31667
    ],
    "interactable": true,
-   "text": "Customers",
+   "caption": "Customers",
    "source": "dom:a"
   },
   {
@@ -118,7 +137,7 @@
     0.98222
    ],
    "interactable": true,
-   "text": "mdo",
+   "caption": "mdo",
    "source": "dom:button"
   },
   {
@@ -131,7 +150,7 @@
     0.05778
    ],
    "interactable": true,
-   "text": "Sidebar",
+   "caption": "Sidebar",
    "source": "dom:a"
   },
   {
@@ -144,7 +163,7 @@
     0.13889
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:a"
   },
   {
@@ -157,7 +176,7 @@
     0.18333
    ],
    "interactable": true,
-   "text": "Dashboard",
+   "caption": "Dashboard",
    "source": "dom:a"
   },
   {
@@ -170,7 +189,7 @@
     0.22778
    ],
    "interactable": true,
-   "text": "Orders",
+   "caption": "Orders",
    "source": "dom:a"
   },
   {
@@ -183,7 +202,7 @@
     0.27222
    ],
    "interactable": true,
-   "text": "Products",
+   "caption": "Products",
    "source": "dom:a"
   },
   {
@@ -196,7 +215,7 @@
     0.31667
    ],
    "interactable": true,
-   "text": "Customers",
+   "caption": "Customers",
    "source": "dom:a"
   },
   {
@@ -209,7 +228,7 @@
     0.98222
    ],
    "interactable": true,
-   "text": "mdo",
+   "caption": "mdo",
    "source": "dom:button"
   },
   {
@@ -246,7 +265,7 @@
     0.07
    ],
    "interactable": true,
-   "text": "Collapsible",
+   "caption": "Collapsible",
    "source": "dom:a"
   },
   {
@@ -259,7 +278,7 @@
     0.12333
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:button"
   },
   {
@@ -272,7 +291,7 @@
     0.15556
    ],
    "interactable": true,
-   "text": "Overview",
+   "caption": "Overview",
    "source": "dom:a"
   },
   {
@@ -285,7 +304,7 @@
     0.18778
    ],
    "interactable": true,
-   "text": "Updates",
+   "caption": "Updates",
    "source": "dom:a"
   },
   {
@@ -298,7 +317,7 @@
     0.22
    ],
    "interactable": true,
-   "text": "Reports",
+   "caption": "Reports",
    "source": "dom:a"
   },
   {
@@ -311,7 +330,7 @@
     0.26444
    ],
    "interactable": true,
-   "text": "Dashboard",
+   "caption": "Dashboard",
    "source": "dom:button"
   },
   {
@@ -324,7 +343,7 @@
     0.30444
    ],
    "interactable": true,
-   "text": "Orders",
+   "caption": "Orders",
    "source": "dom:button"
   },
   {
@@ -337,7 +356,7 @@
     0.37667
    ],
    "interactable": true,
-   "text": "Account",
+   "caption": "Account",
    "source": "dom:button"
   },
   {
@@ -350,7 +369,7 @@
     0.07
    ],
    "interactable": true,
-   "text": "List group",
+   "caption": "List group",
    "source": "dom:a"
   },
   {
@@ -1243,10 +1262,10 @@
    "id": 95,
    "type": "text",
    "bbox": [
-    0.93317,
-    0.94472,
-    0.95278,
-    0.96361
+    0.9333333333333333,
+    0.9444444444444444,
+    0.9513888888888888,
+    0.9633333333333334
    ],
    "interactable": false,
    "text": "Mon",

@@ -13,6 +13,37 @@
    "deleted": 2,
    "retexted": 0,
    "added": 16
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 15,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 4,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 11,
+   "reboxed": 5,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 2
   }
  },
  "timings_ms": {},
@@ -39,7 +70,7 @@
     0.05778
    ],
    "interactable": true,
-   "text": "Sign in",
+   "caption": "Sign in",
    "source": "dom:button"
   },
   {
@@ -52,7 +83,7 @@
     0.05778
    ],
    "interactable": true,
-   "text": "Start your Substack",
+   "caption": "Start your Substack",
    "source": "dom:button"
   },
   {
@@ -65,7 +96,7 @@
     0.59667
    ],
    "interactable": true,
-   "text": "All",
+   "caption": "All",
    "source": "dom:a"
   },
   {
@@ -78,7 +109,7 @@
     0.59667
    ],
    "interactable": true,
-   "text": "Culture",
+   "caption": "Culture",
    "source": "dom:a"
   },
   {
@@ -91,7 +122,7 @@
     0.59667
    ],
    "interactable": true,
-   "text": "Technology",
+   "caption": "Technology",
    "source": "dom:a"
   },
   {
@@ -104,7 +135,7 @@
     0.59667
    ],
    "interactable": true,
-   "text": "Business",
+   "caption": "Business",
    "source": "dom:a"
   },
   {
@@ -117,7 +148,7 @@
     0.59667
    ],
    "interactable": true,
-   "text": "U.S. Politics",
+   "caption": "U.S. Politics",
    "source": "dom:a"
   },
   {
@@ -130,7 +161,7 @@
     0.59667
    ],
    "interactable": true,
-   "text": "Finance",
+   "caption": "Finance",
    "source": "dom:a"
   },
   {
@@ -143,7 +174,7 @@
     0.59667
    ],
    "interactable": true,
-   "text": "Food & Drink",
+   "caption": "Food & Drink",
    "source": "dom:a"
   },
   {
@@ -156,7 +187,7 @@
     0.59667
    ],
    "interactable": true,
-   "text": "Sports",
+   "caption": "Sports",
    "source": "dom:a"
   },
   {
@@ -169,7 +200,7 @@
     0.59667
    ],
    "interactable": true,
-   "text": "Art & Illustration",
+   "caption": "Art & Illustration",
    "source": "dom:a"
   },
   {
@@ -182,20 +213,20 @@
     0.59667
    ],
    "interactable": true,
-   "text": "World Politics",
+   "caption": "World Politics",
    "source": "dom:a"
   },
   {
    "id": 13,
    "type": "link",
    "bbox": [
-    0.84899,
+    0.8489583333333334,
     0.55,
-    0.91111,
-    0.59667
+    0.8888888888888888,
+    0.5966666666666667
    ],
    "interactable": true,
-   "text": "Health Politics",
+   "caption": "Health Politics",
    "source": "dom:a"
   },
   {
@@ -287,18 +318,6 @@
    "id": 21,
    "type": "image",
    "bbox": [
-    0.08889,
-    0.02222,
-    0.18542,
-    0.04889
-   ],
-   "interactable": false,
-   "source": "dom:svg"
-  },
-  {
-   "id": 22,
-   "type": "icon",
-   "bbox": [
     0.11667,
     0.12889,
     0.14444,
@@ -308,8 +327,8 @@
    "source": "dom:img"
   },
   {
-   "id": 23,
-   "type": "icon",
+   "id": 22,
+   "type": "image",
    "bbox": [
     0.13611,
     0.12889,
@@ -320,8 +339,8 @@
    "source": "dom:img"
   },
   {
-   "id": 24,
-   "type": "icon",
+   "id": 23,
+   "type": "image",
    "bbox": [
     0.15556,
     0.12889,
@@ -332,8 +351,8 @@
    "source": "dom:img"
   },
   {
-   "id": 25,
-   "type": "icon",
+   "id": 24,
+   "type": "image",
    "bbox": [
     0.175,
     0.12889,
@@ -344,8 +363,8 @@
    "source": "dom:img"
   },
   {
-   "id": 26,
-   "type": "icon",
+   "id": 25,
+   "type": "image",
    "bbox": [
     0.19444,
     0.12889,
@@ -356,8 +375,8 @@
    "source": "dom:img"
   },
   {
-   "id": 27,
-   "type": "icon",
+   "id": 26,
+   "type": "image",
    "bbox": [
     0.1,
     0.63556,
@@ -368,7 +387,7 @@
    "source": "dom:img"
   },
   {
-   "id": 28,
+   "id": 27,
    "type": "icon",
    "bbox": [
     0.2076,
@@ -380,7 +399,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "icon",
    "bbox": [
     0.2487,
@@ -392,8 +411,8 @@
    "source": "dom:svg"
   },
   {
-   "id": 30,
-   "type": "icon",
+   "id": 29,
+   "type": "image",
    "bbox": [
     0.30833,
     0.63556,
@@ -404,7 +423,7 @@
    "source": "dom:img"
   },
   {
-   "id": 31,
+   "id": 30,
    "type": "icon",
    "bbox": [
     0.42575,
@@ -416,7 +435,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 32,
+   "id": 31,
    "type": "icon",
    "bbox": [
     0.46089,
@@ -428,8 +447,8 @@
    "source": "dom:svg"
   },
   {
-   "id": 33,
-   "type": "icon",
+   "id": 32,
+   "type": "image",
    "bbox": [
     0.51667,
     0.63556,
@@ -440,7 +459,7 @@
    "source": "dom:img"
   },
   {
-   "id": 34,
+   "id": 33,
    "type": "icon",
    "bbox": [
     0.63443,
@@ -452,7 +471,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 35,
+   "id": 34,
    "type": "icon",
    "bbox": [
     0.66938,
@@ -464,7 +483,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 36,
+   "id": 35,
    "type": "image",
    "bbox": [
     0.50556,
@@ -476,8 +495,8 @@
    "source": "dom:img"
   },
   {
-   "id": 37,
-   "type": "icon",
+   "id": 36,
+   "type": "image",
    "bbox": [
     0.1,
     0.98222,
@@ -488,8 +507,8 @@
    "source": "dom:img"
   },
   {
-   "id": 38,
-   "type": "icon",
+   "id": 37,
+   "type": "image",
    "bbox": [
     0.30833,
     0.98222,
@@ -500,8 +519,8 @@
    "source": "dom:img"
   },
   {
-   "id": 39,
-   "type": "icon",
+   "id": 38,
+   "type": "image",
    "bbox": [
     0.725,
     0.63556,
@@ -512,7 +531,7 @@
    "source": "dom:img"
   },
   {
-   "id": 40,
+   "id": 39,
    "type": "icon",
    "bbox": [
     0.87794,
@@ -524,7 +543,7 @@
    "source": "dom:svg"
   },
   {
-   "id": 41,
+   "id": 40,
    "type": "text",
    "bbox": [
     0.1,
@@ -537,7 +556,7 @@
    "source": "dom:text"
   },
   {
-   "id": 42,
+   "id": 41,
    "type": "text",
    "bbox": [
     0.1,
@@ -550,7 +569,7 @@
    "source": "dom:text"
   },
   {
-   "id": 43,
+   "id": 42,
    "type": "text",
    "bbox": [
     0.1,
@@ -563,7 +582,7 @@
    "source": "dom:text"
   },
   {
-   "id": 44,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.1,
@@ -576,7 +595,7 @@
    "source": "dom:text"
   },
   {
-   "id": 45,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.1,
@@ -589,7 +608,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.1,
@@ -602,7 +621,7 @@
    "source": "dom:text"
   },
   {
-   "id": 47,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.1,
@@ -615,20 +634,20 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.1,
-    0.87165,
-    0.24776,
-    0.89387
+    0.8716666666666667,
+    0.25625,
+    0.8938888888888888
    ],
    "interactable": false,
-   "text": "and Joe Rogan viewers, and",
+   "text": "and Joe Rogan viewers, and\u2026",
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.10069,
@@ -641,7 +660,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.125,
@@ -654,7 +673,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.125,
@@ -667,7 +686,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.14194,
@@ -680,7 +699,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.20567,
@@ -693,7 +712,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.2194,
@@ -706,7 +725,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.2605,
@@ -719,7 +738,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.28892,
@@ -732,7 +751,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.30833,
@@ -745,7 +764,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.30833,
@@ -758,7 +777,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.30833,
@@ -771,7 +790,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.30833,
@@ -784,7 +803,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.30833,
@@ -797,7 +816,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.30833,
@@ -810,7 +829,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.30833,
@@ -823,20 +842,20 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 63,
    "type": "text",
    "bbox": [
-    0.30833,
-    0.87165,
-    0.4717,
-    0.89387
+    0.30833333333333335,
+    0.8716666666666667,
+    0.48020833333333335,
+    0.8938888888888888
    ],
    "interactable": false,
-   "text": "choosing the wrong thing, over",
+   "text": "choosing the wrong thing, over\u2026",
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.33333,
@@ -849,7 +868,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.33333,
@@ -862,7 +881,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.36021,
@@ -875,7 +894,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.43755,
@@ -888,7 +907,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.44559,
@@ -901,7 +920,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.4727,
@@ -914,7 +933,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.51132,
@@ -927,7 +946,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.51667,
@@ -940,7 +959,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.51667,
@@ -953,7 +972,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.51667,
@@ -966,7 +985,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.54167,
@@ -979,7 +998,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.60086,
@@ -992,7 +1011,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.64623,
@@ -1005,7 +1024,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.66126,
@@ -1018,7 +1037,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.68118,
@@ -1031,7 +1050,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.725,
@@ -1044,7 +1063,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.725,
@@ -1057,7 +1076,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.725,
@@ -1070,20 +1089,20 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.725,
-    0.76214,
-    0.87049,
-    0.78436
+    0.7622222222222222,
+    0.8791666666666667,
+    0.7844444444444445
    ],
    "interactable": false,
-   "text": "Christmas cookies? Holiday",
+   "text": "Christmas cookies? Holiday\u2026",
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.73977,
@@ -1096,7 +1115,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.75,
@@ -1109,7 +1128,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.76733,
@@ -1122,7 +1141,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.80115,
@@ -1135,20 +1154,20 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "text",
    "bbox": [
-    0.8608,
-    0.56389,
-    0.8916,
-    0.58278
+    0.8607638888888889,
+    0.5638888888888889,
+    0.8854166666666666,
+    0.5827777777777777
    ],
    "interactable": false,
-   "text": "Health",
+   "text": "Healt",
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.88975,
@@ -1161,7 +1180,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 89,
    "type": "button",
    "bbox": [
     0.11666666666666667,
@@ -1170,11 +1189,11 @@
     0.4855555555555556
    ],
    "interactable": true,
-   "text": "Start your Substack for free",
+   "caption": "Start your Substack for free",
    "source": "review"
   },
   {
-   "id": 91,
+   "id": 90,
    "type": "button",
    "bbox": [
     0.625,
@@ -1183,11 +1202,11 @@
     0.46055555555555555
    ],
    "interactable": true,
-   "text": "Subscribe",
+   "caption": "Subscribe",
    "source": "review"
   },
   {
-   "id": 92,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.128125,
@@ -1200,7 +1219,7 @@
    "source": "review"
   },
   {
-   "id": 93,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.11736111111111111,
@@ -1213,7 +1232,7 @@
    "source": "review"
   },
   {
-   "id": 94,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.11701388888888889,
@@ -1226,7 +1245,7 @@
    "source": "review"
   },
   {
-   "id": 95,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.2309027777777778,
@@ -1239,7 +1258,7 @@
    "source": "review"
   },
   {
-   "id": 96,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.6336805555555556,
@@ -1252,7 +1271,7 @@
    "source": "review"
   },
   {
-   "id": 97,
+   "id": 96,
    "type": "icon",
    "bbox": [
     0.6274305555555556,
@@ -1265,7 +1284,7 @@
    "source": "review"
   },
   {
-   "id": 98,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.6475694444444444,
@@ -1278,7 +1297,7 @@
    "source": "review"
   },
   {
-   "id": 99,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.6475694444444444,
@@ -1291,7 +1310,7 @@
    "source": "review"
   },
   {
-   "id": 100,
+   "id": 99,
    "type": "image",
    "bbox": [
     0.625,
@@ -1304,7 +1323,7 @@
    "source": "review"
   },
   {
-   "id": 101,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.6253472222222223,
@@ -1317,7 +1336,7 @@
    "source": "review"
   },
   {
-   "id": 102,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.6253472222222223,
@@ -1330,7 +1349,7 @@
    "source": "review"
   },
   {
-   "id": 103,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.6253472222222223,
@@ -1343,7 +1362,7 @@
    "source": "review"
   },
   {
-   "id": 104,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.625,
@@ -1356,7 +1375,7 @@
    "source": "review"
   },
   {
-   "id": 105,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.6253472222222223,
@@ -1366,6 +1385,32 @@
    ],
    "interactable": false,
    "text": "University. Thanks to everyone there for...",
+   "source": "review"
+  },
+  {
+   "id": 105,
+   "type": "text",
+   "bbox": [
+    0.09826388888888889,
+    0.022222222222222223,
+    0.18541666666666667,
+    0.04888888888888889
+   ],
+   "interactable": false,
+   "text": "substack",
+   "source": "review"
+  },
+  {
+   "id": 106,
+   "type": "text",
+   "bbox": [
+    0.5770833333333333,
+    0.8772222222222222,
+    0.8434027777777777,
+    0.955
+   ],
+   "interactable": false,
+   "text": "Letters from",
    "source": "review"
   }
  ]

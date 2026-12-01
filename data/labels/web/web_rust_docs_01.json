@@ -13,6 +13,41 @@
    "deleted": 3,
    "retexted": 0,
    "added": 2
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 3,
+   "retexted": 0,
+   "to_caption": 29,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 3,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 2
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 1,
+   "retexted": 1,
+   "to_caption": 2,
+   "recaptioned": 0,
+   "retyped": 2,
+   "reboxed": 4,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -21,13 +56,13 @@
    "id": 0,
    "type": "link",
    "bbox": [
-    0.03112,
-    0.01556,
-    0.13542,
-    0.05375
+    0.05,
+    0.019444444444444445,
+    0.071875,
+    0.049444444444444444
    ],
    "interactable": true,
-   "text": "std",
+   "caption": "std",
    "source": "dom:a"
   },
   {
@@ -40,7 +75,7 @@
     0.15653
    ],
    "interactable": true,
-   "text": "Vec",
+   "caption": "Vec",
    "source": "dom:a"
   },
   {
@@ -53,7 +88,7 @@
     0.20785
    ],
    "interactable": true,
-   "text": "Sections",
+   "caption": "Sections",
    "source": "dom:a"
   },
   {
@@ -66,7 +101,7 @@
     0.24007
    ],
    "interactable": true,
-   "text": "Examples",
+   "caption": "Examples",
    "source": "dom:a"
   },
   {
@@ -79,7 +114,7 @@
     0.27229
    ],
    "interactable": true,
-   "text": "Indexing",
+   "caption": "Indexing",
    "source": "dom:a"
   },
   {
@@ -92,7 +127,7 @@
     0.30451
    ],
    "interactable": true,
-   "text": "Slicing",
+   "caption": "Slicing",
    "source": "dom:a"
   },
   {
@@ -105,7 +140,7 @@
     0.33674
    ],
    "interactable": true,
-   "text": "Capacity and reallocation",
+   "caption": "Capacity and reallocation",
    "source": "dom:a"
   },
   {
@@ -118,7 +153,7 @@
     0.36896
    ],
    "interactable": true,
-   "text": "Guarantees",
+   "caption": "Guarantees",
    "source": "dom:a"
   },
   {
@@ -131,7 +166,7 @@
     0.46896
    ],
    "interactable": true,
-   "text": "Associated Functions",
+   "caption": "Associated Functions",
    "source": "dom:a"
   },
   {
@@ -144,7 +179,7 @@
     0.50118
    ],
    "interactable": true,
-   "text": "new",
+   "caption": "new",
    "source": "dom:a"
   },
   {
@@ -157,7 +192,7 @@
     0.5334
    ],
    "interactable": true,
-   "text": "with_capacity",
+   "caption": "with_capacity",
    "source": "dom:a"
   },
   {
@@ -170,7 +205,7 @@
     0.56563
    ],
    "interactable": true,
-   "text": "try_with_capacity",
+   "caption": "try_with_capacity",
    "source": "dom:a"
   },
   {
@@ -183,7 +218,7 @@
     0.59785
    ],
    "interactable": true,
-   "text": "from_raw_parts",
+   "caption": "from_raw_parts",
    "source": "dom:a"
   },
   {
@@ -196,7 +231,7 @@
     0.63007
    ],
    "interactable": true,
-   "text": "from_parts",
+   "caption": "from_parts",
    "source": "dom:a"
   },
   {
@@ -209,7 +244,7 @@
     0.66229
    ],
    "interactable": true,
-   "text": "from_fn",
+   "caption": "from_fn",
    "source": "dom:a"
   },
   {
@@ -222,7 +257,7 @@
     0.69451
    ],
    "interactable": true,
-   "text": "with_capacity_in",
+   "caption": "with_capacity_in",
    "source": "dom:a"
   },
   {
@@ -235,7 +270,7 @@
     0.72674
    ],
    "interactable": true,
-   "text": "new_in",
+   "caption": "new_in",
    "source": "dom:a"
   },
   {
@@ -248,7 +283,7 @@
     0.75896
    ],
    "interactable": true,
-   "text": "try_with_capacity_in",
+   "caption": "try_with_capacity_in",
    "source": "dom:a"
   },
   {
@@ -261,7 +296,7 @@
     0.79118
    ],
    "interactable": true,
-   "text": "from_raw_parts_in",
+   "caption": "from_raw_parts_in",
    "source": "dom:a"
   },
   {
@@ -274,7 +309,7 @@
     0.8234
    ],
    "interactable": true,
-   "text": "from_parts_in",
+   "caption": "from_parts_in",
    "source": "dom:a"
   },
   {
@@ -287,7 +322,7 @@
     0.8934
    ],
    "interactable": true,
-   "text": "Methods",
+   "caption": "Methods",
    "source": "dom:a"
   },
   {
@@ -300,7 +335,7 @@
     0.92563
    ],
    "interactable": true,
-   "text": "allocator",
+   "caption": "allocator",
    "source": "dom:a"
   },
   {
@@ -313,7 +348,7 @@
     0.95785
    ],
    "interactable": true,
-   "text": "append",
+   "caption": "append",
    "source": "dom:a"
   },
   {
@@ -326,51 +361,38 @@
     0.99007
    ],
    "interactable": true,
-   "text": "as_mut_ptr",
+   "caption": "as_mut_ptr",
    "source": "dom:a"
   },
   {
    "id": 24,
    "type": "link",
    "bbox": [
-    0,
-    0.99007,
-    0.13542,
-    1
+    0.1701388888888889,
+    0.016666666666666666,
+    0.18506944444444445,
+    0.03777777777777778
    ],
    "interactable": true,
-   "text": "as_mut_slice",
+   "caption": "std",
    "source": "dom:a"
   },
   {
    "id": 25,
    "type": "link",
    "bbox": [
-    0.17014,
-    0.01111,
-    0.18587,
-    0.04556
+    0.19131944444444443,
+    0.016666666666666666,
+    0.20798611111111112,
+    0.03777777777777778
    ],
    "interactable": true,
-   "text": "std",
+   "caption": "vec",
    "source": "dom:a"
   },
   {
    "id": 26,
-   "type": "link",
-   "bbox": [
-    0.19121,
-    0.01111,
-    0.208,
-    0.04556
-   ],
-   "interactable": true,
-   "text": "vec",
-   "source": "dom:a"
-  },
-  {
-   "id": 27,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.25741,
     0.03889,
@@ -378,11 +400,11 @@
     0.07667
    ],
    "interactable": true,
-   "text": "Copy item path",
+   "caption": "Copy item path",
    "source": "dom:button"
   },
   {
-   "id": 28,
+   "id": 27,
    "type": "link",
    "bbox": [
     0.61042,
@@ -391,11 +413,11 @@
     0.10556
    ],
    "interactable": true,
-   "text": "Search",
+   "caption": "Search",
    "source": "dom:a"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "link",
    "bbox": [
     0.66875,
@@ -404,11 +426,11 @@
     0.10556
    ],
    "interactable": true,
-   "text": "Settings",
+   "caption": "Settings",
    "source": "dom:a"
   },
   {
-   "id": 30,
+   "id": 29,
    "type": "link",
    "bbox": [
     0.72708,
@@ -417,11 +439,11 @@
     0.10556
    ],
    "interactable": true,
-   "text": "Help",
+   "caption": "Help",
    "source": "dom:a"
   },
   {
-   "id": 31,
+   "id": 30,
    "type": "button",
    "bbox": [
     0.78125,
@@ -430,11 +452,11 @@
     0.10556
    ],
    "interactable": true,
-   "text": "Summary",
+   "caption": "Summary",
    "source": "dom:button"
   },
   {
-   "id": 32,
+   "id": 31,
    "type": "link",
    "bbox": [
     0.17014,
@@ -443,11 +465,11 @@
     0.11222
    ],
    "interactable": true,
-   "text": "Write",
+   "caption": "Write",
    "source": "dom:a"
   },
   {
-   "id": 33,
+   "id": 32,
    "type": "link",
    "bbox": [
     0.23121,
@@ -456,11 +478,11 @@
     0.14222
    ],
    "interactable": true,
-   "text": "Source",
+   "caption": "Source",
    "source": "dom:a"
   },
   {
-   "id": 34,
+   "id": 33,
    "type": "link",
    "bbox": [
     0.32653,
@@ -469,11 +491,11 @@
     0.21222
    ],
    "interactable": true,
-   "text": "Global",
+   "caption": "Global",
    "source": "dom:a"
   },
   {
-   "id": 35,
+   "id": 34,
    "type": "link",
    "bbox": [
     0.2207,
@@ -482,12 +504,12 @@
     0.25889
    ],
    "interactable": true,
-   "text": "Allocator",
+   "caption": "Allocator",
    "source": "dom:a"
   },
   {
-   "id": 36,
-   "type": "button",
+   "id": 35,
+   "type": "icon",
    "bbox": [
     0.17014,
     0.32111,
@@ -498,7 +520,7 @@
    "source": "dom:summary"
   },
   {
-   "id": 37,
+   "id": 36,
    "type": "link",
    "bbox": [
     0.20845,
@@ -507,11 +529,11 @@
     1
    ],
    "interactable": true,
-   "text": "vec!",
+   "caption": "vec!",
    "source": "dom:a"
   },
   {
-   "id": 38,
+   "id": 37,
    "type": "text",
    "bbox": [
     0.01667,
@@ -524,7 +546,7 @@
    "source": "dom:text"
   },
   {
-   "id": 39,
+   "id": 38,
    "type": "text",
    "bbox": [
     0.01667,
@@ -537,7 +559,7 @@
    "source": "dom:text"
   },
   {
-   "id": 40,
+   "id": 39,
    "type": "text",
    "bbox": [
     0.01667,
@@ -550,7 +572,7 @@
    "source": "dom:text"
   },
   {
-   "id": 41,
+   "id": 40,
    "type": "text",
    "bbox": [
     0.01667,
@@ -563,7 +585,7 @@
    "source": "dom:text"
   },
   {
-   "id": 42,
+   "id": 41,
    "type": "text",
    "bbox": [
     0.01667,
@@ -576,7 +598,7 @@
    "source": "dom:text"
   },
   {
-   "id": 43,
+   "id": 42,
    "type": "text",
    "bbox": [
     0.01667,
@@ -589,7 +611,7 @@
    "source": "dom:text"
   },
   {
-   "id": 44,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.01667,
@@ -602,7 +624,7 @@
    "source": "dom:text"
   },
   {
-   "id": 45,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.01667,
@@ -615,7 +637,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.01667,
@@ -628,7 +650,7 @@
    "source": "dom:text"
   },
   {
-   "id": 47,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.01667,
@@ -641,7 +663,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.01667,
@@ -654,7 +676,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.01667,
@@ -667,7 +689,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.01667,
@@ -680,7 +702,7 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 50,
    "type": "text",
    "bbox": [
     0.01667,
@@ -693,7 +715,7 @@
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.01667,
@@ -706,7 +728,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.01667,
@@ -719,7 +741,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.01667,
@@ -732,7 +754,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.01667,
@@ -745,7 +767,7 @@
    "source": "dom:text"
   },
   {
-   "id": 56,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.01667,
@@ -758,7 +780,7 @@
    "source": "dom:text"
   },
   {
-   "id": 57,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.01667,
@@ -771,7 +793,7 @@
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.01667,
@@ -784,7 +806,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.01667,
@@ -797,7 +819,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.01667,
@@ -810,7 +832,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.01667,
@@ -823,7 +845,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.01667,
@@ -836,7 +858,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 62,
    "type": "text",
    "bbox": [
     0.05,
@@ -849,7 +871,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.05,
@@ -862,7 +884,7 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.17014,
@@ -875,7 +897,7 @@
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.17014,
@@ -888,7 +910,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.17569,
@@ -901,7 +923,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.17986,
@@ -914,7 +936,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.17986,
@@ -927,7 +949,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.17986,
@@ -940,7 +962,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.18681,
@@ -953,7 +975,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.18681,
@@ -966,20 +988,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
-   "type": "text",
-   "bbox": [
-    0.18681,
-    0.98722,
-    0.47362,
-    1
-   ],
-   "interactable": false,
-   "text": "The vec! macro is provided for convenient initialization:",
-   "source": "dom:text"
-  },
-  {
-   "id": 74,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.19653,
@@ -992,7 +1001,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1005,7 +1014,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1018,7 +1027,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1031,7 +1040,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1044,7 +1053,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1057,7 +1066,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1070,7 +1079,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1083,7 +1092,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1096,7 +1105,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1109,7 +1118,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1122,7 +1131,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1135,7 +1144,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.19653,
@@ -1148,20 +1157,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
-   "type": "text",
-   "bbox": [
-    0.2001,
-    0.12111,
-    0.26571,
-    0.14222
-   ],
-   "interactable": false,
-   "text": "1.0.0 \u00b7 Source",
-   "source": "dom:text"
-  },
-  {
-   "id": 88,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.2032,
@@ -1174,7 +1170,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.2232,
@@ -1187,7 +1183,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.62108,
@@ -1200,7 +1196,7 @@
    "source": "dom:text"
   },
   {
-   "id": 91,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.67612,
@@ -1213,7 +1209,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.74067,
@@ -1226,7 +1222,7 @@
    "source": "dom:text"
   },
   {
-   "id": 93,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.78563,
@@ -1239,7 +1235,7 @@
    "source": "dom:text"
   },
   {
-   "id": 94,
+   "id": 91,
    "type": "icon",
    "bbox": [
     0.011111111111111112,
@@ -1252,16 +1248,29 @@
    "source": "review"
   },
   {
-   "id": 95,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.1701388888888889,
     0.12333333333333334,
-    0.196875,
+    0.2652777777777778,
     0.13833333333333334
    ],
    "interactable": false,
-   "text": "Since",
+   "text": "Since 1.0.0 \u00b7 Source",
+   "source": "review"
+  },
+  {
+   "id": 93,
+   "type": "text",
+   "bbox": [
+    0.18680555555555556,
+    0.9927777777777778,
+    0.47291666666666665,
+    1.0
+   ],
+   "interactable": false,
+   "text": "The vec! macro is provided for convenient initialization:",
    "source": "review"
   }
  ]

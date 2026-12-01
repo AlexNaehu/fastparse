@@ -13,6 +13,45 @@
    "deleted": 4,
    "retexted": 0,
    "added": 12
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 10,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 2,
+   "reboxed": 0,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -27,6 +66,7 @@
     0.06222
    ],
    "interactable": true,
+   "caption": "asana",
    "source": "dom:a"
   },
   {
@@ -39,7 +79,7 @@
     0.06222
    ],
    "interactable": true,
-   "text": "Products",
+   "caption": "Products",
    "source": "dom:button"
   },
   {
@@ -52,7 +92,7 @@
     0.06222
    ],
    "interactable": true,
-   "text": "Solutions",
+   "caption": "Solutions",
    "source": "dom:button"
   },
   {
@@ -65,7 +105,7 @@
     0.06222
    ],
    "interactable": true,
-   "text": "Learning & support",
+   "caption": "Learning & support",
    "source": "dom:button"
   },
   {
@@ -78,7 +118,7 @@
     0.06222
    ],
    "interactable": true,
-   "text": "Pricing",
+   "caption": "Pricing",
    "source": "dom:a"
   },
   {
@@ -91,12 +131,12 @@
     0.06222
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:a"
   },
   {
    "id": 6,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.7938,
     0.01333,
@@ -104,12 +144,12 @@
     0.06222
    ],
    "interactable": true,
-   "text": "Contact sales",
+   "caption": "Contact sales",
    "source": "dom:a"
   },
   {
    "id": 7,
-   "type": "link",
+   "type": "button",
    "bbox": [
     0.88294,
     0.01333,
@@ -117,7 +157,7 @@
     0.06222
    ],
    "interactable": true,
-   "text": "Get started",
+   "caption": "Get started",
    "source": "dom:a"
   },
   {
@@ -143,7 +183,7 @@
     0.7853
    ],
    "interactable": true,
-   "text": "Continue",
+   "caption": "Continue",
    "source": "dom:button"
   },
   {
@@ -156,7 +196,7 @@
     0.82196
    ],
    "interactable": true,
-   "text": "Terms of Service",
+   "caption": "Terms of Service",
    "source": "dom:a"
   },
   {
@@ -169,7 +209,7 @@
     0.82196
    ],
    "interactable": true,
-   "text": "Privacy Statement",
+   "caption": "Privacy Statement",
    "source": "dom:a"
   },
   {
@@ -390,7 +430,7 @@
     0.6677777777777778
    ],
    "interactable": true,
-   "text": "Google",
+   "caption": "Google",
    "source": "review"
   },
   {
@@ -403,7 +443,7 @@
     0.6677777777777778
    ],
    "interactable": true,
-   "text": "Microsoft",
+   "caption": "Microsoft",
    "source": "review"
   },
   {
@@ -534,6 +574,19 @@
    ],
    "interactable": false,
    "text": "Campaign Planner",
+   "source": "review"
+  },
+  {
+   "id": 40,
+   "type": "text",
+   "bbox": [
+    0.07326388888888889,
+    0.029444444444444443,
+    0.12986111111111112,
+    0.04666666666666667
+   ],
+   "interactable": false,
+   "text": "asana",
    "source": "review"
   }
  ]

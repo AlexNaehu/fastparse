@@ -13,6 +13,53 @@
    "deleted": 0,
    "retexted": 0,
    "added": 6
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 7,
+   "retexted": 0,
+   "to_caption": 39,
+   "added": 0
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 9,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 11,
+   "added": 7
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 2,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "added": 0
+  },
+  "review11": {
+   "verdict": "fix",
+   "reason": "Text drawn inside images, logos/wordmarks, and dimmed page text behind modals was unlabeled; added the legible lines (tiny, rotated, heavily stylized or half-hidden text left out).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -27,7 +74,7 @@
     0.04222
    ],
    "interactable": true,
-   "text": "DOCS",
+   "caption": "DOCS",
    "source": "dom:a"
   },
   {
@@ -40,7 +87,7 @@
     0.04639
    ],
    "interactable": true,
-   "text": "Directory",
+   "caption": "Directory",
    "source": "dom:a"
   },
   {
@@ -53,7 +100,7 @@
     0.04639
    ],
    "interactable": true,
-   "text": "API",
+   "caption": "API",
    "source": "dom:a"
   },
   {
@@ -66,7 +113,7 @@
     0.04639
    ],
    "interactable": true,
-   "text": "SDKs",
+   "caption": "SDKs",
    "source": "dom:a"
   },
   {
@@ -79,7 +126,7 @@
     0.04639
    ],
    "interactable": true,
-   "text": "Changelog",
+   "caption": "Changelog",
    "source": "dom:a"
   },
   {
@@ -130,7 +177,7 @@
     0.05111
    ],
    "interactable": true,
-   "text": "Log in",
+   "caption": "Log in",
    "source": "dom:a"
   },
   {
@@ -143,7 +190,7 @@
     0.10778
    ],
    "interactable": true,
-   "text": "Home",
+   "caption": "Home",
    "source": "dom:a"
   },
   {
@@ -156,7 +203,7 @@
     0.23583
    ],
    "interactable": true,
-   "text": "Copy as Markdown",
+   "caption": "Copy as Markdown",
    "source": "dom:button"
   },
   {
@@ -169,7 +216,7 @@
     0.23583
    ],
    "interactable": true,
-   "text": "View as Markdown",
+   "caption": "View as Markdown",
    "source": "dom:a"
   },
   {
@@ -182,7 +229,7 @@
     0.23583
    ],
    "interactable": true,
-   "text": "Agent setup",
+   "caption": "Agent setup",
    "source": "dom:a"
   },
   {
@@ -195,7 +242,7 @@
     0.50806
    ],
    "interactable": true,
-   "text": "React",
+   "caption": "React",
    "source": "dom:a"
   },
   {
@@ -208,7 +255,7 @@
     0.50806
    ],
    "interactable": true,
-   "text": "Vue",
+   "caption": "Vue",
    "source": "dom:a"
   },
   {
@@ -221,7 +268,7 @@
     0.50806
    ],
    "interactable": true,
-   "text": "Svelte",
+   "caption": "Svelte",
    "source": "dom:a"
   },
   {
@@ -234,7 +281,7 @@
     0.53917
    ],
    "interactable": true,
-   "text": "Next",
+   "caption": "Next",
    "source": "dom:a"
   },
   {
@@ -247,7 +294,7 @@
     0.53917
    ],
    "interactable": true,
-   "text": "Astro",
+   "caption": "Astro",
    "source": "dom:a"
   },
   {
@@ -260,7 +307,7 @@
     0.53917
    ],
    "interactable": true,
-   "text": "React Router",
+   "caption": "React Router",
    "source": "dom:a"
   },
   {
@@ -273,7 +320,7 @@
     0.53917
    ],
    "interactable": true,
-   "text": "fate",
+   "caption": "fate",
    "source": "dom:a"
   },
   {
@@ -286,7 +333,7 @@
     0.53917
    ],
    "interactable": true,
-   "text": "and more",
+   "caption": "and more",
    "source": "dom:a"
   },
   {
@@ -299,7 +346,7 @@
     0.57472
    ],
    "interactable": true,
-   "text": "JavaScript",
+   "caption": "JavaScript",
    "source": "dom:a"
   },
   {
@@ -312,7 +359,7 @@
     0.57472
    ],
    "interactable": true,
-   "text": "TypeScript",
+   "caption": "TypeScript",
    "source": "dom:a"
   },
   {
@@ -325,7 +372,7 @@
     0.57472
    ],
    "interactable": true,
-   "text": "Python",
+   "caption": "Python",
    "source": "dom:a"
   },
   {
@@ -338,7 +385,7 @@
     0.57472
    ],
    "interactable": true,
-   "text": "Rust",
+   "caption": "Rust",
    "source": "dom:a"
   },
   {
@@ -351,7 +398,7 @@
     0.64139
    ],
    "interactable": true,
-   "text": "observability",
+   "caption": "observability",
    "source": "dom:a"
   },
   {
@@ -364,7 +411,7 @@
     0.67694
    ],
    "interactable": true,
-   "text": "pricing",
+   "caption": "pricing",
    "source": "dom:a"
   },
   {
@@ -377,7 +424,7 @@
     0.79694
    ],
    "interactable": true,
-   "text": "Deploy a template",
+   "caption": "Deploy a template",
    "source": "dom:a"
   },
   {
@@ -390,7 +437,7 @@
     0.79694
    ],
    "interactable": true,
-   "text": "Deploy with Wrangler CLI",
+   "caption": "Deploy with Wrangler CLI",
    "source": "dom:a"
   },
   {
@@ -403,7 +450,7 @@
     0.15431
    ],
    "interactable": true,
-   "text": "Overview",
+   "caption": "Overview",
    "source": "dom:a"
   },
   {
@@ -416,7 +463,7 @@
     0.1875
    ],
    "interactable": true,
-   "text": "Build with Workers",
+   "caption": "Build with Workers",
    "source": "dom:a"
   },
   {
@@ -429,7 +476,7 @@
     0.22069
    ],
    "interactable": true,
-   "text": "Integrate with Workers",
+   "caption": "Integrate with Workers",
    "source": "dom:a"
   },
   {
@@ -442,7 +489,7 @@
     0.35125
    ],
    "interactable": true,
-   "text": "Yes",
+   "caption": "Yes",
    "source": "dom:button"
   },
   {
@@ -455,7 +502,7 @@
     0.35125
    ],
    "interactable": true,
-   "text": "No",
+   "caption": "No",
    "source": "dom:button"
   },
   {
@@ -468,7 +515,7 @@
     0.39514
    ],
    "interactable": true,
-   "text": "Edit page",
+   "caption": "Edit page",
    "source": "dom:a"
   },
   {
@@ -481,7 +528,7 @@
     0.43014
    ],
    "interactable": true,
-   "text": "Report issue",
+   "caption": "Report issue",
    "source": "dom:a"
   },
   {
@@ -507,7 +554,7 @@
     0.11889
    ],
    "interactable": true,
-   "text": "Workers",
+   "caption": "Workers",
    "source": "dom:a"
   },
   {
@@ -520,7 +567,7 @@
     0.16778
    ],
    "interactable": true,
-   "text": "Filter sidebar",
+   "caption": "Filter sidebar",
    "source": "dom:input"
   },
   {
@@ -533,7 +580,7 @@
     0.22556
    ],
    "interactable": true,
-   "text": "Overview",
+   "caption": "Overview",
    "source": "dom:a"
   },
   {
@@ -546,7 +593,7 @@
     0.26333
    ],
    "interactable": true,
-   "text": "Getting started",
+   "caption": "Getting started",
    "source": "dom:button"
   },
   {
@@ -559,7 +606,7 @@
     0.30111
    ],
    "interactable": true,
-   "text": "Best practices",
+   "caption": "Best practices",
    "source": "dom:a"
   },
   {
@@ -572,7 +619,7 @@
     0.33889
    ],
    "interactable": true,
-   "text": "Framework guides",
+   "caption": "Framework guides",
    "source": "dom:button"
   },
   {
@@ -585,7 +632,7 @@
     0.37667
    ],
    "interactable": true,
-   "text": "Static Assets",
+   "caption": "Static Assets",
    "source": "dom:button"
   },
   {
@@ -598,7 +645,7 @@
     0.41444
    ],
    "interactable": true,
-   "text": "Local development",
+   "caption": "Local development",
    "source": "dom:button"
   },
   {
@@ -611,7 +658,7 @@
     0.45222
    ],
    "interactable": true,
-   "text": "Configuration",
+   "caption": "Configuration",
    "source": "dom:button"
   },
   {
@@ -624,7 +671,7 @@
     0.49
    ],
    "interactable": true,
-   "text": "Databases",
+   "caption": "Databases",
    "source": "dom:button"
   },
   {
@@ -637,7 +684,7 @@
     0.52778
    ],
    "interactable": true,
-   "text": "Runtime APIs",
+   "caption": "Runtime APIs",
    "source": "dom:button"
   },
   {
@@ -650,7 +697,7 @@
     0.56556
    ],
    "interactable": true,
-   "text": "Previews",
+   "caption": "Previews",
    "source": "dom:button"
   },
   {
@@ -663,7 +710,7 @@
     0.60333
    ],
    "interactable": true,
-   "text": "Versions & deployments",
+   "caption": "Versions & deployments",
    "source": "dom:button"
   },
   {
@@ -676,7 +723,7 @@
     0.64111
    ],
    "interactable": true,
-   "text": "CI/CD",
+   "caption": "CI/CD",
    "source": "dom:button"
   },
   {
@@ -689,7 +736,7 @@
     0.67889
    ],
    "interactable": true,
-   "text": "Workers Cache",
+   "caption": "Workers Cache",
    "source": "dom:button"
   },
   {
@@ -702,7 +749,7 @@
     0.71667
    ],
    "interactable": true,
-   "text": "Observability",
+   "caption": "Observability",
    "source": "dom:button"
   },
   {
@@ -715,7 +762,7 @@
     0.75444
    ],
    "interactable": true,
-   "text": "Testing",
+   "caption": "Testing",
    "source": "dom:button"
   },
   {
@@ -728,7 +775,7 @@
     0.79222
    ],
    "interactable": true,
-   "text": "Wrangler",
+   "caption": "Wrangler",
    "source": "dom:button"
   },
   {
@@ -741,7 +788,7 @@
     0.83
    ],
    "interactable": true,
-   "text": "Vite plugin",
+   "caption": "Vite plugin",
    "source": "dom:button"
   },
   {
@@ -754,7 +801,7 @@
     0.86778
    ],
    "interactable": true,
-   "text": "Languages",
+   "caption": "Languages",
    "source": "dom:button"
   },
   {
@@ -767,7 +814,7 @@
     0.97601
    ],
    "interactable": true,
-   "text": "Cookie Policy",
+   "caption": "Cookie Policy",
    "source": "dom:a"
   },
   {
@@ -780,7 +827,7 @@
     0.95646
    ],
    "interactable": true,
-   "text": "Your Privacy Choices",
+   "caption": "Your Privacy Choices",
    "source": "dom:button"
   },
   {
@@ -793,7 +840,7 @@
     0.95646
    ],
    "interactable": true,
-   "text": "Reject All",
+   "caption": "Reject All",
    "source": "dom:button"
   },
   {
@@ -806,7 +853,7 @@
     0.95646
    ],
    "interactable": true,
-   "text": "Accept Cookies",
+   "caption": "Accept Cookies",
    "source": "dom:button"
   },
   {
@@ -889,19 +936,6 @@
    "id": 67,
    "type": "text",
    "bbox": [
-    0.01667,
-    0.95712,
-    0.24839,
-    0.97601
-   ],
-   "interactable": false,
-   "text": "Further information is available in our Cookie Policy",
-   "source": "dom:text"
-  },
-  {
-   "id": 68,
-   "type": "text",
-   "bbox": [
     0.01944,
     0.19806,
     0.06104,
@@ -912,7 +946,7 @@
    "source": "dom:text"
   },
   {
-   "id": 69,
+   "id": 68,
    "type": "text",
    "bbox": [
     0.01944,
@@ -925,7 +959,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 69,
    "type": "text",
    "bbox": [
     0.01944,
@@ -938,7 +972,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "text",
    "bbox": [
     0.01944,
@@ -951,7 +985,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 71,
    "type": "text",
    "bbox": [
     0.01944,
@@ -964,7 +998,7 @@
    "source": "dom:text"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "text",
    "bbox": [
     0.01944,
@@ -977,7 +1011,7 @@
    "source": "dom:text"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "text",
    "bbox": [
     0.01944,
@@ -990,7 +1024,7 @@
    "source": "dom:text"
   },
   {
-   "id": 75,
+   "id": 74,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1003,7 +1037,7 @@
    "source": "dom:text"
   },
   {
-   "id": 76,
+   "id": 75,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1016,7 +1050,7 @@
    "source": "dom:text"
   },
   {
-   "id": 77,
+   "id": 76,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1029,7 +1063,7 @@
    "source": "dom:text"
   },
   {
-   "id": 78,
+   "id": 77,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1042,7 +1076,7 @@
    "source": "dom:text"
   },
   {
-   "id": 79,
+   "id": 78,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1055,7 +1089,7 @@
    "source": "dom:text"
   },
   {
-   "id": 80,
+   "id": 79,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1068,7 +1102,7 @@
    "source": "dom:text"
   },
   {
-   "id": 81,
+   "id": 80,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1081,7 +1115,7 @@
    "source": "dom:text"
   },
   {
-   "id": 82,
+   "id": 81,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1094,7 +1128,7 @@
    "source": "dom:text"
   },
   {
-   "id": 83,
+   "id": 82,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1107,7 +1141,7 @@
    "source": "dom:text"
   },
   {
-   "id": 84,
+   "id": 83,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1120,7 +1154,7 @@
    "source": "dom:text"
   },
   {
-   "id": 85,
+   "id": 84,
    "type": "text",
    "bbox": [
     0.01944,
@@ -1133,7 +1167,7 @@
    "source": "dom:text"
   },
   {
-   "id": 86,
+   "id": 85,
    "type": "text",
    "bbox": [
     0.05486,
@@ -1146,7 +1180,7 @@
    "source": "dom:text"
   },
   {
-   "id": 87,
+   "id": 86,
    "type": "text",
    "bbox": [
     0.15628,
@@ -1159,7 +1193,7 @@
    "source": "dom:text"
   },
   {
-   "id": 88,
+   "id": 87,
    "type": "text",
    "bbox": [
     0.225,
@@ -1172,7 +1206,7 @@
    "source": "dom:text"
   },
   {
-   "id": 89,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.27878,
@@ -1185,20 +1219,7 @@
    "source": "dom:text"
   },
   {
-   "id": 90,
-   "type": "text",
-   "bbox": [
-    0.27917,
-    0.09,
-    0.34753,
-    0.10667
-   ],
-   "interactable": false,
-   "text": "Home / Workers",
-   "source": "dom:text"
-  },
-  {
-   "id": 91,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.27917,
@@ -1211,33 +1232,7 @@
    "source": "dom:text"
   },
   {
-   "id": 92,
-   "type": "text",
-   "bbox": [
-    0.27917,
-    0.28139,
-    0.7124,
-    0.30361
-   ],
-   "interactable": false,
-   "text": "A serverless platform for building, deploying, and scaling apps across Cloudflare's",
-   "source": "dom:text"
-  },
-  {
-   "id": 93,
-   "type": "text",
-   "bbox": [
-    0.27917,
-    0.3125,
-    0.72398,
-    0.33472
-   ],
-   "interactable": false,
-   "text": "global network \u2197\ufe0e with a single command \u2014 no infrastructure to manage, no complex",
-   "source": "dom:text"
-  },
-  {
-   "id": 94,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.27917,
@@ -1250,7 +1245,7 @@
    "source": "dom:text"
   },
   {
-   "id": 95,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.27917,
@@ -1263,7 +1258,7 @@
    "source": "dom:text"
   },
   {
-   "id": 96,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.27917,
@@ -1276,7 +1271,7 @@
    "source": "dom:text"
   },
   {
-   "id": 97,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.2875,
@@ -1289,7 +1284,7 @@
    "source": "dom:text"
   },
   {
-   "id": 98,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.29306,
@@ -1302,7 +1297,7 @@
    "source": "dom:text"
   },
   {
-   "id": 99,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.29306,
@@ -1315,7 +1310,7 @@
    "source": "dom:text"
   },
   {
-   "id": 100,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.29306,
@@ -1328,20 +1323,7 @@
    "source": "dom:text"
   },
   {
-   "id": 101,
-   "type": "text",
-   "bbox": [
-    0.29306,
-    0.51694,
-    0.51026,
-    0.53917
-   ],
-   "interactable": false,
-   "text": "Next, Astro, React Router, fate, and more",
-   "source": "dom:text"
-  },
-  {
-   "id": 102,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.29306,
@@ -1354,33 +1336,7 @@
    "source": "dom:text"
   },
   {
-   "id": 103,
-   "type": "text",
-   "bbox": [
-    0.29306,
-    0.58361,
-    0.32025,
-    0.60583
-   ],
-   "interactable": false,
-   "text": "more",
-   "source": "dom:text"
-  },
-  {
-   "id": 104,
-   "type": "text",
-   "bbox": [
-    0.29306,
-    0.61917,
-    0.58972,
-    0.64139
-   ],
-   "interactable": false,
-   "text": "Gain deep visibility and insight with built-in observability",
-   "source": "dom:text"
-  },
-  {
-   "id": 105,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.29306,
@@ -1393,7 +1349,7 @@
    "source": "dom:text"
   },
   {
-   "id": 106,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.30732,
@@ -1406,7 +1362,7 @@
    "source": "dom:text"
   },
   {
-   "id": 107,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.34464,
@@ -1419,7 +1375,7 @@
    "source": "dom:text"
   },
   {
-   "id": 108,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.39926,
@@ -1432,7 +1388,7 @@
    "source": "dom:text"
   },
   {
-   "id": 109,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.43117,
@@ -1445,7 +1401,7 @@
    "source": "dom:text"
   },
   {
-   "id": 110,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.54155,
@@ -1458,7 +1414,7 @@
    "source": "dom:text"
   },
   {
-   "id": 111,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.56291,
@@ -1471,7 +1427,7 @@
    "source": "dom:text"
   },
   {
-   "id": 112,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.65039,
@@ -1484,7 +1440,7 @@
    "source": "dom:text"
   },
   {
-   "id": 113,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.70382,
@@ -1497,7 +1453,7 @@
    "source": "dom:text"
   },
   {
-   "id": 114,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.77972,
@@ -1510,7 +1466,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.79424,
@@ -1523,7 +1479,7 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.82222,
@@ -1536,7 +1492,7 @@
    "source": "dom:text"
   },
   {
-   "id": 117,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.82222,
@@ -1549,7 +1505,7 @@
    "source": "dom:text"
   },
   {
-   "id": 118,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.82775,
@@ -1562,7 +1518,7 @@
    "source": "dom:text"
   },
   {
-   "id": 119,
+   "id": 112,
    "type": "text",
    "bbox": [
     0.83611,
@@ -1575,7 +1531,7 @@
    "source": "dom:text"
   },
   {
-   "id": 120,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.83611,
@@ -1588,7 +1544,7 @@
    "source": "dom:text"
   },
   {
-   "id": 121,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.83611,
@@ -1601,7 +1557,7 @@
    "source": "dom:text"
   },
   {
-   "id": 122,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.8375,
@@ -1614,7 +1570,7 @@
    "source": "dom:text"
   },
   {
-   "id": 123,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.8375,
@@ -1627,7 +1583,7 @@
    "source": "dom:text"
   },
   {
-   "id": 124,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.84302,
@@ -1640,7 +1596,7 @@
    "source": "dom:text"
   },
   {
-   "id": 125,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.84792,
@@ -1653,7 +1609,7 @@
    "source": "dom:text"
   },
   {
-   "id": 126,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.90385,
@@ -1666,7 +1622,7 @@
    "source": "dom:text"
   },
   {
-   "id": 127,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.94671,
@@ -1679,7 +1635,7 @@
    "source": "dom:text"
   },
   {
-   "id": 128,
+   "id": 121,
    "type": "link",
    "bbox": [
     0.6479166666666667,
@@ -1688,11 +1644,11 @@
     0.30333333333333334
    ],
    "interactable": true,
-   "text": "Cloudflare's",
+   "caption": "Cloudflare's",
    "source": "review"
   },
   {
-   "id": 129,
+   "id": 122,
    "type": "link",
    "bbox": [
     0.2791666666666667,
@@ -1701,11 +1657,11 @@
     0.33444444444444443
    ],
    "interactable": true,
-   "text": "global network \u2197",
+   "caption": "global network \u2197",
    "source": "review"
   },
   {
-   "id": 130,
+   "id": 123,
    "type": "link",
    "bbox": [
     0.7020833333333333,
@@ -1714,11 +1670,11 @@
     0.5744444444444444
    ],
    "interactable": true,
-   "text": "and",
+   "caption": "and",
    "source": "review"
   },
   {
-   "id": 131,
+   "id": 124,
    "type": "link",
    "bbox": [
     0.29305555555555557,
@@ -1727,11 +1683,11 @@
     0.6055555555555555
    ],
    "interactable": true,
-   "text": "more",
+   "caption": "more",
    "source": "review"
   },
   {
-   "id": 132,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.020833333333333332,
@@ -1744,7 +1700,7 @@
    "source": "review"
   },
   {
-   "id": 133,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.18229166666666666,
@@ -1754,6 +1710,110 @@
    ],
    "interactable": false,
    "text": "/",
+   "source": "review"
+  },
+  {
+   "id": 127,
+   "type": "text",
+   "bbox": [
+    0.017361111111111112,
+    0.9611111111111111,
+    0.24861111111111112,
+    0.9761111111111112
+   ],
+   "interactable": false,
+   "text": "Further information is available in our Cookie Policy",
+   "source": "review"
+  },
+  {
+   "id": 128,
+   "type": "text",
+   "bbox": [
+    0.2798611111111111,
+    0.09333333333333334,
+    0.3472222222222222,
+    0.105
+   ],
+   "interactable": false,
+   "text": "Home / Workers",
+   "source": "review"
+  },
+  {
+   "id": 129,
+   "type": "text",
+   "bbox": [
+    0.2795138888888889,
+    0.285,
+    0.7125,
+    0.30333333333333334
+   ],
+   "interactable": false,
+   "text": "A serverless platform for building, deploying, and scaling apps across Cloudflare's",
+   "source": "review"
+  },
+  {
+   "id": 130,
+   "type": "text",
+   "bbox": [
+    0.2791666666666667,
+    0.3161111111111111,
+    0.7236111111111111,
+    0.33444444444444443
+   ],
+   "interactable": false,
+   "text": "global network \u2197\ufe0e with a single command \u2014 no infrastructure to manage, no complex",
+   "source": "review"
+  },
+  {
+   "id": 131,
+   "type": "text",
+   "bbox": [
+    0.29305555555555557,
+    0.5205555555555555,
+    0.5104166666666666,
+    0.5388888888888889
+   ],
+   "interactable": false,
+   "text": "Next, Astro, React Router, fate, and more",
+   "source": "review"
+  },
+  {
+   "id": 132,
+   "type": "text",
+   "bbox": [
+    0.29305555555555557,
+    0.5911111111111111,
+    0.32048611111111114,
+    0.6055555555555555
+   ],
+   "interactable": false,
+   "text": "more",
+   "source": "review"
+  },
+  {
+   "id": 133,
+   "type": "text",
+   "bbox": [
+    0.29375,
+    0.6227777777777778,
+    0.5899305555555555,
+    0.6411111111111111
+   ],
+   "interactable": false,
+   "text": "Gain deep visibility and insight with built-in observability",
+   "source": "review"
+  },
+  {
+   "id": 134,
+   "type": "text",
+   "bbox": [
+    0.05277777777777778,
+    0.025555555555555557,
+    0.14270833333333333,
+    0.03777777777777778
+   ],
+   "interactable": false,
+   "text": "CLOUDFLARE",
    "source": "review"
   }
  ]

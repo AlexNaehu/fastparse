@@ -13,6 +13,33 @@
    "deleted": 1,
    "retexted": 0,
    "added": 2
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 10,
+   "added": 0
+  },
+  "review4": {
+   "verdict": "fix",
+   "reason": "undo wrong round-2 deletions: restore text lines that contain links; the link text moves to caption",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 1,
+   "reboxed": 0,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -27,7 +54,7 @@
     0.04005
    ],
    "interactable": true,
-   "text": "View Plans",
+   "caption": "View Plans",
    "source": "dom:menuitem"
   },
   {
@@ -40,7 +67,7 @@
     0.04005
    ],
    "interactable": true,
-   "text": "Sign Up",
+   "caption": "Sign Up",
    "source": "dom:a"
   },
   {
@@ -53,7 +80,7 @@
     0.04005
    ],
    "interactable": true,
-   "text": "Log In",
+   "caption": "Log In",
    "source": "dom:a"
   },
   {
@@ -66,7 +93,7 @@
     0.41305
    ],
    "interactable": true,
-   "text": "Find artists, songs, podcasts and more",
+   "caption": "Find artists, songs, podcasts and more",
    "source": "dom:input"
   },
   {
@@ -91,7 +118,7 @@
     1
    ],
    "interactable": true,
-   "text": "Sign Up For Free",
+   "caption": "Sign Up For Free",
    "source": "dom:button"
   },
   {
@@ -104,7 +131,7 @@
     1
    ],
    "interactable": true,
-   "text": "Get 30 Days Free",
+   "caption": "Get 30 Days Free",
    "source": "dom:button"
   },
   {
@@ -117,7 +144,7 @@
     1
    ],
    "interactable": true,
-   "text": "Get 60 Days Free",
+   "caption": "Get 60 Days Free",
    "source": "dom:button"
   },
   {
@@ -130,7 +157,7 @@
     0.21412
    ],
    "interactable": true,
-   "text": "Privacy Policy",
+   "caption": "Privacy Policy",
    "source": "dom:a"
   },
   {
@@ -143,7 +170,7 @@
     0.27614
    ],
    "interactable": true,
-   "text": "Cookie Settings",
+   "caption": "Cookie Settings",
    "source": "dom:button"
   },
   {
@@ -156,7 +183,7 @@
     0.27799
    ],
    "interactable": true,
-   "text": "Reject Cookies",
+   "caption": "Reject Cookies",
    "source": "dom:button"
   },
   {
@@ -169,7 +196,7 @@
     0.27799
    ],
    "interactable": true,
-   "text": "Accept Cookies",
+   "caption": "Accept Cookies",
    "source": "dom:button"
   },
   {
@@ -194,7 +221,8 @@
     0.97917,
     0.03704
    ],
-   "interactable": false,
+   "interactable": true,
+   "caption": "Help",
    "source": "dom:svg"
   },
   {
@@ -280,19 +308,6 @@
    "type": "text",
    "bbox": [
     0.35,
-    0.20116,
-    0.41404,
-    0.21412
-   ],
-   "interactable": false,
-   "text": "cookies: Privacy Policy",
-   "source": "dom:text"
-  },
-  {
-   "id": 21,
-   "type": "text",
-   "bbox": [
-    0.35,
     0.25029,
     0.39752,
     0.26325
@@ -302,7 +317,7 @@
    "source": "dom:text"
   },
   {
-   "id": 22,
+   "id": 21,
    "type": "text",
    "bbox": [
     0.36855,
@@ -315,7 +330,7 @@
    "source": "dom:text"
   },
   {
-   "id": 23,
+   "id": 22,
    "type": "text",
    "bbox": [
     0.39089,
@@ -328,7 +343,7 @@
    "source": "dom:text"
   },
   {
-   "id": 24,
+   "id": 23,
    "type": "text",
    "bbox": [
     0.40868,
@@ -341,7 +356,7 @@
    "source": "dom:text"
   },
   {
-   "id": 25,
+   "id": 24,
    "type": "text",
    "bbox": [
     0.46073,
@@ -354,7 +369,7 @@
    "source": "dom:text"
   },
   {
-   "id": 26,
+   "id": 25,
    "type": "text",
    "bbox": [
     0.46425,
@@ -367,7 +382,7 @@
    "source": "dom:text"
   },
   {
-   "id": 27,
+   "id": 26,
    "type": "text",
    "bbox": [
     0.46953,
@@ -380,7 +395,7 @@
    "source": "dom:text"
   },
   {
-   "id": 28,
+   "id": 27,
    "type": "text",
    "bbox": [
     0.52166,
@@ -393,7 +408,7 @@
    "source": "dom:text"
   },
   {
-   "id": 29,
+   "id": 28,
    "type": "text",
    "bbox": [
     0.59863,
@@ -406,7 +421,7 @@
    "source": "dom:text"
   },
   {
-   "id": 30,
+   "id": 29,
    "type": "text",
    "bbox": [
     0.64539,
@@ -419,7 +434,7 @@
    "source": "dom:text"
   },
   {
-   "id": 31,
+   "id": 30,
    "type": "text",
    "bbox": [
     0.6536,
@@ -432,7 +447,7 @@
    "source": "dom:text"
   },
   {
-   "id": 32,
+   "id": 31,
    "type": "text",
    "bbox": [
     0.66389,
@@ -445,7 +460,7 @@
    "source": "dom:text"
   },
   {
-   "id": 33,
+   "id": 32,
    "type": "text",
    "bbox": [
     0.82813,
@@ -458,7 +473,7 @@
    "source": "dom:text"
   },
   {
-   "id": 34,
+   "id": 33,
    "type": "text",
    "bbox": [
     0.88287,
@@ -471,7 +486,7 @@
    "source": "dom:text"
   },
   {
-   "id": 35,
+   "id": 34,
    "type": "text",
    "bbox": [
     0.92726,
@@ -484,7 +499,7 @@
    "source": "dom:text"
   },
   {
-   "id": 36,
+   "id": 35,
    "type": "text",
    "bbox": [
     0.35,
@@ -497,7 +512,7 @@
    "source": "review"
   },
   {
-   "id": 37,
+   "id": 36,
    "type": "text",
    "bbox": [
     0.4348958333333333,
@@ -507,6 +522,19 @@
    ],
    "interactable": false,
    "text": "Find artists, songs, podcasts and more",
+   "source": "review"
+  },
+  {
+   "id": 37,
+   "type": "text",
+   "bbox": [
+    0.35,
+    0.20277777777777778,
+    0.4140625,
+    0.21388888888888888
+   ],
+   "interactable": false,
+   "text": "cookies: Privacy Policy",
    "source": "review"
   }
  ]

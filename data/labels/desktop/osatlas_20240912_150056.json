@@ -16,13 +16,56 @@
    "deleted": 0,
    "retexted": 0,
    "added": 40
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 1,
+   "retexted": 0,
+   "to_caption": 157,
+   "added": 3
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 4
+  },
+  "review6": {
+   "verdict": "fix",
+   "reason": "sixth label review: OCR box on visible text that had no label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 1
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 2,
+   "retexted": 2,
+   "to_caption": 0,
+   "recaptioned": 2,
+   "retyped": 219,
+   "reboxed": 7,
+   "added": 0
   }
  },
  "timings_ms": {},
  "elements": [
   {
    "id": 0,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4390625,
     0.06319444444444444,
@@ -35,7 +78,7 @@
   },
   {
    "id": 1,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.270703125,
     0.06319444444444444,
@@ -48,7 +91,7 @@
   },
   {
    "id": 2,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.37430555555555556,
@@ -56,12 +99,12 @@
     0.39166666666666666
    ],
    "interactable": true,
-   "text": "Sun",
+   "caption": "Sun",
    "source": "atspi:list-item"
   },
   {
    "id": 3,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.46484375,
     0.06319444444444444,
@@ -74,7 +117,7 @@
   },
   {
    "id": 4,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.29097222222222224,
@@ -82,12 +125,12 @@
     0.30833333333333335
    ],
    "interactable": true,
-   "text": "Trapezoid",
+   "caption": "Trapezoid",
    "source": "atspi:list-item"
   },
   {
    "id": 5,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.44027777777777777,
@@ -95,12 +138,12 @@
     0.4576388888888889
    ],
    "interactable": true,
-   "text": "Up Arrow",
+   "caption": "Up Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 6,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.5583333333333333,
@@ -108,12 +151,12 @@
     0.5756944444444444
    ],
    "interactable": true,
-   "text": "Flowchart: Multidocument",
+   "caption": "Flowchart: Multidocument",
    "source": "atspi:list-item"
   },
   {
    "id": 7,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.29097222222222224,
@@ -121,12 +164,12 @@
     0.30833333333333335
    ],
    "interactable": true,
-   "text": "Rectangle",
+   "caption": "Rectangle",
    "source": "atspi:list-item"
   },
   {
    "id": 8,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.4576388888888889,
@@ -134,12 +177,12 @@
     0.475
    ],
    "interactable": true,
-   "text": "Up and Right Arrow",
+   "caption": "Up and Right Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 9,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.6416666666666667,
@@ -147,12 +190,12 @@
     0.6590277777777778
    ],
    "interactable": true,
-   "text": "Cloud",
+   "caption": "Cloud",
    "source": "atspi:list-item"
   },
   {
    "id": 10,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.1451388888888889,
@@ -160,12 +203,12 @@
     0.1625
    ],
    "interactable": true,
-   "text": "Line Ends with Arrow",
+   "caption": "Line Ends with Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 11,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.32569444444444445,
@@ -173,7 +216,7 @@
     0.34305555555555556
    ],
    "interactable": true,
-   "text": "Octagon",
+   "caption": "Octagon",
    "source": "atspi:list-item"
   },
   {
@@ -191,7 +234,7 @@
   },
   {
    "id": 13,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.2423611111111111,
@@ -199,12 +242,12 @@
     0.25972222222222224
    ],
    "interactable": true,
-   "text": "Connector",
+   "caption": "Connector",
    "source": "atspi:list-item"
   },
   {
    "id": 14,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.06736111111111111,
@@ -217,27 +260,27 @@
   },
   {
    "id": 15,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1578125,
     0.9680555555555556,
     0.167578125,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move To End",
    "source": "atspi:push-button"
   },
   {
    "id": 16,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.451953125,
     0.06319444444444444,
     0.46484375,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Toggle Extrusion",
    "source": "atspi:push-button"
   },
@@ -256,7 +299,7 @@
   },
   {
    "id": 18,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.39166666666666666,
@@ -264,12 +307,12 @@
     0.40902777777777777
    ],
    "interactable": true,
-   "text": "Puzzle",
+   "caption": "Puzzle",
    "source": "atspi:list-item"
   },
   {
    "id": 19,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0875,
     0.06319444444444444,
@@ -282,7 +325,7 @@
   },
   {
    "id": 20,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.22890625,
     0.06319444444444444,
@@ -295,7 +338,7 @@
   },
   {
    "id": 21,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.5097222222222222,
@@ -303,25 +346,25 @@
     0.5270833333333333
    ],
    "interactable": true,
-   "text": "S-shaped Arrow",
+   "caption": "S-shaped Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 22,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.13828125,
     0.9680555555555556,
     0.148046875,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move Left",
    "source": "atspi:push-button"
   },
   {
    "id": 23,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.29097222222222224,
@@ -329,12 +372,12 @@
     0.30833333333333335
    ],
    "interactable": true,
-   "text": "Rectangle, Rounded",
+   "caption": "Rectangle, Rounded",
    "source": "atspi:list-item"
   },
   {
    "id": 24,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.39166666666666666,
@@ -342,12 +385,12 @@
     0.40902777777777777
    ],
    "interactable": true,
-   "text": "Double Bracket",
+   "caption": "Double Bracket",
    "source": "atspi:list-item"
   },
   {
    "id": 25,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.5583333333333333,
@@ -355,12 +398,12 @@
     0.5756944444444444
    ],
    "interactable": true,
-   "text": "Flowchart: Manual Operation",
+   "caption": "Flowchart: Manual Operation",
    "source": "atspi:list-item"
   },
   {
    "id": 26,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.39791666666666664,
@@ -373,7 +416,7 @@
   },
   {
    "id": 27,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.5409722222222222,
@@ -381,12 +424,12 @@
     0.5583333333333333
    ],
    "interactable": true,
-   "text": "Flowchart: Process",
+   "caption": "Flowchart: Process",
    "source": "atspi:list-item"
   },
   {
    "id": 28,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.1451388888888889,
@@ -394,12 +437,12 @@
     0.1625
    ],
    "interactable": true,
-   "text": "Line with Circle/Arrow",
+   "caption": "Line with Circle/Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 29,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.7388888888888889,
@@ -407,12 +450,12 @@
     0.75625
    ],
    "interactable": true,
-   "text": "Cylinder",
+   "caption": "Cylinder",
    "source": "atspi:list-item"
   },
   {
    "id": 30,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.1451388888888889,
@@ -420,12 +463,12 @@
     0.1625
    ],
    "interactable": true,
-   "text": "Line Starts with Arrow",
+   "caption": "Line Starts with Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 31,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.28359375,
     0.06319444444444444,
@@ -438,7 +481,7 @@
   },
   {
    "id": 32,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.4576388888888889,
@@ -446,12 +489,12 @@
     0.475
    ],
    "interactable": true,
-   "text": "Striped Right Arrow",
+   "caption": "Striped Right Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 33,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.29097222222222224,
@@ -459,12 +502,12 @@
     0.30833333333333335
    ],
    "interactable": true,
-   "text": "Square",
+   "caption": "Square",
    "source": "atspi:list-item"
   },
   {
    "id": 34,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.49236111111111114,
@@ -472,7 +515,7 @@
     0.5097222222222222
    ],
    "interactable": true,
-   "text": "Up and Right Arrow Callout",
+   "caption": "Up and Right Arrow Callout",
    "source": "atspi:list-item"
   },
   {
@@ -490,7 +533,7 @@
   },
   {
    "id": 36,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.5583333333333333,
@@ -498,12 +541,12 @@
     0.5756944444444444
    ],
    "interactable": true,
-   "text": "Flowchart: Document",
+   "caption": "Flowchart: Document",
    "source": "atspi:list-item"
   },
   {
    "id": 37,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.75625,
@@ -511,12 +554,12 @@
     0.7736111111111111
    ],
    "interactable": true,
-   "text": "Half-Sphere",
+   "caption": "Half-Sphere",
    "source": "atspi:list-item"
   },
   {
    "id": 38,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.5409722222222222,
@@ -524,12 +567,12 @@
     0.5583333333333333
    ],
    "interactable": true,
-   "text": "Flowchart: Data",
+   "caption": "Flowchart: Data",
    "source": "atspi:list-item"
   },
   {
    "id": 39,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.11328125,
     0.06319444444444444,
@@ -542,7 +585,7 @@
   },
   {
    "id": 40,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.19375,
@@ -550,12 +593,12 @@
     0.2111111111111111
    ],
    "interactable": true,
-   "text": "Polygon",
+   "caption": "Polygon",
    "source": "atspi:list-item"
   },
   {
    "id": 41,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.5756944444444444,
@@ -563,12 +606,12 @@
     0.5930555555555556
    ],
    "interactable": true,
-   "text": "Flowchart: Punched Tape",
+   "caption": "Flowchart: Punched Tape",
    "source": "atspi:list-item"
   },
   {
    "id": 42,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.44027777777777777,
@@ -576,12 +619,12 @@
     0.4576388888888889
    ],
    "interactable": true,
-   "text": "Down Arrow",
+   "caption": "Down Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 43,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.37430555555555556,
@@ -589,12 +632,12 @@
     0.39166666666666666
    ],
    "interactable": true,
-   "text": "Flower",
+   "caption": "Flower",
    "source": "atspi:list-item"
   },
   {
    "id": 44,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.5756944444444444,
@@ -602,12 +645,12 @@
     0.5930555555555556
    ],
    "interactable": true,
-   "text": "Flowchart: Off-page Connector",
+   "caption": "Flowchart: Off-page Connector",
    "source": "atspi:list-item"
   },
   {
    "id": 45,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.25972222222222224,
@@ -615,12 +658,12 @@
     0.27708333333333335
    ],
    "interactable": true,
-   "text": "Connector with Arrows",
+   "caption": "Connector with Arrows",
    "source": "atspi:list-item"
   },
   {
    "id": 46,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.6416666666666667,
@@ -628,12 +671,12 @@
     0.6590277777777778
    ],
    "interactable": true,
-   "text": "Round Callout",
+   "caption": "Round Callout",
    "source": "atspi:list-item"
   },
   {
    "id": 47,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.7076388888888889,
@@ -641,12 +684,12 @@
     0.725
    ],
    "interactable": true,
-   "text": "Vertical Scroll",
+   "caption": "Vertical Scroll",
    "source": "atspi:list-item"
   },
   {
    "id": 48,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3296875,
     0.06319444444444444,
@@ -659,7 +702,7 @@
   },
   {
    "id": 49,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.475,
@@ -667,12 +710,12 @@
     0.49236111111111114
    ],
    "interactable": true,
-   "text": "Left Arrow Callout",
+   "caption": "Left Arrow Callout",
    "source": "atspi:list-item"
   },
   {
    "id": 50,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.6902777777777778,
@@ -680,12 +723,12 @@
     0.7076388888888889
    ],
    "interactable": true,
-   "text": "8-Point Star",
+   "caption": "8-Point Star",
    "source": "atspi:list-item"
   },
   {
    "id": 51,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.40902777777777777,
@@ -693,12 +736,12 @@
     0.4263888888888889
    ],
    "interactable": true,
-   "text": "Left Brace",
+   "caption": "Left Brace",
    "source": "atspi:list-item"
   },
   {
    "id": 52,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.49236111111111114,
@@ -706,7 +749,7 @@
     0.5097222222222222
    ],
    "interactable": true,
-   "text": "Down Arrow Callout",
+   "caption": "Down Arrow Callout",
    "source": "atspi:list-item"
   },
   {
@@ -724,7 +767,7 @@
   },
   {
    "id": 54,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0671875,
     0.06319444444444444,
@@ -737,7 +780,7 @@
   },
   {
    "id": 55,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.2423611111111111,
@@ -745,12 +788,12 @@
     0.25972222222222224
    ],
    "interactable": true,
-   "text": "Curved Connector Ends with Arrow",
+   "caption": "Curved Connector Ends with Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 56,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.6590277777777778,
@@ -758,12 +801,12 @@
     0.6763888888888889
    ],
    "interactable": true,
-   "text": "Line Callout 3",
+   "caption": "Line Callout 3",
    "source": "atspi:list-item"
   },
   {
    "id": 57,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.5930555555555556,
@@ -771,12 +814,12 @@
     0.6104166666666667
    ],
    "interactable": true,
-   "text": "Flowchart: Extract",
+   "caption": "Flowchart: Extract",
    "source": "atspi:list-item"
   },
   {
    "id": 58,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.100390625,
     0.06319444444444444,
@@ -789,7 +832,7 @@
   },
   {
    "id": 59,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.29097222222222224,
@@ -797,25 +840,25 @@
     0.30833333333333335
    ],
    "interactable": true,
-   "text": "Parallelogram",
+   "caption": "Parallelogram",
    "source": "atspi:list-item"
   },
   {
    "id": 60,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.19140625,
     0.06319444444444444,
     0.20859375,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Undo",
    "source": "atspi:push-button"
   },
   {
    "id": 61,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.4576388888888889,
@@ -823,12 +866,12 @@
     0.475
    ],
    "interactable": true,
-   "text": "Corner Right Arrow",
+   "caption": "Corner Right Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 62,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.426171875,
     0.06319444444444444,
@@ -841,7 +884,7 @@
   },
   {
    "id": 63,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.1673611111111111,
@@ -849,12 +892,12 @@
     0.18958333333333333
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "atspi:radio-button"
   },
   {
    "id": 64,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.7076388888888889,
@@ -862,12 +905,12 @@
     0.725
    ],
    "interactable": true,
-   "text": "Explosion",
+   "caption": "Explosion",
    "source": "atspi:list-item"
   },
   {
    "id": 65,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.7388888888888889,
@@ -875,12 +918,12 @@
     0.75625
    ],
    "interactable": true,
-   "text": "Torus",
+   "caption": "Torus",
    "source": "atspi:list-item"
   },
   {
    "id": 66,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.19375,
@@ -888,12 +931,12 @@
     0.2111111111111111
    ],
    "interactable": true,
-   "text": "Curve, Filled",
+   "caption": "Curve, Filled",
    "source": "atspi:list-item"
   },
   {
    "id": 67,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.3506944444444444,
@@ -906,7 +949,7 @@
   },
   {
    "id": 68,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.9359375,
     0.0,
@@ -914,25 +957,25 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.21/StatusNotifierItem",
+   "caption": "keyboard tray icon",
    "source": "atspi:menu"
   },
   {
    "id": 69,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.175390625,
     0.06319444444444444,
     0.18828125,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Clone",
    "source": "atspi:push-button"
   },
   {
    "id": 70,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.49236111111111114,
@@ -940,12 +983,12 @@
     0.5097222222222222
    ],
    "interactable": true,
-   "text": "Up and Down Arrow Callout",
+   "caption": "Up and Down Arrow Callout",
    "source": "atspi:list-item"
   },
   {
    "id": 71,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.32569444444444445,
@@ -953,12 +996,12 @@
     0.34305555555555556
    ],
    "interactable": true,
-   "text": "Right Triangle",
+   "caption": "Right Triangle",
    "source": "atspi:list-item"
   },
   {
    "id": 72,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.30833333333333335,
@@ -966,12 +1009,12 @@
     0.32569444444444445
    ],
    "interactable": true,
-   "text": "Ellipse",
+   "caption": "Ellipse",
    "source": "atspi:list-item"
   },
   {
    "id": 73,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.14305555555555555,
@@ -979,12 +1022,12 @@
     0.16527777777777777
    ],
    "interactable": true,
-   "text": "Shapes",
+   "caption": "Shapes",
    "source": "atspi:radio-button"
   },
   {
    "id": 74,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.39166666666666666,
@@ -992,12 +1035,12 @@
     0.40902777777777777
    ],
    "interactable": true,
-   "text": "Prohibited",
+   "caption": "Prohibited",
    "source": "atspi:list-item"
   },
   {
    "id": 75,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.34305555555555556,
@@ -1005,12 +1048,12 @@
     0.36041666666666666
    ],
    "interactable": true,
-   "text": "Ring",
+   "caption": "Ring",
    "source": "atspi:list-item"
   },
   {
    "id": 76,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.37430555555555556,
@@ -1018,12 +1061,12 @@
     0.39166666666666666
    ],
    "interactable": true,
-   "text": "Lightning Bolt",
+   "caption": "Lightning Bolt",
    "source": "atspi:list-item"
   },
   {
    "id": 77,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.1625,
@@ -1031,12 +1074,12 @@
     0.1798611111111111
    ],
    "interactable": true,
-   "text": "Dimension Line",
+   "caption": "Dimension Line",
    "source": "atspi:list-item"
   },
   {
    "id": 78,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.5930555555555556,
@@ -1044,12 +1087,12 @@
     0.6104166666666667
    ],
    "interactable": true,
-   "text": "Flowchart: Stored Data",
+   "caption": "Flowchart: Stored Data",
    "source": "atspi:list-item"
   },
   {
    "id": 79,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.44027777777777777,
@@ -1057,12 +1100,12 @@
     0.4576388888888889
    ],
    "interactable": true,
-   "text": "Right Arrow",
+   "caption": "Right Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 80,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.5583333333333333,
@@ -1070,12 +1113,12 @@
     0.5756944444444444
    ],
    "interactable": true,
-   "text": "Flowchart: Terminator",
+   "caption": "Flowchart: Terminator",
    "source": "atspi:list-item"
   },
   {
    "id": 81,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.02890625,
     0.12708333333333333,
@@ -1088,7 +1131,7 @@
   },
   {
    "id": 82,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.2423611111111111,
@@ -1096,12 +1139,12 @@
     0.25972222222222224
    ],
    "interactable": true,
-   "text": "Straight Connector ends with Arrow",
+   "caption": "Straight Connector ends with Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 83,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.25972222222222224,
@@ -1109,12 +1152,12 @@
     0.27708333333333335
    ],
    "interactable": true,
-   "text": "Curved Connector with Arrows",
+   "caption": "Curved Connector with Arrows",
    "source": "atspi:list-item"
   },
   {
    "id": 84,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.5409722222222222,
@@ -1122,12 +1165,12 @@
     0.5583333333333333
    ],
    "interactable": true,
-   "text": "Flowchart: Alternate Process",
+   "caption": "Flowchart: Alternate Process",
    "source": "atspi:list-item"
   },
   {
    "id": 85,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.6902777777777778,
@@ -1135,12 +1178,12 @@
     0.7076388888888889
    ],
    "interactable": true,
-   "text": "24-Point Star",
+   "caption": "24-Point Star",
    "source": "atspi:list-item"
   },
   {
    "id": 86,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.5409722222222222,
@@ -1148,12 +1191,12 @@
     0.5583333333333333
    ],
    "interactable": true,
-   "text": "Flowchart: Decision",
+   "caption": "Flowchart: Decision",
    "source": "atspi:list-item"
   },
   {
    "id": 87,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.4576388888888889,
@@ -1161,12 +1204,12 @@
     0.475
    ],
    "interactable": true,
-   "text": "4-way Arrow",
+   "caption": "4-way Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 88,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.5097222222222222,
@@ -1174,12 +1217,12 @@
     0.5270833333333333
    ],
    "interactable": true,
-   "text": "Right or Left Arrow",
+   "caption": "Right or Left Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 89,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.32569444444444445,
@@ -1187,12 +1230,12 @@
     0.34305555555555556
    ],
    "interactable": true,
-   "text": "Isosceles Triangle",
+   "caption": "Isosceles Triangle",
    "source": "atspi:list-item"
   },
   {
    "id": 90,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.1625,
@@ -1200,12 +1243,12 @@
     0.1798611111111111
    ],
    "interactable": true,
-   "text": "Line with Arrow/Square",
+   "caption": "Line with Arrow/Square",
    "source": "atspi:list-item"
   },
   {
    "id": 91,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.49236111111111114,
@@ -1213,12 +1256,12 @@
     0.5097222222222222
    ],
    "interactable": true,
-   "text": "4-way Arrow Callout",
+   "caption": "4-way Arrow Callout",
    "source": "atspi:list-item"
   },
   {
    "id": 92,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.7388888888888889,
@@ -1226,12 +1269,12 @@
     0.75625
    ],
    "interactable": true,
-   "text": "Cone",
+   "caption": "Cone",
    "source": "atspi:list-item"
   },
   {
    "id": 93,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.19375,
@@ -1239,12 +1282,12 @@
     0.2111111111111111
    ],
    "interactable": true,
-   "text": "Freeform Line, Filled",
+   "caption": "Freeform Line, Filled",
    "source": "atspi:list-item"
   },
   {
    "id": 94,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.19375,
@@ -1252,12 +1295,12 @@
     0.2111111111111111
    ],
    "interactable": true,
-   "text": "Polygon (45\u00b0)",
+   "caption": "Polygon (45\u00b0)",
    "source": "atspi:list-item"
   },
   {
    "id": 95,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.241796875,
     0.06319444444444444,
@@ -1270,7 +1313,7 @@
   },
   {
    "id": 96,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.44027777777777777,
@@ -1278,12 +1321,12 @@
     0.4576388888888889
    ],
    "interactable": true,
-   "text": "Left and Right Arrow",
+   "caption": "Left and Right Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 97,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.40902777777777777,
@@ -1291,12 +1334,12 @@
     0.4263888888888889
    ],
    "interactable": true,
-   "text": "Square Bevel",
+   "caption": "Square Bevel",
    "source": "atspi:list-item"
   },
   {
    "id": 98,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.19375,
@@ -1304,12 +1347,12 @@
     0.2111111111111111
    ],
    "interactable": true,
-   "text": "Curve",
+   "caption": "Curve",
    "source": "atspi:list-item"
   },
   {
    "id": 99,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.1625,
@@ -1317,12 +1360,12 @@
     0.1798611111111111
    ],
    "interactable": true,
-   "text": "Line (45\u00b0)",
+   "caption": "Line (45\u00b0)",
    "source": "atspi:list-item"
   },
   {
    "id": 100,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.313671875,
     0.06319444444444444,
@@ -1335,7 +1378,7 @@
   },
   {
    "id": 101,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0328125,
     0.06319444444444444,
@@ -1348,7 +1391,7 @@
   },
   {
    "id": 102,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.32569444444444445,
@@ -1356,25 +1399,25 @@
     0.34305555555555556
    ],
    "interactable": true,
-   "text": "Hexagon",
+   "caption": "Hexagon",
    "source": "atspi:list-item"
   },
   {
    "id": 103,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.38125,
     0.06319444444444444,
     0.394140625,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Distribution",
    "source": "atspi:push-button"
   },
   {
    "id": 104,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.37430555555555556,
@@ -1382,12 +1425,12 @@
     0.39166666666666666
    ],
    "interactable": true,
-   "text": "Smiley Face",
+   "caption": "Smiley Face",
    "source": "atspi:list-item"
   },
   {
    "id": 105,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.2423611111111111,
@@ -1395,12 +1438,12 @@
     0.25972222222222224
    ],
    "interactable": true,
-   "text": "Line Connector Ends with Arrow",
+   "caption": "Line Connector Ends with Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 106,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.115234375,
     0.09513888888888888,
@@ -1426,7 +1469,7 @@
   },
   {
    "id": 108,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.2111111111111111,
@@ -1434,25 +1477,25 @@
     0.22847222222222222
    ],
    "interactable": true,
-   "text": "Polygon, Filled",
+   "caption": "Polygon, Filled",
    "source": "atspi:list-item"
   },
   {
    "id": 109,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.41015625,
     0.06319444444444444,
     0.423046875,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Crop",
    "source": "atspi:push-button"
   },
   {
    "id": 110,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.32569444444444445,
@@ -1460,12 +1503,12 @@
     0.34305555555555556
    ],
    "interactable": true,
-   "text": "Diamond",
+   "caption": "Diamond",
    "source": "atspi:list-item"
   },
   {
    "id": 111,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.25972222222222224,
@@ -1473,12 +1516,12 @@
     0.27708333333333335
    ],
    "interactable": true,
-   "text": "Line Connector",
+   "caption": "Line Connector",
    "source": "atspi:list-item"
   },
   {
    "id": 112,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.1451388888888889,
@@ -1486,7 +1529,7 @@
     0.1625
    ],
    "interactable": true,
-   "text": "Line with Arrows",
+   "caption": "Line with Arrows",
    "source": "atspi:list-item"
   },
   {
@@ -1504,7 +1547,7 @@
   },
   {
    "id": 114,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.5756944444444444,
@@ -1512,12 +1555,12 @@
     0.5930555555555556
    ],
    "interactable": true,
-   "text": "Flowchart: Or",
+   "caption": "Flowchart: Or",
    "source": "atspi:list-item"
   },
   {
    "id": 115,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.5409722222222222,
@@ -1525,12 +1568,12 @@
     0.5583333333333333
    ],
    "interactable": true,
-   "text": "Flowchart: Predefined Process",
+   "caption": "Flowchart: Predefined Process",
    "source": "atspi:list-item"
   },
   {
    "id": 116,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.6416666666666667,
@@ -1538,12 +1581,12 @@
     0.6590277777777778
    ],
    "interactable": true,
-   "text": "Line Callout 1",
+   "caption": "Line Callout 1",
    "source": "atspi:list-item"
   },
   {
    "id": 117,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.25625,
@@ -1556,7 +1599,7 @@
   },
   {
    "id": 118,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.30833333333333335,
@@ -1564,12 +1607,12 @@
     0.32569444444444445
    ],
    "interactable": true,
-   "text": "Circle",
+   "caption": "Circle",
    "source": "atspi:list-item"
   },
   {
    "id": 119,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.7076388888888889,
@@ -1577,12 +1620,12 @@
     0.725
    ],
    "interactable": true,
-   "text": "Signet",
+   "caption": "Signet",
    "source": "atspi:list-item"
   },
   {
    "id": 120,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.19375,
@@ -1590,12 +1633,12 @@
     0.2111111111111111
    ],
    "interactable": true,
-   "text": "Freeform Line",
+   "caption": "Freeform Line",
    "source": "atspi:list-item"
   },
   {
    "id": 121,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.34305555555555556,
@@ -1603,7 +1646,7 @@
     0.36041666666666666
    ],
    "interactable": true,
-   "text": "Frame",
+   "caption": "Frame",
    "source": "atspi:list-item"
   },
   {
@@ -1621,7 +1664,7 @@
   },
   {
    "id": 123,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.40902777777777777,
@@ -1629,25 +1672,25 @@
     0.4263888888888889
    ],
    "interactable": true,
-   "text": "Diamond Bevel",
+   "caption": "Diamond Bevel",
    "source": "atspi:list-item"
   },
   {
    "id": 124,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.20859375,
     0.06319444444444444,
     0.22578125,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Redo",
    "source": "atspi:push-button"
   },
   {
    "id": 125,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.16180555555555556,
@@ -1660,7 +1703,7 @@
   },
   {
    "id": 126,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.7388888888888889,
@@ -1668,12 +1711,12 @@
     0.75625
    ],
    "interactable": true,
-   "text": "Cube",
+   "caption": "Cube",
    "source": "atspi:list-item"
   },
   {
    "id": 127,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.6416666666666667,
@@ -1681,12 +1724,12 @@
     0.6590277777777778
    ],
    "interactable": true,
-   "text": "Rounded Rectangular Callout",
+   "caption": "Rounded Rectangular Callout",
    "source": "atspi:list-item"
   },
   {
    "id": 128,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.7076388888888889,
@@ -1694,7 +1737,7 @@
     0.725
    ],
    "interactable": true,
-   "text": "Doorplate",
+   "caption": "Doorplate",
    "source": "atspi:list-item"
   },
   {
@@ -1712,7 +1755,7 @@
   },
   {
    "id": 130,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.1451388888888889,
@@ -1720,12 +1763,12 @@
     0.1625
    ],
    "interactable": true,
-   "text": "Insert Line",
+   "caption": "Insert Line",
    "source": "atspi:list-item"
   },
   {
    "id": 131,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.5930555555555556,
@@ -1733,12 +1776,12 @@
     0.6104166666666667
    ],
    "interactable": true,
-   "text": "Flowchart: Sort",
+   "caption": "Flowchart: Sort",
    "source": "atspi:list-item"
   },
   {
    "id": 132,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.30833333333333335,
@@ -1746,12 +1789,12 @@
     0.32569444444444445
    ],
    "interactable": true,
-   "text": "Circle Segment",
+   "caption": "Circle Segment",
    "source": "atspi:list-item"
   },
   {
    "id": 133,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.44027777777777777,
@@ -1759,7 +1802,7 @@
     0.4576388888888889
    ],
    "interactable": true,
-   "text": "Left Arrow",
+   "caption": "Left Arrow",
    "source": "atspi:list-item"
   },
   {
@@ -1777,7 +1820,7 @@
   },
   {
    "id": 135,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.5930555555555556,
@@ -1785,25 +1828,25 @@
     0.6104166666666667
    ],
    "interactable": true,
-   "text": "Flowchart: Delay",
+   "caption": "Flowchart: Delay",
    "source": "atspi:list-item"
   },
   {
    "id": 136,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3640625,
     0.06319444444444444,
     0.38125,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Arrange",
    "source": "atspi:push-button"
   },
   {
    "id": 137,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.6416666666666667,
@@ -1811,12 +1854,12 @@
     0.6590277777777778
    ],
    "interactable": true,
-   "text": "Line Callout 2",
+   "caption": "Line Callout 2",
    "source": "atspi:list-item"
   },
   {
    "id": 138,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.49236111111111114,
@@ -1824,12 +1867,12 @@
     0.5097222222222222
    ],
    "interactable": true,
-   "text": "Left and Right Arrow Callout",
+   "caption": "Left and Right Arrow Callout",
    "source": "atspi:list-item"
   },
   {
    "id": 139,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.97734375,
     0.09722222222222222,
@@ -1842,7 +1885,7 @@
   },
   {
    "id": 140,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.30833333333333335,
@@ -1850,12 +1893,12 @@
     0.32569444444444445
    ],
    "interactable": true,
-   "text": "Block Arc",
+   "caption": "Block Arc",
    "source": "atspi:list-item"
   },
   {
    "id": 141,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.19166666666666668,
@@ -1863,12 +1906,12 @@
     0.21388888888888888
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "atspi:radio-button"
   },
   {
    "id": 142,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.155078125,
     0.06319444444444444,
@@ -1881,20 +1924,20 @@
   },
   {
    "id": 143,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.148046875,
     0.9680555555555556,
     0.1578125,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move Right",
    "source": "atspi:push-button"
   },
   {
    "id": 144,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.7076388888888889,
@@ -1902,12 +1945,12 @@
     0.725
    ],
    "interactable": true,
-   "text": "Horizontal Scroll",
+   "caption": "Horizontal Scroll",
    "source": "atspi:list-item"
   },
   {
    "id": 145,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.6104166666666667,
@@ -1915,12 +1958,12 @@
     0.6277777777777778
    ],
    "interactable": true,
-   "text": "Flowchart: Display",
+   "caption": "Flowchart: Display",
    "source": "atspi:list-item"
   },
   {
    "id": 146,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.030859375,
     0.09722222222222222,
@@ -1933,33 +1976,33 @@
   },
   {
    "id": 147,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.128515625,
     0.9680555555555556,
     0.13828125,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move To Home",
    "source": "atspi:push-button"
   },
   {
    "id": 148,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1421875,
     0.06319444444444444,
     0.155078125,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Copy",
    "source": "atspi:push-button"
   },
   {
    "id": 149,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.7388888888888889,
@@ -1967,12 +2010,12 @@
     0.75625
    ],
    "interactable": true,
-   "text": "Sphere",
+   "caption": "Sphere",
    "source": "atspi:list-item"
   },
   {
    "id": 150,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.5756944444444444,
@@ -1980,12 +2023,12 @@
     0.5930555555555556
    ],
    "interactable": true,
-   "text": "Flowchart: Card",
+   "caption": "Flowchart: Card",
    "source": "atspi:list-item"
   },
   {
    "id": 151,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.1625,
@@ -1993,12 +2036,12 @@
     0.1798611111111111
    ],
    "interactable": true,
-   "text": "Line with Arrow/Circle",
+   "caption": "Line with Arrow/Circle",
    "source": "atspi:list-item"
   },
   {
    "id": 152,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.9203125,
     0.0,
@@ -2006,12 +2049,12 @@
     0.01875
    ],
    "interactable": true,
-   "text": ":1.72/StatusNotifierItem",
+   "caption": "blue shield tray icon",
    "source": "atspi:menu"
   },
   {
    "id": 153,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.6902777777777778,
@@ -2019,7 +2062,7 @@
     0.7076388888888889
    ],
    "interactable": true,
-   "text": "4-Point Star",
+   "caption": "4-Point Star",
    "source": "atspi:list-item"
   },
   {
@@ -2032,7 +2075,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -2050,7 +2093,7 @@
   },
   {
    "id": 156,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.25972222222222224,
@@ -2058,12 +2101,12 @@
     0.27708333333333335
    ],
    "interactable": true,
-   "text": "Line Connector with Arrows",
+   "caption": "Line Connector with Arrows",
    "source": "atspi:list-item"
   },
   {
    "id": 157,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.30833333333333335,
@@ -2071,12 +2114,12 @@
     0.32569444444444445
    ],
    "interactable": true,
-   "text": "Arc",
+   "caption": "Arc",
    "source": "atspi:list-item"
   },
   {
    "id": 158,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.6902777777777778,
@@ -2084,12 +2127,12 @@
     0.7076388888888889
    ],
    "interactable": true,
-   "text": "5-Point Star",
+   "caption": "5-Point Star",
    "source": "atspi:list-item"
   },
   {
    "id": 159,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.475,
@@ -2097,25 +2140,25 @@
     0.49236111111111114
    ],
    "interactable": true,
-   "text": "Right Arrow Callout",
+   "caption": "Right Arrow Callout",
    "source": "atspi:list-item"
   },
   {
    "id": 160,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.397265625,
     0.06319444444444444,
     0.41015625,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Shadow",
    "source": "atspi:toggle-button"
   },
   {
    "id": 161,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.37430555555555556,
@@ -2123,12 +2166,12 @@
     0.39166666666666666
    ],
    "interactable": true,
-   "text": "Moon",
+   "caption": "Moon",
    "source": "atspi:list-item"
   },
   {
    "id": 162,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.25972222222222224,
@@ -2136,12 +2179,12 @@
     0.27708333333333335
    ],
    "interactable": true,
-   "text": "Straight Connector with Arrows",
+   "caption": "Straight Connector with Arrows",
    "source": "atspi:list-item"
   },
   {
    "id": 163,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.6104166666666667,
@@ -2149,12 +2192,12 @@
     0.6277777777777778
    ],
    "interactable": true,
-   "text": "Flowchart: Sequential Access",
+   "caption": "Flowchart: Sequential Access",
    "source": "atspi:list-item"
   },
   {
    "id": 164,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.2111111111111111,
@@ -2162,12 +2205,12 @@
     0.22847222222222222
    ],
    "interactable": true,
-   "text": "Polygon (45\u00b0), Filled",
+   "caption": "Polygon (45\u00b0), Filled",
    "source": "atspi:list-item"
   },
   {
    "id": 165,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.2423611111111111,
@@ -2175,12 +2218,12 @@
     0.25972222222222224
    ],
    "interactable": true,
-   "text": "Straight Connector",
+   "caption": "Straight Connector",
    "source": "atspi:list-item"
   },
   {
    "id": 166,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.5756944444444444,
@@ -2188,12 +2231,12 @@
     0.5930555555555556
    ],
    "interactable": true,
-   "text": "Flowchart: Summing Junction",
+   "caption": "Flowchart: Summing Junction",
    "source": "atspi:list-item"
   },
   {
    "id": 167,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.4576388888888889,
@@ -2201,12 +2244,12 @@
     0.475
    ],
    "interactable": true,
-   "text": "Split Arrow",
+   "caption": "Split Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 168,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.475,
@@ -2214,12 +2257,12 @@
     0.49236111111111114
    ],
    "interactable": true,
-   "text": "Up Arrow Callout",
+   "caption": "Up Arrow Callout",
    "source": "atspi:list-item"
   },
   {
    "id": 169,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.39166666666666666,
@@ -2227,12 +2270,12 @@
     0.40902777777777777
    ],
    "interactable": true,
-   "text": "Left Bracket",
+   "caption": "Left Bracket",
    "source": "atspi:list-item"
   },
   {
    "id": 170,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2546875,
     0.06319444444444444,
@@ -2258,7 +2301,7 @@
   },
   {
    "id": 172,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.21597222222222223,
@@ -2266,12 +2309,12 @@
     0.23819444444444443
    ],
    "interactable": true,
-   "text": "Navigator",
+   "caption": "Navigator",
    "source": "atspi:radio-button"
   },
   {
    "id": 173,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.25972222222222224,
@@ -2279,12 +2322,12 @@
     0.27708333333333335
    ],
    "interactable": true,
-   "text": "Curved Connector",
+   "caption": "Curved Connector",
    "source": "atspi:list-item"
   },
   {
    "id": 174,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.49236111111111114,
@@ -2292,12 +2335,12 @@
     0.5097222222222222
    ],
    "interactable": true,
-   "text": "Circular Arrow",
+   "caption": "Circular Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 175,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.2423611111111111,
@@ -2305,12 +2348,12 @@
     0.25972222222222224
    ],
    "interactable": true,
-   "text": "Connector Ends with Arrow",
+   "caption": "Connector Ends with Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 176,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.5930555555555556,
@@ -2318,12 +2361,12 @@
     0.6104166666666667
    ],
    "interactable": true,
-   "text": "Flowchart: Collate",
+   "caption": "Flowchart: Collate",
    "source": "atspi:list-item"
   },
   {
    "id": 177,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.6902777777777778,
@@ -2331,25 +2374,25 @@
     0.7076388888888889
    ],
    "interactable": true,
-   "text": "6-Point Star",
+   "caption": "6-Point Star",
    "source": "atspi:list-item"
   },
   {
    "id": 178,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.346875,
     0.06319444444444444,
     0.3640625,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Align",
    "source": "atspi:push-button"
   },
   {
    "id": 179,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.39166666666666666,
@@ -2357,12 +2400,12 @@
     0.40902777777777777
    ],
    "interactable": true,
-   "text": "Right Bracket",
+   "caption": "Right Bracket",
    "source": "atspi:list-item"
   },
   {
    "id": 180,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.11875,
@@ -2370,12 +2413,12 @@
     0.14097222222222222
    ],
    "interactable": true,
-   "text": "Properties",
+   "caption": "Properties",
    "source": "atspi:radio-button"
   },
   {
    "id": 181,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.9527777777777777,
@@ -2388,7 +2431,7 @@
   },
   {
    "id": 182,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.6416666666666667,
@@ -2396,12 +2439,12 @@
     0.6590277777777778
    ],
    "interactable": true,
-   "text": "Rectangular Callout",
+   "caption": "Rectangular Callout",
    "source": "atspi:list-item"
   },
   {
    "id": 183,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.5409722222222222,
@@ -2409,12 +2452,12 @@
     0.5583333333333333
    ],
    "interactable": true,
-   "text": "Flowchart: Internal Storage",
+   "caption": "Flowchart: Internal Storage",
    "source": "atspi:list-item"
   },
   {
    "id": 184,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.6104166666666667,
@@ -2422,12 +2465,12 @@
     0.6277777777777778
    ],
    "interactable": true,
-   "text": "Flowchart: Direct Access Storage",
+   "caption": "Flowchart: Direct Access Storage",
    "source": "atspi:list-item"
   },
   {
    "id": 185,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.30833333333333335,
@@ -2435,12 +2478,12 @@
     0.32569444444444445
    ],
    "interactable": true,
-   "text": "Circle Pie",
+   "caption": "Circle Pie",
    "source": "atspi:list-item"
   },
   {
    "id": 186,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.34305555555555556,
@@ -2448,12 +2491,12 @@
     0.36041666666666666
    ],
    "interactable": true,
-   "text": "Cross",
+   "caption": "Cross",
    "source": "atspi:list-item"
   },
   {
    "id": 187,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.40902777777777777,
@@ -2461,12 +2504,12 @@
     0.4263888888888889
    ],
    "interactable": true,
-   "text": "Right Brace",
+   "caption": "Right Brace",
    "source": "atspi:list-item"
   },
   {
    "id": 188,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.40902777777777777,
@@ -2474,12 +2517,12 @@
     0.4263888888888889
    ],
    "interactable": true,
-   "text": "Double Brace",
+   "caption": "Double Brace",
    "source": "atspi:list-item"
   },
   {
    "id": 189,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.6104166666666667,
@@ -2487,25 +2530,25 @@
     0.6277777777777778
    ],
    "interactable": true,
-   "text": "Flowchart: Magnetic Disc",
+   "caption": "Flowchart: Magnetic Disc",
    "source": "atspi:list-item"
   },
   {
    "id": 190,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.129296875,
     0.06319444444444444,
     0.1421875,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Cut",
    "source": "atspi:push-button"
   },
   {
    "id": 191,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.29097222222222224,
@@ -2513,12 +2556,12 @@
     0.30833333333333335
    ],
    "interactable": true,
-   "text": "Square, Rounded",
+   "caption": "Square, Rounded",
    "source": "atspi:list-item"
   },
   {
    "id": 192,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.75625,
@@ -2526,12 +2569,12 @@
     0.7736111111111111
    ],
    "interactable": true,
-   "text": "Shell",
+   "caption": "Shell",
    "source": "atspi:list-item"
   },
   {
    "id": 193,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.44027777777777777,
@@ -2539,12 +2582,12 @@
     0.4576388888888889
    ],
    "interactable": true,
-   "text": "Up and Down Arrow",
+   "caption": "Up and Down Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 194,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.960546875,
     0.7076388888888889,
@@ -2552,7 +2595,7 @@
     0.725
    ],
    "interactable": true,
-   "text": "6-Point Star, Concave",
+   "caption": "6-Point Star, Concave",
    "source": "atspi:list-item"
   },
   {
@@ -2570,20 +2613,20 @@
   },
   {
    "id": 196,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.296484375,
     0.06319444444444444,
     0.313671875,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Symbol",
    "source": "atspi:push-button"
   },
   {
    "id": 197,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.5930555555555556,
@@ -2591,12 +2634,12 @@
     0.6104166666666667
    ],
    "interactable": true,
-   "text": "Flowchart: Merge",
+   "caption": "Flowchart: Merge",
    "source": "atspi:list-item"
   },
   {
    "id": 198,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.05,
     0.06319444444444444,
@@ -2622,7 +2665,7 @@
   },
   {
    "id": 200,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.37430555555555556,
@@ -2630,12 +2673,12 @@
     0.39166666666666666
    ],
    "interactable": true,
-   "text": "Heart",
+   "caption": "Heart",
    "source": "atspi:list-item"
   },
   {
    "id": 201,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.11458333333333333,
@@ -2648,7 +2691,7 @@
   },
   {
    "id": 202,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.32569444444444445,
@@ -2656,12 +2699,12 @@
     0.34305555555555556
    ],
    "interactable": true,
-   "text": "Regular Pentagon",
+   "caption": "Regular Pentagon",
    "source": "atspi:list-item"
   },
   {
    "id": 203,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.475,
@@ -2669,12 +2712,12 @@
     0.49236111111111114
    ],
    "interactable": true,
-   "text": "Notched Right Arrow",
+   "caption": "Notched Right Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 204,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.85703125,
     0.5756944444444444,
@@ -2682,12 +2725,12 @@
     0.5930555555555556
    ],
    "interactable": true,
-   "text": "Flowchart: Connector",
+   "caption": "Flowchart: Connector",
    "source": "atspi:list-item"
   },
   {
    "id": 205,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.1451388888888889,
@@ -2695,12 +2738,12 @@
     0.1625
    ],
    "interactable": true,
-   "text": "Line with Square/Arrow",
+   "caption": "Line with Square/Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 206,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.6902777777777778,
@@ -2708,12 +2751,12 @@
     0.7076388888888889
    ],
    "interactable": true,
-   "text": "12-Point Star",
+   "caption": "12-Point Star",
    "source": "atspi:list-item"
   },
   {
    "id": 207,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.8984375,
     0.475,
@@ -2721,12 +2764,12 @@
     0.49236111111111114
    ],
    "interactable": true,
-   "text": "Chevron",
+   "caption": "Chevron",
    "source": "atspi:list-item"
   },
   {
    "id": 208,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.7388888888888889,
@@ -2734,12 +2777,12 @@
     0.75625
    ],
    "interactable": true,
-   "text": "Pyramid",
+   "caption": "Pyramid",
    "source": "atspi:list-item"
   },
   {
    "id": 209,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.5583333333333333,
@@ -2747,12 +2790,12 @@
     0.5756944444444444
    ],
    "interactable": true,
-   "text": "Flowchart: Preparation",
+   "caption": "Flowchart: Preparation",
    "source": "atspi:list-item"
   },
   {
    "id": 210,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.4576388888888889,
@@ -2760,12 +2803,12 @@
     0.475
    ],
    "interactable": true,
-   "text": "Up, Right and Down Arrow",
+   "caption": "Up, Right and Down Arrow",
    "source": "atspi:list-item"
   },
   {
    "id": 211,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.877734375,
     0.475,
@@ -2773,7 +2816,7 @@
     0.49236111111111114
    ],
    "interactable": true,
-   "text": "Pentagon",
+   "caption": "Pentagon",
    "source": "atspi:list-item"
   },
   {
@@ -2791,7 +2834,7 @@
   },
   {
    "id": 213,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.919140625,
     0.34305555555555556,
@@ -2799,7 +2842,7 @@
     0.36041666666666666
    ],
    "interactable": true,
-   "text": "Folded Corner",
+   "caption": "Folded Corner",
    "source": "atspi:list-item"
   },
   {
@@ -2817,7 +2860,7 @@
   },
   {
    "id": 215,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.5583333333333333,
@@ -2825,12 +2868,12 @@
     0.5756944444444444
    ],
    "interactable": true,
-   "text": "Flowchart: Manual Input",
+   "caption": "Flowchart: Manual Input",
    "source": "atspi:list-item"
   },
   {
    "id": 216,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
     0.93984375,
     0.40902777777777777,
@@ -2838,7 +2881,7 @@
     0.4263888888888889
    ],
    "interactable": true,
-   "text": "Octagon Bevel",
+   "caption": "Octagon Bevel",
    "source": "atspi:list-item"
   },
   {
@@ -2846,7 +2889,7 @@
    "type": "menu",
    "bbox": [
     0.216015625,
-    0.04861111111111111,
+    0.044444444444444446,
     0.234375,
     0.06180555555555556
    ],
@@ -2856,12 +2899,12 @@
   },
   {
    "id": 218,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
-    0.88515625,
-    0.3458333333333333,
-    0.890625,
-    0.35694444444444445
+    0.877734375,
+    0.34305555555555556,
+    0.8984375,
+    0.36041666666666666
    ],
    "interactable": true,
    "caption": "Cylinder",
@@ -2869,12 +2912,12 @@
   },
   {
    "id": 219,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
-    0.90546875,
-    0.3458333333333333,
-    0.91171875,
-    0.35694444444444445
+    0.8984375,
+    0.34305555555555556,
+    0.919140625,
+    0.36041666666666666
    ],
    "interactable": true,
    "caption": "Cube",
@@ -2882,12 +2925,12 @@
   },
   {
    "id": 220,
-   "type": "menu",
+   "type": "icon",
    "bbox": [
-    0.8640625,
-    0.3951388888888889,
-    0.8703125,
-    0.4048611111111111
+    0.85703125,
+    0.39166666666666666,
+    0.877734375,
+    0.40902777777777777
    ],
    "interactable": true,
    "caption": "Cloud",
@@ -2895,7 +2938,7 @@
   },
   {
    "id": 221,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0296875,
     0.15138888888888888,
@@ -2908,7 +2951,7 @@
   },
   {
    "id": 222,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.030859375,
     0.18125,
@@ -2921,7 +2964,7 @@
   },
   {
    "id": 223,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.033984375,
     0.21319444444444444,
@@ -2934,7 +2977,7 @@
   },
   {
    "id": 224,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.033984375,
     0.23680555555555555,
@@ -2947,7 +2990,7 @@
   },
   {
    "id": 225,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.030859375,
     0.26944444444444443,
@@ -2960,7 +3003,7 @@
   },
   {
    "id": 226,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.030078125,
     0.28888888888888886,
@@ -2973,7 +3016,7 @@
   },
   {
    "id": 227,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.03125,
     0.3138888888888889,
@@ -2986,7 +3029,7 @@
   },
   {
    "id": 228,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.030859375,
     0.34305555555555556,
@@ -2999,7 +3042,7 @@
   },
   {
    "id": 229,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0296875,
     0.3680555555555556,
@@ -3012,7 +3055,7 @@
   },
   {
    "id": 230,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.031640625,
     0.3951388888888889,
@@ -3025,7 +3068,7 @@
   },
   {
    "id": 231,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.03125,
     0.4166666666666667,
@@ -3038,7 +3081,7 @@
   },
   {
    "id": 232,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.03125,
     0.4409722222222222,
@@ -3051,7 +3094,7 @@
   },
   {
    "id": 233,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.03125,
     0.4652777777777778,
@@ -3064,7 +3107,7 @@
   },
   {
    "id": 234,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.03046875,
     0.4875,
@@ -3090,21 +3133,7 @@
   },
   {
    "id": 236,
-   "type": "input",
-   "bbox": [
-    0.90859375,
-    0.2701388888888889,
-    0.9734375,
-    0.27361111111111114
-   ],
-   "interactable": true,
-   "text": "Default",
-   "caption": "Master Page",
-   "source": "review"
-  },
-  {
-   "id": 237,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0015625,
     0.022222222222222223,
@@ -3116,20 +3145,20 @@
    "source": "review"
   },
   {
-   "id": 238,
+   "id": 237,
    "type": "button",
    "bbox": [
-    0.0046875,
-    0.005555555555555556,
-    0.02890625,
-    0.013194444444444444
+    0.0,
+    0.0,
+    0.03359375,
+    0.01875
    ],
    "interactable": true,
    "text": "Activities",
    "source": "review"
   },
   {
-   "id": 239,
+   "id": 238,
    "type": "icon",
    "bbox": [
     0.96484375,
@@ -3142,7 +3171,7 @@
    "source": "review"
   },
   {
-   "id": 240,
+   "id": 239,
    "type": "icon",
    "bbox": [
     0.978125,
@@ -3155,7 +3184,7 @@
    "source": "review"
   },
   {
-   "id": 241,
+   "id": 240,
    "type": "icon",
    "bbox": [
     0.9890625,
@@ -3168,7 +3197,7 @@
    "source": "review"
   },
   {
-   "id": 242,
+   "id": 241,
    "type": "icon",
    "bbox": [
     0.99140625,
@@ -3181,7 +3210,7 @@
    "source": "review"
   },
   {
-   "id": 243,
+   "id": 242,
    "type": "icon",
    "bbox": [
     0.987890625,
@@ -3194,7 +3223,7 @@
    "source": "review"
   },
   {
-   "id": 244,
+   "id": 243,
    "type": "text",
    "bbox": [
     0.859375,
@@ -3207,7 +3236,7 @@
    "source": "review"
   },
   {
-   "id": 245,
+   "id": 244,
    "type": "text",
    "bbox": [
     0.857421875,
@@ -3220,7 +3249,7 @@
    "source": "review"
   },
   {
-   "id": 246,
+   "id": 245,
    "type": "text",
    "bbox": [
     0.851953125,
@@ -3233,7 +3262,7 @@
    "source": "review"
   },
   {
-   "id": 247,
+   "id": 246,
    "type": "text",
    "bbox": [
     0.851953125,
@@ -3246,7 +3275,7 @@
    "source": "review"
   },
   {
-   "id": 248,
+   "id": 247,
    "type": "text",
    "bbox": [
     0.851953125,
@@ -3259,7 +3288,7 @@
    "source": "review"
   },
   {
-   "id": 249,
+   "id": 248,
    "type": "text",
    "bbox": [
     0.851953125,
@@ -3272,7 +3301,7 @@
    "source": "review"
   },
   {
-   "id": 250,
+   "id": 249,
    "type": "text",
    "bbox": [
     0.851953125,
@@ -3285,7 +3314,7 @@
    "source": "review"
   },
   {
-   "id": 251,
+   "id": 250,
    "type": "text",
    "bbox": [
     0.851953125,
@@ -3298,7 +3327,7 @@
    "source": "review"
   },
   {
-   "id": 252,
+   "id": 251,
    "type": "text",
    "bbox": [
     0.851953125,
@@ -3311,7 +3340,7 @@
    "source": "review"
   },
   {
-   "id": 253,
+   "id": 252,
    "type": "text",
    "bbox": [
     0.851953125,
@@ -3324,7 +3353,7 @@
    "source": "review"
   },
   {
-   "id": 254,
+   "id": 253,
    "type": "text",
    "bbox": [
     0.851953125,
@@ -3337,7 +3366,7 @@
    "source": "review"
   },
   {
-   "id": 255,
+   "id": 254,
    "type": "text",
    "bbox": [
     0.851953125,
@@ -3350,7 +3379,7 @@
    "source": "review"
   },
   {
-   "id": 256,
+   "id": 255,
    "type": "text",
    "bbox": [
     0.048046875,
@@ -3360,6 +3389,84 @@
    ],
    "interactable": false,
    "text": "Pages",
+   "source": "review"
+  },
+  {
+   "id": 256,
+   "type": "text",
+   "bbox": [
+    0.356640625,
+    0.9888888888888889,
+    0.373046875,
+    0.9965277777777778
+   ],
+   "interactable": false,
+   "text": "Default",
+   "source": "review"
+  },
+  {
+   "id": 257,
+   "type": "text",
+   "bbox": [
+    0.497265625,
+    0.005555555555555556,
+    0.53125,
+    0.014583333333333334
+   ],
+   "interactable": false,
+   "text": "Sep 12 15:00",
+   "source": "review"
+  },
+  {
+   "id": 258,
+   "type": "text",
+   "bbox": [
+    0.473828125,
+    0.027083333333333334,
+    0.5546875,
+    0.035416666666666666
+   ],
+   "interactable": false,
+   "text": "Untitled 1 - LibreOffice Draw",
+   "source": "review"
+  },
+  {
+   "id": 259,
+   "type": "text",
+   "bbox": [
+    0.605859375,
+    0.9888888888888889,
+    0.63125,
+    0.9979166666666667
+   ],
+   "interactable": false,
+   "text": "12.92 / 2.56",
+   "source": "review"
+  },
+  {
+   "id": 260,
+   "type": "text",
+   "bbox": [
+    0.755859375,
+    0.9902777777777778,
+    0.779296875,
+    0.9965277777777778
+   ],
+   "interactable": false,
+   "text": "0.00 x 0.00",
+   "source": "review"
+  },
+  {
+   "id": 261,
+   "type": "text",
+   "bbox": [
+    0.03203125,
+    0.9881944444444445,
+    0.0578125,
+    0.9979166666666667
+   ],
+   "interactable": false,
+   "text": "Slide 1 of 1",
    "source": "review"
   }
  ]

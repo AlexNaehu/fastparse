@@ -16,6 +16,53 @@
    "deleted": 2,
    "retexted": 0,
    "added": 27
+  },
+  "review2": {
+   "verdict": "fix",
+   "reason": "second label review: all proposed changes approved",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 5,
+   "added": 1
+  },
+  "review3": {
+   "verdict": "fix",
+   "reason": "third label review: full scan of every text label",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 1,
+   "added": 0
+  },
+  "review5": {
+   "verdict": "fix",
+   "reason": "fourth label review: visible text missing from the labels",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "added": 3
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 4,
+   "to_caption": 0,
+   "recaptioned": 1,
+   "retyped": 79,
+   "reboxed": 10,
+   "added": 2
+  },
+  "review9": {
+   "verdict": "fix",
+   "reason": "Calc column letters A-C, I-Y and row numbers 1-68 were unlabeled; added (D-H are under the Sheet menu).",
+   "deleted": 0,
+   "retexted": 0,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 0,
+   "reboxed": 0,
+   "changed": 0,
+   "added": 88
   }
  },
  "timings_ms": {},
@@ -35,7 +82,7 @@
   },
   {
    "id": 1,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.96328125,
     0.1423611111111111,
@@ -48,7 +95,7 @@
   },
   {
    "id": 2,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.846484375,
     0.11944444444444445,
@@ -74,7 +121,7 @@
   },
   {
    "id": 4,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.308203125,
     0.06319444444444444,
@@ -87,7 +134,7 @@
   },
   {
    "id": 5,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.14583333333333334,
@@ -95,12 +142,12 @@
     0.16805555555555557
    ],
    "interactable": true,
-   "text": "Properties",
+   "caption": "Properties",
    "source": "atspi:radio-button"
   },
   {
    "id": 6,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.421875,
     0.06319444444444444,
@@ -113,7 +160,7 @@
   },
   {
    "id": 7,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.16180555555555556,
@@ -126,7 +173,7 @@
   },
   {
    "id": 8,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.346875,
     0.06319444444444444,
@@ -139,7 +186,7 @@
   },
   {
    "id": 9,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0328125,
     0.06319444444444444,
@@ -178,7 +225,7 @@
   },
   {
    "id": 12,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.129296875,
     0.06319444444444444,
@@ -230,7 +277,7 @@
   },
   {
    "id": 16,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.24305555555555555,
@@ -238,25 +285,25 @@
     0.2652777777777778
    ],
    "interactable": true,
-   "text": "Functions",
+   "caption": "Functions",
    "source": "atspi:radio-button"
   },
   {
    "id": 17,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.040234375,
     0.9680555555555556,
     0.05,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move Left",
    "source": "atspi:push-button"
   },
   {
    "id": 18,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.350390625,
     0.09027777777777778,
@@ -269,7 +316,7 @@
   },
   {
    "id": 19,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.97734375,
     0.12430555555555556,
@@ -282,7 +329,7 @@
   },
   {
    "id": 20,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.434765625,
     0.06319444444444444,
@@ -315,13 +362,13 @@
     0.294921875,
     0.42916666666666664
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Show Sheet...",
    "source": "atspi:menu-item"
   },
   {
    "id": 23,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.304296875,
     0.09027777777777778,
@@ -334,7 +381,7 @@
   },
   {
    "id": 24,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.509765625,
     0.06319444444444444,
@@ -373,7 +420,7 @@
   },
   {
    "id": 27,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.973046875,
     0.1423611111111111,
@@ -386,7 +433,7 @@
   },
   {
    "id": 28,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.471484375,
     0.09027777777777778,
@@ -399,7 +446,7 @@
   },
   {
    "id": 29,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.05,
     0.06319444444444444,
@@ -433,7 +480,7 @@
     0.01875
    ],
    "interactable": true,
-   "text": "System",
+   "caption": "System",
    "source": "atspi:menu"
   },
   {
@@ -446,7 +493,7 @@
     0.07916666666666666
    ],
    "interactable": true,
-   "text": "Insert Cells...",
+   "text": "Insert Cells... Ctrl++",
    "source": "atspi:menu-item"
   },
   {
@@ -464,7 +511,7 @@
   },
   {
    "id": 34,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3921875,
     0.09027777777777778,
@@ -490,7 +537,7 @@
   },
   {
    "id": 36,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4046875,
     0.06319444444444444,
@@ -516,20 +563,20 @@
   },
   {
    "id": 38,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.05,
     0.9680555555555556,
     0.059765625,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move Right",
    "source": "atspi:push-button"
   },
   {
    "id": 39,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.49375,
     0.06319444444444444,
@@ -581,7 +628,7 @@
   },
   {
    "id": 43,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.21875,
@@ -589,7 +636,7 @@
     0.24097222222222223
    ],
    "interactable": true,
-   "text": "Navigator",
+   "caption": "Navigator",
    "source": "atspi:radio-button"
   },
   {
@@ -607,7 +654,7 @@
   },
   {
    "id": 45,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.388671875,
     0.06319444444444444,
@@ -659,7 +706,7 @@
   },
   {
    "id": 49,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.11640625,
     0.11805555555555555,
@@ -672,7 +719,7 @@
   },
   {
    "id": 50,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.408203125,
     0.09027777777777778,
@@ -698,7 +745,7 @@
   },
   {
    "id": 52,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.437109375,
     0.09027777777777778,
@@ -711,7 +758,7 @@
   },
   {
    "id": 53,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.333984375,
     0.06319444444444444,
@@ -724,7 +771,7 @@
   },
   {
    "id": 54,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0671875,
     0.06319444444444444,
@@ -750,7 +797,7 @@
   },
   {
    "id": 56,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.36328125,
     0.09027777777777778,
@@ -763,14 +810,14 @@
   },
   {
    "id": 57,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.03046875,
     0.9680555555555556,
     0.040234375,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move To Home",
    "source": "atspi:push-button"
   },
@@ -789,20 +836,20 @@
   },
   {
    "id": 59,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.059765625,
     0.9680555555555556,
     0.06953125,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move To End",
    "source": "atspi:push-button"
   },
   {
    "id": 60,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.19444444444444445,
@@ -810,12 +857,12 @@
     0.21666666666666667
    ],
    "interactable": true,
-   "text": "Gallery",
+   "caption": "Gallery",
    "source": "atspi:radio-button"
   },
   {
    "id": 61,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.100390625,
     0.06319444444444444,
@@ -849,7 +896,7 @@
     0.32430555555555557
    ],
    "interactable": true,
-   "text": "Cycle Cell Reference Types",
+   "text": "Cycle Cell Reference Types F4",
    "source": "atspi:menu-item"
   },
   {
@@ -867,7 +914,7 @@
   },
   {
    "id": 65,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.44765625,
     0.06319444444444444,
@@ -880,7 +927,7 @@
   },
   {
    "id": 66,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.11458333333333333,
@@ -893,7 +940,7 @@
   },
   {
    "id": 67,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.25625,
@@ -906,7 +953,7 @@
   },
   {
    "id": 68,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3203125,
     0.09027777777777778,
@@ -932,7 +979,7 @@
   },
   {
    "id": 70,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.953515625,
     0.1423611111111111,
@@ -945,7 +992,7 @@
   },
   {
    "id": 71,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.10234375,
     0.11805555555555555,
@@ -971,7 +1018,7 @@
   },
   {
    "id": 73,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.06736111111111111,
@@ -984,7 +1031,7 @@
   },
   {
    "id": 74,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.454296875,
     0.09027777777777778,
@@ -1023,7 +1070,7 @@
   },
   {
    "id": 77,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.1701388888888889,
@@ -1031,12 +1078,12 @@
     0.19236111111111112
    ],
    "interactable": true,
-   "text": "Styles",
+   "caption": "Styles",
    "source": "atspi:radio-button"
   },
   {
    "id": 78,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4765625,
     0.06319444444444444,
@@ -1049,7 +1096,7 @@
   },
   {
    "id": 79,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.87265625,
     0.1423611111111111,
@@ -1062,7 +1109,7 @@
   },
   {
    "id": 80,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.362890625,
     0.06319444444444444,
@@ -1075,7 +1122,7 @@
   },
   {
    "id": 81,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.862890625,
     0.1423611111111111,
@@ -1095,13 +1142,13 @@
     0.294921875,
     0.5173611111111112
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Right-To-Left",
    "source": "atspi:menu-item"
   },
   {
    "id": 83,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.3506944444444444,
@@ -1114,7 +1161,7 @@
   },
   {
    "id": 84,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.32109375,
     0.06319444444444444,
@@ -1127,7 +1174,7 @@
   },
   {
    "id": 85,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.37578125,
     0.06319444444444444,
@@ -1148,7 +1195,7 @@
     0.30694444444444446
    ],
    "interactable": true,
-   "text": "Clear Cells...",
+   "text": "Clear Cells... Backspace",
    "source": "atspi:menu-item"
   },
   {
@@ -1166,7 +1213,7 @@
   },
   {
    "id": 88,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.525,
     0.09027777777777778,
@@ -1192,7 +1239,7 @@
   },
   {
    "id": 90,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0875,
     0.06319444444444444,
@@ -1205,7 +1252,7 @@
   },
   {
    "id": 91,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.491796875,
     0.09027777777777778,
@@ -1218,7 +1265,7 @@
   },
   {
    "id": 92,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.512109375,
     0.09027777777777778,
@@ -1238,13 +1285,13 @@
     0.294921875,
     0.28888888888888886
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Delete Sheet...",
    "source": "atspi:menu-item"
   },
   {
    "id": 94,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.128515625,
     0.09027777777777778,
@@ -1257,7 +1304,7 @@
   },
   {
    "id": 95,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.092578125,
     0.11805555555555555,
@@ -1270,7 +1317,7 @@
   },
   {
    "id": 96,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.9527777777777777,
@@ -1303,13 +1350,13 @@
     0.294921875,
     0.41180555555555554
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Hide Sheet",
    "source": "atspi:menu-item"
   },
   {
    "id": 99,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.11328125,
     0.06319444444444444,
@@ -1322,7 +1369,7 @@
   },
   {
    "id": 100,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.463671875,
     0.06319444444444444,
@@ -1335,7 +1382,7 @@
   },
   {
    "id": 101,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.39791666666666664,
@@ -1348,7 +1395,7 @@
   },
   {
    "id": 102,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3375,
     0.09027777777777778,
@@ -1361,7 +1408,7 @@
   },
   {
    "id": 103,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.20902777777777778,
@@ -1374,7 +1421,7 @@
   },
   {
    "id": 104,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.379296875,
     0.09027777777777778,
@@ -1387,7 +1434,7 @@
   },
   {
    "id": 105,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0,
     0.3034722222222222,
@@ -1447,12 +1494,12 @@
     0.14930555555555555
    ],
    "interactable": true,
-   "text": "Delete Cells...",
+   "text": "Delete Cells... Ctrl+-",
    "source": "atspi:menu-item"
   },
   {
    "id": 110,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.42109375,
     0.09027777777777778,
@@ -1491,7 +1538,7 @@
   },
   {
    "id": 113,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.005078125,
     0.027083333333333334,
@@ -1530,12 +1577,12 @@
   },
   {
    "id": 116,
-   "type": "button",
+   "type": "icon",
    "bbox": [
-    0.96484375,
-    0.03263888888888889,
-    0.96796875,
-    0.03333333333333333
+    0.9625,
+    0.024305555555555556,
+    0.9703125,
+    0.03819444444444445
    ],
    "interactable": true,
    "caption": "Minimize",
@@ -1543,20 +1590,20 @@
   },
   {
    "id": 117,
-   "type": "button",
+   "type": "icon",
    "bbox": [
-    0.978125,
-    0.02847222222222222,
-    0.98125,
-    0.034027777777777775
+    0.97578125,
+    0.024305555555555556,
+    0.98359375,
+    0.03819444444444445
    ],
    "interactable": true,
-   "caption": "Maximize",
+   "caption": "Restore",
    "source": "review"
   },
   {
    "id": 118,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.9890625,
     0.024305555555555556,
@@ -1569,7 +1616,7 @@
   },
   {
    "id": 119,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.99140625,
     0.05,
@@ -1582,7 +1629,7 @@
   },
   {
    "id": 120,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.987890625,
     0.12222222222222222,
@@ -1597,10 +1644,10 @@
    "id": 121,
    "type": "menu",
    "bbox": [
-    0.865625,
-    0.17291666666666666,
-    0.891015625,
-    0.18125
+    0.86328125,
+    0.16666666666666666,
+    0.982421875,
+    0.18888888888888888
    ],
    "interactable": true,
    "text": "Default",
@@ -1610,10 +1657,10 @@
    "id": 122,
    "type": "menu",
    "bbox": [
-    0.871484375,
-    0.19583333333333333,
-    0.89375,
-    0.20347222222222222
+    0.86328125,
+    0.18888888888888888,
+    0.982421875,
+    0.2111111111111111
    ],
    "interactable": true,
    "text": "Accent",
@@ -1623,10 +1670,10 @@
    "id": 123,
    "type": "menu",
    "bbox": [
-    0.871484375,
-    0.21736111111111112,
-    0.89765625,
-    0.22777777777777777
+    0.86328125,
+    0.2111111111111111,
+    0.982421875,
+    0.23333333333333334
    ],
    "interactable": true,
    "text": "Heading",
@@ -1636,10 +1683,10 @@
    "id": 124,
    "type": "menu",
    "bbox": [
-    0.87578125,
-    0.23958333333333334,
-    0.8921875,
-    0.24791666666666667
+    0.86328125,
+    0.23333333333333334,
+    0.982421875,
+    0.25555555555555554
    ],
    "interactable": true,
    "text": "Result",
@@ -1649,10 +1696,10 @@
    "id": 125,
    "type": "menu",
    "bbox": [
-    0.871484375,
-    0.2625,
-    0.892578125,
-    0.2701388888888889
+    0.86328125,
+    0.25555555555555554,
+    0.982421875,
+    0.2777777777777778
    ],
    "interactable": true,
    "text": "Status",
@@ -1662,10 +1709,10 @@
    "id": 126,
    "type": "menu",
    "bbox": [
-    0.871484375,
-    0.2847222222222222,
-    0.887109375,
-    0.2923611111111111
+    0.86328125,
+    0.2777777777777778,
+    0.982421875,
+    0.3
    ],
    "interactable": true,
    "text": "Text",
@@ -1686,7 +1733,7 @@
   },
   {
    "id": 128,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.0734375,
     0.9708333333333333,
@@ -1699,12 +1746,12 @@
   },
   {
    "id": 129,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.92890625,
-    0.99375,
+    0.9909722222222223,
     0.932421875,
-    0.9944444444444445
+    0.9972222222222222
    ],
    "interactable": true,
    "caption": "Zoom Out",
@@ -1725,7 +1772,7 @@
   },
   {
    "id": 131,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.974609375,
     0.9909722222222223,
@@ -1755,7 +1802,7 @@
    "bbox": [
     0.475,
     0.027083333333333334,
-    0.55,
+    0.553125,
     0.035416666666666666
    ],
    "interactable": false,
@@ -1825,6 +1872,1228 @@
    ],
    "interactable": false,
    "text": "100%",
+   "source": "review"
+  },
+  {
+   "id": 139,
+   "type": "text",
+   "bbox": [
+    0.497265625,
+    0.005555555555555556,
+    0.53125,
+    0.014583333333333334
+   ],
+   "interactable": false,
+   "text": "Sep 12 14:38",
+   "source": "review"
+  },
+  {
+   "id": 140,
+   "type": "text",
+   "bbox": [
+    0.0046875,
+    0.005555555555555556,
+    0.02890625,
+    0.013194444444444444
+   ],
+   "interactable": false,
+   "text": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 141,
+   "type": "text",
+   "bbox": [
+    0.0375,
+    0.09722222222222222,
+    0.071875,
+    0.10555555555555556
+   ],
+   "interactable": false,
+   "text": "Liberation Sa",
+   "source": "review"
+  },
+  {
+   "id": 142,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.12430555555555556,
+    0.0421875,
+    0.13125
+   ],
+   "interactable": false,
+   "text": "E20",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "text",
+   "bbox": [
+    0.096875,
+    0.09861111111111111,
+    0.102734375,
+    0.10555555555555556
+   ],
+   "interactable": false,
+   "text": "10",
+   "source": "review"
+  },
+  {
+   "id": 144,
+   "type": "button",
+   "bbox": [
+    0.0,
+    0.0,
+    0.03359375,
+    0.01875
+   ],
+   "interactable": true,
+   "caption": "Activities",
+   "source": "review"
+  },
+  {
+   "id": 145,
+   "type": "text",
+   "bbox": [
+    0.058203125,
+    0.14375,
+    0.062109375,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "A",
+   "source": "review"
+  },
+  {
+   "id": 146,
+   "type": "text",
+   "bbox": [
+    0.090625,
+    0.14375,
+    0.09375,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "B",
+   "source": "review"
+  },
+  {
+   "id": 147,
+   "type": "text",
+   "bbox": [
+    0.12265625,
+    0.14375,
+    0.126171875,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "C",
+   "source": "review"
+  },
+  {
+   "id": 148,
+   "type": "text",
+   "bbox": [
+    0.316015625,
+    0.14375,
+    0.316796875,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "I",
+   "source": "review"
+  },
+  {
+   "id": 149,
+   "type": "text",
+   "bbox": [
+    0.346875,
+    0.14375,
+    0.349609375,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "J",
+   "source": "review"
+  },
+  {
+   "id": 150,
+   "type": "text",
+   "bbox": [
+    0.379296875,
+    0.14375,
+    0.3828125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "K",
+   "source": "review"
+  },
+  {
+   "id": 151,
+   "type": "text",
+   "bbox": [
+    0.411328125,
+    0.14375,
+    0.4140625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "L",
+   "source": "review"
+  },
+  {
+   "id": 152,
+   "type": "text",
+   "bbox": [
+    0.4421875,
+    0.14375,
+    0.447265625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "M",
+   "source": "review"
+  },
+  {
+   "id": 153,
+   "type": "text",
+   "bbox": [
+    0.475,
+    0.14375,
+    0.478515625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "N",
+   "source": "review"
+  },
+  {
+   "id": 154,
+   "type": "text",
+   "bbox": [
+    0.50625,
+    0.14375,
+    0.510546875,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "O",
+   "source": "review"
+  },
+  {
+   "id": 155,
+   "type": "text",
+   "bbox": [
+    0.539453125,
+    0.14375,
+    0.542578125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "P",
+   "source": "review"
+  },
+  {
+   "id": 156,
+   "type": "text",
+   "bbox": [
+    0.5703125,
+    0.14375,
+    0.574609375,
+    0.1527777777777778
+   ],
+   "interactable": false,
+   "text": "Q",
+   "source": "review"
+  },
+  {
+   "id": 157,
+   "type": "text",
+   "bbox": [
+    0.603515625,
+    0.14375,
+    0.606640625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "R",
+   "source": "review"
+  },
+  {
+   "id": 158,
+   "type": "text",
+   "bbox": [
+    0.63515625,
+    0.14375,
+    0.63828125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "S",
+   "source": "review"
+  },
+  {
+   "id": 159,
+   "type": "text",
+   "bbox": [
+    0.6671875,
+    0.14375,
+    0.670703125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "T",
+   "source": "review"
+  },
+  {
+   "id": 160,
+   "type": "text",
+   "bbox": [
+    0.69921875,
+    0.14375,
+    0.702734375,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "U",
+   "source": "review"
+  },
+  {
+   "id": 161,
+   "type": "text",
+   "bbox": [
+    0.730859375,
+    0.14375,
+    0.734765625,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "V",
+   "source": "review"
+  },
+  {
+   "id": 162,
+   "type": "text",
+   "bbox": [
+    0.762109375,
+    0.14375,
+    0.767578125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "W",
+   "source": "review"
+  },
+  {
+   "id": 163,
+   "type": "text",
+   "bbox": [
+    0.7953125,
+    0.14375,
+    0.798828125,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "X",
+   "source": "review"
+  },
+  {
+   "id": 164,
+   "type": "text",
+   "bbox": [
+    0.82734375,
+    0.14375,
+    0.830859375,
+    0.15069444444444444
+   ],
+   "interactable": false,
+   "text": "Y",
+   "source": "review"
+  },
+  {
+   "id": 165,
+   "type": "text",
+   "bbox": [
+    0.034765625,
+    0.15694444444444444,
+    0.03671875,
+    0.1638888888888889
+   ],
+   "interactable": false,
+   "text": "1",
+   "source": "review"
+  },
+  {
+   "id": 166,
+   "type": "text",
+   "bbox": [
+    0.034375,
+    0.16875,
+    0.0375,
+    0.17569444444444443
+   ],
+   "interactable": false,
+   "text": "2",
+   "source": "review"
+  },
+  {
+   "id": 167,
+   "type": "text",
+   "bbox": [
+    0.034375,
+    0.18055555555555555,
+    0.0375,
+    0.1875
+   ],
+   "interactable": false,
+   "text": "3",
+   "source": "review"
+  },
+  {
+   "id": 168,
+   "type": "text",
+   "bbox": [
+    0.034375,
+    0.19236111111111112,
+    0.0375,
+    0.19930555555555557
+   ],
+   "interactable": false,
+   "text": "4",
+   "source": "review"
+  },
+  {
+   "id": 169,
+   "type": "text",
+   "bbox": [
+    0.034765625,
+    0.20416666666666666,
+    0.0375,
+    0.2111111111111111
+   ],
+   "interactable": false,
+   "text": "5",
+   "source": "review"
+  },
+  {
+   "id": 170,
+   "type": "text",
+   "bbox": [
+    0.034375,
+    0.21597222222222223,
+    0.0375,
+    0.22291666666666668
+   ],
+   "interactable": false,
+   "text": "6",
+   "source": "review"
+  },
+  {
+   "id": 171,
+   "type": "text",
+   "bbox": [
+    0.034375,
+    0.22777777777777777,
+    0.0375,
+    0.23472222222222222
+   ],
+   "interactable": false,
+   "text": "7",
+   "source": "review"
+  },
+  {
+   "id": 172,
+   "type": "text",
+   "bbox": [
+    0.034375,
+    0.23958333333333334,
+    0.0375,
+    0.2465277777777778
+   ],
+   "interactable": false,
+   "text": "8",
+   "source": "review"
+  },
+  {
+   "id": 173,
+   "type": "text",
+   "bbox": [
+    0.034375,
+    0.2513888888888889,
+    0.0375,
+    0.25833333333333336
+   ],
+   "interactable": false,
+   "text": "9",
+   "source": "review"
+  },
+  {
+   "id": 174,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.26319444444444445,
+    0.0390625,
+    0.2701388888888889
+   ],
+   "interactable": false,
+   "text": "10",
+   "source": "review"
+  },
+  {
+   "id": 175,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.275,
+    0.03828125,
+    0.28194444444444444
+   ],
+   "interactable": false,
+   "text": "11",
+   "source": "review"
+  },
+  {
+   "id": 176,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.28680555555555554,
+    0.0390625,
+    0.29375
+   ],
+   "interactable": false,
+   "text": "12",
+   "source": "review"
+  },
+  {
+   "id": 177,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.2986111111111111,
+    0.0390625,
+    0.3055555555555556
+   ],
+   "interactable": false,
+   "text": "13",
+   "source": "review"
+  },
+  {
+   "id": 178,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.3104166666666667,
+    0.0390625,
+    0.3173611111111111
+   ],
+   "interactable": false,
+   "text": "14",
+   "source": "review"
+  },
+  {
+   "id": 179,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.32222222222222224,
+    0.0390625,
+    0.32916666666666666
+   ],
+   "interactable": false,
+   "text": "15",
+   "source": "review"
+  },
+  {
+   "id": 180,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.33402777777777776,
+    0.0390625,
+    0.34097222222222223
+   ],
+   "interactable": false,
+   "text": "16",
+   "source": "review"
+  },
+  {
+   "id": 181,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.3458333333333333,
+    0.0390625,
+    0.3527777777777778
+   ],
+   "interactable": false,
+   "text": "17",
+   "source": "review"
+  },
+  {
+   "id": 182,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.3576388888888889,
+    0.0390625,
+    0.3645833333333333
+   ],
+   "interactable": false,
+   "text": "18",
+   "source": "review"
+  },
+  {
+   "id": 183,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.36944444444444446,
+    0.0390625,
+    0.3763888888888889
+   ],
+   "interactable": false,
+   "text": "19",
+   "source": "review"
+  },
+  {
+   "id": 184,
+   "type": "text",
+   "bbox": [
+    0.032421875,
+    0.38125,
+    0.0390625,
+    0.38819444444444445
+   ],
+   "interactable": false,
+   "text": "20",
+   "source": "review"
+  },
+  {
+   "id": 185,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.39305555555555555,
+    0.03828125,
+    0.4
+   ],
+   "interactable": false,
+   "text": "21",
+   "source": "review"
+  },
+  {
+   "id": 186,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.4048611111111111,
+    0.0390625,
+    0.41180555555555554
+   ],
+   "interactable": false,
+   "text": "22",
+   "source": "review"
+  },
+  {
+   "id": 187,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.4166666666666667,
+    0.0390625,
+    0.4236111111111111
+   ],
+   "interactable": false,
+   "text": "23",
+   "source": "review"
+  },
+  {
+   "id": 188,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.4284722222222222,
+    0.0390625,
+    0.4354166666666667
+   ],
+   "interactable": false,
+   "text": "24",
+   "source": "review"
+  },
+  {
+   "id": 189,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.44027777777777777,
+    0.0390625,
+    0.44722222222222224
+   ],
+   "interactable": false,
+   "text": "25",
+   "source": "review"
+  },
+  {
+   "id": 190,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.45208333333333334,
+    0.0390625,
+    0.45902777777777776
+   ],
+   "interactable": false,
+   "text": "26",
+   "source": "review"
+  },
+  {
+   "id": 191,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.4638888888888889,
+    0.0390625,
+    0.4708333333333333
+   ],
+   "interactable": false,
+   "text": "27",
+   "source": "review"
+  },
+  {
+   "id": 192,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.4756944444444444,
+    0.0390625,
+    0.4826388888888889
+   ],
+   "interactable": false,
+   "text": "28",
+   "source": "review"
+  },
+  {
+   "id": 193,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.4875,
+    0.0390625,
+    0.49444444444444446
+   ],
+   "interactable": false,
+   "text": "29",
+   "source": "review"
+  },
+  {
+   "id": 194,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.49930555555555556,
+    0.0390625,
+    0.50625
+   ],
+   "interactable": false,
+   "text": "30",
+   "source": "review"
+  },
+  {
+   "id": 195,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5111111111111111,
+    0.03828125,
+    0.5180555555555556
+   ],
+   "interactable": false,
+   "text": "31",
+   "source": "review"
+  },
+  {
+   "id": 196,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5229166666666667,
+    0.0390625,
+    0.5298611111111111
+   ],
+   "interactable": false,
+   "text": "32",
+   "source": "review"
+  },
+  {
+   "id": 197,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5347222222222222,
+    0.0390625,
+    0.5416666666666666
+   ],
+   "interactable": false,
+   "text": "33",
+   "source": "review"
+  },
+  {
+   "id": 198,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5465277777777777,
+    0.0390625,
+    0.5534722222222223
+   ],
+   "interactable": false,
+   "text": "34",
+   "source": "review"
+  },
+  {
+   "id": 199,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5583333333333333,
+    0.0390625,
+    0.5652777777777778
+   ],
+   "interactable": false,
+   "text": "35",
+   "source": "review"
+  },
+  {
+   "id": 200,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5701388888888889,
+    0.0390625,
+    0.5770833333333333
+   ],
+   "interactable": false,
+   "text": "36",
+   "source": "review"
+  },
+  {
+   "id": 201,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.5819444444444445,
+    0.0390625,
+    0.5888888888888889
+   ],
+   "interactable": false,
+   "text": "37",
+   "source": "review"
+  },
+  {
+   "id": 202,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.59375,
+    0.0390625,
+    0.6006944444444444
+   ],
+   "interactable": false,
+   "text": "38",
+   "source": "review"
+  },
+  {
+   "id": 203,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6055555555555555,
+    0.0390625,
+    0.6125
+   ],
+   "interactable": false,
+   "text": "39",
+   "source": "review"
+  },
+  {
+   "id": 204,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6173611111111111,
+    0.0390625,
+    0.6243055555555556
+   ],
+   "interactable": false,
+   "text": "40",
+   "source": "review"
+  },
+  {
+   "id": 205,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6291666666666667,
+    0.03828125,
+    0.6361111111111111
+   ],
+   "interactable": false,
+   "text": "41",
+   "source": "review"
+  },
+  {
+   "id": 206,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6409722222222223,
+    0.0390625,
+    0.6479166666666667
+   ],
+   "interactable": false,
+   "text": "42",
+   "source": "review"
+  },
+  {
+   "id": 207,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6527777777777778,
+    0.0390625,
+    0.6597222222222222
+   ],
+   "interactable": false,
+   "text": "43",
+   "source": "review"
+  },
+  {
+   "id": 208,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6645833333333333,
+    0.0390625,
+    0.6715277777777777
+   ],
+   "interactable": false,
+   "text": "44",
+   "source": "review"
+  },
+  {
+   "id": 209,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6763888888888889,
+    0.0390625,
+    0.6833333333333333
+   ],
+   "interactable": false,
+   "text": "45",
+   "source": "review"
+  },
+  {
+   "id": 210,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.6881944444444444,
+    0.0390625,
+    0.6951388888888889
+   ],
+   "interactable": false,
+   "text": "46",
+   "source": "review"
+  },
+  {
+   "id": 211,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.7,
+    0.0390625,
+    0.7069444444444445
+   ],
+   "interactable": false,
+   "text": "47",
+   "source": "review"
+  },
+  {
+   "id": 212,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.7118055555555556,
+    0.0390625,
+    0.71875
+   ],
+   "interactable": false,
+   "text": "48",
+   "source": "review"
+  },
+  {
+   "id": 213,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.7236111111111111,
+    0.0390625,
+    0.7305555555555555
+   ],
+   "interactable": false,
+   "text": "49",
+   "source": "review"
+  },
+  {
+   "id": 214,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7354166666666667,
+    0.0390625,
+    0.7423611111111111
+   ],
+   "interactable": false,
+   "text": "50",
+   "source": "review"
+  },
+  {
+   "id": 215,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7472222222222222,
+    0.03828125,
+    0.7541666666666667
+   ],
+   "interactable": false,
+   "text": "51",
+   "source": "review"
+  },
+  {
+   "id": 216,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7590277777777777,
+    0.0390625,
+    0.7659722222222223
+   ],
+   "interactable": false,
+   "text": "52",
+   "source": "review"
+  },
+  {
+   "id": 217,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7708333333333334,
+    0.0390625,
+    0.7777777777777778
+   ],
+   "interactable": false,
+   "text": "53",
+   "source": "review"
+  },
+  {
+   "id": 218,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7826388888888889,
+    0.0390625,
+    0.7895833333333333
+   ],
+   "interactable": false,
+   "text": "54",
+   "source": "review"
+  },
+  {
+   "id": 219,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.7944444444444444,
+    0.0390625,
+    0.8013888888888889
+   ],
+   "interactable": false,
+   "text": "55",
+   "source": "review"
+  },
+  {
+   "id": 220,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.80625,
+    0.0390625,
+    0.8131944444444444
+   ],
+   "interactable": false,
+   "text": "56",
+   "source": "review"
+  },
+  {
+   "id": 221,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.8180555555555555,
+    0.0390625,
+    0.825
+   ],
+   "interactable": false,
+   "text": "57",
+   "source": "review"
+  },
+  {
+   "id": 222,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.8298611111111112,
+    0.0390625,
+    0.8368055555555556
+   ],
+   "interactable": false,
+   "text": "58",
+   "source": "review"
+  },
+  {
+   "id": 223,
+   "type": "text",
+   "bbox": [
+    0.033203125,
+    0.8416666666666667,
+    0.0390625,
+    0.8486111111111111
+   ],
+   "interactable": false,
+   "text": "59",
+   "source": "review"
+  },
+  {
+   "id": 224,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.8534722222222222,
+    0.0390625,
+    0.8604166666666667
+   ],
+   "interactable": false,
+   "text": "60",
+   "source": "review"
+  },
+  {
+   "id": 225,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.8652777777777778,
+    0.03828125,
+    0.8722222222222222
+   ],
+   "interactable": false,
+   "text": "61",
+   "source": "review"
+  },
+  {
+   "id": 226,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.8770833333333333,
+    0.0390625,
+    0.8840277777777777
+   ],
+   "interactable": false,
+   "text": "62",
+   "source": "review"
+  },
+  {
+   "id": 227,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.8888888888888888,
+    0.0390625,
+    0.8958333333333334
+   ],
+   "interactable": false,
+   "text": "63",
+   "source": "review"
+  },
+  {
+   "id": 228,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.9006944444444445,
+    0.0390625,
+    0.9076388888888889
+   ],
+   "interactable": false,
+   "text": "64",
+   "source": "review"
+  },
+  {
+   "id": 229,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.9125,
+    0.0390625,
+    0.9194444444444444
+   ],
+   "interactable": false,
+   "text": "65",
+   "source": "review"
+  },
+  {
+   "id": 230,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.9243055555555556,
+    0.0390625,
+    0.93125
+   ],
+   "interactable": false,
+   "text": "66",
+   "source": "review"
+  },
+  {
+   "id": 231,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.9361111111111111,
+    0.0390625,
+    0.9430555555555555
+   ],
+   "interactable": false,
+   "text": "67",
+   "source": "review"
+  },
+  {
+   "id": 232,
+   "type": "text",
+   "bbox": [
+    0.0328125,
+    0.9479166666666666,
+    0.0390625,
+    0.9548611111111112
+   ],
+   "interactable": false,
+   "text": "68",
    "source": "review"
   }
  ]
