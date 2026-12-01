@@ -1,41 +1,40 @@
 # Distilled detector
 
-Trains a small YOLO11 student (n or s) to copy a large screen-element detector, then exports
-it to INT8 OpenVINO. Training runs in Colab. Nothing in this folder is imported by `fastparse`.
+Trains a small YOLO11 student (`yolo11n` or `yolo11s`, at `640` or `1280` px) via feature-based
+knowledge distillation, then exports it to INT8 OpenVINO for CPU inference. Training runs in
+Colab. Nothing in this folder is imported by `fastparse`.
 
-- `landon distillation.ipynb`: the Colab notebook (open it in Colab; it mounts Google Drive and
-  needs a GPU).
+- `distillation_training.ipynb`: the Colab notebook (open it in Colab; it mounts Google Drive and
+  needs a GPU for training).
 
-## Teacher
+## Teacher and baseline
 
-The project baseline's detector is OmniParser V2's YOLO11-m (one class, `icon`), at
-`weights/icon_detect/model.pt` after `scripts/setup_third_party.py`, or on Hugging Face as
-`microsoft/OmniParser-v2.0`, file `icon_detect/model.pt`. A student meant to replace the
-baseline's detector should be distilled from that model; see `docs/SPEC.md` section 2. The
-current notebook uses docling's ScreenParser (YOLO11-L, multi-class) as the teacher.
+- **Teacher:** `docling-project/ScreenParser` (YOLO11-L, 55 UI classes), used via Ultralytics'
+  `distill_model` feature-distillation loss (`dis=6.0`) on the ScreenParse dataset.
+- **Baseline:** OmniParser V2's YOLO11-m (1 class, `icon`), at `weights/icon_detect/model.pt`
+  after `scripts/setup_third_party.py`, or on Hugging Face as `microsoft/OmniParser-v2.0`
+  (`icon_detect/model.pt`).
+
+At inference time, the 55-class student works as a drop-in replacement for OmniParser's 1-class
+detector by treating all predicted boxes as UI regions. In the notebook's comparison cell, both
+models (and the YOLO11-L teacher) are evaluated with `single_cls=True` for class-agnostic
+localization comparisons.
+
+## Resuming 1280px runs in Colab
+
+Colab sessions can hit System RAM limits when resuming `1280px` distillation runs because
+`resume=True` reloads the original `workers` and `cache` settings stored in `last.pt`. The
+notebook includes a resume cell that patches `last.pt` (`workers=0`, `cache=False`, `batch=4`)
+before calling `YOLO(last_pt).train(resume=True)`.
 
 ## Sharing the weights
 
 Checkpoints go in the team's private Hugging Face model repo (`TEAM_WEIGHTS_REPO` in
-`fastparse/paths.py`), under `distill/<run name>/`:
+`fastparse/paths.py`), under `distill/<run name>/`. Upload both the FP32 checkpoint (`best.pt`)
+and the quantized OpenVINO INT8 directory (`best_int8_openvino_model/`, which must include
+`best.xml`, `best.bin`, and `metadata.yaml`):
 
 ```bash
-huggingface-cli login     # once
-huggingface-cli upload <TEAM_WEIGHTS_REPO> runs/yolo11s_640_kd_v1/weights/best.pt distill/yolo11s_640/best.pt
-huggingface-cli upload <TEAM_WEIGHTS_REPO> runs/yolo11s_640_kd_v1/weights/best_int8_openvino_model distill/yolo11s_640_int8_openvino_model
-```
-
-The upload prints a commit hash. Put it in `TEAM_WEIGHTS_REV` in `fastparse/paths.py`, so
-everyone evaluates the same file.
-
-## Evaluating
-
-```bash
-python scripts/fetch_weights.py distill
-fastparse-eval --pipeline distilled_yolo --device cpu --split test --tasks speed,detector
-```
-
-`distilled_yolo` is registered at the bottom of `fastparse/pipeline.py`. Change its
-`DISTILL_WEIGHTS` path to evaluate another run (an OpenVINO folder works too). Report numbers
-from `fastparse-eval`, not the notebook's `results.csv`: the notebook's `infer_ms` covers only
-the forward pass, and its validation split comes from ScreenParse, not our test set.
+hf auth login     # once (needs a Write token)
+hf upload <TEAM_WEIGHTS_REPO> runs/yolo11s_1280_kd_v1/weights/best.pt distill/yolo11s_1280/best.pt
+hf upload <TEAM_WEIGHTS_REPO> runs/yolo11s_1280_kd_v1/weights/best_int8_openvino_model distill/yolo11s_1280_int8_openvino_model
