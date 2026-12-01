@@ -1,11 +1,11 @@
 {
- "run": "omniparser_v2_cpu_20261130-045617",
- "pipeline": "omniparser_v2",
+ "run": "florence2_heavy_cpu_20261201-171446",
+ "pipeline": "florence2_heavy",
  "device": "cpu",
  "split": "test",
- "time": "2026-11-30T05:52:23",
+ "time": "2026-12-01T17:57:20",
  "env": {
-  "host": "Alexs-MacBook-Pro.local",
+  "host": "dhcp-10-31-156-86.dyn.MIT.EDU",
   "os": "macOS-26.5.1-arm64-arm-64bit",
   "python": "3.12.16",
   "cpu": "Apple M5 Pro",
@@ -18,7 +18,7 @@
   "transformers": "4.45.2",
   "easyocr": "1.7.2",
   "onnxruntime": "1.32.0",
-  "git_commit": "287f76d931871d9da8ef3ba26ec942b4a9d4d579"
+  "git_commit": "3682b8616592d2ebf8cf908d2380440c64afe752"
  },
  "protocol": {
   "warmup": 2,
@@ -28,18 +28,18 @@
  "components": {
   "detector": "yolo11m_v2",
   "ocr": "easyocr_fullscreen",
-  "captioner": "florence2_v2"
+  "captioner": "florence2_compressed_heavy"
  },
  "model_size_mb": {
   "detector": 40.6,
   "ocr": 98.3,
-  "captioner": 1083.9,
-  "total": 1222.8
+  "captioner": 539.9,
+  "total": 678.8
  },
  "ocr_dynamic_int8": false,
  "icons": {
-  "labeled_icons": 3888,
-  "matched": 0.5210905349794238,
-  "label_accuracy": 0.07304526748971193
+  "labeled_icons": 6631,
+  "matched": 0.3663097572010255,
+  "label_accuracy": 0.04780576082038908
  }
 }
