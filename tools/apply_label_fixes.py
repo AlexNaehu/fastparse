@@ -10,7 +10,10 @@ The fixes file maps a screenshot id to
      "recaption": {"<element id>": "new caption", or "" for none},
      "retype": {"<element id>": {"type": ..., "interactable": ...}},   # either key, or both
      "rebox": {"<element id>": [x1, y1, x2, y2]},                      # new box in screenshot pixels, used as is
+     "set": {"<element id>": {"type": ..., "interactable": ..., "text": ..., "caption": ..., "bbox_px": [...]}},
      "add": [{"type": ..., "interactable": ..., "bbox_px": [x1, y1, x2, y2], "text": ..., "caption": ...}]}
+Element ids refer to the label as it was before this round. A "set" text or caption of "" removes it,
+and a "set" bbox_px replaces the box as given (not snapped).
 "drop" removes the screenshot from the manifest and deletes its files. Added boxes are given in
 screenshot pixels and snapped to the element's visible edges (the pixels that differ from the box's
 border color), so a reviewer's slightly loose box becomes a tight one; "snap": false on an added
@@ -59,6 +62,7 @@ def apply(label: ParseResult, fix: dict, image: np.ndarray | None = None) -> dic
     to_caption = set(fix.get("to_caption", []))
     by_id = lambda key: {int(k): v for k, v in fix.get(key, {}).items()}  # noqa: E731
     recaption, retype, rebox = by_id("recaption"), by_id("retype"), by_id("rebox")
+    sets = {int(k): v for k, v in fix.get("set", {}).items()}
     kept = [e for e in label.elements if e.id not in gone]
     deleted = len(label.elements) - len(kept)
     for e in kept:
@@ -75,6 +79,15 @@ def apply(label: ParseResult, fix: dict, image: np.ndarray | None = None) -> dic
         if e.id in rebox:
             x1, y1, x2, y2 = rebox[e.id]
             e.bbox = [x1 / label.width, y1 / label.height, x2 / label.width, y2 / label.height]
+        for k, v in sets.get(e.id, {}).items():
+            if k == "bbox_px":
+                e.bbox = [v[0] / label.width, v[1] / label.height, v[2] / label.width, v[3] / label.height]
+            elif k in ("type", "interactable"):
+                setattr(e, k, v)
+            elif k in ("caption", "text"):
+                setattr(e, k, v or None)
+            else:
+                raise ValueError(f"unknown set field {k!r}")
     for a in fix.get("add", []):
         x1, y1, x2, y2 = a["bbox_px"] if a.get("snap") is False else snap(img, a["bbox_px"])
         kept.append(Element(id=0, type=a["type"], interactable=bool(a["interactable"]),
@@ -85,7 +98,7 @@ def apply(label: ParseResult, fix: dict, image: np.ndarray | None = None) -> dic
     label.elements = kept
     return {"verdict": fix["verdict"], "reason": fix.get("reason", ""), "deleted": deleted,
             "retexted": len(retext), "to_caption": len(to_caption), "recaptioned": len(recaption),
-            "retyped": len(retype), "reboxed": len(rebox), "added": len(fix.get("add", []))}
+            "retyped": len(retype), "reboxed": len(rebox), "changed": len(sets), "added": len(fix.get("add", []))}
 
 
 def main() -> None:
@@ -113,7 +126,7 @@ def main() -> None:
             label.meta[args.key] = r = apply(label, fix)
             label.validate()
             label.save(label_path)
-            print(f"{fix['verdict']:4s} {entry['id']:40s} -{r['deleted']} ~{r['retexted']} >{r['to_caption']} +{r['added']}")
+            print(f"{fix['verdict']:4s} {entry['id']:40s} -{r['deleted']} ~{r['retexted']} >{r['to_caption']} ={r.get('changed', 0)} +{r['added']}")
         keep.append(entry)
     manifest["images"] = keep
     manifest_path.write_text(json.dumps(manifest, indent=1))

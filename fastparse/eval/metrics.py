@@ -107,7 +107,11 @@ def detector_metrics(items: list[tuple[ParseResult, Detections, Detections, floa
             ev.params.maxDets = [10, 100, 1000]  # busy screens have hundreds of elements
             ev.evaluate(); ev.accumulate(); ev.summarize()
         s = ev.stats
-        out.update({"mAP@0.5:0.95": float(s[0]), "mAP@0.5": float(s[1]), "AP_small": float(s[3]),
+        # pycocotools' stats[0] always uses maxDets=100 whatever params.maxDets says, which understates
+        # mAP@0.5:0.95 on screens with > 100 elements. Read it at maxDets=1000 from the precision table instead
+        # (IoU x recall x class x area x maxDets; area index 0 = "all", maxDets index 2 = 1000).
+        p = ev.eval["precision"][:, :, :, 0, 2]
+        out.update({"mAP@0.5:0.95": float(p[p > -1].mean()), "mAP@0.5": float(s[1]), "AP_small": float(s[3]),
                     "AR_small@1000": float(s[9])})
     return out
 
