@@ -170,3 +170,55 @@ def test_label_proposals_tab_and_apply(split, tmp_path):
     assert els["Send"].text is None and els["Send"].caption == "Send"
     assert "Inbox" not in els and "Cancel!" in els and els["New"].text == "New"
     assert [e.id for e in label.elements] == list(range(len(label.elements)))  # renumbered
+
+
+def test_type_box_and_caption_ops(split, tmp_path):
+    """Round-7 ops: change type / interactable, move a box, change a caption, add at an exact box."""
+    import numpy as np
+
+    from tools.apply_label_fixes import apply
+
+    tmp, manifest = split
+    was = {"type": "button", "inter": True, "text": "Send", "caption": None, "bbox": SEND}
+    props = {"round": "review7", "categories": {"wrong_type": {"title": "t", "explain": "e"}}, "screens": {"s1": [
+        {"cid": "r7:s1#0", "op": "retype", "id": 0, "type": "icon", "inter": False, "category": "wrong_type", "reason": "r", "was": was},
+        {"cid": "r7:s1#1", "op": "rebox", "id": 0, "bbox": [0.1, 0.1, 0.2, 0.2], "category": "wrong_type", "reason": "r", "was": was},
+        {"cid": "r7:s1#2", "op": "recaption", "id": 0, "caption": "send", "category": "wrong_type", "reason": "r", "was": was},
+        {"cid": "r7:s1#3", "op": "add", "type": "icon", "inter": True, "caption": "power", "bbox": [0.5, 0.5, 0.6, 0.6],
+         "snap": False, "category": "wrong_type", "reason": "r"}]}}
+    pp = tmp / "props7.json"
+    pp.write_text(json.dumps(props))
+    out = tmp / "run" / "v7.html"
+    view_parses.build(tmp / "run" / "parses", "test", out, manifest, proposals=pp)
+    data = _payload(out.read_text())
+    assert data["fix_round"] == "review7" and len(data["screens"][0]["fixes"]["changes"]) == 4
+    assert "score" in data["screens"][0]["fixes"]  # every op applied to a copy of the labels without error
+
+    label = ParseResult.load(tmp / "labels" / "s1.json")
+    n = len(label.elements)
+    img = np.full((100, 200, 3), 255, np.uint8)
+    img[52:58, 104:110] = 0  # a glyph smaller than the box being added
+    r = apply(label, {"verdict": "fix", "retype": {"0": {"type": "icon", "interactable": False}},
+                      "rebox": {"0": [20, 10, 40, 20]}, "recaption": {"0": "send"},
+                      "add": [{"type": "icon", "interactable": True, "caption": "power", "bbox_px": [100, 50, 120, 60], "snap": False},
+                              {"type": "icon", "interactable": True, "caption": "snapped", "bbox_px": [100, 50, 120, 60]}]}, img)
+    e = label.elements[0]
+    assert (e.type, e.interactable, e.caption) == ("icon", False, "send") and e.bbox == [0.1, 0.1, 0.2, 0.2]
+    exact, snapped = label.elements[n], label.elements[n + 1]
+    assert exact.bbox == [0.5, 0.5, 0.6, 0.6] and snapped.bbox == [0.52, 0.52, 0.55, 0.58]
+    assert r["retyped"] == r["reboxed"] == r["recaptioned"] == 1 and r["added"] == 2
+
+
+def test_reused_round_name_is_refused(split):
+    """apply_label_fixes.py skips a label that already has the round's key, so approved fixes would be lost."""
+    tmp, manifest = split
+    path = tmp / "labels" / "s1.json"
+    label = ParseResult.load(path)
+    label.meta["review9"] = ["an earlier hand edit"]
+    label.save(path)
+    was = {"type": "button", "inter": True, "text": "Send", "caption": None, "bbox": SEND}
+    pp = tmp / "props9.json"
+    pp.write_text(json.dumps({"round": "review9", "categories": {"c": {"title": "t", "explain": "e"}}, "screens": {
+        "s1": [{"cid": "r9:s1#0", "op": "delete", "id": 0, "category": "c", "reason": "r", "was": was}]}}))
+    with pytest.raises(SystemExit, match="review9"):
+        view_parses.build(tmp / "run" / "parses", "test", tmp / "run" / "v9.html", manifest, proposals=pp)

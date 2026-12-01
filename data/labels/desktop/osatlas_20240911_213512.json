@@ -24,6 +24,17 @@
    "retexted": 0,
    "to_caption": 5,
    "added": 2
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 0,
+   "retexted": 6,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 61,
+   "reboxed": 12,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -43,7 +54,7 @@
   },
   {
    "id": 1,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.42109375,
     0.09027777777777778,
@@ -64,12 +75,12 @@
     0.2548611111111111
    ],
    "interactable": true,
-   "text": "Save As...",
+   "text": "Save As... Shift+Ctrl+S",
    "source": "atspi:menu-item"
   },
   {
    "id": 3,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.49375,
     0.06319444444444444,
@@ -89,7 +100,7 @@
     0.146875,
     0.20208333333333334
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Reload",
    "source": "atspi:menu-item"
   },
@@ -108,7 +119,7 @@
   },
   {
    "id": 6,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.512109375,
     0.09027777777777778,
@@ -121,7 +132,7 @@
   },
   {
    "id": 7,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.23359375,
     0.09027777777777778,
@@ -173,7 +184,7 @@
   },
   {
    "id": 11,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.491796875,
     0.09027777777777778,
@@ -186,7 +197,7 @@
   },
   {
    "id": 12,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3921875,
     0.09027777777777778,
@@ -207,12 +218,12 @@
     0.09652777777777778
    ],
    "interactable": true,
-   "text": "Open...",
+   "text": "Open... Ctrl+O",
    "source": "atspi:menu-item"
   },
   {
    "id": 14,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3375,
     0.09027777777777778,
@@ -225,7 +236,7 @@
   },
   {
    "id": 15,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.287890625,
     0.06319444444444444,
@@ -251,7 +262,7 @@
   },
   {
    "id": 17,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.278515625,
     0.09027777777777778,
@@ -277,7 +288,7 @@
   },
   {
    "id": 19,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.1701388888888889,
@@ -290,7 +301,7 @@
   },
   {
    "id": 20,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.220703125,
     0.09027777777777778,
@@ -303,7 +314,7 @@
   },
   {
    "id": 21,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.32109375,
     0.06319444444444444,
@@ -355,7 +366,7 @@
   },
   {
    "id": 25,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.37578125,
     0.06319444444444444,
@@ -389,7 +400,7 @@
     0.4125
    ],
    "interactable": true,
-   "text": "Print...",
+   "text": "Print... Ctrl+P",
    "source": "atspi:menu-item"
   },
   {
@@ -407,7 +418,7 @@
   },
   {
    "id": 29,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.346875,
     0.06319444444444444,
@@ -420,7 +431,7 @@
   },
   {
    "id": 30,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.509765625,
     0.06319444444444444,
@@ -446,7 +457,7 @@
   },
   {
    "id": 32,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.434765625,
     0.06319444444444444,
@@ -459,20 +470,20 @@
   },
   {
    "id": 33,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.204296875,
     0.06319444444444444,
     0.221484375,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Undo",
    "source": "atspi:push-button"
   },
   {
    "id": 34,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.463671875,
     0.06319444444444444,
@@ -485,7 +496,7 @@
   },
   {
    "id": 35,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.388671875,
     0.06319444444444444,
@@ -498,7 +509,7 @@
   },
   {
    "id": 36,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.29140625,
     0.09027777777777778,
@@ -524,7 +535,7 @@
   },
   {
    "id": 38,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.525,
     0.09027777777777778,
@@ -550,7 +561,7 @@
   },
   {
    "id": 40,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4046875,
     0.06319444444444444,
@@ -589,7 +600,7 @@
   },
   {
    "id": 43,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.241796875,
     0.06319444444444444,
@@ -602,7 +613,7 @@
   },
   {
    "id": 44,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.304296875,
     0.09027777777777778,
@@ -615,7 +626,7 @@
   },
   {
    "id": 45,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.249609375,
     0.09027777777777778,
@@ -628,7 +639,7 @@
   },
   {
    "id": 46,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.155078125,
     0.06319444444444444,
@@ -641,20 +652,20 @@
   },
   {
    "id": 47,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2625,
     0.09027777777777778,
     0.275390625,
     0.11458333333333333
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Merge and Center Cells",
    "source": "atspi:push-button"
   },
   {
    "id": 48,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.379296875,
     0.09027777777777778,
@@ -667,7 +678,7 @@
   },
   {
    "id": 49,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.333984375,
     0.06319444444444444,
@@ -680,7 +691,7 @@
   },
   {
    "id": 50,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.21875,
@@ -693,7 +704,7 @@
   },
   {
    "id": 51,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.421875,
     0.06319444444444444,
@@ -706,7 +717,7 @@
   },
   {
    "id": 52,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.36328125,
     0.09027777777777778,
@@ -732,7 +743,7 @@
   },
   {
    "id": 54,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.471484375,
     0.09027777777777778,
@@ -745,20 +756,20 @@
   },
   {
    "id": 55,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.221484375,
     0.06319444444444444,
     0.238671875,
     0.0875
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Redo",
    "source": "atspi:push-button"
   },
   {
    "id": 56,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2546875,
     0.06319444444444444,
@@ -797,7 +808,7 @@
   },
   {
    "id": 59,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.154296875,
     0.09027777777777778,
@@ -817,13 +828,13 @@
     0.146875,
     0.21944444444444444
    ],
-   "interactable": true,
+   "interactable": false,
    "text": "Versions...",
    "source": "atspi:menu-item"
   },
   {
    "id": 61,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.97109375,
     0.11944444444444445,
@@ -844,12 +855,12 @@
     0.2375
    ],
    "interactable": true,
-   "text": "Save",
+   "text": "Save Ctrl+S",
    "source": "atspi:menu-item"
   },
   {
    "id": 63,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.44765625,
     0.06319444444444444,
@@ -875,7 +886,7 @@
   },
   {
    "id": 65,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.454296875,
     0.09027777777777778,
@@ -914,7 +925,7 @@
   },
   {
    "id": 68,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1703125,
     0.09027777777777778,
@@ -940,7 +951,7 @@
   },
   {
    "id": 70,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.14583333333333334,
@@ -953,20 +964,20 @@
   },
   {
    "id": 71,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.040234375,
     0.9680555555555556,
     0.05,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move Left",
    "source": "atspi:push-button"
   },
   {
    "id": 72,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.18828125,
     0.06319444444444444,
@@ -992,7 +1003,7 @@
   },
   {
    "id": 74,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.1875,
     0.09027777777777778,
@@ -1005,7 +1016,7 @@
   },
   {
    "id": 75,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.175390625,
     0.06319444444444444,
@@ -1044,7 +1055,7 @@
   },
   {
    "id": 78,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.308203125,
     0.06319444444444444,
@@ -1057,7 +1068,7 @@
   },
   {
    "id": 79,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.408203125,
     0.09027777777777778,
@@ -1070,7 +1081,7 @@
   },
   {
    "id": 80,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.362890625,
     0.06319444444444444,
@@ -1096,7 +1107,7 @@
   },
   {
    "id": 82,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.24305555555555555,
@@ -1109,7 +1120,7 @@
   },
   {
    "id": 83,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.350390625,
     0.09027777777777778,
@@ -1135,7 +1146,7 @@
   },
   {
    "id": 85,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.2078125,
     0.09027777777777778,
@@ -1161,7 +1172,7 @@
   },
   {
    "id": 87,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.270703125,
     0.06319444444444444,
@@ -1174,7 +1185,7 @@
   },
   {
    "id": 88,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.437109375,
     0.09027777777777778,
@@ -1187,33 +1198,33 @@
   },
   {
    "id": 89,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.059765625,
     0.9680555555555556,
     0.06953125,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move To End",
    "source": "atspi:push-button"
   },
   {
    "id": 90,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.05,
     0.9680555555555556,
     0.059765625,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move Right",
    "source": "atspi:push-button"
   },
   {
    "id": 91,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.3203125,
     0.09027777777777778,
@@ -1226,7 +1237,7 @@
   },
   {
    "id": 92,
-   "type": "checkbox",
+   "type": "icon",
    "bbox": [
     0.9859375,
     0.19444444444444445,
@@ -1247,19 +1258,19 @@
     0.48333333333333334
    ],
    "interactable": true,
-   "text": "Exit LibreOffice",
+   "text": "Exit LibreOffice Ctrl+Q",
    "source": "atspi:menu-item"
   },
   {
    "id": 94,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.03046875,
     0.9680555555555556,
     0.040234375,
     0.9854166666666667
    ],
-   "interactable": true,
+   "interactable": false,
    "caption": "Move To Home",
    "source": "atspi:push-button"
   },
@@ -1278,7 +1289,7 @@
   },
   {
    "id": 96,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.4765625,
     0.06319444444444444,
@@ -1294,12 +1305,12 @@
    "type": "menu",
    "bbox": [
     0.028125,
-    0.3770833333333333,
+    0.37777777777777777,
     0.146875,
-    0.3902777777777778
+    0.3951388888888889
    ],
    "interactable": true,
-   "text": "Print Preview",
+   "text": "Print Preview Shift+Ctrl+O",
    "source": "review"
   },
   {
@@ -1307,7 +1318,7 @@
    "type": "menu",
    "bbox": [
     0.236328125,
-    0.04861111111111111,
+    0.044444444444444446,
     0.2546875,
     0.06180555555555556
    ],
@@ -1347,8 +1358,8 @@
    "bbox": [
     0.005078125,
     0.027083333333333334,
-    0.028125,
-    0.06736111111111111
+    0.023046875,
+    0.059027777777777776
    ],
    "interactable": true,
    "caption": "Firefox web browser",
@@ -1359,9 +1370,9 @@
    "type": "icon",
    "bbox": [
     0.0046875,
-    0.06736111111111111,
-    0.028125,
-    0.11458333333333333
+    0.07569444444444444,
+    0.0234375,
+    0.1076388888888889
    ],
    "interactable": true,
    "caption": "Thunderbird Mail",
@@ -1372,9 +1383,9 @@
    "type": "icon",
    "bbox": [
     0.005078125,
-    0.11458333333333333,
-    0.028125,
-    0.1625
+    0.12222222222222222,
+    0.023046875,
+    0.15416666666666667
    ],
    "interactable": true,
    "caption": "Files",
@@ -1385,9 +1396,9 @@
    "type": "icon",
    "bbox": [
     0.006640625,
-    0.16180555555555556,
-    0.028125,
-    0.20902777777777778
+    0.16944444444444445,
+    0.021484375,
+    0.2013888888888889
    ],
    "interactable": true,
    "caption": "Rhythmbox",
@@ -1397,10 +1408,10 @@
    "id": 105,
    "type": "icon",
    "bbox": [
-    0.0015625,
-    0.20902777777777778,
-    0.028125,
-    0.25625
+    0.006640625,
+    0.21666666666666667,
+    0.021484375,
+    0.24861111111111112
    ],
    "interactable": true,
    "caption": "LibreOffice Writer",
@@ -1411,9 +1422,9 @@
    "type": "icon",
    "bbox": [
     0.005078125,
-    0.25625,
-    0.028125,
-    0.30416666666666664
+    0.26319444444444445,
+    0.023046875,
+    0.29305555555555557
    ],
    "interactable": true,
    "caption": "Ubuntu Software",
@@ -1424,9 +1435,9 @@
    "type": "icon",
    "bbox": [
     0.005078125,
-    0.3034722222222222,
-    0.028125,
-    0.3506944444444444
+    0.3111111111111111,
+    0.023046875,
+    0.34305555555555556
    ],
    "interactable": true,
    "caption": "Help",
@@ -1436,10 +1447,10 @@
    "id": 108,
    "type": "icon",
    "bbox": [
-    0.0015625,
-    0.3506944444444444,
-    0.028125,
-    0.39791666666666664
+    0.005859375,
+    0.3597222222222222,
+    0.022265625,
+    0.3888888888888889
    ],
    "interactable": true,
    "caption": "Visual Studio Code",
@@ -1462,10 +1473,10 @@
    "id": 110,
    "type": "icon",
    "bbox": [
-    0.96484375,
-    0.03263888888888889,
-    0.96796875,
-    0.03333333333333333
+    0.9625,
+    0.024305555555555556,
+    0.9703125,
+    0.03819444444444445
    ],
    "interactable": true,
    "caption": "minimize window",
@@ -1475,10 +1486,10 @@
    "id": 111,
    "type": "icon",
    "bbox": [
-    0.978125,
-    0.02847222222222222,
-    0.98125,
-    0.034027777777777775
+    0.97578125,
+    0.024305555555555556,
+    0.98359375,
+    0.03819444444444445
    ],
    "interactable": true,
    "caption": "restore window",

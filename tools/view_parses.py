@@ -232,16 +232,23 @@ def fixes_payload(s: Sample, label: ParseResult, pred: ParseResult | None, chang
     if pred is None or not changes:
         return out
     w, h = label.width, label.height
-    fix = {"verdict": "fix", "delete": [], "retext": {}, "to_caption": [], "add": []}
-    for c in changes:
+    fix = {"verdict": "fix", "delete": [], "retext": {}, "to_caption": [], "recaption": {}, "retype": {}, "rebox": {},
+           "add": []}
+    px = lambda b: [round(b[0] * w), round(b[1] * h), round(b[2] * w), round(b[3] * h)]  # noqa: E731
+    for c in changes:  # the same mapping as exportFixes() in parse_viewer.html
         if c["op"] in ("delete", "to_caption"):
             fix[c["op"]].append(c["id"])
-        elif c["op"] == "retext":
-            fix["retext"][str(c["id"])] = c["text"]
+        elif c["op"] in ("retext", "recaption"):
+            fix[c["op"]][str(c["id"])] = c["text" if c["op"] == "retext" else "caption"]
+        elif c["op"] == "retype":
+            fix["retype"].setdefault(str(c["id"]), {}).update(
+                {k2: c[k1] for k1, k2 in (("type", "type"), ("inter", "interactable")) if k1 in c})
+        elif c["op"] == "rebox":
+            fix["rebox"][str(c["id"])] = px(c["bbox"])
         elif c["op"] == "add":
-            b = c["bbox"]
-            fix["add"].append({"type": c.get("type", "text"), "interactable": c.get("inter", False), "text": c["text"],
-                               "bbox_px": [b[0] * w, b[1] * h, b[2] * w, b[3] * h]})
+            fix["add"].append({"type": c.get("type", "text"), "interactable": c.get("inter", False),
+                               "text": c.get("text"), "caption": c.get("caption"), "bbox_px": px(c["bbox"]),
+                               **({"snap": False} if c.get("snap") is False else {})})
     fixed = copy.deepcopy(label)
     apply(fixed, fix, np.asarray(Image.open(s.image_path).convert("RGB")))
     ocr_raw, _, _, _ = _stages(pred)
@@ -272,7 +279,10 @@ def build(parses: list[Path] | Path | None, split: str, out: Path, manifest: Pat
         label, pred = s.load_label(), ParseResult.load(found[s.id]) if dirs else None
         item = screen_payload(s, label, pred, out.parent.resolve())
         if props is not None:
-            item["fixes"] = fixes_payload(s, label, pred, props["screens"].get(s.id, []))
+            changes = props["screens"].get(s.id, [])
+            if changes and props.get("round") in label.meta:  # apply_label_fixes.py skips a label that has the key
+                sys.exit(f"{s.id} already records a round named {props['round']!r}: give the proposals a new round name")
+            item["fixes"] = fixes_payload(s, label, pred, changes)
         screens.append(item)
     title = f"labels · {split}"
     if dirs:
@@ -280,6 +290,7 @@ def build(parses: list[Path] | Path | None, split: str, out: Path, manifest: Pat
         title = f"{first.meta.get('pipeline', '?')} · " + " + ".join(Path(d).parent.name for d in dirs)
     data = {"title": title, "has_pred": bool(dirs), "screens": screens,
             "fix_categories": props["categories"] if props else None,
+            "fix_round": props.get("round", "review2") if props else None,  # names the downloaded fixes file
             "colors": {k: "rgb(%d,%d,%d)" % c for k, c in COLORS.items()}}
     payload = json.dumps(data, separators=(",", ":")).replace("</", "<\\/")
     out.write_text(TEMPLATE.read_text().replace("/*__DATA__*/{}", payload))

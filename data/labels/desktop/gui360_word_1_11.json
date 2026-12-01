@@ -24,6 +24,17 @@
    "retexted": 0,
    "to_caption": 6,
    "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 7,
+   "retexted": 2,
+   "to_caption": 0,
+   "recaptioned": 0,
+   "retyped": 5,
+   "reboxed": 4,
+   "added": 1
   }
  },
  "timings_ms": {},
@@ -43,7 +54,7 @@
   },
   {
    "id": 1,
-   "type": "menu",
+   "type": "input",
    "bbox": [
     0.375,
     0.021739130434782608,
@@ -264,7 +275,7 @@
   },
   {
    "id": 18,
-   "type": "input",
+   "type": "button",
    "bbox": [
     0.823076923076923,
     0.08016304347826086,
@@ -880,7 +891,7 @@
   },
   {
    "id": 66,
-   "type": "button",
+   "type": "checkbox",
    "bbox": [
     0.6932692307692307,
     0.25679347826086957,
@@ -918,19 +929,6 @@
   },
   {
    "id": 69,
-   "type": "input",
-   "bbox": [
-    0.025961538461538463,
-    0.3220108695652174,
-    0.7778846153846154,
-    0.4470108695652174
-   ],
-   "interactable": true,
-   "caption": "Header -Section 1-",
-   "source": "uia:Edit"
-  },
-  {
-   "id": 70,
    "type": "button",
    "bbox": [
     0.06442307692307692,
@@ -943,7 +941,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 71,
+   "id": 70,
    "type": "input",
    "bbox": [
     0.025961538461538463,
@@ -956,8 +954,8 @@
    "source": "uia:Edit"
   },
   {
-   "id": 72,
-   "type": "menu",
+   "id": 71,
+   "type": "icon",
    "bbox": [
     0.7192307692307692,
     0.4375,
@@ -968,7 +966,7 @@
    "source": "uia:ListItem"
   },
   {
-   "id": 73,
+   "id": 72,
    "type": "button",
    "bbox": [
     0.7884615384615384,
@@ -977,48 +975,36 @@
     0.48777173913043476
    ],
    "interactable": true,
+   "text": "JM",
    "caption": "Jian Mu (FESCO Adecco Human Resources)",
    "source": "uia:Button"
   },
   {
-   "id": 74,
+   "id": 73,
    "type": "menu",
    "bbox": [
     0.7980769230769231,
-    0.5108695652173914,
-    1.0,
+    0.4483695652173913,
+    0.9759615384615384,
     0.6005434782608695
    ],
    "interactable": true,
    "source": "uia:TreeItem"
   },
   {
-   "id": 75,
-   "type": "input",
-   "bbox": [
-    0.8192307692307692,
-    0.5122282608695652,
-    1.0,
-    0.595108695652174
-   ],
-   "interactable": true,
-   "caption": "Comment Content",
-   "source": "uia:Edit"
-  },
-  {
-   "id": 76,
+   "id": 74,
    "type": "menu",
    "bbox": [
     0.7980769230769231,
     0.6019021739130435,
-    1.0,
+    0.9759615384615384,
     0.6902173913043478
    ],
    "interactable": true,
    "source": "uia:TreeItem"
   },
   {
-   "id": 77,
+   "id": 75,
    "type": "button",
    "bbox": [
     0.8076923076923077,
@@ -1027,61 +1013,25 @@
     0.6372282608695652
    ],
    "interactable": true,
+   "text": "JM",
    "caption": "Jian Mu (FESCO Adecco Human Resources)",
    "source": "uia:Button"
   },
   {
-   "id": 78,
+   "id": 76,
    "type": "input",
    "bbox": [
-    0.8384615384615385,
-    0.6589673913043478,
-    1.0,
-    0.6793478260869565
-   ],
-   "interactable": true,
-   "caption": "Comment Content",
-   "source": "uia:Edit"
-  },
-  {
-   "id": 79,
-   "type": "button",
-   "bbox": [
-    0.8067307692307693,
-    0.6942934782608695,
-    1.0,
-    0.7364130434782609
+    0.8096153846153846,
+    0.6970108695652174,
+    0.9759615384615384,
+    0.7309782608695652
    ],
    "interactable": true,
    "caption": "Reply",
    "source": "uia:Button"
   },
   {
-   "id": 80,
-   "type": "other",
-   "bbox": [
-    0.9759615384615384,
-    0.30027173913043476,
-    0.9923076923076923,
-    0.936141304347826
-   ],
-   "interactable": true,
-   "source": "uia:ScrollBar"
-  },
-  {
-   "id": 81,
-   "type": "other",
-   "bbox": [
-    0.007692307692307693,
-    0.936141304347826,
-    0.9759615384615384,
-    0.9592391304347826
-   ],
-   "interactable": true,
-   "source": "uia:ScrollBar"
-  },
-  {
-   "id": 82,
+   "id": 77,
    "type": "button",
    "bbox": [
     0.011538461538461539,
@@ -1094,7 +1044,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 83,
+   "id": 78,
    "type": "button",
    "bbox": [
     0.17307692307692307,
@@ -1107,7 +1057,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 84,
+   "id": 79,
    "type": "button",
    "bbox": [
     0.39807692307692305,
@@ -1120,7 +1070,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 85,
+   "id": 80,
    "type": "button",
    "bbox": [
     0.4288461538461538,
@@ -1133,7 +1083,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 86,
+   "id": 81,
    "type": "button",
    "bbox": [
     0.8201923076923077,
@@ -1146,33 +1096,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 87,
-   "type": "button",
-   "bbox": [
-    0.8375,
-    0.9605978260869565,
-    0.8817307692307692,
-    0.9891304347826086
-   ],
-   "interactable": true,
-   "caption": "Zoom Out",
-   "source": "uia:Button"
-  },
-  {
-   "id": 88,
-   "type": "button",
-   "bbox": [
-    0.8865384615384615,
-    0.9605978260869565,
-    0.9336538461538462,
-    0.9891304347826086
-   ],
-   "interactable": true,
-   "caption": "Zoom In",
-   "source": "uia:Button"
-  },
-  {
-   "id": 89,
+   "id": 82,
    "type": "button",
    "bbox": [
     0.9336538461538462,
@@ -1185,7 +1109,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 90,
+   "id": 83,
    "type": "button",
    "bbox": [
     0.9509615384615384,
@@ -1198,7 +1122,7 @@
    "source": "uia:Button"
   },
   {
-   "id": 91,
+   "id": 84,
    "type": "icon",
    "bbox": [
     0.023076923076923078,
@@ -1211,7 +1135,7 @@
    "source": "review"
   },
   {
-   "id": 92,
+   "id": 85,
    "type": "icon",
    "bbox": [
     0.07596153846153846,
@@ -1224,7 +1148,7 @@
    "source": "review"
   },
   {
-   "id": 93,
+   "id": 86,
    "type": "icon",
    "bbox": [
     0.07307692307692308,
@@ -1237,20 +1161,20 @@
    "source": "review"
   },
   {
-   "id": 94,
+   "id": 87,
    "type": "button",
    "bbox": [
-    0.28846153846153844,
-    0.970108695652174,
-    0.38653846153846155,
-    0.9809782608695652
+    0.28173076923076923,
+    0.9605978260869565,
+    0.3951923076923077,
+    0.9891304347826086
    ],
    "interactable": true,
    "text": "Text Predictions: On",
    "source": "review"
   },
   {
-   "id": 95,
+   "id": 88,
    "type": "text",
    "bbox": [
     0.11057692307692307,
@@ -1263,7 +1187,7 @@
    "source": "review"
   },
   {
-   "id": 96,
+   "id": 89,
    "type": "text",
    "bbox": [
     0.2826923076923077,
@@ -1276,7 +1200,7 @@
    "source": "review"
   },
   {
-   "id": 97,
+   "id": 90,
    "type": "text",
    "bbox": [
     0.03461538461538462,
@@ -1289,7 +1213,7 @@
    "source": "review"
   },
   {
-   "id": 98,
+   "id": 91,
    "type": "text",
    "bbox": [
     0.3875,
@@ -1302,7 +1226,7 @@
    "source": "review"
   },
   {
-   "id": 99,
+   "id": 92,
    "type": "text",
    "bbox": [
     0.46153846153846156,
@@ -1315,7 +1239,7 @@
    "source": "review"
   },
   {
-   "id": 100,
+   "id": 93,
    "type": "text",
    "bbox": [
     0.5125,
@@ -1328,7 +1252,7 @@
    "source": "review"
   },
   {
-   "id": 101,
+   "id": 94,
    "type": "text",
    "bbox": [
     0.5673076923076923,
@@ -1341,7 +1265,7 @@
    "source": "review"
   },
   {
-   "id": 102,
+   "id": 95,
    "type": "text",
    "bbox": [
     0.6971153846153846,
@@ -1354,7 +1278,7 @@
    "source": "review"
   },
   {
-   "id": 103,
+   "id": 96,
    "type": "text",
    "bbox": [
     0.7490384615384615,
@@ -1367,7 +1291,7 @@
    "source": "review"
   },
   {
-   "id": 104,
+   "id": 97,
    "type": "text",
    "bbox": [
     0.026923076923076925,
@@ -1380,7 +1304,7 @@
    "source": "review"
   },
   {
-   "id": 105,
+   "id": 98,
    "type": "text",
    "bbox": [
     0.22115384615384615,
@@ -1393,7 +1317,7 @@
    "source": "review"
   },
   {
-   "id": 106,
+   "id": 99,
    "type": "text",
    "bbox": [
     0.45384615384615384,
@@ -1406,7 +1330,7 @@
    "source": "review"
   },
   {
-   "id": 107,
+   "id": 100,
    "type": "text",
    "bbox": [
     0.5711538461538461,
@@ -1419,7 +1343,7 @@
    "source": "review"
   },
   {
-   "id": 108,
+   "id": 101,
    "type": "text",
    "bbox": [
     0.6230769230769231,
@@ -1432,7 +1356,7 @@
    "source": "review"
   },
   {
-   "id": 109,
+   "id": 102,
    "type": "text",
    "bbox": [
     0.6971153846153846,
@@ -1445,7 +1369,7 @@
    "source": "review"
   },
   {
-   "id": 110,
+   "id": 103,
    "type": "text",
    "bbox": [
     0.75,
@@ -1458,7 +1382,7 @@
    "source": "review"
   },
   {
-   "id": 111,
+   "id": 104,
    "type": "text",
    "bbox": [
     0.04230769230769231,
@@ -1471,7 +1395,7 @@
    "source": "review"
   },
   {
-   "id": 112,
+   "id": 105,
    "type": "text",
    "bbox": [
     0.10096153846153846,
@@ -1484,7 +1408,7 @@
    "source": "review"
   },
   {
-   "id": 113,
+   "id": 106,
    "type": "text",
    "bbox": [
     0.20673076923076922,
@@ -1497,7 +1421,7 @@
    "source": "review"
   },
   {
-   "id": 114,
+   "id": 107,
    "type": "text",
    "bbox": [
     0.3663461538461538,
@@ -1510,7 +1434,7 @@
    "source": "review"
   },
   {
-   "id": 115,
+   "id": 108,
    "type": "text",
    "bbox": [
     0.4653846153846154,
@@ -1523,7 +1447,7 @@
    "source": "review"
   },
   {
-   "id": 116,
+   "id": 109,
    "type": "text",
    "bbox": [
     0.5240384615384616,
@@ -1536,7 +1460,7 @@
    "source": "review"
   },
   {
-   "id": 117,
+   "id": 110,
    "type": "text",
    "bbox": [
     0.625,
@@ -1549,7 +1473,7 @@
    "source": "review"
   },
   {
-   "id": 118,
+   "id": 111,
    "type": "text",
    "bbox": [
     0.6990384615384615,
@@ -1562,7 +1486,7 @@
    "source": "review"
   },
   {
-   "id": 119,
+   "id": 112,
    "type": "text",
    "bbox": [
     0.7730769230769231,
@@ -1575,7 +1499,7 @@
    "source": "review"
   },
   {
-   "id": 120,
+   "id": 113,
    "type": "text",
    "bbox": [
     0.8278846153846153,
@@ -1588,7 +1512,7 @@
    "source": "review"
   },
   {
-   "id": 121,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.02980769230769231,
@@ -1601,7 +1525,7 @@
    "source": "review"
   },
   {
-   "id": 122,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.7509615384615385,
@@ -1614,7 +1538,7 @@
    "source": "review"
   },
   {
-   "id": 123,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.8471153846153846,
@@ -1627,7 +1551,7 @@
    "source": "review"
   },
   {
-   "id": 124,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.9326923076923077,
@@ -1640,7 +1564,7 @@
    "source": "review"
   },
   {
-   "id": 125,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.7894230769230769,
@@ -1653,7 +1577,7 @@
    "source": "review"
   },
   {
-   "id": 126,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.34615384615384615,
@@ -1666,7 +1590,7 @@
    "source": "review"
   },
   {
-   "id": 127,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.019230769230769232,
@@ -1679,7 +1603,7 @@
    "source": "review"
   },
   {
-   "id": 128,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.09230769230769231,
@@ -1692,7 +1616,7 @@
    "source": "review"
   },
   {
-   "id": 129,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.1798076923076923,
@@ -1705,7 +1629,7 @@
    "source": "review"
   },
   {
-   "id": 130,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.4528846153846154,
@@ -1718,7 +1642,7 @@
    "source": "review"
   },
   {
-   "id": 131,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.9586538461538462,
@@ -1731,7 +1655,7 @@
    "source": "review"
   },
   {
-   "id": 132,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.8173076923076923,
@@ -1744,7 +1668,7 @@
    "source": "review"
   },
   {
-   "id": 133,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.8182692307692307,
@@ -1757,7 +1681,7 @@
    "source": "review"
   },
   {
-   "id": 134,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.8192307692307692,
@@ -1770,7 +1694,7 @@
    "source": "review"
   },
   {
-   "id": 135,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.8201923076923077,
@@ -1783,7 +1707,7 @@
    "source": "review"
   },
   {
-   "id": 136,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.8201923076923077,
@@ -1796,7 +1720,7 @@
    "source": "review"
   },
   {
-   "id": 137,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.8384615384615385,
@@ -1809,7 +1733,7 @@
    "source": "review"
   },
   {
-   "id": 138,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.8394230769230769,
@@ -1822,7 +1746,7 @@
    "source": "review"
   },
   {
-   "id": 139,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.8384615384615385,
@@ -1835,7 +1759,7 @@
    "source": "review"
   },
   {
-   "id": 140,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.8211538461538461,
@@ -1848,7 +1772,7 @@
    "source": "review"
   },
   {
-   "id": 141,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.11442307692307692,
@@ -1861,7 +1785,7 @@
    "source": "review"
   },
   {
-   "id": 142,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.11538461538461539,
@@ -1874,7 +1798,7 @@
    "source": "review"
   },
   {
-   "id": 143,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.11442307692307692,
@@ -1887,7 +1811,7 @@
    "source": "review"
   },
   {
-   "id": 144,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.11538461538461539,
@@ -1900,7 +1824,7 @@
    "source": "review"
   },
   {
-   "id": 145,
+   "id": 138,
    "type": "text",
    "bbox": [
     0.11442307692307692,
@@ -1913,7 +1837,7 @@
    "source": "review"
   },
   {
-   "id": 146,
+   "id": 139,
    "type": "text",
    "bbox": [
     0.11538461538461539,
@@ -1926,7 +1850,7 @@
    "source": "review"
   },
   {
-   "id": 147,
+   "id": 140,
    "type": "text",
    "bbox": [
     0.11538461538461539,
@@ -1939,7 +1863,7 @@
    "source": "review"
   },
   {
-   "id": 148,
+   "id": 141,
    "type": "text",
    "bbox": [
     0.11538461538461539,
@@ -1952,7 +1876,7 @@
    "source": "review"
   },
   {
-   "id": 149,
+   "id": 142,
    "type": "text",
    "bbox": [
     0.11538461538461539,
@@ -1962,6 +1886,19 @@
    ],
    "interactable": false,
    "text": "like reasoning abilities and can perform any intellectual task that a human can.",
+   "source": "review"
+  },
+  {
+   "id": 143,
+   "type": "other",
+   "bbox": [
+    0.8375,
+    0.9605978260869565,
+    0.9336538461538462,
+    0.9891304347826086
+   ],
+   "interactable": true,
+   "caption": "zoom slider",
    "source": "review"
   }
  ]

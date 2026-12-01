@@ -29,6 +29,17 @@
    "retexted": 0,
    "to_caption": 1,
    "added": 0
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 4,
+   "retexted": 7,
+   "to_caption": 1,
+   "recaptioned": 0,
+   "retyped": 1,
+   "reboxed": 5,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -228,7 +239,7 @@
   },
   {
    "id": 15,
-   "type": "button",
+   "type": "icon",
    "bbox": [
     0.38125,
     0.66854,
@@ -249,7 +260,7 @@
     0.6491
    ],
    "interactable": true,
-   "text": "Click-N-Ship\u00ae",
+   "caption": "Click-N-Ship\u00ae",
    "source": "dom:a"
   },
   {
@@ -463,13 +474,13 @@
    "id": 33,
    "type": "text",
    "bbox": [
-    0.46847,
-    0.91326,
-    0.58065,
-    0.93354
+    0.49236111111111114,
+    0.9133333333333333,
+    0.5805555555555556,
+    0.9333333333333333
    ],
    "interactable": false,
-   "text": "Class Mail \u00ae & USPS",
+   "text": "Class Mail\u00ae & USPS",
    "source": "dom:text"
   },
   {
@@ -482,17 +493,17 @@
     0.95354
    ],
    "interactable": false,
-   "text": "Ground Advantage \u00ae",
+   "text": "Ground Advantage\u00ae",
    "source": "dom:text"
   },
   {
    "id": 35,
    "type": "text",
    "bbox": [
-    0.48733,
-    0.89465,
-    0.56181,
-    0.91354
+    0.4996527777777778,
+    0.8944444444444445,
+    0.5618055555555556,
+    0.9133333333333333
    ],
    "interactable": false,
    "text": "st Day to Ship",
@@ -554,13 +565,13 @@
    "id": 40,
    "type": "text",
    "bbox": [
-    0.52549,
-    0.62576,
-    0.60301,
-    0.6491
+    0.5253472222222222,
+    0.6255555555555555,
+    0.609375,
+    0.6488888888888888
    ],
    "interactable": false,
-   "text": "Click-N-Ship",
+   "text": "Click-N-Ship\u00ae",
    "source": "dom:text"
   },
   {
@@ -580,19 +591,6 @@
    "id": 42,
    "type": "text",
    "bbox": [
-    0.60301,
-    0.62271,
-    0.60922,
-    0.64049
-   ],
-   "interactable": false,
-   "text": "\u00ae",
-   "source": "dom:text"
-  },
-  {
-   "id": 43,
-   "type": "text",
-   "bbox": [
     0.61164,
     0.01667,
     0.63656,
@@ -603,7 +601,7 @@
    "source": "dom:text"
   },
   {
-   "id": 44,
+   "id": 43,
    "type": "text",
    "bbox": [
     0.62225,
@@ -616,7 +614,7 @@
    "source": "dom:text"
   },
   {
-   "id": 45,
+   "id": 44,
    "type": "text",
    "bbox": [
     0.62595,
@@ -629,7 +627,7 @@
    "source": "dom:text"
   },
   {
-   "id": 46,
+   "id": 45,
    "type": "text",
    "bbox": [
     0.63337,
@@ -638,11 +636,11 @@
     0.93354
    ],
    "interactable": false,
-   "text": "Priority Mail \u00ae",
+   "text": "Priority Mail\u00ae",
    "source": "dom:text"
   },
   {
-   "id": 47,
+   "id": 46,
    "type": "text",
    "bbox": [
     0.63933,
@@ -655,7 +653,7 @@
    "source": "dom:text"
   },
   {
-   "id": 48,
+   "id": 47,
    "type": "text",
    "bbox": [
     0.6469,
@@ -668,7 +666,7 @@
    "source": "dom:text"
   },
   {
-   "id": 49,
+   "id": 48,
    "type": "text",
    "bbox": [
     0.65203,
@@ -681,7 +679,7 @@
    "source": "dom:text"
   },
   {
-   "id": 50,
+   "id": 49,
    "type": "text",
    "bbox": [
     0.65735,
@@ -694,20 +692,20 @@
    "source": "dom:text"
   },
   {
-   "id": 51,
+   "id": 50,
    "type": "text",
    "bbox": [
-    0.65796,
-    0.65799,
-    0.69733,
-    0.68021
+    0.6579861111111112,
+    0.6577777777777778,
+    0.7482638888888888,
+    0.68
    ],
    "interactable": false,
-   "text": "Forever",
+   "text": "Forever\u00ae Stamps:",
    "source": "dom:text"
   },
   {
-   "id": 52,
+   "id": 51,
    "type": "text",
    "bbox": [
     0.6774,
@@ -720,7 +718,7 @@
    "source": "dom:text"
   },
   {
-   "id": 53,
+   "id": 52,
    "type": "text",
    "bbox": [
     0.68801,
@@ -733,7 +731,7 @@
    "source": "dom:text"
   },
   {
-   "id": 54,
+   "id": 53,
    "type": "text",
    "bbox": [
     0.6881,
@@ -746,33 +744,7 @@
    "source": "dom:text"
   },
   {
-   "id": 55,
-   "type": "text",
-   "bbox": [
-    0.69733,
-    0.65576,
-    0.70289,
-    0.67243
-   ],
-   "interactable": false,
-   "text": "\u00ae",
-   "source": "dom:text"
-  },
-  {
-   "id": 56,
-   "type": "text",
-   "bbox": [
-    0.70597,
-    0.65799,
-    0.74829,
-    0.68021
-   ],
-   "interactable": false,
-   "text": "Stamps:",
-   "source": "dom:text"
-  },
-  {
-   "id": 57,
+   "id": 54,
    "type": "text",
    "bbox": [
     0.72891,
@@ -781,11 +753,11 @@
     0.93354
    ],
    "interactable": false,
-   "text": "Priority Mail \u00ae Express",
+   "text": "Priority Mail\u00ae Express",
    "source": "dom:text"
   },
   {
-   "id": 58,
+   "id": 55,
    "type": "text",
    "bbox": [
     0.73456,
@@ -798,7 +770,7 @@
    "source": "dom:text"
   },
   {
-   "id": 59,
+   "id": 56,
    "type": "text",
    "bbox": [
     0.74112,
@@ -811,7 +783,7 @@
    "source": "dom:text"
   },
   {
-   "id": 60,
+   "id": 57,
    "type": "text",
    "bbox": [
     0.75152,
@@ -824,7 +796,7 @@
    "source": "dom:text"
   },
   {
-   "id": 61,
+   "id": 58,
    "type": "text",
    "bbox": [
     0.7545,
@@ -837,7 +809,7 @@
    "source": "dom:text"
   },
   {
-   "id": 62,
+   "id": 59,
    "type": "text",
    "bbox": [
     0.76717,
@@ -850,7 +822,7 @@
    "source": "dom:text"
   },
   {
-   "id": 63,
+   "id": 60,
    "type": "text",
    "bbox": [
     0.78301,
@@ -863,7 +835,7 @@
    "source": "dom:text"
   },
   {
-   "id": 64,
+   "id": 61,
    "type": "text",
    "bbox": [
     0.80138,
@@ -876,20 +848,20 @@
    "source": "dom:text"
   },
   {
-   "id": 65,
+   "id": 62,
    "type": "text",
    "bbox": [
-    0.81076,
-    0.64799,
-    0.8608,
-    0.67132
+    0.8107638888888888,
+    0.6477777777777778,
+    0.8670138888888889,
+    0.6711111111111111
    ],
    "interactable": false,
-   "text": "Delivery",
+   "text": "Delivery\u00ae",
    "source": "dom:text"
   },
   {
-   "id": 66,
+   "id": 63,
    "type": "text",
    "bbox": [
     0.81143,
@@ -902,7 +874,7 @@
    "source": "dom:text"
   },
   {
-   "id": 67,
+   "id": 64,
    "type": "text",
    "bbox": [
     0.81976,
@@ -915,20 +887,7 @@
    "source": "dom:text"
   },
   {
-   "id": 68,
-   "type": "text",
-   "bbox": [
-    0.8608,
-    0.64493,
-    0.86701,
-    0.66271
-   ],
-   "interactable": false,
-   "text": "\u00ae",
-   "source": "dom:text"
-  },
-  {
-   "id": 69,
+   "id": 65,
    "type": "text",
    "bbox": [
     0.86305,
@@ -941,7 +900,7 @@
    "source": "dom:text"
   },
   {
-   "id": 70,
+   "id": 66,
    "type": "text",
    "bbox": [
     0.90744,
@@ -954,7 +913,7 @@
    "source": "dom:text"
   },
   {
-   "id": 71,
+   "id": 67,
    "type": "text",
    "bbox": [
     0.97986,
@@ -967,7 +926,7 @@
    "source": "dom:text"
   },
   {
-   "id": 72,
+   "id": 68,
    "type": "icon",
    "bbox": [
     0.4583333333333333,
@@ -980,7 +939,7 @@
    "source": "review"
   },
   {
-   "id": 73,
+   "id": 69,
    "type": "icon",
    "bbox": [
     0.9322916666666666,
@@ -993,7 +952,7 @@
    "source": "review"
   },
   {
-   "id": 74,
+   "id": 70,
    "type": "icon",
    "bbox": [
     0.5534722222222223,
@@ -1006,7 +965,7 @@
    "source": "review"
   },
   {
-   "id": 75,
+   "id": 71,
    "type": "icon",
    "bbox": [
     0.6895833333333333,
@@ -1019,7 +978,7 @@
    "source": "review"
   },
   {
-   "id": 76,
+   "id": 72,
    "type": "icon",
    "bbox": [
     0.825,

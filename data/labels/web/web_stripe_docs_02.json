@@ -37,6 +37,17 @@
    "retexted": 0,
    "to_caption": 13,
    "added": 11
+  },
+  "review8": {
+   "verdict": "fix",
+   "reason": "review8: changes approved in the parse viewer",
+   "deleted": 1,
+   "retexted": 2,
+   "to_caption": 5,
+   "recaptioned": 6,
+   "retyped": 1,
+   "reboxed": 2,
+   "added": 0
   }
  },
  "timings_ms": {},
@@ -51,11 +62,12 @@
     0.04
    ],
    "interactable": true,
+   "caption": "stripe API",
    "source": "dom:a"
   },
   {
    "id": 1,
-   "type": "icon",
+   "type": "checkbox",
    "bbox": [
     0.16181,
     0.01889,
@@ -256,7 +268,7 @@
     0.64778
    ],
    "interactable": true,
-   "text": "Accountsv2",
+   "caption": "Accounts v2",
    "source": "dom:a"
   },
   {
@@ -269,7 +281,7 @@
     0.68333
    ],
    "interactable": true,
-   "text": "Account Linksv2",
+   "caption": "Account Links v2",
    "source": "dom:a"
   },
   {
@@ -282,7 +294,7 @@
     0.71889
    ],
    "interactable": true,
-   "text": "Account Tokensv2",
+   "caption": "Account Tokens v2",
    "source": "dom:a"
   },
   {
@@ -295,7 +307,7 @@
     0.75444
    ],
    "interactable": true,
-   "text": "US Bank Accountsv2",
+   "caption": "US Bank Accounts v2",
    "source": "dom:a"
   },
   {
@@ -308,7 +320,7 @@
     0.79
    ],
    "interactable": true,
-   "text": "GB Bank Accountsv2",
+   "caption": "GB Bank Accounts v2",
    "source": "dom:a"
   },
   {
@@ -1460,13 +1472,13 @@
    "id": 110,
    "type": "text",
    "bbox": [
-    0.23333,
-    0.61667,
-    0.3878,
-    0.63556
+    0.23333333333333334,
+    0.6166666666666667,
+    0.3472222222222222,
+    0.6355555555555555
    ],
    "interactable": false,
-   "text": "Was this section helpful? Yes No",
+   "text": "Was this section helpful?",
    "source": "dom:text"
   },
   {
@@ -1486,30 +1498,17 @@
    "id": 112,
    "type": "text",
    "bbox": [
-    0.23333,
-    0.97844,
-    0.37865,
-    0.99733
+    0.23333333333333334,
+    0.9783333333333334,
+    0.5736111111111111,
+    0.9972222222222222
    ],
    "interactable": false,
-   "text": "Test mode secret keys start with",
+   "text": "Test mode secret keys start with sk_test_ and have unrestricted access to",
    "source": "dom:text"
   },
   {
    "id": 113,
-   "type": "text",
-   "bbox": [
-    0.38474,
-    0.97844,
-    0.57367,
-    0.99733
-   ],
-   "interactable": false,
-   "text": "sk_test_ and have unrestricted access to",
-   "source": "dom:text"
-  },
-  {
-   "id": 114,
    "type": "text",
    "bbox": [
     0.61181,
@@ -1522,7 +1521,7 @@
    "source": "dom:text"
   },
   {
-   "id": 115,
+   "id": 114,
    "type": "text",
    "bbox": [
     0.61181,
@@ -1535,7 +1534,7 @@
    "source": "dom:text"
   },
   {
-   "id": 116,
+   "id": 115,
    "type": "text",
    "bbox": [
     0.61181,
@@ -1548,7 +1547,7 @@
    "source": "dom:text"
   },
   {
-   "id": 117,
+   "id": 116,
    "type": "text",
    "bbox": [
     0.62083,
@@ -1561,7 +1560,7 @@
    "source": "dom:text"
   },
   {
-   "id": 118,
+   "id": 117,
    "type": "text",
    "bbox": [
     0.62083,
@@ -1574,7 +1573,7 @@
    "source": "dom:text"
   },
   {
-   "id": 119,
+   "id": 118,
    "type": "text",
    "bbox": [
     0.62083,
@@ -1587,7 +1586,7 @@
    "source": "dom:text"
   },
   {
-   "id": 120,
+   "id": 119,
    "type": "text",
    "bbox": [
     0.62083,
@@ -1600,7 +1599,7 @@
    "source": "dom:text"
   },
   {
-   "id": 121,
+   "id": 120,
    "type": "text",
    "bbox": [
     0.62083,
@@ -1613,7 +1612,7 @@
    "source": "dom:text"
   },
   {
-   "id": 122,
+   "id": 121,
    "type": "text",
    "bbox": [
     0.62361,
@@ -1626,7 +1625,7 @@
    "source": "dom:text"
   },
   {
-   "id": 123,
+   "id": 122,
    "type": "text",
    "bbox": [
     0.62989,
@@ -1639,7 +1638,7 @@
    "source": "dom:text"
   },
   {
-   "id": 124,
+   "id": 123,
    "type": "text",
    "bbox": [
     0.63715,
@@ -1652,7 +1651,7 @@
    "source": "dom:text"
   },
   {
-   "id": 125,
+   "id": 124,
    "type": "text",
    "bbox": [
     0.63715,
@@ -1665,7 +1664,7 @@
    "source": "dom:text"
   },
   {
-   "id": 126,
+   "id": 125,
    "type": "text",
    "bbox": [
     0.64329,
@@ -1678,7 +1677,7 @@
    "source": "dom:text"
   },
   {
-   "id": 127,
+   "id": 126,
    "type": "text",
    "bbox": [
     0.64718,
@@ -1691,7 +1690,7 @@
    "source": "dom:text"
   },
   {
-   "id": 128,
+   "id": 127,
    "type": "text",
    "bbox": [
     0.66987,
@@ -1704,7 +1703,7 @@
    "source": "dom:text"
   },
   {
-   "id": 129,
+   "id": 128,
    "type": "text",
    "bbox": [
     0.66987,
@@ -1717,7 +1716,7 @@
    "source": "dom:text"
   },
   {
-   "id": 130,
+   "id": 129,
    "type": "text",
    "bbox": [
     0.68381,
@@ -1730,7 +1729,7 @@
    "source": "dom:text"
   },
   {
-   "id": 131,
+   "id": 130,
    "type": "text",
    "bbox": [
     0.73368,
@@ -1743,7 +1742,7 @@
    "source": "dom:text"
   },
   {
-   "id": 132,
+   "id": 131,
    "type": "text",
    "bbox": [
     0.74303,
@@ -1756,7 +1755,7 @@
    "source": "dom:text"
   },
   {
-   "id": 133,
+   "id": 132,
    "type": "text",
    "bbox": [
     0.77758,
@@ -1769,7 +1768,7 @@
    "source": "dom:text"
   },
   {
-   "id": 134,
+   "id": 133,
    "type": "text",
    "bbox": [
     0.79357,
@@ -1782,7 +1781,7 @@
    "source": "dom:text"
   },
   {
-   "id": 135,
+   "id": 134,
    "type": "text",
    "bbox": [
     0.79357,
@@ -1795,7 +1794,7 @@
    "source": "dom:text"
   },
   {
-   "id": 136,
+   "id": 135,
    "type": "text",
    "bbox": [
     0.81607,
@@ -1808,7 +1807,7 @@
    "source": "dom:text"
   },
   {
-   "id": 137,
+   "id": 136,
    "type": "text",
    "bbox": [
     0.86981,
@@ -1821,7 +1820,7 @@
    "source": "dom:text"
   },
   {
-   "id": 138,
+   "id": 137,
    "type": "text",
    "bbox": [
     0.87632,
@@ -1834,7 +1833,7 @@
    "source": "dom:text"
   },
   {
-   "id": 139,
+   "id": 138,
    "type": "text",
    "bbox": [
     0.88483,
@@ -1847,7 +1846,7 @@
    "source": "dom:text"
   },
   {
-   "id": 140,
+   "id": 139,
    "type": "text",
    "bbox": [
     0.88483,
@@ -1860,7 +1859,7 @@
    "source": "dom:text"
   },
   {
-   "id": 141,
+   "id": 140,
    "type": "text",
    "bbox": [
     0.91041,
@@ -1873,7 +1872,7 @@
    "source": "dom:text"
   },
   {
-   "id": 142,
+   "id": 141,
    "type": "link",
    "bbox": [
     0.528125,
@@ -1886,7 +1885,7 @@
    "source": "review"
   },
   {
-   "id": 143,
+   "id": 142,
    "type": "link",
    "bbox": [
     0.23368055555555556,
@@ -1899,7 +1898,7 @@
    "source": "review"
   },
   {
-   "id": 144,
+   "id": 143,
    "type": "text",
    "bbox": [
     0.6246527777777777,
@@ -1912,7 +1911,7 @@
    "source": "review"
   },
   {
-   "id": 145,
+   "id": 144,
    "type": "text",
    "bbox": [
     0.6243055555555556,
@@ -1925,7 +1924,7 @@
    "source": "review"
   },
   {
-   "id": 146,
+   "id": 145,
    "type": "text",
    "bbox": [
     0.6243055555555556,
@@ -1938,7 +1937,7 @@
    "source": "review"
   },
   {
-   "id": 147,
+   "id": 146,
    "type": "text",
    "bbox": [
     0.23368055555555556,
@@ -1951,7 +1950,7 @@
    "source": "review"
   },
   {
-   "id": 148,
+   "id": 147,
    "type": "text",
    "bbox": [
     0.23368055555555556,
@@ -1964,7 +1963,7 @@
    "source": "review"
   },
   {
-   "id": 149,
+   "id": 148,
    "type": "text",
    "bbox": [
     0.23368055555555556,
@@ -1977,7 +1976,7 @@
    "source": "review"
   },
   {
-   "id": 150,
+   "id": 149,
    "type": "text",
    "bbox": [
     0.23402777777777778,
@@ -1990,7 +1989,7 @@
    "source": "review"
   },
   {
-   "id": 151,
+   "id": 150,
    "type": "text",
    "bbox": [
     0.23368055555555556,
@@ -2003,7 +2002,7 @@
    "source": "review"
   },
   {
-   "id": 152,
+   "id": 151,
    "type": "text",
    "bbox": [
     0.23368055555555556,
@@ -2016,7 +2015,7 @@
    "source": "review"
   },
   {
-   "id": 153,
+   "id": 152,
    "type": "text",
    "bbox": [
     0.23333333333333334,
@@ -2029,7 +2028,7 @@
    "source": "review"
   },
   {
-   "id": 154,
+   "id": 153,
    "type": "text",
    "bbox": [
     0.23368055555555556,
@@ -2042,7 +2041,7 @@
    "source": "review"
   },
   {
-   "id": 155,
+   "id": 154,
    "type": "text",
    "bbox": [
     0.6121527777777778,
@@ -2055,7 +2054,7 @@
    "source": "review"
   },
   {
-   "id": 156,
+   "id": 155,
    "type": "text",
    "bbox": [
     0.6125,
@@ -2068,7 +2067,7 @@
    "source": "review"
   },
   {
-   "id": 157,
+   "id": 156,
    "type": "text",
    "bbox": [
     0.6211805555555555,
