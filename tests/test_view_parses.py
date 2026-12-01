@@ -89,12 +89,13 @@ def test_merge_is_traced(split):
     boxes = s["detector"]["boxes"]
     assert [b["merge"] for b in boxes] == ["kept", "kept", "kept", "dropped"]
     assert boxes[3]["reason"] == "overlaps a smaller detector box"
-    # Paste was read right, but its final box's center is outside the label: lost in merge, not an OCR miss.
+    # Paste was read right and moved onto a detector box whose center is outside the label; the box holds
+    # the label, so the contained rule credits it (the strict center rule called it lost in merge).
     post = s["merge"]["labels"]
-    assert post["4"]["status"] == "lost_in_merge" and post["4"]["pre_hyp"] == "Paste"
+    assert post["4"]["status"] == "found" and post["4"]["hyp"] == "Paste"
     assert post["2"]["status"] == "missed"  # OCR never read it: stays a plain miss
     m = s["merge"]["stats"]
-    assert (m["text_kept"], m["text_moved"], m["lost_in_merge"], m["det_dropped"]) == (2, 2, 1, 1)
+    assert (m["text_kept"], m["text_moved"], m["lost_in_merge"], m["det_dropped"]) == (2, 2, 0, 1)
 
 
 def test_merge_numbers_are_the_evals(split):
@@ -102,8 +103,13 @@ def test_merge_numbers_are_the_evals(split):
     s = _screen(split)
     label, pred = ParseResult.load(tmp / "labels" / "s1.json"), ParseResult.load(tmp / "run" / "parses" / "s1.json")
     ev = metrics.ocr_metrics([(label, pred)])
-    assert s["merge"]["stats"]["CER"] == pytest.approx(ev["CER"], abs=1e-4)
-    assert s["merge"]["stats"]["text_recall"] == pytest.approx(ev["text_recall"], abs=1e-4)
+    assert s["merge"]["stats"]["CER"] == pytest.approx(ev["CER_contained"], abs=1e-4)  # the viewer shows contained
+    assert s["merge"]["stats"]["text_recall"] == pytest.approx(ev["text_recall_contained"], abs=1e-4)
+    assert s["merge"]["stats"]["CER_strict"] == pytest.approx(ev["CER"], abs=1e-4)
+    assert s["merge"]["stats"]["text_recall_strict"] == pytest.approx(ev["text_recall"], abs=1e-4)
+    assert s["merge"]["stats"]["CER_contained"] == pytest.approx(ev["CER_contained"], abs=1e-4)
+    assert s["merge"]["stats"]["text_recall_contained"] == pytest.approx(ev["text_recall_contained"], abs=1e-4)
+    assert s["merge"]["stats"]["pred_chars_unused"] == ev["pred_chars_unused"]
 
 
 def test_captions_paired_with_labels(split):
