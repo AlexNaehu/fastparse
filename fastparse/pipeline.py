@@ -12,6 +12,7 @@ import numpy as np
 from PIL import Image
 
 from fastparse.components.base import OCR, Captioner, Detector
+from fastparse.components.omniparser_v2 import YoloDetector
 from fastparse.schema import Element, ParseResult
 from fastparse.timing import StageTimer
 
@@ -161,8 +162,9 @@ def _distilled_yolo(device: str = "cpu", **kw) -> Pipeline:
     from fastparse import paths
     from fastparse.components.omniparser_v2 import EasyOCRFullScreen, Florence2Captioner, YoloDetector
 
-    DISTILL_WEIGHTS = paths.WEIGHTS / "distill" / "yolo11s_640" / "best.pt"
-    det = YoloDetector(DISTILL_WEIGHTS, device=device, imgsz=640, name="distilled_yolo11s_640")
+    # Point to the OpenVINO INT8 folder (not a single file inside it)
+    DISTILL_WEIGHTS = paths.WEIGHTS / "distill" / "yolo11s_1280_kd_v1" / "best_int8_openvino_model"
+    det = YoloDetector(DISTILL_WEIGHTS, device=device, imgsz=1280, name="distilled_yolo11s_1280_int8")
     return Pipeline("distilled_yolo", det, EasyOCRFullScreen(device=device),
                     Florence2Captioner(device=device, resize_crops=False), device=device, merge_iou=0.7, **kw)
 
