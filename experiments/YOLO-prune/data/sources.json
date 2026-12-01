@@ -1,0 +1,88 @@
+{
+ "screenparse": {
+  "repo": "docling-project/screenparse",
+  "revision": "bc0113f94e262ac39bf881c60547a09b5b4e4462",
+  "meta_files": 145,
+  "row_groups": 100,
+  "dense_prescreen": 30
+ },
+ "osatlas": {
+  "repo": "OS-Copilot/OS-Atlas-data",
+  "revision": "e3a4c90c5f6129c25efdaa0671b08a11f7cb8f3f",
+  "test_app_regex": "LibreOffice|Firefox|Mozilla|\\bWord\\b|PowerPoint|\\bExcel\\b|AutoSave",
+  "min_gap_s": {
+   "windows": 30,
+   "macos": 0
+  },
+  "phash_max": 4
+ },
+ "baseline": "weights/icon_detect/model.pt (OmniParser V2), conf>=0.05, iou 0.1, imgsz 1280",
+ "min_boxes": 5,
+ "stats": {
+  "train": {
+   "n": 3763,
+   "by_source": {
+    "screenparse": 2000,
+    "osatlas_windows": 1602,
+    "osatlas_macos": 161
+   },
+   "by_bucket": {
+    "simple": 2180,
+    "medium": 1070,
+    "busy": 513
+   }
+  },
+  "heldout": {
+   "n": 555,
+   "by_source": {
+    "screenparse": 250,
+    "osatlas_windows": 228,
+    "osatlas_macos": 77
+   },
+   "by_bucket": {
+    "simple": 301,
+    "busy": 81,
+    "medium": 173
+   }
+  },
+  "calib_prune": {
+   "n": 256,
+   "by_source": {
+    "screenparse": 128,
+    "osatlas_macos": 12,
+    "osatlas_windows": 116
+   },
+   "by_bucket": {
+    "simple": 139,
+    "busy": 38,
+    "medium": 79
+   }
+  },
+  "calib_ptq": {
+   "n": 512,
+   "by_source": {
+    "screenparse": 256,
+    "osatlas_windows": 233,
+    "osatlas_macos": 23
+   },
+   "by_bucket": {
+    "simple": 285,
+    "medium": 149,
+    "busy": 78
+   }
+  },
+  "train_slice": {
+   "n": 200,
+   "by_source": {
+    "screenparse": 100,
+    "osatlas_windows": 95,
+    "osatlas_macos": 5
+   },
+   "by_bucket": {
+    "simple": 108,
+    "busy": 27,
+    "medium": 65
+   }
+  }
+ }
+}

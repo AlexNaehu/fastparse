@@ -1,0 +1,100 @@
+{
+ "env": {
+  "host": "Computer-Miller.local",
+  "cpu": "Apple M5 Pro",
+  "logical_cores": 18,
+  "torch": "2.15.0",
+  "torch_threads": 8
+ },
+ "imgsz": 1280,
+ "overall": {
+  "detector": {
+   "median": 232.273,
+   "p90": 264.859,
+   "n": 11
+  },
+  "detector.inference": {
+   "median": 227.186,
+   "p90": 244.351,
+   "n": 11
+  },
+  "detector.postprocess": {
+   "median": 0.588,
+   "p90": 0.673,
+   "n": 11
+  },
+  "detector.preprocess": {
+   "median": 2.218,
+   "p90": 2.927,
+   "n": 11
+  }
+ },
+ "per_image": {
+  "omni_demo_image": {
+   "detector": 264.233,
+   "detector.inference": 243.878,
+   "detector.postprocess": 0.615,
+   "detector.preprocess": 2.941
+  },
+  "omni_excel": {
+   "detector": 215.747,
+   "detector.inference": 207.864,
+   "detector.postprocess": 0.673,
+   "detector.preprocess": 2.126
+  },
+  "omni_google_page": {
+   "detector": 264.859,
+   "detector.inference": 244.515,
+   "detector.postprocess": 0.541,
+   "detector.preprocess": 2.927
+  },
+  "omni_onenote": {
+   "detector": 215.348,
+   "detector.inference": 207.472,
+   "detector.postprocess": 0.588,
+   "detector.preprocess": 2.132
+  },
+  "omni_saved_image_demo": {
+   "detector": 215.766,
+   "detector.inference": 207.81,
+   "detector.postprocess": 0.614,
+   "detector.preprocess": 2.126
+  },
+  "omni_teams": {
+   "detector": 252.663,
+   "detector.inference": 236.592,
+   "detector.postprocess": 0.798,
+   "detector.preprocess": 2.785
+  },
+  "omni_windows": {
+   "detector": 231.271,
+   "detector.inference": 227.186,
+   "detector.postprocess": 0.414,
+   "detector.preprocess": 0.987
+  },
+  "omni_windows_home": {
+   "detector": 265.121,
+   "detector.inference": 244.351,
+   "detector.postprocess": 0.426,
+   "detector.preprocess": 2.889
+  },
+  "omni_windows_multitab": {
+   "detector": 264.204,
+   "detector.inference": 243.833,
+   "detector.postprocess": 0.586,
+   "detector.preprocess": 2.913
+  },
+  "omni_windows_vm": {
+   "detector": 232.273,
+   "detector.inference": 225.452,
+   "detector.postprocess": 0.41,
+   "detector.preprocess": 2.218
+  },
+  "omni_word": {
+   "detector": 215.275,
+   "detector.inference": 207.501,
+   "detector.postprocess": 0.598,
+   "detector.preprocess": 2.136
+  }
+ }
+}

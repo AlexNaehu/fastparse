@@ -1,0 +1,334 @@
+{
+ "weights": "/Users/hmiller/Documents/tinyml/fastparse/weights/yolo_prune/wanda_sp_50/model.pt",
+ "env": {
+  "host": "Computer-Miller.local",
+  "cpu": "Apple M5 Pro",
+  "logical_cores": 18,
+  "torch": "2.15.0",
+  "torch_threads": 8
+ },
+ "overall": {
+  "detector": {
+   "median": 151.131,
+   "p90": 165.755,
+   "n": 50
+  },
+  "detector.inference": {
+   "median": 139.20850000000002,
+   "p90": 150.0917,
+   "n": 50
+  },
+  "detector.postprocess": {
+   "median": 0.429,
+   "p90": 0.6999,
+   "n": 50
+  },
+  "detector.preprocess": {
+   "median": 2.244,
+   "p90": 2.7997,
+   "n": 50
+  }
+ },
+ "per_image": {
+  "www-powermaxgroup-com-au-00f30db324e9620c": {
+   "detector": 145.428,
+   "detector.inference": 137.496,
+   "detector.postprocess": 0.428,
+   "detector.preprocess": 2.255
+  },
+  "www-gadnrle-org-9c85de4b664b45e3": {
+   "detector": 155.175,
+   "detector.inference": 149.116,
+   "detector.postprocess": 0.447,
+   "detector.preprocess": 2.249
+  },
+  "www-norcaleng-com-d6e304107b1580d4": {
+   "detector": 145.507,
+   "detector.inference": 137.577,
+   "detector.postprocess": 0.411,
+   "detector.preprocess": 2.258
+  },
+  "www-resilio-in-c5cbdccb79e05d0f": {
+   "detector": 146.06,
+   "detector.inference": 138.18,
+   "detector.postprocess": 0.398,
+   "detector.preprocess": 2.241
+  },
+  "www-gpslawfirm-com-c97b79a673249760": {
+   "detector": 146.963,
+   "detector.inference": 139.009,
+   "detector.postprocess": 0.398,
+   "detector.preprocess": 2.262
+  },
+  "www-aibexpress-com-fa0a708518f6ed06": {
+   "detector": 155.713,
+   "detector.inference": 149.738,
+   "detector.postprocess": 0.38,
+   "detector.preprocess": 2.242
+  },
+  "www-deletereo-com-7c69c7c162e91856": {
+   "detector": 145.741,
+   "detector.inference": 137.819,
+   "detector.postprocess": 0.371,
+   "detector.preprocess": 2.244
+  },
+  "www-insurancefortrips-com-d646e2e074348d53": {
+   "detector": 145.768,
+   "detector.inference": 137.848,
+   "detector.postprocess": 0.426,
+   "detector.preprocess": 2.244
+  },
+  "www-hydroforcepumps-co-uk-87daa4fa46b5beac": {
+   "detector": 155.568,
+   "detector.inference": 149.629,
+   "detector.postprocess": 0.394,
+   "detector.preprocess": 2.25
+  },
+  "www-gibbsanddandy-com-71d13600191a9223": {
+   "detector": 159.131,
+   "detector.inference": 153.089,
+   "detector.postprocess": 0.426,
+   "detector.preprocess": 2.246
+  },
+  "www-sendaitech-com-c0b07b50128bb7ee": {
+   "detector": 154.576,
+   "detector.inference": 148.524,
+   "detector.postprocess": 0.399,
+   "detector.preprocess": 2.244
+  },
+  "www-odinsoftworks-com-be5e240136648cb4": {
+   "detector": 156.063,
+   "detector.inference": 150.035,
+   "detector.postprocess": 0.364,
+   "detector.preprocess": 2.247
+  },
+  "www-plusfresc-cat-a31a96ebd0824dd1": {
+   "detector": 146.594,
+   "detector.inference": 138.641,
+   "detector.postprocess": 0.397,
+   "detector.preprocess": 2.256
+  },
+  "www-eaepl-com-e489692f19be6744": {
+   "detector": 156.773,
+   "detector.inference": 150.723,
+   "detector.postprocess": 0.4,
+   "detector.preprocess": 2.242
+  },
+  "www-hydrexcel-com-93213f71e8a32680": {
+   "detector": 148.834,
+   "detector.inference": 140.763,
+   "detector.postprocess": 0.397,
+   "detector.preprocess": 2.301
+  },
+  "www-floorball-dk-1ae386f7c82fdefa": {
+   "detector": 155.307,
+   "detector.inference": 149.221,
+   "detector.postprocess": 0.432,
+   "detector.preprocess": 2.253
+  },
+  "www-kingofthejungle-nl-2837845a44212464": {
+   "detector": 155.708,
+   "detector.inference": 149.719,
+   "detector.postprocess": 0.395,
+   "detector.preprocess": 2.248
+  },
+  "www-salaambnb-com-5f0d1ca64b56142a": {
+   "detector": 192.464,
+   "detector.inference": 187.22,
+   "detector.postprocess": 0.43,
+   "detector.preprocess": 2.506
+  },
+  "www-conemaugh-org-d7f0d9f0641e1a07": {
+   "detector": 156.201,
+   "detector.inference": 150.15,
+   "detector.postprocess": 0.414,
+   "detector.preprocess": 2.231
+  },
+  "www-infoparlamento-it-805e5f9bd427904f": {
+   "detector": 144.26,
+   "detector.inference": 138.968,
+   "detector.postprocess": 0.4,
+   "detector.preprocess": 2.019
+  },
+  "www-boxne-com-7f9c0bcc98009348": {
+   "detector": 156.21,
+   "detector.inference": 150.134,
+   "detector.postprocess": 0.392,
+   "detector.preprocess": 2.265
+  },
+  "www-dolan-bikes-com-65cb0fdeefee7631": {
+   "detector": 155.371,
+   "detector.inference": 149.397,
+   "detector.postprocess": 0.4,
+   "detector.preprocess": 2.244
+  },
+  "www-salamandre-tm-fr-65b679c305e51d37": {
+   "detector": 155.292,
+   "detector.inference": 149.28,
+   "detector.postprocess": 0.398,
+   "detector.preprocess": 2.246
+  },
+  "www-norbryhn-com-bf9ad61595d91afe": {
+   "detector": 155.407,
+   "detector.inference": 149.334,
+   "detector.postprocess": 0.396,
+   "detector.preprocess": 2.244
+  },
+  "www-bankofupson-com-1789f517a6b600bd": {
+   "detector": 145.24,
+   "detector.inference": 137.265,
+   "detector.postprocess": 0.385,
+   "detector.preprocess": 2.261
+  },
+  "windows_20240823_074321_before_screenshot": {
+   "detector": 149.993,
+   "detector.inference": 137.659,
+   "detector.postprocess": 0.75,
+   "detector.preprocess": 2.03
+  },
+  "windows_20240827_024024_before_screenshot": {
+   "detector": 148.972,
+   "detector.inference": 136.941,
+   "detector.postprocess": 0.602,
+   "detector.preprocess": 2.03
+  },
+  "macos_20240905_193556_screenshot": {
+   "detector": 167.962,
+   "detector.inference": 150.087,
+   "detector.postprocess": 0.551,
+   "detector.preprocess": 2.911
+  },
+  "windows_20240823_131559_before_screenshot": {
+   "detector": 149.287,
+   "detector.inference": 137.336,
+   "detector.postprocess": 0.495,
+   "detector.preprocess": 2.012
+  },
+  "macos_20240905_112953_screenshot": {
+   "detector": 165.809,
+   "detector.inference": 148.981,
+   "detector.postprocess": 0.529,
+   "detector.preprocess": 2.879
+  },
+  "macos_20240905_112120_screenshot": {
+   "detector": 165.447,
+   "detector.inference": 148.91,
+   "detector.postprocess": 0.551,
+   "detector.preprocess": 2.806
+  },
+  "windows_20240823_184233_before_screenshot": {
+   "detector": 148.992,
+   "detector.inference": 137.265,
+   "detector.postprocess": 0.397,
+   "detector.preprocess": 2.018
+  },
+  "windows_20240827_021334_before_screenshot": {
+   "detector": 151.256,
+   "detector.inference": 139.355,
+   "detector.postprocess": 0.557,
+   "detector.preprocess": 2.001
+  },
+  "windows_20240827_025330_before_screenshot": {
+   "detector": 149.155,
+   "detector.inference": 137.188,
+   "detector.postprocess": 0.465,
+   "detector.preprocess": 2.026
+  },
+  "macos_20240905_113005_screenshot": {
+   "detector": 166.36,
+   "detector.inference": 149.592,
+   "detector.postprocess": 0.66,
+   "detector.preprocess": 2.799
+  },
+  "windows_20240824_070217_before_screenshot": {
+   "detector": 149.848,
+   "detector.inference": 137.8,
+   "detector.postprocess": 0.463,
+   "detector.preprocess": 1.992
+  },
+  "windows_20240824_075528_before_screenshot": {
+   "detector": 149.137,
+   "detector.inference": 137.105,
+   "detector.postprocess": 0.66,
+   "detector.preprocess": 1.981
+  },
+  "windows_20240823_131932_before_screenshot": {
+   "detector": 151.015,
+   "detector.inference": 138.618,
+   "detector.postprocess": 0.837,
+   "detector.preprocess": 1.987
+  },
+  "windows_20240823_071453_before_screenshot": {
+   "detector": 151.247,
+   "detector.inference": 139.062,
+   "detector.postprocess": 0.699,
+   "detector.preprocess": 2.005
+  },
+  "windows_20240827_024953_before_screenshot": {
+   "detector": 149.989,
+   "detector.inference": 137.954,
+   "detector.postprocess": 0.578,
+   "detector.preprocess": 2.013
+  },
+  "windows_20240827_021520_before_screenshot": {
+   "detector": 150.062,
+   "detector.inference": 137.659,
+   "detector.postprocess": 0.866,
+   "detector.preprocess": 2.014
+  },
+  "windows_20240827_020116_before_screenshot": {
+   "detector": 149.486,
+   "detector.inference": 137.459,
+   "detector.postprocess": 0.557,
+   "detector.preprocess": 2.017
+  },
+  "windows_20240827_023519_before_screenshot": {
+   "detector": 149.58,
+   "detector.inference": 137.417,
+   "detector.postprocess": 0.708,
+   "detector.preprocess": 2.009
+  },
+  "windows_20240823_074741_before_screenshot": {
+   "detector": 149.714,
+   "detector.inference": 137.521,
+   "detector.postprocess": 0.747,
+   "detector.preprocess": 2.014
+  },
+  "macos_20240905_111448_screenshot": {
+   "detector": 166.101,
+   "detector.inference": 149.703,
+   "detector.postprocess": 0.397,
+   "detector.preprocess": 2.789
+  },
+  "windows_20240827_024825_before_screenshot": {
+   "detector": 149.012,
+   "detector.inference": 137.217,
+   "detector.postprocess": 0.413,
+   "detector.preprocess": 2.005
+  },
+  "macos_20240904_190034_screenshot": {
+   "detector": 165.211,
+   "detector.inference": 148.803,
+   "detector.postprocess": 0.518,
+   "detector.preprocess": 2.79
+  },
+  "macos_20240905_112914_screenshot": {
+   "detector": 164.306,
+   "detector.inference": 147.705,
+   "detector.postprocess": 0.55,
+   "detector.preprocess": 2.813
+  },
+  "windows_20240824_073202_before_screenshot": {
+   "detector": 149.153,
+   "detector.inference": 137.076,
+   "detector.postprocess": 0.594,
+   "detector.preprocess": 1.995
+  },
+  "macos_20240904_150524_screenshot": {
+   "detector": 165.749,
+   "detector.inference": 148.899,
+   "detector.postprocess": 0.544,
+   "detector.preprocess": 2.833
+  }
+ }
+}
