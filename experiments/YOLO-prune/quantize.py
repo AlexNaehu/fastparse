@@ -36,7 +36,11 @@ MODELS = {
     "flap_50_comp_ft": "weights/yolo_prune/flap_50_comp_ft/epoch10/model.pt",
     "wanda_sp_50_ft": "weights/yolo_prune/wanda_sp_50_ft/epoch10/model.pt",
     "magnitude_50_ft": "weights/yolo_prune/magnitude_50_ft/epoch10/model.pt",
+    # Landon's distilled YOLO11-s student (experiments/distill/), quantized with the same recipe for a like-for-like
+    # comparison; not in the default --models list
+    "distill_yolo11s": "weights/distill/yolo11s_1280_kd_v1/best.pt",
 }
+DEFAULT_MODELS = ["baseline", "flap_50_comp_ft", "wanda_sp_50_ft", "magnitude_50_ft"]
 IMGSZ = 1280
 OUT = RESULTS / "phaseI_ptq.json"
 
@@ -194,7 +198,7 @@ def evaluate(name: str, src) -> dict:
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument("stage", choices=("all", "export", "quantize", "kernels", "evaluate"))
-    ap.add_argument("--models", default=",".join(MODELS))
+    ap.add_argument("--models", default=",".join(DEFAULT_MODELS))
     a = ap.parse_args()
     done = json.loads(OUT.read_text()) if OUT.exists() else {}
     for name in a.models.split(","):

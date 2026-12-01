@@ -694,5 +694,42 @@
     "cpu_ms_p90": 89.8542
    }
   }
+ },
+ "distill_yolo11s": {
+  "source": "weights/distill/yolo11s_1280_kd_v1/best.pt",
+  "kernels": {
+   "QLinearConv": 81,
+   "Conv (float)": 7,
+   "QuantizeLinear": 73,
+   "DequantizeLinear": 181,
+   "all": {
+    "DequantizeLinear": 181,
+    "Mul": 82,
+    "QLinearConv": 81,
+    "Sigmoid": 78,
+    "QuantizeLinear": 73,
+    "Concat": 36,
+    "Add": 25,
+    "Reshape": 23,
+    "Transpose": 17,
+    "Unsqueeze": 15,
+    "Gather": 12,
+    "Split": 11,
+    "Shape": 11,
+    "Conv": 7,
+    "Cast": 6,
+    "Range": 6,
+    "Expand": 6,
+    "MaxPool": 3,
+    "ConstantOfShape": 3,
+    "FusedMatMul": 2,
+    "Softmax": 2,
+    "Resize": 2,
+    "Div": 2,
+    "Slice": 2,
+    "Sub": 2,
+    "QLinearAdd": 1
+   }
+  }
  }
 }
