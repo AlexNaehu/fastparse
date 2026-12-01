@@ -1,0 +1,7 @@
+# Extra packages for experiments/YOLO-prune, on top of the repo's requirements.txt.
+#   uv pip install --python .venv/bin/python -r experiments/YOLO-prune/requirements.txt
+torch-pruning==1.6.1   # DepGraph dependency groups + channel surgery
+onnx==1.23.2
+onnxruntime==1.32.0    # INT8 static PTQ, ARM64 CPU kernels
+imagehash==4.3.2       # near-duplicate removal (perceptual hash)
+pyarrow==18.1.0        # read ScreenParse parquet metadata; 19+ needs NumPy 2, the repo pins 1.26.4
