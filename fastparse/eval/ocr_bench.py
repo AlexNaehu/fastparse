@@ -227,6 +227,11 @@ def main(argv: list[str] | None = None) -> None:
         if reader:
             reader.read(first, q)
 
+    tag = f"{_safe(args.finder) if args.boxes != 'gt' else 'gt'}{'-cached' if args.boxes == 'cache' else ''}"
+    if args.labels == "baseline":
+        tag = f"{args.split}-vs-baseline__{tag}"
+    run_name = f"{tag}__{_safe(args.reader)}_{args.device}_{dt.datetime.now():%Y%m%d-%H%M%S}"
+    parses_dir = args.out / run_name / "parses"  # per-screenshot output for tools/view_parses.py
     run_cache = BoxCache(args.finder) if args.boxes == "run" else None
     per_image, finder_items, pairs, aligned = [], [], [], []
     for i, s in enumerate(samples):
@@ -242,7 +247,10 @@ def main(argv: list[str] | None = None) -> None:
             quads = quads_for(s, img)
         if reader:
             items, ms["ocr.rec"] = _timed(lambda: reader.read(img, quads), args.repeats, "ocr.rec")
-            pairs.append((labels[s.id], as_parse(items, w, h)))
+            pred = as_parse(items, w, h)
+            pairs.append((labels[s.id], pred))
+            pred.meta = {"pipeline": f"ocr:{source}+{args.reader}", "run": run_name}
+            pred.save(parses_dir / f"{s.id}.json")
             if args.boxes == "gt":
                 aligned += aligned_pairs(labels[s.id], quads, items)
         ms["ocr"] = sum(ms.values())
@@ -294,10 +302,7 @@ def main(argv: list[str] | None = None) -> None:
                                                      for a, b in result[k].items()))
     print(f"[size] {result['model_size_mb']}")
 
-    tag = f"{_safe(args.finder) if args.boxes != 'gt' else 'gt'}{'-cached' if args.boxes == 'cache' else ''}"
-    if args.labels == "baseline":
-        tag = f"{args.split}-vs-baseline__{tag}"
-    result["run"] = f"{tag}__{_safe(args.reader)}_{args.device}_{dt.datetime.now():%Y%m%d-%H%M%S}"
+    result["run"] = run_name
     args.out.mkdir(parents=True, exist_ok=True)
     out = args.out / f"{result['run']}.json"
     out.write_text(json.dumps(result, indent=1))

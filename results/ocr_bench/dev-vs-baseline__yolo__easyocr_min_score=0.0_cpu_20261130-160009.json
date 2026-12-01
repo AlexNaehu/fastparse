@@ -1,0 +1,296 @@
+{
+ "run": "dev-vs-baseline__yolo__easyocr_min_score=0.0_cpu_20261130-160009",
+ "finder": "yolo",
+ "reader": "easyocr:min_score=0.0",
+ "boxes": "run",
+ "reference": "craft",
+ "device": "cpu",
+ "split": "dev",
+ "labels": "baseline",
+ "time": "2026-11-30T16:00:09",
+ "env": {
+  "host": "LRW04255XQ.tld",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.14",
+  "cpu": "Apple M2 Pro",
+  "logical_cores": 12,
+  "torch": "2.15.0",
+  "torch_threads": 8,
+  "device": "cpu",
+  "omniparser_commit": "a25511420c0785b4d1b92c0809aabf29cbb01285",
+  "ultralytics": "8.3.70",
+  "transformers": "4.45.2",
+  "easyocr": "1.7.2",
+  "git_commit": "e71a82476210ad1aaaf2554ccb81e057bb7db75f"
+ },
+ "protocol": {
+  "warmup": 1,
+  "repeats": 3,
+  "timed": [
+   "ocr",
+   "ocr.det",
+   "ocr.rec"
+  ]
+ },
+ "model_size_mb": {
+  "finder": 40.6,
+  "reader": 15.1,
+  "total": 55.7
+ },
+ "speed": {
+  "overall": {
+   "ocr": {
+    "median": 949.642624007538,
+    "p90": 1115.2884570037713,
+    "n": 11
+   },
+   "ocr.det": {
+    "median": 216.66291600558907,
+    "p90": 267.7161250030622,
+    "n": 11
+   },
+   "ocr.rec": {
+    "median": 735.677750009927,
+    "p90": 898.6255409981823,
+    "n": 11
+   }
+  },
+  "by_complexity": {
+   "busy": {
+    "ocr": {
+     "median": 1115.2884570037713,
+     "p90": 1838.1858257896965,
+     "n": 3
+    },
+    "ocr.det": {
+     "median": 252.42483399051707,
+     "p90": 260.27303399459925,
+     "n": 3
+    },
+    "ocr.rec": {
+     "median": 898.6255409981823,
+     "p90": 1592.913375396165,
+     "n": 3
+    }
+   },
+   "simple": {
+    "ocr": {
+     "median": 370.81745851173764,
+     "p90": 530.0443376036128,
+     "n": 4
+    },
+    "ocr.det": {
+     "median": 241.35441650287248,
+     "p90": 269.30375439842464,
+     "n": 4
+    },
+    "ocr.rec": {
+     "median": 157.55127100419486,
+     "p90": 278.14523770066444,
+     "n": 4
+    }
+   },
+   "medium": {
+    "ocr": {
+     "median": 957.1725415080437,
+     "p90": 1044.0620134046185,
+     "n": 4
+    },
+    "ocr.det": {
+     "median": 206.83714550250443,
+     "p90": 237.0917668027687,
+     "n": 4
+    },
+    "ocr.rec": {
+     "median": 753.5458330021356,
+     "p90": 809.0060463000555,
+     "n": 4
+    }
+   }
+  },
+  "per_image": [
+   {
+    "id": "omni_demo_image",
+    "app": "Windows desktop",
+    "complexity": "busy",
+    "size": [
+     3240,
+     2160
+    ],
+    "n_boxes": 96,
+    "ms": {
+     "ocr.det": 262.2350839956198,
+     "ocr.rec": 735.677750009927,
+     "ocr": 997.9128340055468
+    }
+   },
+   {
+    "id": "omni_excel",
+    "app": "Excel",
+    "complexity": "busy",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_boxes": 153,
+    "ms": {
+     "ocr.det": 216.66291600558907,
+     "ocr.rec": 898.6255409981823,
+     "ocr": 1115.2884570037713
+    }
+   },
+   {
+    "id": "omni_google_page",
+    "app": "Edge (Google)",
+    "complexity": "simple",
+    "size": [
+     3239,
+     2159
+    ],
+    "n_boxes": 51,
+    "ms": {
+     "ocr.det": 267.7161250030622,
+     "ocr.rec": 329.8161249986151,
+     "ocr": 597.5322500016773
+    }
+   },
+   {
+    "id": "omni_onenote",
+    "app": "OneNote",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_boxes": 83,
+    "ms": {
+     "ocr.det": 206.65458300209139,
+     "ocr.rec": 626.1521249980433,
+     "ocr": 832.8067080001347
+    }
+   },
+   {
+    "id": "omni_saved_image_demo",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_boxes": 115,
+    "ms": {
+     "ocr.det": 207.01970800291747,
+     "ocr.rec": 742.6229160046205,
+     "ocr": 949.642624007538
+    }
+   },
+   {
+    "id": "omni_teams",
+    "app": "VS Code + Teams",
+    "complexity": "busy",
+    "size": [
+     2824,
+     1827
+    ],
+    "n_boxes": 179,
+    "ms": {
+     "ocr.det": 252.42483399051707,
+     "ocr.rec": 1766.4853339956608,
+     "ocr": 2018.9101679861778
+    }
+   },
+   {
+    "id": "omni_windows",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     1280,
+     800
+    ],
+    "n_boxes": 22,
+    "ms": {
+     "ocr.det": 211.5396670124028,
+     "ocr.rec": 157.52270800294355,
+     "ocr": 369.06237501534633
+    }
+   },
+   {
+    "id": "omni_windows_home",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     3238,
+     2159
+    ],
+    "n_boxes": 14,
+    "ms": {
+     "ocr.det": 269.9841669964371,
+     "ocr.rec": 96.2324159918353,
+     "ocr": 366.2165829882724
+    }
+   },
+   {
+    "id": "omni_windows_multitab",
+    "app": "Edge (multi-tab)",
+    "complexity": "medium",
+    "size": [
+     3237,
+     2157
+    ],
+    "n_boxes": 100,
+    "ms": {
+     "ocr.det": 249.97979200270493,
+     "ocr.rec": 828.0934590002289,
+     "ocr": 1078.0732510029338
+    }
+   },
+   {
+    "id": "omni_windows_vm",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     1659,
+     1031
+    ],
+    "n_boxes": 22,
+    "ms": {
+     "ocr.det": 214.99270800268278,
+     "ocr.rec": 157.57983400544617,
+     "ocr": 372.57254200812895
+    }
+   },
+   {
+    "id": "omni_word",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_boxes": 115,
+    "ms": {
+     "ocr.det": 200.2337090088986,
+     "ocr.rec": 764.4687499996508,
+     "ocr": 964.7024590085493
+    }
+   }
+  ]
+ },
+ "reader_dynamic_int8": false,
+ "finder_metrics": {
+  "images": 11,
+  "gt_text_elements": 689,
+  "boxes": 950,
+  "text_recall": 0.40638606676342526,
+  "on_text_precision": 0.36526315789473685,
+  "ref_recall@0.5": 0.06821480406386067,
+  "ref_precision@0.5": 0.049473684210526316
+ },
+ "reader_metrics": {
+  "text_elements": 689,
+  "chars": 7186,
+  "CER": 0.7503478986919009,
+  "CER_case_insensitive": 0.7474255496799332,
+  "text_recall": 0.40783744557329465
+ }
+}
