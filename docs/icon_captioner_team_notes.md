@@ -14,7 +14,7 @@ re-measured. The team's `main` was merged into the branch twice. The first merge
 The second (ee2a020, `main` at a8cffd3, 2026-12-01) brought Hunter's pruned detector (`yolo_prune`, with
 the reference `omniparser_v2_onnx`), Landon's distilled detector (`distilled_yolo`, new weights), the parse
 viewer, label reviews 8 to 11 and new detector recall metrics. The reviews changed the test labels, so the
-icon task numbers are being re-run and show `PENDING` below. All other numbers are from the rerun.
+icon task was re-run on them (2026-12-01). All other numbers are from the rerun.
 
 Words I use (same as in the report):
 
@@ -67,23 +67,28 @@ detector, OCR and merge are the baseline's.
    In this task "labeled icons" means any labeled element that carries a caption (`icon_metrics`), not only
    type `icon`: after the reviews 6,631 elements (3,508 `icon`, 1,361 `link`, 930 `button`, 374 `menu`, 209
    `input`, and 249 `image`, `checkbox`, `other` or `text`) with about 2,480 distinct normalized names;
-   before the reviews 3,888. Only the prediction side goes through the map, and the labeled names are
+   before the reviews 3,888 (the first version scored 7.3% for the baseline, 5.8% for the classifier, 52.1% matched; the percentages fell because the denominator grew by 71% while the correct counts changed little). Only the prediction side goes through the map, and the labeled names are
    accessible names from the applications ("close window" where my list has `close`, "thunderbird mail"),
-   so every pipeline will score low. Matching is IoU 0.5 only. `fastparse/eval/metrics.py` says IoU
+   so every pipeline scores low. Matching is IoU 0.5 only. `fastparse/eval/metrics.py` says IoU
    undercounts whole-control boxes and `main` added contained and click-center recall for the detector, but
    the icon task has no such variant, so the share of unmatched labeled icons bounds the accuracy of every
-   pipeline: the low values have two causes, unmatched boxes and names that do not map. **The numbers of the
-   first version were on the labels before reviews 8 to 11 and are being re-run: `label_accuracy` for the
-   baseline, `florence2_light`, `florence2_medium`, `florence2_heavy` and `icon_classifier` is PENDING, and
-   so are `matched` and the correct-icon counts** (files in `results/icon_captioner/official_icons/`, my
-   laptop, not an official run; the files there now are the old run). Request to you and Regan: map the
+   pipeline: the low values have two causes, unmatched boxes and names that do not map. **Re-run on the revised labels
+   (2026-12-01, my laptop, not an official run; `results/icon_captioner/official_icons/`, one repeat each):
+   `label_accuracy` is 0.047 (4.7%, 311 of 6,631 icons) for the baseline, 0.047 (4.7%, 311) for `florence2_light`,
+   0.045 (4.5%, 300) for `florence2_medium`, 0.048 (4.8%, 317) for `florence2_heavy` and 0.035 (3.5%, 230) for
+   `icon_classifier`.** The pruned levels are within 0.2 points of the baseline and the classifier is 1.2 points
+   lower; with one run each I do not call differences of 6 or 11 icons significant. `matched` is 0.3663 (2,429 of
+   6,631) in every file, so 36.6% is the ceiling for every pipeline and the task measures the detector as much
+   as the captioner. Request to you and Regan: map the
    labeled names onto the label list too (a second map applied to the label side, or labels written with
    names from `data/icon_labels/labels.json`); otherwise near-synonyms count as errors for every pipeline.
    `python scripts/make_tables.py compare --split test results/**/*.json` picks the runs up, with two
    limits: it takes one split, and my speed runs are on dev while my icon runs are on test, so my rows show
    `--` in its CPU ms column; and its stage table knows only `caption.generate`, so my `caption.vision` and
-   `caption.inference` sub-stages are dropped. Its output for my rows (the `Icon acc.` column as a fraction
-   with three decimals, and the total size over the three stages) is PENDING until the new files arrive.
+   `caption.inference` sub-stages are dropped. It printed, in the `Icon acc.` column (a fraction with
+   three decimals) and the `Size MB` column (total over the three stages), 0.047 and 1,223 for the baseline,
+   0.048 and 679 for `florence2_heavy`, 0.047 and 1,096 for `florence2_light`, 0.045 and 796 for
+   `florence2_medium`, and 0.035 and 143 for `icon_classifier`; the other columns are `--` for these rows.
 4. **A request for the shared eval.** An "agreement with a reference pipeline" task would let the
    comparison with the original captioner run on the reference machines. Today it lives in
    `experiments/icon_captioner/eval_agreement.py`, and the top-level `README.md` asks for `fastparse-eval`
@@ -194,8 +199,8 @@ report (section 9).
 1. **Label agreement is not accuracy.** "Label agreement" means the model gave the same label as
    the original captioner (the baseline's output). If the original is wrong, a model that copies the mistake
    scores as correct. No human checked the captions. The one number scored against true labels is label
-   accuracy in the icon task (Ayman item 3), which is being re-run (PENDING) and will be low for every
-   pipeline, the baseline included. The test labels are "reviewed drafts" in SPEC's words.
+   accuracy in the icon task (Ayman item 3), which is low for every
+   pipeline, the baseline included (3.5% to 4.8%). The test labels are "reviewed drafts" in SPEC's words.
 2. **The label list is partly hand-edited.** Clusters come from an embedding model plus an
    overrides file I reviewed by hand (114 cluster edits, 45 of them drops to `other`, and 29
    caption pins; reviewed again after the web data arrived). Another person would draw some
