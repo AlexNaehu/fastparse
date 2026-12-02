@@ -1,0 +1,1009 @@
+{
+ "detector": "distilled_onnx_int8",
+ "label": "Distilled YOLO11-s, ONNX INT8",
+ "weights": "weights/distill/yolo11s_1280_kd_v1/best_int8.onnx",
+ "size_mb": 10.1,
+ "imgsz": 1280,
+ "n_screens": 150,
+ "protocol": {
+  "warmup": 2,
+  "repeats": 3,
+  "map_conf": 0.001
+ },
+ "env": {
+  "host": "LRW04255XQ.tld",
+  "cpu": "Apple M2 Pro",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "logical_cores": 12,
+  "python": "3.12.14",
+  "torch": "2.15.0",
+  "torch_threads": 8,
+  "onnxruntime": "1.32.0",
+  "ultralytics": "8.3.70",
+  "git_commit": "acc600732d99cd2b933e192d354ed421da2ec033",
+  "weights_rev": "f5f2e9c40ff5fb986ddebd329ed348d0f794b674",
+  "power": "AC"
+ },
+ "timing": {
+  "overall": {
+   "detector": {
+    "median": 112.6165,
+    "p90": 145.32369999999997,
+    "n": 150
+   },
+   "detector.inference": {
+    "median": 86.79599999999999,
+    "p90": 104.4774,
+    "n": 150
+   },
+   "detector.postprocess": {
+    "median": 1.3795,
+    "p90": 2.0117,
+    "n": 150
+   },
+   "detector.preprocess": {
+    "median": 4.2235,
+    "p90": 4.8637,
+    "n": 150
+   }
+  },
+  "per_image": {
+   "web_python_docs_02": {
+    "detector": 139.918,
+    "detector.inference": 102.091,
+    "detector.postprocess": 1.439,
+    "detector.preprocess": 4.654
+   },
+   "web_apple_01": {
+    "detector": 128.039,
+    "detector.inference": 95.713,
+    "detector.postprocess": 3.555,
+    "detector.preprocess": 4.659
+   },
+   "web_docker_hub_02": {
+    "detector": 133.831,
+    "detector.inference": 87.579,
+    "detector.postprocess": 2.123,
+    "detector.preprocess": 4.594
+   },
+   "web_kaggle_01": {
+    "detector": 134.753,
+    "detector.inference": 98.141,
+    "detector.postprocess": 1.84,
+    "detector.preprocess": 4.506
+   },
+   "web_rotten_tomatoes_01": {
+    "detector": 175.49,
+    "detector.inference": 115.385,
+    "detector.postprocess": 1.87,
+    "detector.preprocess": 4.78
+   },
+   "web_adminlte_03": {
+    "detector": 133.528,
+    "detector.inference": 98.314,
+    "detector.postprocess": 1.506,
+    "detector.preprocess": 4.851
+   },
+   "web_bootstrap_examples_01": {
+    "detector": 125.652,
+    "detector.inference": 87.609,
+    "detector.postprocess": 1.335,
+    "detector.preprocess": 4.442
+   },
+   "web_draw_io_01": {
+    "detector": 149.93,
+    "detector.inference": 91.553,
+    "detector.postprocess": 1.471,
+    "detector.preprocess": 5.084
+   },
+   "web_bing_01": {
+    "detector": 124.219,
+    "detector.inference": 89.131,
+    "detector.postprocess": 1.604,
+    "detector.preprocess": 4.653
+   },
+   "web_wolfram_alpha_01": {
+    "detector": 140.433,
+    "detector.inference": 98.256,
+    "detector.postprocess": 1.321,
+    "detector.preprocess": 5.092
+   },
+   "web_shopify_01": {
+    "detector": 138.111,
+    "detector.inference": 103.704,
+    "detector.postprocess": 1.426,
+    "detector.preprocess": 4.464
+   },
+   "web_airbnb_01": {
+    "detector": 115.609,
+    "detector.inference": 87.543,
+    "detector.postprocess": 1.527,
+    "detector.preprocess": 4.441
+   },
+   "web_spotify_01": {
+    "detector": 172.312,
+    "detector.inference": 125.312,
+    "detector.postprocess": 2.893,
+    "detector.preprocess": 4.906
+   },
+   "web_flickr_01": {
+    "detector": 147.067,
+    "detector.inference": 108.065,
+    "detector.postprocess": 1.447,
+    "detector.preprocess": 4.94
+   },
+   "web_usps_01": {
+    "detector": 174.707,
+    "detector.inference": 103.449,
+    "detector.postprocess": 1.632,
+    "detector.preprocess": 4.977
+   },
+   "web_usps_02": {
+    "detector": 114.618,
+    "detector.inference": 87.024,
+    "detector.postprocess": 1.264,
+    "detector.preprocess": 4.622
+   },
+   "web_microsoft_01": {
+    "detector": 106.456,
+    "detector.inference": 90.699,
+    "detector.postprocess": 1.417,
+    "detector.preprocess": 3.539
+   },
+   "web_mui_dashboard_01": {
+    "detector": 106.579,
+    "detector.inference": 88.618,
+    "detector.postprocess": 1.623,
+    "detector.preprocess": 3.54
+   },
+   "web_stackblitz_01": {
+    "detector": 91.555,
+    "detector.inference": 78.589,
+    "detector.postprocess": 1.125,
+    "detector.preprocess": 3.31
+   },
+   "web_glitch_01": {
+    "detector": 92.652,
+    "detector.inference": 79.116,
+    "detector.postprocess": 1.001,
+    "detector.preprocess": 3.234
+   },
+   "web_grubhub_01": {
+    "detector": 97.439,
+    "detector.inference": 81.948,
+    "detector.postprocess": 1.024,
+    "detector.preprocess": 3.438
+   },
+   "web_python_docs_01": {
+    "detector": 114.15,
+    "detector.inference": 86.367,
+    "detector.postprocess": 1.256,
+    "detector.preprocess": 4.468
+   },
+   "web_rust_playground_01": {
+    "detector": 132.162,
+    "detector.inference": 91.801,
+    "detector.postprocess": 1.452,
+    "detector.preprocess": 4.719
+   },
+   "web_zapier_01": {
+    "detector": 112.306,
+    "detector.inference": 85.188,
+    "detector.postprocess": 1.361,
+    "detector.preprocess": 4.354
+   },
+   "web_steam_store_01": {
+    "detector": 113.606,
+    "detector.inference": 84.815,
+    "detector.postprocess": 1.184,
+    "detector.preprocess": 4.398
+   },
+   "web_excalidraw_libraries_01": {
+    "detector": 129.587,
+    "detector.inference": 95.443,
+    "detector.postprocess": 1.356,
+    "detector.preprocess": 4.692
+   },
+   "web_squarespace_01": {
+    "detector": 115.259,
+    "detector.inference": 87.22,
+    "detector.postprocess": 1.178,
+    "detector.preprocess": 4.327
+   },
+   "web_gumroad_01": {
+    "detector": 119.652,
+    "detector.inference": 85.918,
+    "detector.postprocess": 1.179,
+    "detector.preprocess": 4.441
+   },
+   "web_cdc_01": {
+    "detector": 111.237,
+    "detector.inference": 84.338,
+    "detector.postprocess": 1.154,
+    "detector.preprocess": 4.361
+   },
+   "osatlas_20240911_171523": {
+    "detector": 104.44,
+    "detector.inference": 77.143,
+    "detector.postprocess": 1.192,
+    "detector.preprocess": 3.189
+   },
+   "osatlas_20240911_213512": {
+    "detector": 105.043,
+    "detector.inference": 79.596,
+    "detector.postprocess": 1.329,
+    "detector.preprocess": 3.451
+   },
+   "osatlas_20240911_213534": {
+    "detector": 100.351,
+    "detector.inference": 79.626,
+    "detector.postprocess": 1.587,
+    "detector.preprocess": 3.152
+   },
+   "osatlas_20240911_213602": {
+    "detector": 108.081,
+    "detector.inference": 80.763,
+    "detector.postprocess": 1.331,
+    "detector.preprocess": 3.126
+   },
+   "osatlas_20240911_213623": {
+    "detector": 99.889,
+    "detector.inference": 79.409,
+    "detector.postprocess": 1.089,
+    "detector.preprocess": 3.027
+   },
+   "osatlas_20240911_213639": {
+    "detector": 96.503,
+    "detector.inference": 77.226,
+    "detector.postprocess": 1.267,
+    "detector.preprocess": 3.114
+   },
+   "osatlas_20240911_213645": {
+    "detector": 120.226,
+    "detector.inference": 85.524,
+    "detector.postprocess": 3.051,
+    "detector.preprocess": 4.811
+   },
+   "osatlas_20240911_214641": {
+    "detector": 98.534,
+    "detector.inference": 75.843,
+    "detector.postprocess": 1.271,
+    "detector.preprocess": 3.123
+   },
+   "osatlas_20240912_113659": {
+    "detector": 98.545,
+    "detector.inference": 78.052,
+    "detector.postprocess": 1.451,
+    "detector.preprocess": 3.251
+   },
+   "osatlas_20240912_113734": {
+    "detector": 97.91,
+    "detector.inference": 77.947,
+    "detector.postprocess": 1.486,
+    "detector.preprocess": 3.179
+   },
+   "osatlas_20240912_113754": {
+    "detector": 96.276,
+    "detector.inference": 77.414,
+    "detector.postprocess": 1.152,
+    "detector.preprocess": 3.023
+   },
+   "osatlas_20240912_114101": {
+    "detector": 104.178,
+    "detector.inference": 82.07,
+    "detector.postprocess": 1.417,
+    "detector.preprocess": 3.158
+   },
+   "osatlas_20240912_114242": {
+    "detector": 167.202,
+    "detector.inference": 140.971,
+    "detector.postprocess": 3.445,
+    "detector.preprocess": 3.737
+   },
+   "osatlas_20240912_114248": {
+    "detector": 106.24,
+    "detector.inference": 80.349,
+    "detector.postprocess": 1.442,
+    "detector.preprocess": 3.392
+   },
+   "osatlas_20240912_143643": {
+    "detector": 102.137,
+    "detector.inference": 78.691,
+    "detector.postprocess": 1.394,
+    "detector.preprocess": 3.187
+   },
+   "osatlas_20240912_143815": {
+    "detector": 96.67,
+    "detector.inference": 77.373,
+    "detector.postprocess": 1.605,
+    "detector.preprocess": 3.049
+   },
+   "osatlas_20240912_143825": {
+    "detector": 98.313,
+    "detector.inference": 77.457,
+    "detector.postprocess": 1.383,
+    "detector.preprocess": 3.005
+   },
+   "osatlas_20240912_143845": {
+    "detector": 106.671,
+    "detector.inference": 77.303,
+    "detector.postprocess": 1.408,
+    "detector.preprocess": 2.989
+   },
+   "osatlas_20240912_145425": {
+    "detector": 97.321,
+    "detector.inference": 77.397,
+    "detector.postprocess": 1.277,
+    "detector.preprocess": 3.295
+   },
+   "osatlas_20240912_145821": {
+    "detector": 131.24,
+    "detector.inference": 96.86,
+    "detector.postprocess": 2.004,
+    "detector.preprocess": 3.075
+   },
+   "osatlas_20240912_150035": {
+    "detector": 101.527,
+    "detector.inference": 81.415,
+    "detector.postprocess": 1.462,
+    "detector.preprocess": 3.123
+   },
+   "osatlas_20240912_150056": {
+    "detector": 97.175,
+    "detector.inference": 78.151,
+    "detector.postprocess": 1.104,
+    "detector.preprocess": 3.263
+   },
+   "osatlas_20240912_150155": {
+    "detector": 102.585,
+    "detector.inference": 80.959,
+    "detector.postprocess": 1.056,
+    "detector.preprocess": 3.054
+   },
+   "osatlas_20240912_150208": {
+    "detector": 101.521,
+    "detector.inference": 81.684,
+    "detector.postprocess": 1.272,
+    "detector.preprocess": 3.175
+   },
+   "osatlas_20240912_150224": {
+    "detector": 97.628,
+    "detector.inference": 77.055,
+    "detector.postprocess": 1.029,
+    "detector.preprocess": 3.171
+   },
+   "osatlas_20240912_150233": {
+    "detector": 98.322,
+    "detector.inference": 78.691,
+    "detector.postprocess": 0.958,
+    "detector.preprocess": 3.195
+   },
+   "ariaui_250_396476b2": {
+    "detector": 97.927,
+    "detector.inference": 79.822,
+    "detector.postprocess": 1.007,
+    "detector.preprocess": 3.625
+   },
+   "ariaui_250_f68a365b": {
+    "detector": 102.684,
+    "detector.inference": 87.204,
+    "detector.postprocess": 1.542,
+    "detector.preprocess": 3.735
+   },
+   "ariaui_259_cb5e5490": {
+    "detector": 98.198,
+    "detector.inference": 84.434,
+    "detector.postprocess": 1.376,
+    "detector.preprocess": 3.498
+   },
+   "ariaui_260_c7760299": {
+    "detector": 95.918,
+    "detector.inference": 79.877,
+    "detector.postprocess": 1.679,
+    "detector.preprocess": 3.359
+   },
+   "ariaui_267_bc283581": {
+    "detector": 106.036,
+    "detector.inference": 91.951,
+    "detector.postprocess": 1.183,
+    "detector.preprocess": 3.633
+   },
+   "ariaui_270_c6a29c7a": {
+    "detector": 94.865,
+    "detector.inference": 80.942,
+    "detector.postprocess": 1.275,
+    "detector.preprocess": 3.319
+   },
+   "ariaui_285_6cbaa4bd": {
+    "detector": 103.744,
+    "detector.inference": 82.877,
+    "detector.postprocess": 1.621,
+    "detector.preprocess": 3.347
+   },
+   "ariaui_339_2bcb6431": {
+    "detector": 99.539,
+    "detector.inference": 85.06,
+    "detector.postprocess": 1.601,
+    "detector.preprocess": 3.308
+   },
+   "ariaui_378_d0fda760": {
+    "detector": 92.894,
+    "detector.inference": 79.449,
+    "detector.postprocess": 0.97,
+    "detector.preprocess": 3.523
+   },
+   "ariaui_397_57d06e34": {
+    "detector": 91.764,
+    "detector.inference": 78.264,
+    "detector.postprocess": 1.089,
+    "detector.preprocess": 3.395
+   },
+   "ariaui_456_9e1a4e7d": {
+    "detector": 93.874,
+    "detector.inference": 79.647,
+    "detector.postprocess": 1.435,
+    "detector.preprocess": 3.413
+   },
+   "ariaui_505_63f1c6ac": {
+    "detector": 103.503,
+    "detector.inference": 86.627,
+    "detector.postprocess": 1.455,
+    "detector.preprocess": 3.488
+   },
+   "ariaui_513_cd4bb223": {
+    "detector": 95.933,
+    "detector.inference": 78.503,
+    "detector.postprocess": 1.202,
+    "detector.preprocess": 3.51
+   },
+   "ariaui_552_c4ee309e": {
+    "detector": 100.708,
+    "detector.inference": 83.423,
+    "detector.postprocess": 1.51,
+    "detector.preprocess": 3.694
+   },
+   "ariaui_600_f43e7ace": {
+    "detector": 93.746,
+    "detector.inference": 78.717,
+    "detector.postprocess": 1.471,
+    "detector.preprocess": 3.469
+   },
+   "ariaui_712_3f5f6191": {
+    "detector": 98.292,
+    "detector.inference": 82.935,
+    "detector.postprocess": 1.715,
+    "detector.preprocess": 3.563
+   },
+   "ariaui_266_c0876355": {
+    "detector": 101.075,
+    "detector.inference": 76.713,
+    "detector.postprocess": 1.078,
+    "detector.preprocess": 3.245
+   },
+   "web_hugging_face_01": {
+    "detector": 177.928,
+    "detector.inference": 108.536,
+    "detector.postprocess": 3.126,
+    "detector.preprocess": 5.346
+   },
+   "web_hugging_face_02": {
+    "detector": 181.44,
+    "detector.inference": 115.045,
+    "detector.postprocess": 2.008,
+    "detector.preprocess": 4.729
+   },
+   "web_youtube_01": {
+    "detector": 155.471,
+    "detector.inference": 104.967,
+    "detector.postprocess": 1.831,
+    "detector.preprocess": 7.688
+   },
+   "web_youtube_02": {
+    "detector": 150.313,
+    "detector.inference": 97.196,
+    "detector.postprocess": 1.676,
+    "detector.preprocess": 4.321
+   },
+   "web_apple_02": {
+    "detector": 165.557,
+    "detector.inference": 103.067,
+    "detector.postprocess": 1.449,
+    "detector.preprocess": 4.967
+   },
+   "web_docker_hub_01": {
+    "detector": 289.657,
+    "detector.inference": 240.739,
+    "detector.postprocess": 5.106,
+    "detector.preprocess": 5.249
+   },
+   "web_kaggle_02": {
+    "detector": 125.775,
+    "detector.inference": 91.996,
+    "detector.postprocess": 1.526,
+    "detector.preprocess": 4.328
+   },
+   "web_arxiv_01": {
+    "detector": 137.342,
+    "detector.inference": 86.257,
+    "detector.postprocess": 1.151,
+    "detector.preprocess": 4.431
+   },
+   "web_arxiv_02": {
+    "detector": 234.633,
+    "detector.inference": 109.702,
+    "detector.postprocess": 54.495,
+    "detector.preprocess": 55.012
+   },
+   "web_adminlte_01": {
+    "detector": 133.219,
+    "detector.inference": 86.785,
+    "detector.postprocess": 1.765,
+    "detector.preprocess": 4.495
+   },
+   "web_adminlte_02": {
+    "detector": 117.075,
+    "detector.inference": 87.242,
+    "detector.postprocess": 1.55,
+    "detector.preprocess": 4.303
+   },
+   "web_bootstrap_examples_02": {
+    "detector": 117.268,
+    "detector.inference": 88.61,
+    "detector.postprocess": 1.321,
+    "detector.preprocess": 4.428
+   },
+   "web_bootstrap_examples_03": {
+    "detector": 127.447,
+    "detector.inference": 86.276,
+    "detector.postprocess": 1.231,
+    "detector.preprocess": 4.32
+   },
+   "web_photopea_01": {
+    "detector": 121.135,
+    "detector.inference": 82.778,
+    "detector.postprocess": 1.141,
+    "detector.preprocess": 4.102
+   },
+   "web_desmos_01": {
+    "detector": 139.15,
+    "detector.inference": 106.463,
+    "detector.postprocess": 1.735,
+    "detector.preprocess": 4.314
+   },
+   "web_desmos_02": {
+    "detector": 112.927,
+    "detector.inference": 84.106,
+    "detector.postprocess": 1.038,
+    "detector.preprocess": 4.365
+   },
+   "web_cloudflare_01": {
+    "detector": 115.53,
+    "detector.inference": 87.521,
+    "detector.postprocess": 1.491,
+    "detector.preprocess": 4.301
+   },
+   "web_stripe_docs_01": {
+    "detector": 127.36,
+    "detector.inference": 87.258,
+    "detector.postprocess": 1.606,
+    "detector.preprocess": 4.453
+   },
+   "web_stripe_docs_02": {
+    "detector": 125.139,
+    "detector.inference": 95.076,
+    "detector.postprocess": 2.428,
+    "detector.preprocess": 4.988
+   },
+   "web_amazon_01": {
+    "detector": 116.343,
+    "detector.inference": 85.437,
+    "detector.postprocess": 1.669,
+    "detector.preprocess": 4.375
+   },
+   "web_home_depot_01": {
+    "detector": 110.502,
+    "detector.inference": 83.112,
+    "detector.postprocess": 1.237,
+    "detector.preprocess": 4.358
+   },
+   "web_substack_01": {
+    "detector": 114.601,
+    "detector.inference": 87.832,
+    "detector.postprocess": 1.432,
+    "detector.preprocess": 4.273
+   },
+   "web_tumblr_01": {
+    "detector": 121.03,
+    "detector.inference": 83.322,
+    "detector.postprocess": 1.267,
+    "detector.preprocess": 4.336
+   },
+   "web_pinterest_01": {
+    "detector": 109.802,
+    "detector.inference": 83.562,
+    "detector.postprocess": 1.136,
+    "detector.preprocess": 4.297
+   },
+   "web_dribbble_01": {
+    "detector": 119.468,
+    "detector.inference": 86.807,
+    "detector.postprocess": 1.359,
+    "detector.preprocess": 4.311
+   },
+   "web_observable_01": {
+    "detector": 121.813,
+    "detector.inference": 83.893,
+    "detector.postprocess": 1.553,
+    "detector.preprocess": 4.09
+   },
+   "web_rust_docs_01": {
+    "detector": 110.746,
+    "detector.inference": 82.189,
+    "detector.postprocess": 1.444,
+    "detector.preprocess": 4.157
+   },
+   "web_rust_docs_02": {
+    "detector": 114.474,
+    "detector.inference": 83.997,
+    "detector.postprocess": 1.35,
+    "detector.preprocess": 4.243
+   },
+   "web_react_docs_01": {
+    "detector": 137.011,
+    "detector.inference": 98.168,
+    "detector.postprocess": 1.278,
+    "detector.preprocess": 4.259
+   },
+   "web_react_docs_02": {
+    "detector": 120.085,
+    "detector.inference": 93.861,
+    "detector.postprocess": 1.402,
+    "detector.preprocess": 4.233
+   },
+   "web_vue_docs_01": {
+    "detector": 116.416,
+    "detector.inference": 89.274,
+    "detector.postprocess": 1.693,
+    "detector.preprocess": 4.295
+   },
+   "web_asana_01": {
+    "detector": 115.872,
+    "detector.inference": 89.775,
+    "detector.postprocess": 1.267,
+    "detector.preprocess": 4.845
+   },
+   "web_clickup_01": {
+    "detector": 127.964,
+    "detector.inference": 87.708,
+    "detector.postprocess": 2.001,
+    "detector.preprocess": 5.571
+   },
+   "web_mastodon_01": {
+    "detector": 113.349,
+    "detector.inference": 81.818,
+    "detector.postprocess": 1.158,
+    "detector.preprocess": 4.708
+   },
+   "web_steam_store_02": {
+    "detector": 117.313,
+    "detector.inference": 86.026,
+    "detector.postprocess": 1.287,
+    "detector.preprocess": 4.417
+   },
+   "web_can_i_use_01": {
+    "detector": 109.021,
+    "detector.inference": 82.252,
+    "detector.postprocess": 1.363,
+    "detector.preprocess": 4.486
+   },
+   "web_shields_io_01": {
+    "detector": 109.122,
+    "detector.inference": 83.024,
+    "detector.postprocess": 1.228,
+    "detector.preprocess": 4.19
+   },
+   "web_penpot_01": {
+    "detector": 111.666,
+    "detector.inference": 83.037,
+    "detector.postprocess": 1.137,
+    "detector.preprocess": 4.427
+   },
+   "web_ghost_01": {
+    "detector": 106.298,
+    "detector.inference": 79.271,
+    "detector.postprocess": 1.08,
+    "detector.preprocess": 4.218
+   },
+   "web_yahoo_finance_01": {
+    "detector": 113.836,
+    "detector.inference": 83.708,
+    "detector.postprocess": 1.87,
+    "detector.preprocess": 4.385
+   },
+   "web_engadget_01": {
+    "detector": 111.293,
+    "detector.inference": 83.947,
+    "detector.postprocess": 1.13,
+    "detector.preprocess": 4.573
+   },
+   "web_meetup_01": {
+    "detector": 118.29,
+    "detector.inference": 87.797,
+    "detector.postprocess": 1.248,
+    "detector.preprocess": 4.522
+   },
+   "web_adminlte_04": {
+    "detector": 119.146,
+    "detector.inference": 89.703,
+    "detector.postprocess": 1.687,
+    "detector.preprocess": 4.229
+   },
+   "web_adminlte_05": {
+    "detector": 145.13,
+    "detector.inference": 103.538,
+    "detector.postprocess": 4.424,
+    "detector.preprocess": 4.859
+   },
+   "web_bootstrap_examples_04": {
+    "detector": 142.291,
+    "detector.inference": 104.423,
+    "detector.postprocess": 1.148,
+    "detector.preprocess": 4.512
+   },
+   "web_bootstrap_examples_05": {
+    "detector": 154.477,
+    "detector.inference": 115.989,
+    "detector.postprocess": 1.835,
+    "detector.preprocess": 4.527
+   },
+   "web_docker_hub_03": {
+    "detector": 140.404,
+    "detector.inference": 110.907,
+    "detector.postprocess": 1.333,
+    "detector.preprocess": 4.957
+   },
+   "web_kaggle_03": {
+    "detector": 127.294,
+    "detector.inference": 95.898,
+    "detector.postprocess": 2.092,
+    "detector.preprocess": 4.569
+   },
+   "web_hugging_face_03": {
+    "detector": 114.862,
+    "detector.inference": 85.452,
+    "detector.postprocess": 2.231,
+    "detector.preprocess": 4.925
+   },
+   "web_cloudflare_02": {
+    "detector": 114.808,
+    "detector.inference": 84.165,
+    "detector.postprocess": 1.308,
+    "detector.preprocess": 4.685
+   },
+   "web_microsoft_02": {
+    "detector": 108.901,
+    "detector.inference": 92.496,
+    "detector.postprocess": 1.525,
+    "detector.preprocess": 3.825
+   },
+   "web_windy_01": {
+    "detector": 138.241,
+    "detector.inference": 103.322,
+    "detector.postprocess": 2.92,
+    "detector.preprocess": 4.138
+   },
+   "web_netlify_01": {
+    "detector": 99.416,
+    "detector.inference": 81.485,
+    "detector.postprocess": 1.245,
+    "detector.preprocess": 3.783
+   },
+   "web_pandora_01": {
+    "detector": 137.439,
+    "detector.inference": 111.254,
+    "detector.postprocess": 1.252,
+    "detector.preprocess": 3.75
+   },
+   "web_mailchimp_01": {
+    "detector": 423.009,
+    "detector.inference": 357.642,
+    "detector.postprocess": 4.009,
+    "detector.preprocess": 3.817
+   },
+   "web_costco_01": {
+    "detector": 107.017,
+    "detector.inference": 92.117,
+    "detector.postprocess": 1.383,
+    "detector.preprocess": 3.155
+   },
+   "web_mui_dashboard_02": {
+    "detector": 109.568,
+    "detector.inference": 93.885,
+    "detector.postprocess": 1.722,
+    "detector.preprocess": 3.709
+   },
+   "web_mui_dashboard_03": {
+    "detector": 105.5,
+    "detector.inference": 88.598,
+    "detector.postprocess": 1.141,
+    "detector.preprocess": 3.533
+   },
+   "web_netlify_02": {
+    "detector": 107.649,
+    "detector.inference": 83.628,
+    "detector.postprocess": 1.057,
+    "detector.preprocess": 3.343
+   },
+   "gui360_word_1_105": {
+    "detector": 110.92,
+    "detector.inference": 102.176,
+    "detector.postprocess": 1.276,
+    "detector.preprocess": 3.731
+   },
+   "gui360_word_1_11": {
+    "detector": 105.255,
+    "detector.inference": 95.96,
+    "detector.postprocess": 1.368,
+    "detector.preprocess": 3.67
+   },
+   "gui360_word_1_161": {
+    "detector": 107.187,
+    "detector.inference": 98.338,
+    "detector.postprocess": 1.375,
+    "detector.preprocess": 3.532
+   },
+   "gui360_word_1_175": {
+    "detector": 108.545,
+    "detector.inference": 100.277,
+    "detector.postprocess": 1.437,
+    "detector.preprocess": 3.494
+   },
+   "gui360_word_1_1": {
+    "detector": 107.152,
+    "detector.inference": 97.531,
+    "detector.postprocess": 1.195,
+    "detector.preprocess": 3.504
+   },
+   "gui360_word_1_219": {
+    "detector": 105.814,
+    "detector.inference": 97.593,
+    "detector.postprocess": 1.237,
+    "detector.preprocess": 3.43
+   },
+   "gui360_word_1_22": {
+    "detector": 104.342,
+    "detector.inference": 96.021,
+    "detector.postprocess": 1.2,
+    "detector.preprocess": 3.386
+   },
+   "gui360_word_1_65": {
+    "detector": 119.523,
+    "detector.inference": 111.065,
+    "detector.postprocess": 1.366,
+    "detector.preprocess": 3.654
+   },
+   "gui360_word_1_95": {
+    "detector": 111.021,
+    "detector.inference": 102.465,
+    "detector.postprocess": 1.371,
+    "detector.preprocess": 3.424
+   },
+   "gui360_word_2_118": {
+    "detector": 106.037,
+    "detector.inference": 96.118,
+    "detector.postprocess": 1.248,
+    "detector.preprocess": 3.542
+   },
+   "gui360_word_2_147": {
+    "detector": 105.299,
+    "detector.inference": 96.316,
+    "detector.postprocess": 1.338,
+    "detector.preprocess": 3.578
+   },
+   "gui360_word_2_161": {
+    "detector": 103.074,
+    "detector.inference": 94.825,
+    "detector.postprocess": 1.087,
+    "detector.preprocess": 3.37
+   },
+   "gui360_word_2_2": {
+    "detector": 108.111,
+    "detector.inference": 98.725,
+    "detector.postprocess": 1.635,
+    "detector.preprocess": 3.676
+   },
+   "web_adminlte_06": {
+    "detector": 116.555,
+    "detector.inference": 83.157,
+    "detector.postprocess": 2.045,
+    "detector.preprocess": 4.495
+   },
+   "web_bootstrap_examples_06": {
+    "detector": 109.477,
+    "detector.inference": 82.25,
+    "detector.postprocess": 0.853,
+    "detector.preprocess": 4.417
+   },
+   "web_docker_hub_04": {
+    "detector": 108.724,
+    "detector.inference": 82.3,
+    "detector.postprocess": 1.353,
+    "detector.preprocess": 4.154
+   },
+   "web_python_docs_03": {
+    "detector": 117.383,
+    "detector.inference": 86.594,
+    "detector.postprocess": 1.276,
+    "detector.preprocess": 4.381
+   },
+   "web_stripe_docs_03": {
+    "detector": 127.809,
+    "detector.inference": 91.335,
+    "detector.postprocess": 1.538,
+    "detector.preprocess": 5.789
+   },
+   "web_hugging_face_04": {
+    "detector": 143.006,
+    "detector.inference": 100.127,
+    "detector.postprocess": 1.702,
+    "detector.preprocess": 4.56
+   }
+  }
+ },
+ "gold": {
+  "all": {
+   "images": 150,
+   "gt_boxes": 8447,
+   "gt_small": 1845,
+   "recall@0.5": 0.4620575352196046,
+   "precision@0.5": 0.20342958407171896,
+   "recall_small@0.5": 0.45691056910569106,
+   "recall_contained": 0.48253817923523146,
+   "precision_contained": 0.21244657562806213,
+   "recall_small_contained": 0.4964769647696477,
+   "recall_click": 0.81756836746774,
+   "precision_click": 0.3599499635150631,
+   "recall_small_click": 0.640650406504065,
+   "mAP@0.5:0.95": 0.09937195847795866,
+   "mAP@0.5": 0.19242251862254292,
+   "AP_small": 0.09693127667351452,
+   "AR_small@1000": 0.35520246027678115
+  },
+  "web": {
+   "images": 94,
+   "gt_boxes": 3357,
+   "gt_small": 630,
+   "recall@0.5": 0.6178135239797439,
+   "precision@0.5": 0.20165289256198346,
+   "recall_small@0.5": 0.7142857142857143,
+   "recall_contained": 0.6526660708966339,
+   "precision_contained": 0.21302868254739912,
+   "recall_small_contained": 0.7777777777777778,
+   "recall_click": 0.9279118260351504,
+   "precision_click": 0.30286825473991247,
+   "recall_small_click": 0.8714285714285714,
+   "mAP@0.5:0.95": 0.16876574642251888,
+   "mAP@0.5": 0.2743034525711492,
+   "AP_small": 0.2931161830227073,
+   "AR_small@1000": 0.5393650793650793
+  },
+  "desktop": {
+   "images": 56,
+   "gt_boxes": 5090,
+   "gt_small": 1215,
+   "recall@0.5": 0.3593320235756385,
+   "precision@0.5": 0.20548253005280306,
+   "recall_small@0.5": 0.3234567901234568,
+   "recall_contained": 0.3703339882121807,
+   "precision_contained": 0.21177395798224918,
+   "recall_small_contained": 0.3506172839506173,
+   "recall_click": 0.7447937131630649,
+   "precision_click": 0.4259072014380407,
+   "recall_small_click": 0.5209876543209877,
+   "mAP@0.5:0.95": 0.051811173356926254,
+   "mAP@0.5": 0.1386465767049568,
+   "AP_small": 0.018612616228607434,
+   "AR_small@1000": 0.26737320211960636
+  }
+ }
+}

@@ -1,0 +1,4438 @@
+{
+ "run": "ocr_reader_p50_int8_cpu_20261201-223035",
+ "pipeline": "ocr_reader_p50_int8",
+ "device": "cpu",
+ "split": "test",
+ "time": "2026-12-02T00:30:44",
+ "env": {
+  "host": "LRW04255XQ.tld",
+  "os": "macOS-26.6.2-arm64-arm-64bit",
+  "python": "3.12.14",
+  "cpu": "Apple M2 Pro",
+  "logical_cores": 12,
+  "torch": "2.15.0",
+  "torch_threads": 8,
+  "device": "cpu",
+  "omniparser_commit": "a25511420c0785b4d1b92c0809aabf29cbb01285",
+  "ultralytics": "8.3.70",
+  "transformers": "4.45.2",
+  "easyocr": "1.7.2",
+  "onnxruntime": "1.32.0",
+  "git_commit": "1d62be68cfbb1c1f99a6413310683a6faba9b2f3"
+ },
+ "protocol": {
+  "warmup": 2,
+  "repeats": 3,
+  "det_conf_map": 0.001
+ },
+ "components": {
+  "detector": "yolo11m_v2",
+  "ocr": "craft+easyocr_onnx:model=p50_r5_both_int8",
+  "captioner": "florence2_v2"
+ },
+ "model_size_mb": {
+  "detector": 40.6,
+  "ocr": 84.2,
+  "captioner": 1083.9,
+  "total": 1208.7
+ },
+ "ocr_dynamic_int8": true,
+ "speed": {
+  "overall": {
+   "caption": {
+    "median": 2282.7349999999997,
+    "p90": 4180.501499999999,
+    "n": 150
+   },
+   "caption.crop": {
+    "median": 0.6815,
+    "p90": 2.8159999999999985,
+    "n": 150
+   },
+   "caption.generate": {
+    "median": 2277.5325000000003,
+    "p90": 4162.744999999999,
+    "n": 150
+   },
+   "caption.preprocess": {
+    "median": 3.6189999999999998,
+    "p90": 14.1877,
+    "n": 150
+   },
+   "detector": {
+    "median": 389.0155,
+    "p90": 554.8234,
+    "n": 150
+   },
+   "detector.inference": {
+    "median": 350.125,
+    "p90": 495.92819999999995,
+    "n": 150
+   },
+   "detector.postprocess": {
+    "median": 1.3439999999999999,
+    "p90": 6.967099999999998,
+    "n": 150
+   },
+   "detector.preprocess": {
+    "median": 5.004,
+    "p90": 9.905599999999998,
+    "n": 150
+   },
+   "merge": {
+    "median": 6.6495,
+    "p90": 28.264399999999995,
+    "n": 150
+   },
+   "ocr": {
+    "median": 11204.8765,
+    "p90": 15726.305,
+    "n": 150
+   },
+   "ocr.det": {
+    "median": 11104.319500000001,
+    "p90": 15455.190499999999,
+    "n": 150
+   },
+   "ocr.rec": {
+    "median": 120.18950000000001,
+    "p90": 254.07219999999998,
+    "n": 150
+   },
+   "postprocess": {
+    "median": 0.041,
+    "p90": 0.0812,
+    "n": 150
+   },
+   "preprocess": {
+    "median": 5.414,
+    "p90": 11.732799999999996,
+    "n": 150
+   },
+   "total": {
+    "median": 13852.287,
+    "p90": 19760.1013,
+    "n": 150
+   }
+  },
+  "by_complexity": {
+   "medium": {
+    "caption": {
+     "median": 2327.7785000000003,
+     "p90": 3702.174,
+     "n": 86
+    },
+    "caption.crop": {
+     "median": 0.787,
+     "p90": 2.621,
+     "n": 86
+    },
+    "caption.generate": {
+     "median": 2325.359,
+     "p90": 3683.61,
+     "n": 86
+    },
+    "caption.preprocess": {
+     "median": 4.265499999999999,
+     "p90": 13.2835,
+     "n": 86
+    },
+    "detector": {
+     "median": 387.605,
+     "p90": 542.5495000000001,
+     "n": 86
+    },
+    "detector.inference": {
+     "median": 348.52549999999997,
+     "p90": 485.7845,
+     "n": 86
+    },
+    "detector.postprocess": {
+     "median": 1.4295,
+     "p90": 8.068999999999999,
+     "n": 86
+    },
+    "detector.preprocess": {
+     "median": 5.203,
+     "p90": 9.7555,
+     "n": 86
+    },
+    "merge": {
+     "median": 9.485,
+     "p90": 24.334,
+     "n": 86
+    },
+    "ocr": {
+     "median": 11623.972,
+     "p90": 15745.305,
+     "n": 86
+    },
+    "ocr.det": {
+     "median": 11480.609,
+     "p90": 15470.5685,
+     "n": 86
+    },
+    "ocr.rec": {
+     "median": 127.97749999999999,
+     "p90": 255.413,
+     "n": 86
+    },
+    "postprocess": {
+     "median": 0.044,
+     "p90": 0.079,
+     "n": 86
+    },
+    "preprocess": {
+     "median": 5.5965,
+     "p90": 12.4215,
+     "n": 86
+    },
+    "total": {
+     "median": 14343.9555,
+     "p90": 18896.551,
+     "n": 86
+    }
+   },
+   "simple": {
+    "caption": {
+     "median": 2047.019,
+     "p90": 3837.285600000015,
+     "n": 49
+    },
+    "caption.crop": {
+     "median": 0.324,
+     "p90": 0.7972000000000004,
+     "n": 49
+    },
+    "caption.generate": {
+     "median": 2044.746,
+     "p90": 3827.420000000015,
+     "n": 49
+    },
+    "caption.preprocess": {
+     "median": 1.873,
+     "p90": 9.842600000000026,
+     "n": 49
+    },
+    "detector": {
+     "median": 402.743,
+     "p90": 714.9632000000017,
+     "n": 49
+    },
+    "detector.inference": {
+     "median": 361.079,
+     "p90": 578.7284000000008,
+     "n": 49
+    },
+    "detector.postprocess": {
+     "median": 1.202,
+     "p90": 4.534200000000023,
+     "n": 49
+    },
+    "detector.preprocess": {
+     "median": 4.554,
+     "p90": 11.251000000000015,
+     "n": 49
+    },
+    "merge": {
+     "median": 1.673,
+     "p90": 4.1208,
+     "n": 49
+    },
+    "ocr": {
+     "median": 11037.197,
+     "p90": 18616.306800000035,
+     "n": 49
+    },
+    "ocr.det": {
+     "median": 10897.047,
+     "p90": 18463.640800000034,
+     "n": 49
+    },
+    "ocr.rec": {
+     "median": 96.595,
+     "p90": 190.24760000000032,
+     "n": 49
+    },
+    "postprocess": {
+     "median": 0.028,
+     "p90": 0.050400000000000146,
+     "n": 49
+    },
+    "preprocess": {
+     "median": 5.625,
+     "p90": 12.847400000000006,
+     "n": 49
+    },
+    "total": {
+     "median": 13289.398,
+     "p90": 23245.16880000005,
+     "n": 49
+    }
+   },
+   "busy": {
+    "caption": {
+     "median": 3751.789,
+     "p90": 5211.3712,
+     "n": 15
+    },
+    "caption.crop": {
+     "median": 2.719,
+     "p90": 4.394399999999999,
+     "n": 15
+    },
+    "caption.generate": {
+     "median": 3735.03,
+     "p90": 5189.542799999999,
+     "n": 15
+    },
+    "caption.preprocess": {
+     "median": 11.964,
+     "p90": 19.202199999999998,
+     "n": 15
+    },
+    "detector": {
+     "median": 374.263,
+     "p90": 423.8944,
+     "n": 15
+    },
+    "detector.inference": {
+     "median": 332.424,
+     "p90": 388.7998,
+     "n": 15
+    },
+    "detector.postprocess": {
+     "median": 1.736,
+     "p90": 1.9882,
+     "n": 15
+    },
+    "detector.preprocess": {
+     "median": 4.219,
+     "p90": 5.932,
+     "n": 15
+    },
+    "merge": {
+     "median": 35.861,
+     "p90": 53.7574,
+     "n": 15
+    },
+    "ocr": {
+     "median": 9555.186,
+     "p90": 12977.6624,
+     "n": 15
+    },
+    "ocr.det": {
+     "median": 9449.139,
+     "p90": 12840.5206,
+     "n": 15
+    },
+    "ocr.rec": {
+     "median": 121.625,
+     "p90": 163.93519999999998,
+     "n": 15
+    },
+    "postprocess": {
+     "median": 0.076,
+     "p90": 0.0894,
+     "n": 15
+    },
+    "preprocess": {
+     "median": 4.026,
+     "p90": 4.6162,
+     "n": 15
+    },
+    "total": {
+     "median": 13552.858,
+     "p90": 18901.322799999998,
+     "n": 15
+    }
+   }
+  },
+  "per_image": [
+   {
+    "id": "web_python_docs_02",
+    "app": "Python Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 79,
+    "ms": {
+     "caption": 905.058,
+     "caption.crop": 0.091,
+     "caption.generate": 903.687,
+     "caption.preprocess": 1.272,
+     "detector": 382.076,
+     "detector.inference": 342.715,
+     "detector.postprocess": 1.12,
+     "detector.preprocess": 4.995,
+     "merge": 5.91,
+     "ocr": 11942.477,
+     "ocr.det": 11756.231,
+     "ocr.rec": 165.096,
+     "postprocess": 0.043,
+     "preprocess": 6.042,
+     "total": 13246.253
+    }
+   },
+   {
+    "id": "web_apple_01",
+    "app": "Apple",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 38,
+    "ms": {
+     "caption": 1899.442,
+     "caption.crop": 0.295,
+     "caption.generate": 1897.426,
+     "caption.preprocess": 1.689,
+     "detector": 301.926,
+     "detector.inference": 269.877,
+     "detector.postprocess": 0.932,
+     "detector.preprocess": 4.472,
+     "merge": 1.344,
+     "ocr": 11150.951,
+     "ocr.det": 11086.939,
+     "ocr.rec": 64.156,
+     "postprocess": 0.023,
+     "preprocess": 4.952,
+     "total": 13804.944
+    }
+   },
+   {
+    "id": "web_docker_hub_02",
+    "app": "Docker Hub",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 127,
+    "ms": {
+     "caption": 1074.308,
+     "caption.crop": 0.775,
+     "caption.generate": 1070.557,
+     "caption.preprocess": 3.159,
+     "detector": 389.984,
+     "detector.inference": 348.473,
+     "detector.postprocess": 1.319,
+     "detector.preprocess": 4.622,
+     "merge": 12.57,
+     "ocr": 11406.203,
+     "ocr.det": 11216.868,
+     "ocr.rec": 189.285,
+     "postprocess": 0.048,
+     "preprocess": 5.07,
+     "total": 12879.587
+    }
+   },
+   {
+    "id": "web_kaggle_01",
+    "app": "Kaggle",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 57,
+    "ms": {
+     "caption": 2034.021,
+     "caption.crop": 0.346,
+     "caption.generate": 2031.855,
+     "caption.preprocess": 1.815,
+     "detector": 363.724,
+     "detector.inference": 326.595,
+     "detector.postprocess": 1.132,
+     "detector.preprocess": 4.86,
+     "merge": 3.3,
+     "ocr": 11003.84,
+     "ocr.det": 10891.079,
+     "ocr.rec": 103.971,
+     "postprocess": 0.03,
+     "preprocess": 5.171,
+     "total": 13289.398
+    }
+   },
+   {
+    "id": "web_rotten_tomatoes_01",
+    "app": "Rotten Tomatoes",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 54,
+    "ms": {
+     "caption": 2451.552,
+     "caption.crop": 0.486,
+     "caption.generate": 2449.009,
+     "caption.preprocess": 2.36,
+     "detector": 315.785,
+     "detector.inference": 284.106,
+     "detector.postprocess": 1.251,
+     "detector.preprocess": 4.031,
+     "merge": 4.115,
+     "ocr": 12001.665,
+     "ocr.det": 11877.605,
+     "ocr.rec": 131.53,
+     "postprocess": 0.028,
+     "preprocess": 5.5,
+     "total": 14719.152
+    }
+   },
+   {
+    "id": "web_adminlte_03",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 103,
+    "ms": {
+     "caption": 1069.553,
+     "caption.crop": 0.562,
+     "caption.generate": 1066.438,
+     "caption.preprocess": 2.716,
+     "detector": 376.955,
+     "detector.inference": 332.0,
+     "detector.postprocess": 1.089,
+     "detector.preprocess": 5.068,
+     "merge": 7.41,
+     "ocr": 10346.432,
+     "ocr.det": 10262.569,
+     "ocr.rec": 77.241,
+     "postprocess": 0.042,
+     "preprocess": 5.298,
+     "total": 11805.877
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_01",
+    "app": "Bootstrap Examples",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 70,
+    "ms": {
+     "caption": 2077.188,
+     "caption.crop": 0.12,
+     "caption.generate": 2075.742,
+     "caption.preprocess": 1.318,
+     "detector": 361.49,
+     "detector.inference": 312.324,
+     "detector.postprocess": 1.211,
+     "detector.preprocess": 5.398,
+     "merge": 1.711,
+     "ocr": 9856.63,
+     "ocr.det": 9778.163,
+     "ocr.rec": 77.417,
+     "postprocess": 0.031,
+     "preprocess": 5.673,
+     "total": 12342.525
+    }
+   },
+   {
+    "id": "web_draw_io_01",
+    "app": "draw.io",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 113,
+    "ms": {
+     "caption": 2639.704,
+     "caption.crop": 2.117,
+     "caption.generate": 2629.609,
+     "caption.preprocess": 7.815,
+     "detector": 390.804,
+     "detector.inference": 347.537,
+     "detector.postprocess": 2.08,
+     "detector.preprocess": 5.312,
+     "merge": 15.113,
+     "ocr": 11872.07,
+     "ocr.det": 11808.666,
+     "ocr.rec": 68.307,
+     "postprocess": 0.045,
+     "preprocess": 5.63,
+     "total": 15052.087
+    }
+   },
+   {
+    "id": "web_bing_01",
+    "app": "Bing",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 53,
+    "ms": {
+     "caption": 2047.019,
+     "caption.crop": 0.324,
+     "caption.generate": 2044.746,
+     "caption.preprocess": 1.955,
+     "detector": 345.697,
+     "detector.inference": 303.264,
+     "detector.postprocess": 1.05,
+     "detector.preprocess": 4.511,
+     "merge": 1.673,
+     "ocr": 10278.934,
+     "ocr.det": 10148.533,
+     "ocr.rec": 130.978,
+     "postprocess": 0.031,
+     "preprocess": 4.997,
+     "total": 12679.609
+    }
+   },
+   {
+    "id": "web_wolfram_alpha_01",
+    "app": "Wolfram Alpha",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 28,
+    "ms": {
+     "caption": 1777.56,
+     "caption.crop": 0.234,
+     "caption.generate": 1775.413,
+     "caption.preprocess": 1.759,
+     "detector": 402.743,
+     "detector.inference": 360.398,
+     "detector.postprocess": 1.188,
+     "detector.preprocess": 4.201,
+     "merge": 1.532,
+     "ocr": 10142.91,
+     "ocr.det": 10067.911,
+     "ocr.rec": 74.949,
+     "postprocess": 0.019,
+     "preprocess": 5.277,
+     "total": 12622.414
+    }
+   },
+   {
+    "id": "web_shopify_01",
+    "app": "Shopify",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 66,
+    "ms": {
+     "caption": 2480.026,
+     "caption.crop": 0.523,
+     "caption.generate": 2477.413,
+     "caption.preprocess": 2.398,
+     "detector": 423.026,
+     "detector.inference": 382.943,
+     "detector.postprocess": 1.086,
+     "detector.preprocess": 4.687,
+     "merge": 4.226,
+     "ocr": 10600.403,
+     "ocr.det": 10410.048,
+     "ocr.rec": 193.208,
+     "postprocess": 0.03,
+     "preprocess": 5.563,
+     "total": 13202.839
+    }
+   },
+   {
+    "id": "web_airbnb_01",
+    "app": "Airbnb",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 66,
+    "ms": {
+     "caption": 2415.323,
+     "caption.crop": 0.194,
+     "caption.generate": 2413.913,
+     "caption.preprocess": 1.357,
+     "detector": 311.342,
+     "detector.inference": 275.463,
+     "detector.postprocess": 1.221,
+     "detector.preprocess": 4.213,
+     "merge": 7.222,
+     "ocr": 10823.519,
+     "ocr.det": 10725.921,
+     "ocr.rec": 97.541,
+     "postprocess": 0.031,
+     "preprocess": 5.429,
+     "total": 13360.529
+    }
+   },
+   {
+    "id": "web_spotify_01",
+    "app": "Spotify",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 66,
+    "ms": {
+     "caption": 1844.882,
+     "caption.crop": 0.446,
+     "caption.generate": 1839.494,
+     "caption.preprocess": 2.46,
+     "detector": 369.174,
+     "detector.inference": 327.949,
+     "detector.postprocess": 1.167,
+     "detector.preprocess": 4.888,
+     "merge": 3.103,
+     "ocr": 11068.252,
+     "ocr.det": 10960.131,
+     "ocr.rec": 120.149,
+     "postprocess": 0.032,
+     "preprocess": 5.65,
+     "total": 13288.153
+    }
+   },
+   {
+    "id": "web_flickr_01",
+    "app": "Flickr",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 25,
+    "ms": {
+     "caption": 1829.165,
+     "caption.crop": 0.351,
+     "caption.generate": 1827.128,
+     "caption.preprocess": 1.785,
+     "detector": 422.926,
+     "detector.inference": 375.951,
+     "detector.postprocess": 0.973,
+     "detector.preprocess": 4.16,
+     "merge": 0.886,
+     "ocr": 10643.318,
+     "ocr.det": 10575.536,
+     "ocr.rec": 76.54,
+     "postprocess": 0.023,
+     "preprocess": 5.871,
+     "total": 12902.307
+    }
+   },
+   {
+    "id": "web_usps_01",
+    "app": "USPS",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 60,
+    "ms": {
+     "caption": 2471.354,
+     "caption.crop": 0.236,
+     "caption.generate": 2469.752,
+     "caption.preprocess": 1.45,
+     "detector": 377.365,
+     "detector.inference": 336.3,
+     "detector.postprocess": 1.075,
+     "detector.preprocess": 4.307,
+     "merge": 2.781,
+     "ocr": 11242.467,
+     "ocr.det": 11121.7,
+     "ocr.rec": 128.279,
+     "postprocess": 0.032,
+     "preprocess": 5.913,
+     "total": 14026.546
+    }
+   },
+   {
+    "id": "web_usps_02",
+    "app": "USPS",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 72,
+    "ms": {
+     "caption": 1866.473,
+     "caption.crop": 0.353,
+     "caption.generate": 1864.437,
+     "caption.preprocess": 2.052,
+     "detector": 397.632,
+     "detector.inference": 350.221,
+     "detector.postprocess": 1.097,
+     "detector.preprocess": 4.538,
+     "merge": 5.401,
+     "ocr": 10402.241,
+     "ocr.det": 10248.884,
+     "ocr.rec": 127.676,
+     "postprocess": 0.034,
+     "preprocess": 8.04,
+     "total": 12735.382
+    }
+   },
+   {
+    "id": "web_microsoft_01",
+    "app": "Microsoft",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 50,
+    "ms": {
+     "caption": 2146.724,
+     "caption.crop": 0.208,
+     "caption.generate": 2145.134,
+     "caption.preprocess": 1.462,
+     "detector": 278.695,
+     "detector.inference": 263.35,
+     "detector.postprocess": 1.083,
+     "detector.preprocess": 4.554,
+     "merge": 3.459,
+     "ocr": 4272.67,
+     "ocr.det": 4140.236,
+     "ocr.rec": 143.84,
+     "postprocess": 0.028,
+     "preprocess": 2.231,
+     "total": 6634.76
+    }
+   },
+   {
+    "id": "web_mui_dashboard_01",
+    "app": "MUI Dashboard",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 147,
+    "ms": {
+     "caption": 1357.662,
+     "caption.crop": 0.904,
+     "caption.generate": 1352.757,
+     "caption.preprocess": 3.915,
+     "detector": 271.181,
+     "detector.inference": 254.651,
+     "detector.postprocess": 1.359,
+     "detector.preprocess": 4.085,
+     "merge": 9.747,
+     "ocr": 4349.761,
+     "ocr.det": 4198.788,
+     "ocr.rec": 144.186,
+     "postprocess": 0.053,
+     "preprocess": 2.393,
+     "total": 5988.222
+    }
+   },
+   {
+    "id": "web_stackblitz_01",
+    "app": "StackBlitz",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 17,
+    "ms": {
+     "caption": 877.471,
+     "caption.crop": 0.084,
+     "caption.generate": 876.283,
+     "caption.preprocess": 1.096,
+     "detector": 281.554,
+     "detector.inference": 260.539,
+     "detector.postprocess": 0.948,
+     "detector.preprocess": 3.904,
+     "merge": 0.287,
+     "ocr": 4155.721,
+     "ocr.det": 4098.81,
+     "ocr.rec": 56.52,
+     "postprocess": 0.027,
+     "preprocess": 2.712,
+     "total": 5298.744
+    }
+   },
+   {
+    "id": "web_glitch_01",
+    "app": "Glitch",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 27,
+    "ms": {
+     "caption": 1830.577,
+     "caption.crop": 0.306,
+     "caption.generate": 1828.593,
+     "caption.preprocess": 1.676,
+     "detector": 247.132,
+     "detector.inference": 230.596,
+     "detector.postprocess": 1.055,
+     "detector.preprocess": 3.922,
+     "merge": 0.847,
+     "ocr": 3979.419,
+     "ocr.det": 3933.538,
+     "ocr.rec": 47.959,
+     "postprocess": 0.02,
+     "preprocess": 2.422,
+     "total": 6112.325
+    }
+   },
+   {
+    "id": "web_grubhub_01",
+    "app": "Grubhub",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 11,
+    "ms": {
+     "caption": 1703.66,
+     "caption.crop": 0.168,
+     "caption.generate": 1702.131,
+     "caption.preprocess": 1.251,
+     "detector": 249.942,
+     "detector.inference": 233.658,
+     "detector.postprocess": 0.956,
+     "detector.preprocess": 3.846,
+     "merge": 0.258,
+     "ocr": 3787.969,
+     "ocr.det": 3764.244,
+     "ocr.rec": 24.073,
+     "postprocess": 0.017,
+     "preprocess": 2.508,
+     "total": 5746.124
+    }
+   },
+   {
+    "id": "web_python_docs_01",
+    "app": "Python Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 85,
+    "ms": {
+     "caption": 1080.065,
+     "caption.crop": 0.073,
+     "caption.generate": 1078.752,
+     "caption.preprocess": 1.092,
+     "detector": 335.449,
+     "detector.inference": 295.635,
+     "detector.postprocess": 1.227,
+     "detector.preprocess": 4.794,
+     "merge": 5.977,
+     "ocr": 10714.954,
+     "ocr.det": 10488.541,
+     "ocr.rec": 226.13,
+     "postprocess": 0.041,
+     "preprocess": 13.196,
+     "total": 12145.73
+    }
+   },
+   {
+    "id": "web_rust_playground_01",
+    "app": "Rust Playground",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 25,
+    "ms": {
+     "caption": 1846.557,
+     "caption.crop": 0.34,
+     "caption.generate": 1844.489,
+     "caption.preprocess": 1.902,
+     "detector": 342.457,
+     "detector.inference": 307.556,
+     "detector.postprocess": 1.03,
+     "detector.preprocess": 4.386,
+     "merge": 0.976,
+     "ocr": 9489.994,
+     "ocr.det": 9429.194,
+     "ocr.rec": 54.14,
+     "postprocess": 0.025,
+     "preprocess": 5.486,
+     "total": 11734.203
+    }
+   },
+   {
+    "id": "web_zapier_01",
+    "app": "Zapier",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 55,
+    "ms": {
+     "caption": 2324.6,
+     "caption.crop": 0.213,
+     "caption.generate": 2322.953,
+     "caption.preprocess": 1.372,
+     "detector": 430.12,
+     "detector.inference": 384.291,
+     "detector.postprocess": 1.202,
+     "detector.preprocess": 4.25,
+     "merge": 3.19,
+     "ocr": 11037.197,
+     "ocr.det": 10897.047,
+     "ocr.rec": 140.094,
+     "postprocess": 0.032,
+     "preprocess": 14.217,
+     "total": 13806.482
+    }
+   },
+   {
+    "id": "web_steam_store_01",
+    "app": "Steam Store",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 35,
+    "ms": {
+     "caption": 2514.059,
+     "caption.crop": 0.515,
+     "caption.generate": 2511.579,
+     "caption.preprocess": 2.135,
+     "detector": 384.558,
+     "detector.inference": 340.068,
+     "detector.postprocess": 1.177,
+     "detector.preprocess": 4.099,
+     "merge": 2.093,
+     "ocr": 10018.872,
+     "ocr.det": 9954.344,
+     "ocr.rec": 59.459,
+     "postprocess": 0.02,
+     "preprocess": 6.003,
+     "total": 12934.458
+    }
+   },
+   {
+    "id": "web_excalidraw_libraries_01",
+    "app": "Excalidraw Libraries",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 37,
+    "ms": {
+     "caption": 2169.397,
+     "caption.crop": 0.453,
+     "caption.generate": 2166.506,
+     "caption.preprocess": 2.428,
+     "detector": 590.688,
+     "detector.inference": 524.478,
+     "detector.postprocess": 1.08,
+     "detector.preprocess": 8.419,
+     "merge": 1.345,
+     "ocr": 11805.006,
+     "ocr.det": 11586.113,
+     "ocr.rec": 168.709,
+     "postprocess": 0.023,
+     "preprocess": 8.561,
+     "total": 14583.649
+    }
+   },
+   {
+    "id": "web_squarespace_01",
+    "app": "Squarespace",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 29,
+    "ms": {
+     "caption": 2095.046,
+     "caption.crop": 0.114,
+     "caption.generate": 2093.516,
+     "caption.preprocess": 1.337,
+     "detector": 459.265,
+     "detector.inference": 411.112,
+     "detector.postprocess": 1.199,
+     "detector.preprocess": 7.853,
+     "merge": 1.357,
+     "ocr": 12299.328,
+     "ocr.det": 12204.793,
+     "ocr.rec": 94.478,
+     "postprocess": 0.023,
+     "preprocess": 6.335,
+     "total": 14498.435
+    }
+   },
+   {
+    "id": "web_gumroad_01",
+    "app": "Gumroad",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 55,
+    "ms": {
+     "caption": 1908.059,
+     "caption.crop": 0.257,
+     "caption.generate": 1906.172,
+     "caption.preprocess": 1.622,
+     "detector": 464.79,
+     "detector.inference": 414.724,
+     "detector.postprocess": 1.159,
+     "detector.preprocess": 5.482,
+     "merge": 2.499,
+     "ocr": 12078.967,
+     "ocr.det": 11957.537,
+     "ocr.rec": 96.595,
+     "postprocess": 0.028,
+     "preprocess": 6.977,
+     "total": 14901.727
+    }
+   },
+   {
+    "id": "web_cdc_01",
+    "app": "CDC",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 82,
+    "ms": {
+     "caption": 2093.633,
+     "caption.crop": 0.165,
+     "caption.generate": 2091.913,
+     "caption.preprocess": 1.467,
+     "detector": 404.887,
+     "detector.inference": 356.786,
+     "detector.postprocess": 2.742,
+     "detector.preprocess": 4.503,
+     "merge": 1.415,
+     "ocr": 11167.286,
+     "ocr.det": 11005.001,
+     "ocr.rec": 124.443,
+     "postprocess": 0.044,
+     "preprocess": 10.219,
+     "total": 14353.806
+    }
+   },
+   {
+    "id": "osatlas_20240911_171523",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 130,
+    "ms": {
+     "caption": 3064.043,
+     "caption.crop": 1.934,
+     "caption.generate": 3053.528,
+     "caption.preprocess": 8.585,
+     "detector": 306.982,
+     "detector.inference": 281.523,
+     "detector.postprocess": 1.64,
+     "detector.preprocess": 4.438,
+     "merge": 19.746,
+     "ocr": 8193.435,
+     "ocr.det": 8128.731,
+     "ocr.rec": 66.269,
+     "postprocess": 0.054,
+     "preprocess": 3.859,
+     "total": 11351.263
+    }
+   },
+   {
+    "id": "osatlas_20240911_213512",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 138,
+    "ms": {
+     "caption": 3602.517,
+     "caption.crop": 2.006,
+     "caption.generate": 3591.465,
+     "caption.preprocess": 8.717,
+     "detector": 310.549,
+     "detector.inference": 286.031,
+     "detector.postprocess": 1.632,
+     "detector.preprocess": 3.495,
+     "merge": 24.907,
+     "ocr": 7923.63,
+     "ocr.det": 7839.632,
+     "ocr.rec": 87.123,
+     "postprocess": 0.059,
+     "preprocess": 3.682,
+     "total": 11849.219
+    }
+   },
+   {
+    "id": "osatlas_20240911_213534",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 141,
+    "ms": {
+     "caption": 3060.695,
+     "caption.crop": 1.873,
+     "caption.generate": 3050.575,
+     "caption.preprocess": 8.19,
+     "detector": 305.944,
+     "detector.inference": 282.908,
+     "detector.postprocess": 1.52,
+     "detector.preprocess": 3.607,
+     "merge": 25.578,
+     "ocr": 8093.279,
+     "ocr.det": 8001.51,
+     "ocr.rec": 91.732,
+     "postprocess": 0.058,
+     "preprocess": 3.929,
+     "total": 11210.735
+    }
+   },
+   {
+    "id": "osatlas_20240911_213602",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 149,
+    "ms": {
+     "caption": 3973.762,
+     "caption.crop": 2.087,
+     "caption.generate": 3962.607,
+     "caption.preprocess": 9.059,
+     "detector": 315.933,
+     "detector.inference": 291.746,
+     "detector.postprocess": 1.648,
+     "detector.preprocess": 3.473,
+     "merge": 21.916,
+     "ocr": 9909.213,
+     "ocr.det": 9386.989,
+     "ocr.rec": 100.69,
+     "postprocess": 0.06,
+     "preprocess": 4.357,
+     "total": 14816.702
+    }
+   },
+   {
+    "id": "osatlas_20240911_213623",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 149,
+    "ms": {
+     "caption": 3346.236,
+     "caption.crop": 2.17,
+     "caption.generate": 3328.27,
+     "caption.preprocess": 10.985,
+     "detector": 379.255,
+     "detector.inference": 346.097,
+     "detector.postprocess": 1.808,
+     "detector.preprocess": 5.19,
+     "merge": 28.206,
+     "ocr": 10549.366,
+     "ocr.det": 10455.614,
+     "ocr.rec": 100.844,
+     "postprocess": 0.056,
+     "preprocess": 3.903,
+     "total": 14334.105
+    }
+   },
+   {
+    "id": "osatlas_20240911_213639",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 144,
+    "ms": {
+     "caption": 3094.538,
+     "caption.crop": 1.974,
+     "caption.generate": 3083.689,
+     "caption.preprocess": 8.812,
+     "detector": 368.906,
+     "detector.inference": 340.853,
+     "detector.postprocess": 1.851,
+     "detector.preprocess": 4.032,
+     "merge": 28.13,
+     "ocr": 9283.982,
+     "ocr.det": 9164.493,
+     "ocr.rec": 119.44,
+     "postprocess": 0.055,
+     "preprocess": 4.081,
+     "total": 12794.194
+    }
+   },
+   {
+    "id": "osatlas_20240911_213645",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 155,
+    "ms": {
+     "caption": 3523.599,
+     "caption.crop": 2.392,
+     "caption.generate": 3509.389,
+     "caption.preprocess": 11.477,
+     "detector": 425.232,
+     "detector.inference": 383.753,
+     "detector.postprocess": 1.999,
+     "detector.preprocess": 4.208,
+     "merge": 35.575,
+     "ocr": 9555.186,
+     "ocr.det": 9449.139,
+     "ocr.rec": 105.996,
+     "postprocess": 0.062,
+     "preprocess": 4.053,
+     "total": 13552.858
+    }
+   },
+   {
+    "id": "osatlas_20240911_214641",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 162,
+    "ms": {
+     "caption": 3119.46,
+     "caption.crop": 2.269,
+     "caption.generate": 3105.564,
+     "caption.preprocess": 11.632,
+     "detector": 374.263,
+     "detector.inference": 331.456,
+     "detector.postprocess": 1.74,
+     "detector.preprocess": 3.899,
+     "merge": 30.046,
+     "ocr": 9159.113,
+     "ocr.det": 9037.789,
+     "ocr.rec": 107.024,
+     "postprocess": 0.061,
+     "preprocess": 3.752,
+     "total": 12804.236
+    }
+   },
+   {
+    "id": "osatlas_20240912_113659",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 136,
+    "ms": {
+     "caption": 2590.552,
+     "caption.crop": 1.756,
+     "caption.generate": 2580.545,
+     "caption.preprocess": 8.097,
+     "detector": 377.816,
+     "detector.inference": 345.524,
+     "detector.postprocess": 1.591,
+     "detector.preprocess": 4.424,
+     "merge": 21.059,
+     "ocr": 8640.798,
+     "ocr.det": 8552.666,
+     "ocr.rec": 88.128,
+     "postprocess": 0.058,
+     "preprocess": 4.005,
+     "total": 11539.748
+    }
+   },
+   {
+    "id": "osatlas_20240912_113734",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 142,
+    "ms": {
+     "caption": 2473.799,
+     "caption.crop": 1.708,
+     "caption.generate": 2463.837,
+     "caption.preprocess": 7.752,
+     "detector": 351.79,
+     "detector.inference": 322.581,
+     "detector.postprocess": 1.502,
+     "detector.preprocess": 5.828,
+     "merge": 23.761,
+     "ocr": 8939.42,
+     "ocr.det": 8847.713,
+     "ocr.rec": 93.699,
+     "postprocess": 0.056,
+     "preprocess": 3.996,
+     "total": 12077.268
+    }
+   },
+   {
+    "id": "osatlas_20240912_113754",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 130,
+    "ms": {
+     "caption": 3011.577,
+     "caption.crop": 1.855,
+     "caption.generate": 2986.724,
+     "caption.preprocess": 8.035,
+     "detector": 355.774,
+     "detector.inference": 317.739,
+     "detector.postprocess": 1.495,
+     "detector.preprocess": 5.057,
+     "merge": 18.607,
+     "ocr": 9613.758,
+     "ocr.det": 9539.184,
+     "ocr.rec": 68.618,
+     "postprocess": 0.053,
+     "preprocess": 4.11,
+     "total": 12942.022
+    }
+   },
+   {
+    "id": "osatlas_20240912_114101",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 136,
+    "ms": {
+     "caption": 3529.581,
+     "caption.crop": 1.973,
+     "caption.generate": 3519.162,
+     "caption.preprocess": 8.458,
+     "detector": 387.163,
+     "detector.inference": 355.43,
+     "detector.postprocess": 1.608,
+     "detector.preprocess": 5.051,
+     "merge": 20.375,
+     "ocr": 9319.922,
+     "ocr.det": 9235.472,
+     "ocr.rec": 70.718,
+     "postprocess": 0.063,
+     "preprocess": 3.79,
+     "total": 13259.242
+    }
+   },
+   {
+    "id": "osatlas_20240912_114242",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 137,
+    "ms": {
+     "caption": 3708.348,
+     "caption.crop": 2.504,
+     "caption.generate": 3695.284,
+     "caption.preprocess": 10.773,
+     "detector": 372.404,
+     "detector.inference": 341.71,
+     "detector.postprocess": 1.516,
+     "detector.preprocess": 3.793,
+     "merge": 19.13,
+     "ocr": 9347.224,
+     "ocr.det": 9230.016,
+     "ocr.rec": 55.653,
+     "postprocess": 0.05,
+     "preprocess": 3.66,
+     "total": 13843.052
+    }
+   },
+   {
+    "id": "osatlas_20240912_114248",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 139,
+    "ms": {
+     "caption": 3963.272,
+     "caption.crop": 2.79,
+     "caption.generate": 3945.635,
+     "caption.preprocess": 13.382,
+     "detector": 404.763,
+     "detector.inference": 374.1,
+     "detector.postprocess": 2.32,
+     "detector.preprocess": 4.79,
+     "merge": 24.992,
+     "ocr": 12189.925,
+     "ocr.det": 12125.36,
+     "ocr.rec": 64.486,
+     "postprocess": 0.066,
+     "preprocess": 4.189,
+     "total": 16635.753
+    }
+   },
+   {
+    "id": "osatlas_20240912_143643",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 199,
+    "ms": {
+     "caption": 5645.43,
+     "caption.crop": 5.148,
+     "caption.generate": 5620.748,
+     "caption.preprocess": 20.737,
+     "detector": 408.895,
+     "detector.inference": 369.411,
+     "detector.postprocess": 1.972,
+     "detector.preprocess": 5.761,
+     "merge": 49.715,
+     "ocr": 13311.95,
+     "ocr.det": 13249.561,
+     "ocr.rec": 68.501,
+     "postprocess": 0.091,
+     "preprocess": 4.026,
+     "total": 20050.836
+    }
+   },
+   {
+    "id": "osatlas_20240912_143815",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 177,
+    "ms": {
+     "caption": 4166.408,
+     "caption.crop": 3.129,
+     "caption.generate": 4148.614,
+     "caption.preprocess": 16.9,
+     "detector": 421.888,
+     "detector.inference": 387.484,
+     "detector.postprocess": 1.645,
+     "detector.preprocess": 5.001,
+     "merge": 48.293,
+     "ocr": 12629.288,
+     "ocr.det": 12391.873,
+     "ocr.rec": 172.152,
+     "postprocess": 0.076,
+     "preprocess": 4.505,
+     "total": 17165.713
+    }
+   },
+   {
+    "id": "osatlas_20240912_143825",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 176,
+    "ms": {
+     "caption": 4307.343,
+     "caption.crop": 3.141,
+     "caption.generate": 4289.924,
+     "caption.preprocess": 14.161,
+     "detector": 417.855,
+     "detector.inference": 386.687,
+     "detector.postprocess": 1.788,
+     "detector.preprocess": 5.516,
+     "merge": 53.919,
+     "ocr": 12424.586,
+     "ocr.det": 12286.699,
+     "ocr.rec": 137.826,
+     "postprocess": 0.085,
+     "preprocess": 4.553,
+     "total": 16756.295
+    }
+   },
+   {
+    "id": "osatlas_20240912_143845",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 170,
+    "ms": {
+     "caption": 4319.068,
+     "caption.crop": 3.245,
+     "caption.generate": 4301.987,
+     "caption.preprocess": 13.82,
+     "detector": 392.423,
+     "detector.inference": 359.942,
+     "detector.postprocess": 1.724,
+     "detector.preprocess": 5.516,
+     "merge": 46.209,
+     "ocr": 12414.888,
+     "ocr.det": 12293.198,
+     "ocr.rec": 121.625,
+     "postprocess": 0.08,
+     "preprocess": 4.566,
+     "total": 17177.053
+    }
+   },
+   {
+    "id": "osatlas_20240912_145425",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 164,
+    "ms": {
+     "caption": 4560.283,
+     "caption.crop": 3.264,
+     "caption.generate": 4542.735,
+     "caption.preprocess": 14.194,
+     "detector": 357.069,
+     "detector.inference": 323.385,
+     "detector.postprocess": 1.736,
+     "detector.preprocess": 4.219,
+     "merge": 37.921,
+     "ocr": 11793.397,
+     "ocr.det": 11657.666,
+     "ocr.rec": 135.658,
+     "postprocess": 0.071,
+     "preprocess": 4.603,
+     "total": 16753.37
+    }
+   },
+   {
+    "id": "osatlas_20240912_145821",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 129,
+    "ms": {
+     "caption": 3034.712,
+     "caption.crop": 2.443,
+     "caption.generate": 3019.19,
+     "caption.preprocess": 10.855,
+     "detector": 415.981,
+     "detector.inference": 382.11,
+     "detector.postprocess": 1.583,
+     "detector.preprocess": 5.155,
+     "merge": 20.534,
+     "ocr": 12628.712,
+     "ocr.det": 12558.828,
+     "ocr.rec": 69.811,
+     "postprocess": 0.079,
+     "preprocess": 5.399,
+     "total": 16084.428
+    }
+   },
+   {
+    "id": "osatlas_20240912_150035",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 143,
+    "ms": {
+     "caption": 2888.506,
+     "caption.crop": 2.311,
+     "caption.generate": 2876.619,
+     "caption.preprocess": 9.984,
+     "detector": 393.992,
+     "detector.inference": 358.873,
+     "detector.postprocess": 1.718,
+     "detector.preprocess": 7.062,
+     "merge": 28.79,
+     "ocr": 12420.296,
+     "ocr.det": 12317.789,
+     "ocr.rec": 117.251,
+     "postprocess": 0.079,
+     "preprocess": 5.047,
+     "total": 15734.436
+    }
+   },
+   {
+    "id": "osatlas_20240912_150056",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 249,
+    "ms": {
+     "caption": 7709.515,
+     "caption.crop": 6.522,
+     "caption.generate": 7675.917,
+     "caption.preprocess": 26.274,
+     "detector": 433.376,
+     "detector.inference": 393.326,
+     "detector.postprocess": 2.198,
+     "detector.preprocess": 6.536,
+     "merge": 72.532,
+     "ocr": 13209.912,
+     "ocr.det": 13139.619,
+     "ocr.rec": 70.218,
+     "postprocess": 0.126,
+     "preprocess": 4.773,
+     "total": 21510.292
+    }
+   },
+   {
+    "id": "osatlas_20240912_150155",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 141,
+    "ms": {
+     "caption": 3559.325,
+     "caption.crop": 3.05,
+     "caption.generate": 3543.081,
+     "caption.preprocess": 13.175,
+     "detector": 408.118,
+     "detector.inference": 371.522,
+     "detector.postprocess": 1.531,
+     "detector.preprocess": 5.783,
+     "merge": 20.512,
+     "ocr": 12035.882,
+     "ocr.det": 11969.475,
+     "ocr.rec": 70.084,
+     "postprocess": 0.08,
+     "preprocess": 4.796,
+     "total": 15930.288
+    }
+   },
+   {
+    "id": "osatlas_20240912_150208",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 170,
+    "ms": {
+     "caption": 3271.117,
+     "caption.crop": 2.719,
+     "caption.generate": 3257.137,
+     "caption.preprocess": 11.964,
+     "detector": 351.784,
+     "detector.inference": 313.316,
+     "detector.postprocess": 1.882,
+     "detector.preprocess": 5.725,
+     "merge": 35.861,
+     "ocr": 12372.87,
+     "ocr.det": 12271.408,
+     "ocr.rec": 113.583,
+     "postprocess": 0.081,
+     "preprocess": 4.625,
+     "total": 16177.877
+    }
+   },
+   {
+    "id": "osatlas_20240912_150224",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 144,
+    "ms": {
+     "caption": 3786.779,
+     "caption.crop": 3.35,
+     "caption.generate": 3769.258,
+     "caption.preprocess": 13.98,
+     "detector": 383.242,
+     "detector.inference": 341.951,
+     "detector.postprocess": 1.55,
+     "detector.preprocess": 6.04,
+     "merge": 21.21,
+     "ocr": 12382.706,
+     "ocr.det": 12317.465,
+     "ocr.rec": 65.159,
+     "postprocess": 0.075,
+     "preprocess": 6.368,
+     "total": 16468.335
+    }
+   },
+   {
+    "id": "osatlas_20240912_150233",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_elements": 148,
+    "ms": {
+     "caption": 3443.885,
+     "caption.crop": 3.572,
+     "caption.generate": 3427.443,
+     "caption.preprocess": 13.185,
+     "detector": 367.574,
+     "detector.inference": 330.615,
+     "detector.postprocess": 1.705,
+     "detector.preprocess": 4.367,
+     "merge": 22.728,
+     "ocr": 12468.328,
+     "ocr.det": 12395.837,
+     "ocr.rec": 71.522,
+     "postprocess": 0.081,
+     "preprocess": 5.469,
+     "total": 16149.96
+    }
+   },
+   {
+    "id": "ariaui_250_396476b2",
+    "app": "Firefox",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 57,
+    "ms": {
+     "caption": 1424.257,
+     "caption.crop": 0.878,
+     "caption.generate": 1419.358,
+     "caption.preprocess": 4.107,
+     "detector": 310.595,
+     "detector.inference": 289.405,
+     "detector.postprocess": 1.112,
+     "detector.preprocess": 4.26,
+     "merge": 2.83,
+     "ocr": 5266.384,
+     "ocr.det": 5178.199,
+     "ocr.rec": 96.022,
+     "postprocess": 0.04,
+     "preprocess": 2.557,
+     "total": 7007.659
+    }
+   },
+   {
+    "id": "ariaui_250_f68a365b",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 73,
+    "ms": {
+     "caption": 1436.879,
+     "caption.crop": 0.913,
+     "caption.generate": 1431.564,
+     "caption.preprocess": 4.417,
+     "detector": 328.256,
+     "detector.inference": 302.725,
+     "detector.postprocess": 1.335,
+     "detector.preprocess": 7.25,
+     "merge": 5.064,
+     "ocr": 5310.875,
+     "ocr.det": 5183.3,
+     "ocr.rec": 128.746,
+     "postprocess": 0.039,
+     "preprocess": 2.611,
+     "total": 7099.152
+    }
+   },
+   {
+    "id": "ariaui_259_cb5e5490",
+    "app": "Firefox",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 58,
+    "ms": {
+     "caption": 1141.651,
+     "caption.crop": 0.768,
+     "caption.generate": 1134.972,
+     "caption.preprocess": 3.932,
+     "detector": 328.864,
+     "detector.inference": 309.058,
+     "detector.postprocess": 1.3,
+     "detector.preprocess": 4.464,
+     "merge": 3.541,
+     "ocr": 5250.534,
+     "ocr.det": 5134.242,
+     "ocr.rec": 116.228,
+     "postprocess": 0.039,
+     "preprocess": 2.632,
+     "total": 6762.209
+    }
+   },
+   {
+    "id": "ariaui_260_c7760299",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 61,
+    "ms": {
+     "caption": 1206.086,
+     "caption.crop": 0.836,
+     "caption.generate": 1201.116,
+     "caption.preprocess": 4.125,
+     "detector": 306.987,
+     "detector.inference": 281.869,
+     "detector.postprocess": 1.313,
+     "detector.preprocess": 5.719,
+     "merge": 4.136,
+     "ocr": 5017.643,
+     "ocr.det": 4920.52,
+     "ocr.rec": 99.625,
+     "postprocess": 0.035,
+     "preprocess": 2.653,
+     "total": 6560.101
+    }
+   },
+   {
+    "id": "ariaui_267_bc283581",
+    "app": "Firefox",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 37,
+    "ms": {
+     "caption": 1335.643,
+     "caption.crop": 0.72,
+     "caption.generate": 1331.261,
+     "caption.preprocess": 3.687,
+     "detector": 327.188,
+     "detector.inference": 307.225,
+     "detector.postprocess": 1.245,
+     "detector.preprocess": 4.413,
+     "merge": 1.896,
+     "ocr": 4972.609,
+     "ocr.det": 4931.606,
+     "ocr.rec": 40.923,
+     "postprocess": 0.025,
+     "preprocess": 2.439,
+     "total": 6619.779
+    }
+   },
+   {
+    "id": "ariaui_270_c6a29c7a",
+    "app": "Firefox",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 36,
+    "ms": {
+     "caption": 1375.328,
+     "caption.crop": 0.751,
+     "caption.generate": 1370.344,
+     "caption.preprocess": 4.222,
+     "detector": 329.684,
+     "detector.inference": 304.827,
+     "detector.postprocess": 1.25,
+     "detector.preprocess": 10.097,
+     "merge": 2.007,
+     "ocr": 5092.874,
+     "ocr.det": 5034.007,
+     "ocr.rec": 53.838,
+     "postprocess": 0.03,
+     "preprocess": 2.499,
+     "total": 6802.923
+    }
+   },
+   {
+    "id": "ariaui_285_6cbaa4bd",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 61,
+    "ms": {
+     "caption": 1231.681,
+     "caption.crop": 0.799,
+     "caption.generate": 1227.16,
+     "caption.preprocess": 3.812,
+     "detector": 318.201,
+     "detector.inference": 297.718,
+     "detector.postprocess": 1.186,
+     "detector.preprocess": 4.902,
+     "merge": 6.301,
+     "ocr": 4917.994,
+     "ocr.det": 4839.852,
+     "ocr.rec": 73.14,
+     "postprocess": 0.036,
+     "preprocess": 2.393,
+     "total": 6488.513
+    }
+   },
+   {
+    "id": "ariaui_339_2bcb6431",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 71,
+    "ms": {
+     "caption": 1683.696,
+     "caption.crop": 1.045,
+     "caption.generate": 1677.701,
+     "caption.preprocess": 4.939,
+     "detector": 283.513,
+     "detector.inference": 259.675,
+     "detector.postprocess": 1.198,
+     "detector.preprocess": 4.444,
+     "merge": 5.34,
+     "ocr": 5304.761,
+     "ocr.det": 5225.615,
+     "ocr.rec": 74.401,
+     "postprocess": 0.041,
+     "preprocess": 2.563,
+     "total": 7288.127
+    }
+   },
+   {
+    "id": "ariaui_378_d0fda760",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 64,
+    "ms": {
+     "caption": 1395.96,
+     "caption.crop": 0.936,
+     "caption.generate": 1390.539,
+     "caption.preprocess": 4.566,
+     "detector": 306.496,
+     "detector.inference": 281.575,
+     "detector.postprocess": 1.184,
+     "detector.preprocess": 4.667,
+     "merge": 2.744,
+     "ocr": 5286.627,
+     "ocr.det": 5231.692,
+     "ocr.rec": 54.86,
+     "postprocess": 0.034,
+     "preprocess": 2.378,
+     "total": 6981.497
+    }
+   },
+   {
+    "id": "ariaui_397_57d06e34",
+    "app": "Firefox",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 66,
+    "ms": {
+     "caption": 1686.473,
+     "caption.crop": 1.287,
+     "caption.generate": 1675.58,
+     "caption.preprocess": 6.143,
+     "detector": 299.775,
+     "detector.inference": 274.03,
+     "detector.postprocess": 1.292,
+     "detector.preprocess": 8.062,
+     "merge": 5.336,
+     "ocr": 5128.198,
+     "ocr.det": 5077.365,
+     "ocr.rec": 50.742,
+     "postprocess": 0.034,
+     "preprocess": 2.674,
+     "total": 7141.155
+    }
+   },
+   {
+    "id": "ariaui_456_9e1a4e7d",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 131,
+    "ms": {
+     "caption": 2387.087,
+     "caption.crop": 1.788,
+     "caption.generate": 2376.747,
+     "caption.preprocess": 8.397,
+     "detector": 310.617,
+     "detector.inference": 292.415,
+     "detector.postprocess": 1.637,
+     "detector.preprocess": 3.913,
+     "merge": 21.066,
+     "ocr": 5168.255,
+     "ocr.det": 5057.621,
+     "ocr.rec": 113.601,
+     "postprocess": 0.065,
+     "preprocess": 2.755,
+     "total": 7865.378
+    }
+   },
+   {
+    "id": "ariaui_505_63f1c6ac",
+    "app": "LibreOffice",
+    "complexity": "busy",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 190,
+    "ms": {
+     "caption": 3751.789,
+     "caption.crop": 3.13,
+     "caption.generate": 3735.03,
+     "caption.preprocess": 14.187,
+     "detector": 299.63,
+     "detector.inference": 280.517,
+     "detector.postprocess": 1.868,
+     "detector.preprocess": 3.983,
+     "merge": 53.515,
+     "ocr": 4885.039,
+     "ocr.det": 4730.178,
+     "ocr.rec": 151.61,
+     "postprocess": 0.083,
+     "preprocess": 2.605,
+     "total": 9259.524
+    }
+   },
+   {
+    "id": "ariaui_513_cd4bb223",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 125,
+    "ms": {
+     "caption": 3363.72,
+     "caption.crop": 2.564,
+     "caption.generate": 3349.99,
+     "caption.preprocess": 11.855,
+     "detector": 311.472,
+     "detector.inference": 286.421,
+     "detector.postprocess": 1.802,
+     "detector.preprocess": 5.791,
+     "merge": 21.417,
+     "ocr": 5327.129,
+     "ocr.det": 5240.263,
+     "ocr.rec": 84.636,
+     "postprocess": 0.065,
+     "preprocess": 3.035,
+     "total": 9077.769
+    }
+   },
+   {
+    "id": "ariaui_552_c4ee309e",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 95,
+    "ms": {
+     "caption": 2605.218,
+     "caption.crop": 1.733,
+     "caption.generate": 2594.917,
+     "caption.preprocess": 8.282,
+     "detector": 337.779,
+     "detector.inference": 313.82,
+     "detector.postprocess": 1.413,
+     "detector.preprocess": 5.409,
+     "merge": 10.719,
+     "ocr": 6287.481,
+     "ocr.det": 6196.581,
+     "ocr.rec": 90.794,
+     "postprocess": 0.048,
+     "preprocess": 3.114,
+     "total": 9244.748
+    }
+   },
+   {
+    "id": "ariaui_600_f43e7ace",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 148,
+    "ms": {
+     "caption": 3292.064,
+     "caption.crop": 2.678,
+     "caption.generate": 3276.509,
+     "caption.preprocess": 13.5,
+     "detector": 395.425,
+     "detector.inference": 371.391,
+     "detector.postprocess": 2.573,
+     "detector.preprocess": 7.966,
+     "merge": 28.062,
+     "ocr": 7116.175,
+     "ocr.det": 6998.309,
+     "ocr.rec": 122.533,
+     "postprocess": 0.065,
+     "preprocess": 3.125,
+     "total": 11084.258
+    }
+   },
+   {
+    "id": "ariaui_712_3f5f6191",
+    "app": "LibreOffice",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 146,
+    "ms": {
+     "caption": 3438.685,
+     "caption.crop": 2.465,
+     "caption.generate": 3424.67,
+     "caption.preprocess": 11.531,
+     "detector": 387.12,
+     "detector.inference": 365.189,
+     "detector.postprocess": 1.426,
+     "detector.preprocess": 4.504,
+     "merge": 25.394,
+     "ocr": 6495.509,
+     "ocr.det": 6385.696,
+     "ocr.rec": 109.749,
+     "postprocess": 0.068,
+     "preprocess": 3.055,
+     "total": 10472.847
+    }
+   },
+   {
+    "id": "ariaui_266_c0876355",
+    "app": "Ubuntu desktop",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 23,
+    "ms": {
+     "caption": 1217.351,
+     "caption.crop": 0.777,
+     "caption.generate": 1212.514,
+     "caption.preprocess": 3.421,
+     "detector": 348.349,
+     "detector.inference": 316.687,
+     "detector.postprocess": 1.168,
+     "detector.preprocess": 4.359,
+     "merge": 0.649,
+     "ocr": 6406.417,
+     "ocr.det": 6392.095,
+     "ocr.rec": 14.909,
+     "postprocess": 0.032,
+     "preprocess": 4.172,
+     "total": 7989.304
+    }
+   },
+   {
+    "id": "web_hugging_face_01",
+    "app": "Hugging Face",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 134,
+    "ms": {
+     "caption": 1210.166,
+     "caption.crop": 0.698,
+     "caption.generate": 1206.274,
+     "caption.preprocess": 3.202,
+     "detector": 442.014,
+     "detector.inference": 376.225,
+     "detector.postprocess": 1.539,
+     "detector.preprocess": 5.28,
+     "merge": 17.609,
+     "ocr": 14280.135,
+     "ocr.det": 14116.383,
+     "ocr.rec": 166.217,
+     "postprocess": 0.062,
+     "preprocess": 5.791,
+     "total": 16008.161
+    }
+   },
+   {
+    "id": "web_hugging_face_02",
+    "app": "Hugging Face",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 99,
+    "ms": {
+     "caption": 1289.359,
+     "caption.crop": 0.888,
+     "caption.generate": 1284.613,
+     "caption.preprocess": 3.839,
+     "detector": 441.607,
+     "detector.inference": 393.227,
+     "detector.postprocess": 1.457,
+     "detector.preprocess": 5.117,
+     "merge": 11.928,
+     "ocr": 13680.426,
+     "ocr.det": 13473.261,
+     "ocr.rec": 209.93,
+     "postprocess": 0.049,
+     "preprocess": 6.556,
+     "total": 15438.505
+    }
+   },
+   {
+    "id": "web_youtube_01",
+    "app": "YouTube",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 34,
+    "ms": {
+     "caption": 1875.301,
+     "caption.crop": 0.216,
+     "caption.generate": 1873.448,
+     "caption.preprocess": 1.623,
+     "detector": 451.819,
+     "detector.inference": 401.665,
+     "detector.postprocess": 1.361,
+     "detector.preprocess": 5.523,
+     "merge": 1.527,
+     "ocr": 12409.469,
+     "ocr.det": 12350.068,
+     "ocr.rec": 59.325,
+     "postprocess": 0.04,
+     "preprocess": 6.909,
+     "total": 14662.383
+    }
+   },
+   {
+    "id": "web_youtube_02",
+    "app": "YouTube",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 78,
+    "ms": {
+     "caption": 1222.394,
+     "caption.crop": 0.713,
+     "caption.generate": 1218.804,
+     "caption.preprocess": 3.181,
+     "detector": 371.477,
+     "detector.inference": 327.998,
+     "detector.postprocess": 1.3,
+     "detector.preprocess": 5.347,
+     "merge": 6.706,
+     "ocr": 14711.368,
+     "ocr.det": 14581.192,
+     "ocr.rec": 146.385,
+     "postprocess": 0.049,
+     "preprocess": 6.986,
+     "total": 16318.849
+    }
+   },
+   {
+    "id": "web_apple_02",
+    "app": "Apple",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 39,
+    "ms": {
+     "caption": 2131.218,
+     "caption.crop": 0.296,
+     "caption.generate": 2125.907,
+     "caption.preprocess": 2.405,
+     "detector": 496.963,
+     "detector.inference": 451.0,
+     "detector.postprocess": 1.327,
+     "detector.preprocess": 5.46,
+     "merge": 1.657,
+     "ocr": 13614.398,
+     "ocr.det": 13535.88,
+     "ocr.rec": 76.484,
+     "postprocess": 0.031,
+     "preprocess": 7.625,
+     "total": 16531.675
+    }
+   },
+   {
+    "id": "web_docker_hub_01",
+    "app": "Docker Hub",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 70,
+    "ms": {
+     "caption": 2057.527,
+     "caption.crop": 0.63,
+     "caption.generate": 2049.014,
+     "caption.preprocess": 3.189,
+     "detector": 490.22,
+     "detector.inference": 430.54,
+     "detector.postprocess": 1.286,
+     "detector.preprocess": 8.434,
+     "merge": 6.617,
+     "ocr": 15093.764,
+     "ocr.det": 14948.239,
+     "ocr.rec": 178.228,
+     "postprocess": 0.042,
+     "preprocess": 6.679,
+     "total": 17525.601
+    }
+   },
+   {
+    "id": "web_kaggle_02",
+    "app": "Kaggle",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 54,
+    "ms": {
+     "caption": 2240.87,
+     "caption.crop": 0.587,
+     "caption.generate": 2230.808,
+     "caption.preprocess": 3.081,
+     "detector": 490.707,
+     "detector.inference": 447.033,
+     "detector.postprocess": 1.389,
+     "detector.preprocess": 5.543,
+     "merge": 3.531,
+     "ocr": 15473.697,
+     "ocr.det": 15344.129,
+     "ocr.rec": 123.974,
+     "postprocess": 0.037,
+     "preprocess": 7.335,
+     "total": 18198.777
+    }
+   },
+   {
+    "id": "web_arxiv_01",
+    "app": "arXiv",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 60,
+    "ms": {
+     "caption": 1344.307,
+     "caption.crop": 0.086,
+     "caption.generate": 1342.784,
+     "caption.preprocess": 4.938,
+     "detector": 437.383,
+     "detector.inference": 354.5,
+     "detector.postprocess": 6.935,
+     "detector.preprocess": 5.498,
+     "merge": 11.103,
+     "ocr": 16757.539,
+     "ocr.det": 16496.88,
+     "ocr.rec": 253.737,
+     "postprocess": 0.045,
+     "preprocess": 7.774,
+     "total": 18332.711
+    }
+   },
+   {
+    "id": "web_arxiv_02",
+    "app": "arXiv",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 81,
+    "ms": {
+     "caption": 2234.554,
+     "caption.crop": 0.357,
+     "caption.generate": 2232.112,
+     "caption.preprocess": 2.146,
+     "detector": 358.102,
+     "detector.inference": 318.364,
+     "detector.postprocess": 1.161,
+     "detector.preprocess": 5.29,
+     "merge": 6.682,
+     "ocr": 15721.555,
+     "ocr.det": 15417.627,
+     "ocr.rec": 303.852,
+     "postprocess": 0.043,
+     "preprocess": 6.664,
+     "total": 18347.716
+    }
+   },
+   {
+    "id": "web_adminlte_01",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 91,
+    "ms": {
+     "caption": 1578.148,
+     "caption.crop": 1.016,
+     "caption.generate": 1572.891,
+     "caption.preprocess": 4.406,
+     "detector": 388.047,
+     "detector.inference": 348.578,
+     "detector.postprocess": 1.347,
+     "detector.preprocess": 5.606,
+     "merge": 9.223,
+     "ocr": 15546.732,
+     "ocr.det": 15451.346,
+     "ocr.rec": 123.432,
+     "postprocess": 0.045,
+     "preprocess": 6.219,
+     "total": 17344.576
+    }
+   },
+   {
+    "id": "web_adminlte_02",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 114,
+    "ms": {
+     "caption": 1684.184,
+     "caption.crop": 0.998,
+     "caption.generate": 1677.109,
+     "caption.preprocess": 6.072,
+     "detector": 406.329,
+     "detector.inference": 360.441,
+     "detector.postprocess": 8.882,
+     "detector.preprocess": 5.346,
+     "merge": 12.174,
+     "ocr": 14016.773,
+     "ocr.det": 13835.278,
+     "ocr.rec": 128.281,
+     "postprocess": 0.043,
+     "preprocess": 6.121,
+     "total": 16175.453
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_02",
+    "app": "Bootstrap Examples",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 38,
+    "ms": {
+     "caption": 2400.179,
+     "caption.crop": 0.221,
+     "caption.generate": 2394.229,
+     "caption.preprocess": 1.632,
+     "detector": 422.801,
+     "detector.inference": 373.139,
+     "detector.postprocess": 1.459,
+     "detector.preprocess": 7.797,
+     "merge": 0.922,
+     "ocr": 11806.096,
+     "ocr.det": 11731.269,
+     "ocr.rec": 91.925,
+     "postprocess": 0.034,
+     "preprocess": 5.623,
+     "total": 14071.633
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_03",
+    "app": "Bootstrap Examples",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 44,
+    "ms": {
+     "caption": 2508.561,
+     "caption.crop": 0.347,
+     "caption.generate": 2506.167,
+     "caption.preprocess": 2.038,
+     "detector": 450.164,
+     "detector.inference": 397.041,
+     "detector.postprocess": 1.124,
+     "detector.preprocess": 4.375,
+     "merge": 4.459,
+     "ocr": 12531.267,
+     "ocr.det": 12390.912,
+     "ocr.rec": 140.293,
+     "postprocess": 0.023,
+     "preprocess": 5.625,
+     "total": 15532.46
+    }
+   },
+   {
+    "id": "web_photopea_01",
+    "app": "Photopea",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 26,
+    "ms": {
+     "caption": 1364.034,
+     "caption.crop": 0.085,
+     "caption.generate": 1362.627,
+     "caption.preprocess": 1.314,
+     "detector": 399.774,
+     "detector.inference": 355.889,
+     "detector.postprocess": 1.245,
+     "detector.preprocess": 4.893,
+     "merge": 0.381,
+     "ocr": 11296.337,
+     "ocr.det": 11201.123,
+     "ocr.rec": 95.145,
+     "postprocess": 0.024,
+     "preprocess": 7.229,
+     "total": 13012.551
+    }
+   },
+   {
+    "id": "web_desmos_01",
+    "app": "Desmos",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 26,
+    "ms": {
+     "caption": 2148.68,
+     "caption.crop": 0.563,
+     "caption.generate": 2145.44,
+     "caption.preprocess": 2.668,
+     "detector": 338.232,
+     "detector.inference": 295.56,
+     "detector.postprocess": 1.058,
+     "detector.preprocess": 8.201,
+     "merge": 0.781,
+     "ocr": 10280.169,
+     "ocr.det": 10252.412,
+     "ocr.rec": 30.663,
+     "postprocess": 0.017,
+     "preprocess": 10.394,
+     "total": 12776.701
+    }
+   },
+   {
+    "id": "web_desmos_02",
+    "app": "Desmos",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 57,
+    "ms": {
+     "caption": 1406.268,
+     "caption.crop": 1.216,
+     "caption.generate": 1396.722,
+     "caption.preprocess": 5.778,
+     "detector": 361.4,
+     "detector.inference": 328.635,
+     "detector.postprocess": 1.341,
+     "detector.preprocess": 6.62,
+     "merge": 4.144,
+     "ocr": 9540.24,
+     "ocr.det": 9512.326,
+     "ocr.rec": 28.021,
+     "postprocess": 0.032,
+     "preprocess": 5.152,
+     "total": 11352.233
+    }
+   },
+   {
+    "id": "web_cloudflare_01",
+    "app": "Cloudflare",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 72,
+    "ms": {
+     "caption": 2112.762,
+     "caption.crop": 0.261,
+     "caption.generate": 2110.532,
+     "caption.preprocess": 1.945,
+     "detector": 401.611,
+     "detector.inference": 350.029,
+     "detector.postprocess": 1.341,
+     "detector.preprocess": 10.3,
+     "merge": 8.756,
+     "ocr": 11971.788,
+     "ocr.det": 11775.739,
+     "ocr.rec": 182.851,
+     "postprocess": 0.033,
+     "preprocess": 5.91,
+     "total": 14869.928
+    }
+   },
+   {
+    "id": "web_stripe_docs_01",
+    "app": "Stripe Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 80,
+    "ms": {
+     "caption": 3436.672,
+     "caption.crop": 0.433,
+     "caption.generate": 3433.939,
+     "caption.preprocess": 2.29,
+     "detector": 554.609,
+     "detector.inference": 495.15,
+     "detector.postprocess": 1.351,
+     "detector.preprocess": 8.749,
+     "merge": 7.301,
+     "ocr": 12917.084,
+     "ocr.det": 12757.735,
+     "ocr.rec": 159.303,
+     "postprocess": 0.037,
+     "preprocess": 6.334,
+     "total": 16099.8
+    }
+   },
+   {
+    "id": "web_stripe_docs_02",
+    "app": "Stripe Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 106,
+    "ms": {
+     "caption": 3597.955,
+     "caption.crop": 0.342,
+     "caption.generate": 3588.883,
+     "caption.preprocess": 8.726,
+     "detector": 483.846,
+     "detector.inference": 420.845,
+     "detector.postprocess": 9.483,
+     "detector.preprocess": 8.803,
+     "merge": 11.195,
+     "ocr": 14181.781,
+     "ocr.det": 13887.27,
+     "ocr.rec": 335.09,
+     "postprocess": 0.047,
+     "preprocess": 10.044,
+     "total": 18595.217
+    }
+   },
+   {
+    "id": "web_amazon_01",
+    "app": "Amazon",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 107,
+    "ms": {
+     "caption": 2035.305,
+     "caption.crop": 0.367,
+     "caption.generate": 2033.001,
+     "caption.preprocess": 1.928,
+     "detector": 460.541,
+     "detector.inference": 416.223,
+     "detector.postprocess": 1.445,
+     "detector.preprocess": 5.216,
+     "merge": 10.923,
+     "ocr": 15674.277,
+     "ocr.det": 15489.791,
+     "ocr.rec": 224.325,
+     "postprocess": 0.051,
+     "preprocess": 11.647,
+     "total": 18196.107
+    }
+   },
+   {
+    "id": "web_home_depot_01",
+    "app": "Home Depot",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 52,
+    "ms": {
+     "caption": 2488.423,
+     "caption.crop": 0.4,
+     "caption.generate": 2485.754,
+     "caption.preprocess": 7.98,
+     "detector": 506.388,
+     "detector.inference": 449.495,
+     "detector.postprocess": 1.491,
+     "detector.preprocess": 4.323,
+     "merge": 3.712,
+     "ocr": 14390.249,
+     "ocr.det": 14266.11,
+     "ocr.rec": 124.651,
+     "postprocess": 0.029,
+     "preprocess": 8.45,
+     "total": 17626.761
+    }
+   },
+   {
+    "id": "web_substack_01",
+    "app": "Substack",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 79,
+    "ms": {
+     "caption": 2356.022,
+     "caption.crop": 0.307,
+     "caption.generate": 2343.13,
+     "caption.preprocess": 9.241,
+     "detector": 456.254,
+     "detector.inference": 411.4,
+     "detector.postprocess": 7.256,
+     "detector.preprocess": 6.021,
+     "merge": 3.7,
+     "ocr": 17090.376,
+     "ocr.det": 16915.923,
+     "ocr.rec": 187.776,
+     "postprocess": 0.042,
+     "preprocess": 6.557,
+     "total": 19893.115
+    }
+   },
+   {
+    "id": "web_tumblr_01",
+    "app": "Tumblr",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 79,
+    "ms": {
+     "caption": 1273.568,
+     "caption.crop": 0.625,
+     "caption.generate": 1269.145,
+     "caption.preprocess": 6.37,
+     "detector": 530.49,
+     "detector.inference": 476.419,
+     "detector.postprocess": 1.548,
+     "detector.preprocess": 8.801,
+     "merge": 7.499,
+     "ocr": 14152.308,
+     "ocr.det": 14015.742,
+     "ocr.rec": 138.863,
+     "postprocess": 0.038,
+     "preprocess": 6.794,
+     "total": 15615.897
+    }
+   },
+   {
+    "id": "web_pinterest_01",
+    "app": "Pinterest",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 32,
+    "ms": {
+     "caption": 1933.725,
+     "caption.crop": 0.201,
+     "caption.generate": 1932.17,
+     "caption.preprocess": 1.344,
+     "detector": 489.632,
+     "detector.inference": 423.914,
+     "detector.postprocess": 1.713,
+     "detector.preprocess": 4.301,
+     "merge": 1.098,
+     "ocr": 16296.986,
+     "ocr.det": 16175.629,
+     "ocr.rec": 121.265,
+     "postprocess": 0.03,
+     "preprocess": 6.878,
+     "total": 18610.039
+    }
+   },
+   {
+    "id": "web_dribbble_01",
+    "app": "Dribbble",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 103,
+    "ms": {
+     "caption": 2034.58,
+     "caption.crop": 0.374,
+     "caption.generate": 2032.387,
+     "caption.preprocess": 1.885,
+     "detector": 476.012,
+     "detector.inference": 420.124,
+     "detector.postprocess": 1.278,
+     "detector.preprocess": 10.723,
+     "merge": 6.339,
+     "ocr": 15769.055,
+     "ocr.det": 15425.612,
+     "ocr.rec": 343.408,
+     "postprocess": 0.041,
+     "preprocess": 6.094,
+     "total": 18291.762
+    }
+   },
+   {
+    "id": "web_observable_01",
+    "app": "Observable",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 46,
+    "ms": {
+     "caption": 2098.674,
+     "caption.crop": 0.338,
+     "caption.generate": 2096.772,
+     "caption.preprocess": 1.78,
+     "detector": 482.717,
+     "detector.inference": 406.55,
+     "detector.postprocess": 1.12,
+     "detector.preprocess": 4.758,
+     "merge": 3.133,
+     "ocr": 14857.485,
+     "ocr.det": 14695.799,
+     "ocr.rec": 161.63,
+     "postprocess": 0.024,
+     "preprocess": 6.337,
+     "total": 17449.754
+    }
+   },
+   {
+    "id": "web_rust_docs_01",
+    "app": "Rust Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 85,
+    "ms": {
+     "caption": 2109.041,
+     "caption.crop": 0.173,
+     "caption.generate": 2107.572,
+     "caption.preprocess": 1.569,
+     "detector": 503.469,
+     "detector.inference": 434.752,
+     "detector.postprocess": 1.22,
+     "detector.preprocess": 4.525,
+     "merge": 4.52,
+     "ocr": 13832.901,
+     "ocr.det": 13722.601,
+     "ocr.rec": 110.234,
+     "postprocess": 0.04,
+     "preprocess": 6.539,
+     "total": 15944.085
+    }
+   },
+   {
+    "id": "web_rust_docs_02",
+    "app": "Rust Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 66,
+    "ms": {
+     "caption": 2147.114,
+     "caption.crop": 0.426,
+     "caption.generate": 2141.442,
+     "caption.preprocess": 2.275,
+     "detector": 482.247,
+     "detector.inference": 424.326,
+     "detector.postprocess": 2.728,
+     "detector.preprocess": 8.842,
+     "merge": 5.509,
+     "ocr": 15081.922,
+     "ocr.det": 14867.076,
+     "ocr.rec": 214.802,
+     "postprocess": 0.033,
+     "preprocess": 6.255,
+     "total": 17715.409
+    }
+   },
+   {
+    "id": "web_react_docs_01",
+    "app": "React Docs",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 42,
+    "ms": {
+     "caption": 1950.617,
+     "caption.crop": 0.368,
+     "caption.generate": 1946.4,
+     "caption.preprocess": 1.975,
+     "detector": 474.212,
+     "detector.inference": 427.242,
+     "detector.postprocess": 0.922,
+     "detector.preprocess": 4.81,
+     "merge": 2.134,
+     "ocr": 12894.989,
+     "ocr.det": 12775.814,
+     "ocr.rec": 126.549,
+     "postprocess": 0.029,
+     "preprocess": 12.505,
+     "total": 15411.865
+    }
+   },
+   {
+    "id": "web_react_docs_02",
+    "app": "React Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 60,
+    "ms": {
+     "caption": 1817.616,
+     "caption.crop": 0.267,
+     "caption.generate": 1815.825,
+     "caption.preprocess": 1.633,
+     "detector": 463.116,
+     "detector.inference": 412.576,
+     "detector.postprocess": 1.039,
+     "detector.preprocess": 5.007,
+     "merge": 3.435,
+     "ocr": 12917.825,
+     "ocr.det": 12735.911,
+     "ocr.rec": 131.519,
+     "postprocess": 0.029,
+     "preprocess": 10.111,
+     "total": 15198.929
+    }
+   },
+   {
+    "id": "web_vue_docs_01",
+    "app": "Vue Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 99,
+    "ms": {
+     "caption": 2389.852,
+     "caption.crop": 0.414,
+     "caption.generate": 2387.273,
+     "caption.preprocess": 2.16,
+     "detector": 458.644,
+     "detector.inference": 414.264,
+     "detector.postprocess": 1.424,
+     "detector.preprocess": 5.387,
+     "merge": 8.341,
+     "ocr": 15475.297,
+     "ocr.det": 15289.602,
+     "ocr.rec": 190.439,
+     "postprocess": 0.047,
+     "preprocess": 8.479,
+     "total": 21212.266
+    }
+   },
+   {
+    "id": "web_asana_01",
+    "app": "Asana",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 34,
+    "ms": {
+     "caption": 2530.807,
+     "caption.crop": 0.371,
+     "caption.generate": 2528.57,
+     "caption.preprocess": 1.873,
+     "detector": 539.88,
+     "detector.inference": 489.032,
+     "detector.postprocess": 2.632,
+     "detector.preprocess": 7.088,
+     "merge": 1.859,
+     "ocr": 14147.432,
+     "ocr.det": 14072.579,
+     "ocr.rec": 76.474,
+     "postprocess": 0.033,
+     "preprocess": 6.216,
+     "total": 17306.878
+    }
+   },
+   {
+    "id": "web_clickup_01",
+    "app": "ClickUp",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 73,
+    "ms": {
+     "caption": 1380.354,
+     "caption.crop": 1.253,
+     "caption.generate": 1373.025,
+     "caption.preprocess": 6.063,
+     "detector": 417.775,
+     "detector.inference": 370.58,
+     "detector.postprocess": 3.894,
+     "detector.preprocess": 4.494,
+     "merge": 5.194,
+     "ocr": 11841.741,
+     "ocr.det": 11744.35,
+     "ocr.rec": 97.334,
+     "postprocess": 0.039,
+     "preprocess": 14.652,
+     "total": 13861.522
+    }
+   },
+   {
+    "id": "web_mastodon_01",
+    "app": "Mastodon",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 38,
+    "ms": {
+     "caption": 8107.196,
+     "caption.crop": 1.445,
+     "caption.generate": 8088.372,
+     "caption.preprocess": 17.293,
+     "detector": 1225.859,
+     "detector.inference": 795.73,
+     "detector.postprocess": 10.967,
+     "detector.preprocess": 23.452,
+     "merge": 5.486,
+     "ocr": 27893.59,
+     "ocr.det": 27615.688,
+     "ocr.rec": 276.402,
+     "postprocess": 0.092,
+     "preprocess": 11.04,
+     "total": 37244.556
+    }
+   },
+   {
+    "id": "web_steam_store_02",
+    "app": "Steam Store",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 60,
+    "ms": {
+     "caption": 12066.144,
+     "caption.crop": 27.999,
+     "caption.generate": 11973.042,
+     "caption.preprocess": 82.835,
+     "detector": 4028.619,
+     "detector.inference": 3543.098,
+     "detector.postprocess": 72.607,
+     "detector.preprocess": 64.343,
+     "merge": 18.492,
+     "ocr": 62073.272,
+     "ocr.det": 59915.395,
+     "ocr.rec": 2033.274,
+     "postprocess": 0.185,
+     "preprocess": 181.635,
+     "total": 78366.018
+    }
+   },
+   {
+    "id": "web_can_i_use_01",
+    "app": "Can I Use",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 130,
+    "ms": {
+     "caption": 8860.219,
+     "caption.crop": 6.352,
+     "caption.generate": 8813.175,
+     "caption.preprocess": 39.219,
+     "detector": 2935.106,
+     "detector.inference": 2531.261,
+     "detector.postprocess": 27.56,
+     "detector.preprocess": 44.566,
+     "merge": 29.288,
+     "ocr": 50002.756,
+     "ocr.det": 48664.446,
+     "ocr.rec": 1050.259,
+     "postprocess": 0.407,
+     "preprocess": 83.347,
+     "total": 66909.719
+    }
+   },
+   {
+    "id": "web_shields_io_01",
+    "app": "Shields.io",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 34,
+    "ms": {
+     "caption": 11240.529,
+     "caption.crop": 0.997,
+     "caption.generate": 11201.374,
+     "caption.preprocess": 36.411,
+     "detector": 2002.047,
+     "detector.inference": 1817.448,
+     "detector.postprocess": 28.062,
+     "detector.preprocess": 28.862,
+     "merge": 3.116,
+     "ocr": 42823.112,
+     "ocr.det": 41859.367,
+     "ocr.rec": 963.655,
+     "postprocess": 1.306,
+     "preprocess": 43.401,
+     "total": 55520.667
+    }
+   },
+   {
+    "id": "web_penpot_01",
+    "app": "Penpot",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 40,
+    "ms": {
+     "caption": 10450.238,
+     "caption.crop": 6.613,
+     "caption.generate": 10402.103,
+     "caption.preprocess": 46.147,
+     "detector": 3292.146,
+     "detector.inference": 3120.909,
+     "detector.postprocess": 35.106,
+     "detector.preprocess": 25.775,
+     "merge": 4.206,
+     "ocr": 39577.989,
+     "ocr.det": 38981.166,
+     "ocr.rec": 596.004,
+     "postprocess": 0.245,
+     "preprocess": 103.032,
+     "total": 53824.474
+    }
+   },
+   {
+    "id": "web_ghost_01",
+    "app": "Ghost",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 34,
+    "ms": {
+     "caption": 13238.792,
+     "caption.crop": 0.561,
+     "caption.generate": 13222.399,
+     "caption.preprocess": 18.14,
+     "detector": 1982.229,
+     "detector.inference": 1772.456,
+     "detector.postprocess": 21.046,
+     "detector.preprocess": 27.331,
+     "merge": 1.503,
+     "ocr": 47597.849,
+     "ocr.det": 46970.665,
+     "ocr.rec": 613.787,
+     "postprocess": 0.254,
+     "preprocess": 116.933,
+     "total": 63278.76
+    }
+   },
+   {
+    "id": "web_yahoo_finance_01",
+    "app": "Yahoo Finance",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 116,
+    "ms": {
+     "caption": 13251.205,
+     "caption.crop": 28.554,
+     "caption.generate": 13130.708,
+     "caption.preprocess": 91.885,
+     "detector": 1980.954,
+     "detector.inference": 1817.102,
+     "detector.postprocess": 34.074,
+     "detector.preprocess": 21.172,
+     "merge": 17.812,
+     "ocr": 46036.038,
+     "ocr.det": 42091.449,
+     "ocr.rec": 1151.993,
+     "postprocess": 2.363,
+     "preprocess": 69.634,
+     "total": 64992.763
+    }
+   },
+   {
+    "id": "web_engadget_01",
+    "app": "Engadget",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 49,
+    "ms": {
+     "caption": 12170.725,
+     "caption.crop": 0.673,
+     "caption.generate": 12151.02,
+     "caption.preprocess": 21.535,
+     "detector": 1212.064,
+     "detector.inference": 1125.003,
+     "detector.postprocess": 36.651,
+     "detector.preprocess": 15.867,
+     "merge": 2.931,
+     "ocr": 54705.121,
+     "ocr.det": 53771.549,
+     "ocr.rec": 2267.089,
+     "postprocess": 0.135,
+     "preprocess": 89.057,
+     "total": 70705.846
+    }
+   },
+   {
+    "id": "web_meetup_01",
+    "app": "Meetup",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 73,
+    "ms": {
+     "caption": 10299.017,
+     "caption.crop": 1.59,
+     "caption.generate": 10263.11,
+     "caption.preprocess": 34.146,
+     "detector": 1304.967,
+     "detector.inference": 1192.041,
+     "detector.postprocess": 32.663,
+     "detector.preprocess": 18.453,
+     "merge": 11.146,
+     "ocr": 43851.036,
+     "ocr.det": 41453.868,
+     "ocr.rec": 1938.928,
+     "postprocess": 0.79,
+     "preprocess": 85.611,
+     "total": 57943.831
+    }
+   },
+   {
+    "id": "web_adminlte_04",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 71,
+    "ms": {
+     "caption": 6995.845,
+     "caption.crop": 4.121,
+     "caption.generate": 6935.55,
+     "caption.preprocess": 56.142,
+     "detector": 1839.469,
+     "detector.inference": 1562.901,
+     "detector.postprocess": 35.614,
+     "detector.preprocess": 27.502,
+     "merge": 10.579,
+     "ocr": 43445.002,
+     "ocr.det": 42946.418,
+     "ocr.rec": 502.49,
+     "postprocess": 0.414,
+     "preprocess": 44.082,
+     "total": 51105.835
+    }
+   },
+   {
+    "id": "web_adminlte_05",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 107,
+    "ms": {
+     "caption": 3084.537,
+     "caption.crop": 0.416,
+     "caption.generate": 3077.683,
+     "caption.preprocess": 12.294,
+     "detector": 597.845,
+     "detector.inference": 551.974,
+     "detector.postprocess": 9.138,
+     "detector.preprocess": 7.42,
+     "merge": 6.529,
+     "ocr": 18565.429,
+     "ocr.det": 18418.995,
+     "ocr.rec": 149.715,
+     "postprocess": 0.074,
+     "preprocess": 27.072,
+     "total": 22054.77
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_04",
+    "app": "Bootstrap Examples",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 30,
+    "ms": {
+     "caption": 2479.11,
+     "caption.crop": 0.192,
+     "caption.generate": 2477.57,
+     "caption.preprocess": 1.395,
+     "detector": 556.753,
+     "detector.inference": 502.932,
+     "detector.postprocess": 1.249,
+     "detector.preprocess": 10.028,
+     "merge": 0.714,
+     "ocr": 13803.603,
+     "ocr.det": 13683.27,
+     "ocr.rec": 111.074,
+     "postprocess": 0.021,
+     "preprocess": 6.32,
+     "total": 16794.292
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_05",
+    "app": "Bootstrap Examples",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 29,
+    "ms": {
+     "caption": 2769.808,
+     "caption.crop": 0.135,
+     "caption.generate": 2762.182,
+     "caption.preprocess": 1.911,
+     "detector": 524.093,
+     "detector.inference": 461.452,
+     "detector.postprocess": 1.256,
+     "detector.preprocess": 5.911,
+     "merge": 0.8,
+     "ocr": 12739.69,
+     "ocr.det": 12637.46,
+     "ocr.rec": 102.159,
+     "postprocess": 0.023,
+     "preprocess": 6.095,
+     "total": 16105.887
+    }
+   },
+   {
+    "id": "web_docker_hub_03",
+    "app": "Docker Hub",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 73,
+    "ms": {
+     "caption": 1566.443,
+     "caption.crop": 0.884,
+     "caption.generate": 1560.978,
+     "caption.preprocess": 3.578,
+     "detector": 490.095,
+     "detector.inference": 442.495,
+     "detector.postprocess": 1.304,
+     "detector.preprocess": 9.619,
+     "merge": 5.322,
+     "ocr": 12550.373,
+     "ocr.det": 12387.205,
+     "ocr.rec": 120.23,
+     "postprocess": 0.033,
+     "preprocess": 9.962,
+     "total": 14659.923
+    }
+   },
+   {
+    "id": "web_kaggle_03",
+    "app": "Kaggle",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 63,
+    "ms": {
+     "caption": 2328.565,
+     "caption.crop": 0.344,
+     "caption.generate": 2326.33,
+     "caption.preprocess": 1.7,
+     "detector": 426.031,
+     "detector.inference": 381.515,
+     "detector.postprocess": 1.055,
+     "detector.preprocess": 4.452,
+     "merge": 3.945,
+     "ocr": 13889.112,
+     "ocr.det": 13760.758,
+     "ocr.rec": 147.16,
+     "postprocess": 0.033,
+     "preprocess": 6.144,
+     "total": 16195.709
+    }
+   },
+   {
+    "id": "web_hugging_face_03",
+    "app": "Hugging Face",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 80,
+    "ms": {
+     "caption": 2568.652,
+     "caption.crop": 0.223,
+     "caption.generate": 2556.203,
+     "caption.preprocess": 1.572,
+     "detector": 469.611,
+     "detector.inference": 407.642,
+     "detector.postprocess": 1.376,
+     "detector.preprocess": 4.976,
+     "merge": 13.112,
+     "ocr": 13859.353,
+     "ocr.det": 13678.521,
+     "ocr.rec": 225.637,
+     "postprocess": 0.038,
+     "preprocess": 6.691,
+     "total": 16837.662
+    }
+   },
+   {
+    "id": "web_cloudflare_02",
+    "app": "Cloudflare",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 98,
+    "ms": {
+     "caption": 2787.246,
+     "caption.crop": 1.189,
+     "caption.generate": 2781.242,
+     "caption.preprocess": 4.889,
+     "detector": 596.124,
+     "detector.inference": 537.507,
+     "detector.postprocess": 1.84,
+     "detector.preprocess": 10.367,
+     "merge": 10.543,
+     "ocr": 14621.902,
+     "ocr.det": 14447.882,
+     "ocr.rec": 173.968,
+     "postprocess": 0.043,
+     "preprocess": 6.536,
+     "total": 17785.803
+    }
+   },
+   {
+    "id": "web_microsoft_02",
+    "app": "Microsoft",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 40,
+    "ms": {
+     "caption": 2391.006,
+     "caption.crop": 0.231,
+     "caption.generate": 2388.935,
+     "caption.preprocess": 1.923,
+     "detector": 381.063,
+     "detector.inference": 361.079,
+     "detector.postprocess": 2.284,
+     "detector.preprocess": 5.0,
+     "merge": 2.575,
+     "ocr": 5670.269,
+     "ocr.det": 5566.967,
+     "ocr.rec": 102.831,
+     "postprocess": 0.04,
+     "preprocess": 2.81,
+     "total": 8378.306
+    }
+   },
+   {
+    "id": "web_windy_01",
+    "app": "Windy",
+    "complexity": "busy",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 266,
+    "ms": {
+     "caption": 2540.509,
+     "caption.crop": 0.362,
+     "caption.generate": 2538.163,
+     "caption.preprocess": 2.486,
+     "detector": 412.622,
+     "detector.inference": 389.677,
+     "detector.postprocess": 1.249,
+     "detector.preprocess": 6.046,
+     "merge": 18.719,
+     "ocr": 7446.105,
+     "ocr.det": 7130.63,
+     "ocr.rec": 324.986,
+     "postprocess": 0.087,
+     "preprocess": 2.764,
+     "total": 10477.584
+    }
+   },
+   {
+    "id": "web_netlify_01",
+    "app": "Netlify",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 59,
+    "ms": {
+     "caption": 1918.343,
+     "caption.crop": 0.147,
+     "caption.generate": 1917.061,
+     "caption.preprocess": 1.275,
+     "detector": 409.332,
+     "detector.inference": 381.17,
+     "detector.postprocess": 1.046,
+     "detector.preprocess": 3.847,
+     "merge": 2.814,
+     "ocr": 5959.899,
+     "ocr.det": 5783.154,
+     "ocr.rec": 162.848,
+     "postprocess": 0.037,
+     "preprocess": 2.623,
+     "total": 8322.581
+    }
+   },
+   {
+    "id": "web_pandora_01",
+    "app": "Pandora",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 29,
+    "ms": {
+     "caption": 1921.552,
+     "caption.crop": 0.146,
+     "caption.generate": 1920.062,
+     "caption.preprocess": 1.335,
+     "detector": 358.237,
+     "detector.inference": 339.954,
+     "detector.postprocess": 0.976,
+     "detector.preprocess": 3.948,
+     "merge": 0.694,
+     "ocr": 5278.03,
+     "ocr.det": 5158.432,
+     "ocr.rec": 104.222,
+     "postprocess": 0.019,
+     "preprocess": 2.327,
+     "total": 7621.281
+    }
+   },
+   {
+    "id": "web_mailchimp_01",
+    "app": "Mailchimp",
+    "complexity": "medium",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 68,
+    "ms": {
+     "caption": 2451.813,
+     "caption.crop": 0.403,
+     "caption.generate": 2447.994,
+     "caption.preprocess": 2.968,
+     "detector": 306.22,
+     "detector.inference": 287.15,
+     "detector.postprocess": 1.298,
+     "detector.preprocess": 4.152,
+     "merge": 3.6,
+     "ocr": 6363.454,
+     "ocr.det": 6206.274,
+     "ocr.rec": 152.192,
+     "postprocess": 0.037,
+     "preprocess": 3.661,
+     "total": 8876.513
+    }
+   },
+   {
+    "id": "web_costco_01",
+    "app": "Costco",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 52,
+    "ms": {
+     "caption": 2174.4,
+     "caption.crop": 0.167,
+     "caption.generate": 2172.453,
+     "caption.preprocess": 1.771,
+     "detector": 306.92,
+     "detector.inference": 289.534,
+     "detector.postprocess": 1.206,
+     "detector.preprocess": 3.592,
+     "merge": 4.154,
+     "ocr": 5969.647,
+     "ocr.det": 5835.341,
+     "ocr.rec": 126.691,
+     "postprocess": 0.026,
+     "preprocess": 2.34,
+     "total": 9085.442
+    }
+   },
+   {
+    "id": "web_mui_dashboard_02",
+    "app": "MUI Dashboard",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 51,
+    "ms": {
+     "caption": 1944.389,
+     "caption.crop": 0.224,
+     "caption.generate": 1942.556,
+     "caption.preprocess": 1.648,
+     "detector": 266.21,
+     "detector.inference": 247.64,
+     "detector.postprocess": 1.088,
+     "detector.preprocess": 4.093,
+     "merge": 1.505,
+     "ocr": 5533.012,
+     "ocr.det": 5447.033,
+     "ocr.rec": 85.924,
+     "postprocess": 0.028,
+     "preprocess": 2.521,
+     "total": 7775.978
+    }
+   },
+   {
+    "id": "web_mui_dashboard_03",
+    "app": "MUI Dashboard",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 24,
+    "ms": {
+     "caption": 1886.783,
+     "caption.crop": 0.209,
+     "caption.generate": 1884.872,
+     "caption.preprocess": 1.677,
+     "detector": 301.052,
+     "detector.inference": 285.803,
+     "detector.postprocess": 1.13,
+     "detector.preprocess": 4.3,
+     "merge": 0.625,
+     "ocr": 5447.565,
+     "ocr.det": 5376.761,
+     "ocr.rec": 49.393,
+     "postprocess": 0.019,
+     "preprocess": 2.552,
+     "total": 7637.889
+    }
+   },
+   {
+    "id": "web_netlify_02",
+    "app": "Netlify",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_elements": 14,
+    "ms": {
+     "caption": 950.38,
+     "caption.crop": 0.099,
+     "caption.generate": 948.894,
+     "caption.preprocess": 1.296,
+     "detector": 334.56,
+     "detector.inference": 307.285,
+     "detector.postprocess": 1.255,
+     "detector.preprocess": 3.884,
+     "merge": 0.219,
+     "ocr": 5334.222,
+     "ocr.det": 5259.362,
+     "ocr.rec": 43.029,
+     "postprocess": 0.023,
+     "preprocess": 2.718,
+     "total": 6565.432
+    }
+   },
+   {
+    "id": "gui360_word_1_105",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 86,
+    "ms": {
+     "caption": 1673.495,
+     "caption.crop": 0.865,
+     "caption.generate": 1668.639,
+     "caption.preprocess": 4.434,
+     "detector": 318.695,
+     "detector.inference": 306.614,
+     "detector.postprocess": 1.353,
+     "detector.preprocess": 7.139,
+     "merge": 7.311,
+     "ocr": 1557.577,
+     "ocr.det": 1488.277,
+     "ocr.rec": 74.112,
+     "postprocess": 0.035,
+     "preprocess": 0.847,
+     "total": 3537.343
+    }
+   },
+   {
+    "id": "gui360_word_1_11",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 110,
+    "ms": {
+     "caption": 1576.448,
+     "caption.crop": 0.77,
+     "caption.generate": 1572.04,
+     "caption.preprocess": 3.63,
+     "detector": 321.649,
+     "detector.inference": 309.756,
+     "detector.postprocess": 0.981,
+     "detector.preprocess": 4.064,
+     "merge": 10.624,
+     "ocr": 1019.75,
+     "ocr.det": 750.844,
+     "ocr.rec": 174.486,
+     "postprocess": 0.04,
+     "preprocess": 0.783,
+     "total": 2946.836
+    }
+   },
+   {
+    "id": "gui360_word_1_161",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 90,
+    "ms": {
+     "caption": 1483.785,
+     "caption.crop": 0.74,
+     "caption.generate": 1479.467,
+     "caption.preprocess": 3.608,
+     "detector": 296.938,
+     "detector.inference": 284.342,
+     "detector.postprocess": 0.962,
+     "detector.preprocess": 3.63,
+     "merge": 7.151,
+     "ocr": 798.957,
+     "ocr.det": 733.755,
+     "ocr.rec": 64.493,
+     "postprocess": 0.034,
+     "preprocess": 0.672,
+     "total": 2656.958
+    }
+   },
+   {
+    "id": "gui360_word_1_175",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 105,
+    "ms": {
+     "caption": 1542.785,
+     "caption.crop": 0.69,
+     "caption.generate": 1539.459,
+     "caption.preprocess": 3.473,
+     "detector": 298.204,
+     "detector.inference": 285.619,
+     "detector.postprocess": 1.212,
+     "detector.preprocess": 5.536,
+     "merge": 8.273,
+     "ocr": 1506.33,
+     "ocr.det": 1206.224,
+     "ocr.rec": 204.224,
+     "postprocess": 0.039,
+     "preprocess": 0.876,
+     "total": 3361.944
+    }
+   },
+   {
+    "id": "gui360_word_1_1",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 102,
+    "ms": {
+     "caption": 1563.926,
+     "caption.crop": 0.75,
+     "caption.generate": 1559.405,
+     "caption.preprocess": 3.581,
+     "detector": 263.118,
+     "detector.inference": 255.033,
+     "detector.postprocess": 0.867,
+     "detector.preprocess": 3.612,
+     "merge": 8.372,
+     "ocr": 837.683,
+     "ocr.det": 736.865,
+     "ocr.rec": 98.583,
+     "postprocess": 0.036,
+     "preprocess": 0.621,
+     "total": 2698.176
+    }
+   },
+   {
+    "id": "gui360_word_1_219",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 103,
+    "ms": {
+     "caption": 1192.177,
+     "caption.crop": 0.534,
+     "caption.generate": 1188.986,
+     "caption.preprocess": 2.495,
+     "detector": 325.424,
+     "detector.inference": 317.797,
+     "detector.postprocess": 0.915,
+     "detector.preprocess": 3.62,
+     "merge": 7.013,
+     "ocr": 1081.572,
+     "ocr.det": 940.956,
+     "ocr.rec": 142.869,
+     "postprocess": 0.036,
+     "preprocess": 0.39,
+     "total": 2550.994
+    }
+   },
+   {
+    "id": "gui360_word_1_22",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 104,
+    "ms": {
+     "caption": 1663.148,
+     "caption.crop": 0.761,
+     "caption.generate": 1658.398,
+     "caption.preprocess": 3.266,
+     "detector": 268.942,
+     "detector.inference": 261.498,
+     "detector.postprocess": 1.031,
+     "detector.preprocess": 3.412,
+     "merge": 8.964,
+     "ocr": 819.215,
+     "ocr.det": 737.023,
+     "ocr.rec": 83.476,
+     "postprocess": 0.043,
+     "preprocess": 0.765,
+     "total": 2865.677
+    }
+   },
+   {
+    "id": "gui360_word_1_65",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 134,
+    "ms": {
+     "caption": 1673.531,
+     "caption.crop": 0.83,
+     "caption.generate": 1668.87,
+     "caption.preprocess": 3.875,
+     "detector": 319.139,
+     "detector.inference": 310.503,
+     "detector.postprocess": 1.035,
+     "detector.preprocess": 4.017,
+     "merge": 13.282,
+     "ocr": 1265.929,
+     "ocr.det": 1104.359,
+     "ocr.rec": 136.924,
+     "postprocess": 0.05,
+     "preprocess": 0.379,
+     "total": 3297.264
+    }
+   },
+   {
+    "id": "gui360_word_1_95",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 113,
+    "ms": {
+     "caption": 1875.297,
+     "caption.crop": 0.77,
+     "caption.generate": 1871.081,
+     "caption.preprocess": 3.445,
+     "detector": 312.927,
+     "detector.inference": 303.119,
+     "detector.postprocess": 1.02,
+     "detector.preprocess": 4.136,
+     "merge": 11.022,
+     "ocr": 1171.726,
+     "ocr.det": 989.354,
+     "ocr.rec": 194.856,
+     "postprocess": 0.044,
+     "preprocess": 0.686,
+     "total": 3372.013
+    }
+   },
+   {
+    "id": "gui360_word_2_118",
+    "app": "Word",
+    "complexity": "busy",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 188,
+    "ms": {
+     "caption": 3883.215,
+     "caption.crop": 2.187,
+     "caption.generate": 3869.24,
+     "caption.preprocess": 11.78,
+     "detector": 324.704,
+     "detector.inference": 313.334,
+     "detector.postprocess": 1.114,
+     "detector.preprocess": 3.447,
+     "merge": 33.685,
+     "ocr": 1062.971,
+     "ocr.det": 864.551,
+     "ocr.rec": 143.124,
+     "postprocess": 0.072,
+     "preprocess": 0.538,
+     "total": 5330.611
+    }
+   },
+   {
+    "id": "gui360_word_2_147",
+    "app": "Word",
+    "complexity": "busy",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 183,
+    "ms": {
+     "caption": 3621.97,
+     "caption.crop": 2.104,
+     "caption.generate": 3608.775,
+     "caption.preprocess": 11.219,
+     "detector": 265.022,
+     "detector.inference": 256.325,
+     "detector.postprocess": 1.188,
+     "detector.preprocess": 3.463,
+     "merge": 31.704,
+     "ocr": 1230.145,
+     "ocr.det": 1084.863,
+     "ocr.rec": 135.945,
+     "postprocess": 0.062,
+     "preprocess": 0.61,
+     "total": 5179.537
+    }
+   },
+   {
+    "id": "gui360_word_2_161",
+    "app": "Word",
+    "complexity": "busy",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 165,
+    "ms": {
+     "caption": 3617.291,
+     "caption.crop": 2.026,
+     "caption.generate": 3604.478,
+     "caption.preprocess": 11.313,
+     "detector": 258.827,
+     "detector.inference": 249.925,
+     "detector.postprocess": 1.22,
+     "detector.preprocess": 3.339,
+     "merge": 27.618,
+     "ocr": 997.319,
+     "ocr.det": 929.86,
+     "ocr.rec": 70.548,
+     "postprocess": 0.056,
+     "preprocess": 0.349,
+     "total": 4901.403
+    }
+   },
+   {
+    "id": "gui360_word_2_2",
+    "app": "Word",
+    "complexity": "busy",
+    "size": [
+     1040,
+     736
+    ],
+    "n_elements": 193,
+    "ms": {
+     "caption": 3581.161,
+     "caption.crop": 2.063,
+     "caption.generate": 3568.945,
+     "caption.preprocess": 11.91,
+     "detector": 341.86,
+     "detector.inference": 332.424,
+     "detector.postprocess": 1.47,
+     "detector.preprocess": 3.625,
+     "merge": 33.789,
+     "ocr": 1169.375,
+     "ocr.det": 1057.027,
+     "ocr.rec": 114.337,
+     "postprocess": 0.074,
+     "preprocess": 0.36,
+     "total": 5081.282
+    }
+   },
+   {
+    "id": "web_adminlte_06",
+    "app": "AdminLTE",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 67,
+    "ms": {
+     "caption": 2326.992,
+     "caption.crop": 0.36,
+     "caption.generate": 2324.388,
+     "caption.preprocess": 2.155,
+     "detector": 478.183,
+     "detector.inference": 430.471,
+     "detector.postprocess": 1.433,
+     "detector.preprocess": 6.41,
+     "merge": 7.417,
+     "ocr": 13486.926,
+     "ocr.det": 13361.175,
+     "ocr.rec": 125.695,
+     "postprocess": 0.031,
+     "preprocess": 5.44,
+     "total": 16289.442
+    }
+   },
+   {
+    "id": "web_bootstrap_examples_06",
+    "app": "Bootstrap Examples",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 20,
+    "ms": {
+     "caption": 2422.605,
+     "caption.crop": 0.135,
+     "caption.generate": 2421.038,
+     "caption.preprocess": 1.419,
+     "detector": 442.397,
+     "detector.inference": 393.955,
+     "detector.postprocess": 2.926,
+     "detector.preprocess": 5.694,
+     "merge": 0.708,
+     "ocr": 14709.374,
+     "ocr.det": 14625.947,
+     "ocr.rec": 48.224,
+     "postprocess": 0.028,
+     "preprocess": 7.457,
+     "total": 19745.322
+    }
+   },
+   {
+    "id": "web_docker_hub_04",
+    "app": "Docker Hub",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 73,
+    "ms": {
+     "caption": 2547.404,
+     "caption.crop": 0.513,
+     "caption.generate": 2532.06,
+     "caption.preprocess": 3.992,
+     "detector": 522.946,
+     "detector.inference": 476.051,
+     "detector.postprocess": 3.438,
+     "detector.preprocess": 6.064,
+     "merge": 6.919,
+     "ocr": 14163.675,
+     "ocr.det": 13993.819,
+     "ocr.rec": 169.825,
+     "postprocess": 0.038,
+     "preprocess": 6.607,
+     "total": 16674.873
+    }
+   },
+   {
+    "id": "web_python_docs_03",
+    "app": "Python Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 108,
+    "ms": {
+     "caption": 2097.341,
+     "caption.crop": 0.095,
+     "caption.generate": 2093.807,
+     "caption.preprocess": 3.437,
+     "detector": 449.433,
+     "detector.inference": 404.621,
+     "detector.postprocess": 3.455,
+     "detector.preprocess": 6.678,
+     "merge": 15.66,
+     "ocr": 15087.268,
+     "ocr.det": 14924.421,
+     "ocr.rec": 176.926,
+     "postprocess": 0.066,
+     "preprocess": 9.999,
+     "total": 18843.255
+    }
+   },
+   {
+    "id": "web_stripe_docs_03",
+    "app": "Stripe Docs",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 71,
+    "ms": {
+     "caption": 2572.856,
+     "caption.crop": 0.481,
+     "caption.generate": 2569.028,
+     "caption.preprocess": 3.23,
+     "detector": 435.346,
+     "detector.inference": 395.148,
+     "detector.postprocess": 1.256,
+     "detector.preprocess": 9.892,
+     "merge": 6.168,
+     "ocr": 12364.551,
+     "ocr.det": 12107.197,
+     "ocr.rec": 222.785,
+     "postprocess": 0.041,
+     "preprocess": 5.864,
+     "total": 15385.785
+    }
+   },
+   {
+    "id": "web_hugging_face_04",
+    "app": "Hugging Face",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_elements": 124,
+    "ms": {
+     "caption": 3696.0,
+     "caption.crop": 0.431,
+     "caption.generate": 3671.936,
+     "caption.preprocess": 15.084,
+     "detector": 609.23,
+     "detector.inference": 533.823,
+     "detector.postprocess": 13.847,
+     "detector.preprocess": 9.194,
+     "merge": 11.5,
+     "ocr": 14787.049,
+     "ocr.det": 14502.752,
+     "ocr.rec": 257.089,
+     "postprocess": 0.081,
+     "preprocess": 31.385,
+     "total": 18949.847
+    }
+   }
+  ]
+ },
+ "detector": {
+  "images": 150,
+  "gt_boxes": 8447,
+  "gt_small": 1845,
+  "recall@0.5": 0.6547886823724399,
+  "precision@0.5": 0.5575604838709678,
+  "recall_small@0.5": 0.4775067750677507,
+  "recall_contained": 0.7433408310642832,
+  "precision_contained": 0.6329637096774193,
+  "recall_small_contained": 0.7344173441734417,
+  "recall_click": 0.7857227418018231,
+  "precision_click": 0.6690524193548387,
+  "recall_small_click": 0.7111111111111111,
+  "mAP@0.5:0.95": 0.27313164485382796,
+  "mAP@0.5": 0.5233651557667642,
+  "AP_small": 0.15747483320506406,
+  "AR_small@1000": 0.293029215786776
+ },
+ "ocr": {
+  "text_elements": 9161,
+  "chars": 121291,
+  "CER": 0.21817777081564171,
+  "CER_case_insensitive": 0.2169493202298604,
+  "text_recall": 0.689990175745006,
+  "CER_contained": 0.06689696679885565,
+  "text_recall_contained": 0.8416111778190154,
+  "pred_chars": 107807,
+  "pred_chars_unused": 2796
+ },
+ "icons": {
+  "labeled_icons": 6631,
+  "matched": 0.3663097572010255,
+  "label_accuracy": 0.05052028351681496
+ }
+}
