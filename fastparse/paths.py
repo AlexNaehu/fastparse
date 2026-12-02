@@ -17,4 +17,4 @@ FLORENCE_CODE_REV = "f6c1a25888ffc1d945ee8a1a77ac833c7303d46e"  # microsoft/Flor
 # one folder per model. Fill in the repo id once it exists, and bump the revision to the
 # commit you want everyone to evaluate (huggingface-cli upload prints it).
 TEAM_WEIGHTS_REPO = "fastparse-tinyml/fastparse-weights"  # e.g. "<hf-user>/fastparse-weights"
-TEAM_WEIGHTS_REV = "30f1694777289e2e74f80a9c01361f59d7bfd8e0"  # distill/yolo11s_1280_kd_v1; also has yolo_prune/final/, data/screens/
+TEAM_WEIGHTS_REV = "deb3ab04cb8e2f0e77fa40fb665311b5b7e37a25"  # craft_prune/final/; also distill/, yolo_prune/final/, ocr/reader/, data/screens/

@@ -358,5 +358,5 @@ the 50% model.
 the pre-committed finalist (50%): the pre-committed rule measured agreement with CRAFT, which the gold run showed
 overstates the loss ~5×; on gold the 75% model costs 1.1 points of text recall and +0.004 CER for a 7.4× faster finder
 (5.2× OCR stage). The gold numbers for it are therefore not an untouched estimate of a pre-selected model; the 50%
-model's are (0.838 / 0.079). Still to do: HF upload under `craft_prune/final/` + bump `TEAM_WEIGHTS_REV`; official M2
+model's are (0.838 / 0.079). Weights on the team HF repo at `craft_prune/final/` (revision deb3ab04, pinned in `paths.py`). Still to do: official M2
 timing (Ayman); full-pipeline `fastparse-eval` with `--finder craft_prune`.
