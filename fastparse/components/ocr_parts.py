@@ -236,6 +236,139 @@ class EasyOCRReader:
         return [_easyocr_dir() / "english_g2.pth"]
 
 
+@register_reader("easyocr_fast")
+class EasyOCRFastReader(EasyOCRReader):
+    """The baseline reader's weights and preprocessing, with lines read in batches.
+
+    On CPU, EasyOCR's ``recognize`` reads one line at a time (``batch_size`` is ignored) with a new
+    DataLoader per line, and the BiLSTM is ~60% of the reader's time at batch 1
+    (``experiments/ocr/profile_reader.py``). Each line is padded to a multiple of 64 px of its own width, so
+    lines with the same padded width get exactly the tensor they would get alone: grouping by that width
+    and batching keeps the input of every line unchanged. The contrast second pass (lines with confidence
+    under ``contrast_ths``) is kept, batched the same way; ``second_pass=False`` skips it.
+
+    ``batch_size``: lines per forward pass. ``threads``: torch CPU threads (None keeps the default).
+    """
+
+    name = "easyocr_fast"
+
+    def __init__(self, device: str = "cpu", quantize: bool = False, qnnpack: bool = False, min_score: float = 0.0,
+                 batch_size: int = 8, second_pass: bool = True, contrast_ths: float = 0.1,
+                 adjust_contrast: float = 0.5, threads: int | None = None):
+        super().__init__(device, quantize=quantize, qnnpack=qnnpack, min_score=min_score)
+        import torch
+        import easyocr.easyocr as eo
+
+        if threads:
+            torch.set_num_threads(int(threads))
+        r = self.reader
+        self.imgH = eo.imgH
+        self.batch_size, self.second_pass = int(batch_size), bool(second_pass)
+        self.contrast_ths, self.adjust_contrast = contrast_ths, adjust_contrast
+        ignore_char = "".join(set(r.character) - set(r.lang_char))  # as Reader.recognize, no allowlist
+        self.ignore_idx = [r.character.index(c) + 1 for c in ignore_char]
+        self.name = "easyocr_fast"
+
+    def _predict(self, crops: list[np.ndarray], width: int, contrast: float) -> list[tuple[str, float]]:
+        from PIL import Image
+        from easyocr.recognition import AlignCollate, recognizer_predict
+
+        collate = AlignCollate(imgH=self.imgH, imgW=width, keep_ratio_with_pad=True, adjust_contrast=contrast)
+        batches = (collate([Image.fromarray(c, "L") for c in crops[i:i + self.batch_size]])
+                   for i in range(0, len(crops), self.batch_size))
+        return [(t, float(s)) for t, s in recognizer_predict(
+            self._model(), self.reader.converter, batches, int(width / 10), self.ignore_idx, {},
+            "greedy", 5, device=self.reader.device)]
+
+    def _model(self):
+        """What recognizer_predict calls as model(image, text); subclasses swap in another runtime."""
+        return self.reader.recognizer
+
+    def read(self, image: np.ndarray, quads: list[Quad]) -> list[TextItem]:
+        from collections import defaultdict
+        from easyocr.utils import get_image_list, reformat_input
+
+        if not quads:
+            return []
+        h, w = image.shape[:2]
+        _, grey = reformat_input(image)
+        horizontal = [[int(q[0][0]), int(q[1][0]), int(q[0][1]), int(q[2][1])] for q in quads if is_axis_aligned(q)]
+        free = [q for q in quads if not is_axis_aligned(q)]
+        lines = []  # (box, crop, padded width), in EasyOCR's order: horizontal boxes, then free ones
+        for hl, fl in [([b], []) for b in horizontal] + [([], [q]) for q in free]:
+            crops, width = get_image_list(hl, fl, grey, model_height=self.imgH)  # exactly as recognize does
+            lines += [(box, crop, int(width)) for box, crop in crops]
+        groups = defaultdict(list)
+        for i, (_, _, width) in enumerate(lines):
+            groups[width].append(i)
+        out: list[tuple[str, float] | None] = [None] * len(lines)
+        for width, idx in groups.items():
+            for i, r in zip(idx, self._predict([lines[i][1] for i in idx], width, 0.0)):
+                out[i] = r
+        if self.second_pass:
+            low = defaultdict(list)
+            for i, r in enumerate(out):
+                if r[1] < self.contrast_ths:
+                    low[lines[i][2]].append(i)
+            for width, idx in low.items():
+                for i, r in zip(idx, self._predict([lines[i][1] for i in idx], width, self.adjust_contrast)):
+                    if r[1] >= out[i][1]:  # get_text keeps the first reading only if strictly better
+                        out[i] = r
+        scale = np.array([w, h, w, h], dtype=np.float32)
+        return [TextItem(bbox=(np.asarray(_quad_to_xyxy(box), dtype=np.float32) / scale).tolist(), text=t, score=s)
+                for (box, _, _), (t, s) in zip(lines, out) if s >= self.min_score]
+
+
+@register_reader("easyocr_onnx")
+class EasyOCRONNXReader(EasyOCRFastReader):
+    """``easyocr_fast`` with the recognizer run by ONNX Runtime (CPU): same crops, batching, second pass and
+    greedy decoding, only the network differs.
+
+    ``model``: which export in weights/ocr/ to load, ``english_g2_<model>.onnx``. Make them with
+    ``experiments/ocr/export_reader_onnx.py`` (``fp32``) and ``experiments/ocr/quantize_reader_onnx.py``
+    (``dyn_int8``: LSTM/MatMul dynamic INT8; ``conv_int8``: Conv static INT8; ``both_int8``: both).
+    ``threads``: ONNX Runtime intra-op threads (None: ORT's default).
+    """
+
+    name = "easyocr_onnx"
+
+    def __init__(self, device: str = "cpu", model: str = "both_int8", batch_size: int = 8,
+                 second_pass: bool = True, threads: int | None = None, min_score: float = 0.0, **kw):
+        super().__init__(device, quantize=False, min_score=min_score, batch_size=batch_size,
+                         second_pass=second_pass, **kw)
+        import onnxruntime as ort
+        import torch
+
+        from fastparse import paths
+
+        self.onnx_path = paths.WEIGHTS / "ocr" / f"english_g2_{model}.onnx"
+        if not self.onnx_path.exists():
+            raise FileNotFoundError(f"{self.onnx_path}: run experiments/ocr/export_reader_onnx.py "
+                                    "and quantize_reader_onnx.py first")
+        so = ort.SessionOptions()
+        so.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
+        if threads:
+            so.intra_op_num_threads = int(threads)
+        sess = ort.InferenceSession(str(self.onnx_path), so, providers=["CPUExecutionProvider"])
+
+        class _Runner:  # recognizer_predict calls model.eval() and model(image, text)
+            def eval(self):
+                return self
+
+            def __call__(self, image, _text):
+                return torch.from_numpy(sess.run(None, {"image": image.numpy()})[0])
+
+        self._runner = _Runner()
+        self.quantized = "int8" in model
+        self.name = f"easyocr_onnx_{model}"
+
+    def _model(self):
+        return self._runner
+
+    def model_files(self) -> list[Path]:
+        return [self.onnx_path]
+
+
 @register_finder("paddle_db")
 class PaddleDBFinder:
     """PaddleOCR's DB text finder alone (PP-OCR det). Phase 1: ~0.2 s vs CRAFT's 4-13 s on CPU.

@@ -176,3 +176,60 @@ def test_bench_against_baseline_on_unlabeled_split(tiny_split, monkeypatch):
     monkeypatch.setitem(ocr_parts.FINDERS, "far", lambda device="cpu": FakeFinder(boxes=((120, 60, 190, 90),)))
     other = _bench(tmp_path, manifest, "--split", "dev", "--labels", "baseline", "--finder", "far")
     assert other["finder_metrics"]["text_recall"] == 0.0 and other["reader_metrics"]["CER"] == 1.0
+
+
+# --------------------------------------------------------------------------- real reader weights (skipped without them)
+
+def _text_screen():
+    """A synthetic screen with lines of several widths (so several padded-width groups) and their quads."""
+    from PIL import ImageDraw, ImageFont
+
+    img = Image.new("RGB", (900, 400), "white")
+    d = ImageDraw.Draw(img)
+    font = ImageFont.load_default(size=22)
+    words = ["File", "Edit view", "Send message", "Settings and privacy", "The quick brown fox jumps over",
+             "Q4 revenue 1,234.56", "OK", "Search the documentation for answers"]
+    quads = []
+    for i, w in enumerate(words):
+        x, y = 20 + (i % 2) * 430, 15 + (i // 2) * 90
+        x0, y0, x1, y1 = d.textbbox((x, y), w, font=font)
+        d.text((x, y), w, fill="black", font=font)
+        quads.append(ocr_parts.xyxy_to_quad(x0 - 4, y0 - 4, x1 + 4, y1 + 4))
+    quads.append([[600, 330], [800, 340], [798, 380], [598, 370]])  # a tilted (free) box, read last
+    d.text((605, 340), "tilted", fill="black", font=font)
+    return np.asarray(img), quads
+
+
+def _needs_easyocr():
+    pytest.importorskip("easyocr")
+    if not (ocr_parts._easyocr_dir() / "english_g2.pth").exists():
+        pytest.skip("EasyOCR english_g2 weights not downloaded")
+
+
+def test_fast_reader_matches_baseline_reader():
+    """Batching lines by padded width must not change any line's text, score or box."""
+    _needs_easyocr()
+    img, quads = _text_screen()
+    base = ocr_parts.build_reader("easyocr").read(img, quads)
+    for spec in ("easyocr_fast", "easyocr_fast:batch_size=3", "easyocr_fast:batch_size=1"):
+        fast = ocr_parts.build_reader(spec).read(img, quads)
+        assert [t.text for t in fast] == [t.text for t in base], spec
+        assert [t.bbox for t in fast] == [t.bbox for t in base], spec
+        np.testing.assert_allclose([t.score for t in fast], [t.score for t in base], atol=1e-4)
+    assert any(t.text for t in base)
+
+
+def test_onnx_fp32_reader_matches_fast_reader():
+    _needs_easyocr()
+    pytest.importorskip("onnxruntime")
+    from fastparse import paths
+
+    if not (paths.WEIGHTS / "ocr" / "english_g2_fp32.onnx").exists():
+        pytest.skip("run experiments/ocr/export_reader_onnx.py first")
+    img, quads = _text_screen()
+    fast = ocr_parts.build_reader("easyocr_fast").read(img, quads)
+    onnx = ocr_parts.build_reader("easyocr_onnx:model=fp32").read(img, quads)
+    assert [t.text for t in onnx] == [t.text for t in fast]
+    np.testing.assert_allclose([t.score for t in onnx], [t.score for t in fast], atol=1e-3)
+    with pytest.raises(FileNotFoundError):
+        ocr_parts.build_reader("easyocr_onnx:model=no_such_export")

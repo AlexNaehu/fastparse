@@ -335,7 +335,9 @@ def render(data: dict) -> str:
 
 
 _FINDERS = {"craft": "CRAFT", "paddle_db": "PaddleOCR-DB", "yolo": "YOLO", "gt": "labeled boxes"}
-_OPTS = {"canvas_size": "{} px", "qnnpack": "int8 (qnnpack)", "batch_size": "batch {}", "min_score": "min conf {}"}
+_OPTS = {"canvas_size": "{} px", "qnnpack": "int8 (qnnpack)", "batch_size": "batch {}", "min_score": "min conf {}",
+         "model": "{}", "second_pass": "2nd pass {}", "threads": "{} threads"}
+_READERS = {"easyocr": "EasyOCR", "easyocr_fast": "EasyOCR batched", "easyocr_onnx": "EasyOCR ONNX"}
 
 
 def _spec(spec: str | None, names: dict) -> tuple[str, list[str]]:
@@ -356,13 +358,17 @@ def nice_name(info: dict) -> str:
         return "OmniParser v2 full pipeline" if info.get("pipeline") == "omniparser_v2" else (info.get("pipeline") or info["name"])
     fspec, rspec = info.get("finder_spec"), info.get("reader_spec")
     f, fo = _spec(fspec, _FINDERS)
-    r, ro = _spec(rspec, {"easyocr": "EasyOCR"})
+    r, ro = _spec(rspec, _READERS)
+    if rspec and rspec.startswith("easyocr_onnx") and not any("int8" in o or o == "fp32" for o in ro):
+        ro = ["both_int8"] + ro  # the reader's default model
     side = lambda n, o: n + (" " + ", ".join(o) if o else "")
     name = f"{side(f, fo)} → {side(r, ro)}"
     if info.get("kind") == "speed":
         return "Speed · " + name + ("  · reader only (cached boxes)" if info.get("boxes") == "cache" else "")
     if fspec == "craft" and rspec == "easyocr" and info.get("boxes") == "run":
         name = "Baseline: " + name
+    elif info.get("boxes") == "cache":
+        name += "  · reader only (cached boxes)"
     return name
 
 

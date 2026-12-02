@@ -171,6 +171,31 @@ CRAFT reference boxes once (~10 s per screenshot). The cache is keyed by spec st
 Final numbers still come from the full pipeline: `fastparse-eval --pipeline omniparser_v2 --finder X --reader Y`.
 `SplitOCR(craft, easyocr)` gives output identical to the baseline (`experiments/ocr/check_split_equivalence.py`).
 
+### Faster text readers
+
+`experiments/ocr/profile_reader.py` shows where the baseline reader's time goes. On the test split, the
+BiLSTM is 60% and the CNN 34%. EasyOCR also reads **one line at a time on CPU**: its `batch_size` is
+ignored, and each line gets its own DataLoader.
+
+| Reader spec | What it is |
+|---|---|
+| `easyocr` | the baseline reader |
+| `easyocr_fast` | same weights and preprocessing; lines grouped by padded width and read in batches (`batch_size=8`). Identical text to `easyocr` |
+| `easyocr_onnx:model=fp32` | `easyocr_fast`'s loop with the network in ONNX Runtime |
+| `easyocr_onnx:model=dyn_int8` | ONNX, dynamic INT8 on the LSTM/MatMul layers |
+| `easyocr_onnx:model=both_int8` (default) | ONNX, static INT8 convs (per-channel, calibrated on dev lines) + dynamic INT8 LSTM. 3.9 MB vs 15 MB |
+
+Make the ONNX models (in `weights/ocr/`, git-ignored) with:
+
+```bash
+python experiments/ocr/export_reader_onnx.py      # FP32 export; checks it against PyTorch
+python experiments/ocr/quantize_reader_onnx.py --method percentile   # INT8 variants; calibrated on dev, never test
+python experiments/ocr/quantize_reader_onnx.py --method percentile --sensitivity   # per-conv sensitivity
+```
+
+Compare readers on cached CRAFT boxes against the baseline's output:
+`fastparse-ocr-bench --split test --labels baseline --boxes cache --reader easyocr_onnx`.
+
 ## Sharing weights (Hugging Face)
 
 Team checkpoints live in one private Hugging Face model repo, one folder per model (e.g.
