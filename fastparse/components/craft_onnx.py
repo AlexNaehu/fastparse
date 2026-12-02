@@ -20,7 +20,7 @@ import numpy as np
 import torch.nn as nn
 
 from fastparse import paths
-from fastparse.components.ocr_parts import Quad, register_finder, xyxy_to_quad
+from fastparse.components.ocr.base import Quad, register_finder, xyxy_to_quad
 
 
 class CraftMap(nn.Module):

@@ -101,7 +101,7 @@ def main(argv: list[str] | None = None) -> None:
     ap.add_argument("--out", type=Path, default=paths.RESULTS)
     ap.add_argument("--save-parses", action="store_true", help="write every parse to <run>/parses/")
     ap.add_argument("--finder", default=None, help="swap the pipeline's OCR for SplitOCR with this text finder "
-                    "(fastparse/components/ocr_parts.py), e.g. craft:canvas_size=1280")
+                    "(fastparse/components/ocr/), e.g. craft:canvas_size=1280")
     ap.add_argument("--reader", default=None, help="text reader for SplitOCR, e.g. easyocr:qnnpack=True")
     args = ap.parse_args(argv)
 
@@ -121,7 +121,7 @@ def main(argv: list[str] | None = None) -> None:
     print(f"[eval] {args.pipeline} on {args.device}: {len(samples)} screenshots ({args.split}), tasks={sorted(tasks)}")
     pipe = build_pipeline(args.pipeline, device=args.device, annotate=args.annotate)
     if args.finder or args.reader:  # unset half defaults to the baseline's
-        from fastparse.components.ocr_parts import SplitOCR, build_finder, build_reader
+        from fastparse.components.ocr import SplitOCR, build_finder, build_reader
 
         pipe.ocr = SplitOCR(build_finder(args.finder or "craft", args.device),
                             build_reader(args.reader or "easyocr", args.device))

@@ -1,0 +1,126 @@
+# Reader training pages (experiments/ocr/build_real_lines.py). App names hash to "train" (tools/capture.split_for);
+# no domain here appears in the test split. Each page is captured at 1440x900@2x and 1920x1080@1x.
+Weather.gov	https://forecast.weather.gov/MapClick.php?lat=42.3601&lon=-71.0589
+Weather.gov	https://www.weather.gov/
+Time and Date	https://www.timeanddate.com/weather/usa/boston/ext
+Time and Date	https://www.timeanddate.com/worldclock/
+Ventusky	https://www.ventusky.com/
+Wikipedia	https://en.wikipedia.org/wiki/Optical_character_recognition
+Wikipedia	https://en.wikipedia.org/wiki/Main_Page
+Wikipedia	https://en.wikipedia.org/wiki/List_of_largest_cities
+Wikimedia Commons	https://commons.wikimedia.org/wiki/Main_Page
+Stack Overflow	https://stackoverflow.com/questions
+Stack Overflow	https://stackoverflow.com/questions/tagged/python
+GitHub	https://github.com/pytorch/pytorch
+GitHub	https://github.com/explore
+GitHub	https://github.com/JaidedAI/EasyOCR/issues
+GitLab	https://gitlab.com/gitlab-org/gitlab
+GitLab	https://about.gitlab.com/pricing/
+Hacker News	https://news.ycombinator.com/
+Hacker News	https://news.ycombinator.com/newest
+The Verge	https://www.theverge.com/
+BBC News	https://www.bbc.com/news
+NPR	https://www.npr.org/
+AP News	https://apnews.com/
+The Guardian	https://www.theguardian.com/international
+Craigslist	https://boston.craigslist.org/
+Craigslist	https://boston.craigslist.org/search/sss
+eBay	https://www.ebay.com/
+IKEA	https://www.ikea.com/us/en/cat/desks-20649/
+Booking.com	https://www.booking.com/
+Expedia	https://www.expedia.com/
+Kayak	https://www.kayak.com/flights
+TripAdvisor	https://www.tripadvisor.com/
+IMDb	https://www.imdb.com/chart/top/
+Goodreads	https://www.goodreads.com/
+Letterboxd	https://letterboxd.com/films/popular/
+SoundCloud	https://soundcloud.com/discover
+Bandcamp	https://bandcamp.com/
+Twitch	https://www.twitch.tv/directory
+Vimeo	https://vimeo.com/watch
+Behance	https://www.behance.net/
+Unsplash	https://unsplash.com/
+Pexels	https://www.pexels.com/
+Linear	https://linear.app/
+Linear	https://linear.app/changelog
+Atlassian	https://www.atlassian.com/software/jira
+Slack Help	https://slack.com/help
+Discord Help	https://support.discord.com/hc/en-us
+Dropbox	https://www.dropbox.com/plans
+Google Fonts	https://fonts.google.com/
+MDN Web Docs	https://developer.mozilla.org/en-US/docs/Web/CSS/text-overflow
+MDN Web Docs	https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array
+W3Schools	https://www.w3schools.com/html/html_tables.asp
+DevDocs	https://devdocs.io/
+npm	https://www.npmjs.com/package/react
+PyPI	https://pypi.org/project/easyocr/
+PyPI	https://pypi.org/search/?q=ocr
+crates.io	https://crates.io/
+Go Docs	https://pkg.go.dev/net/http
+Kotlin Docs	https://kotlinlang.org/docs/home.html
+Svelte	https://svelte.dev/
+Angular	https://angular.dev/
+Tailwind CSS	https://tailwindcss.com/docs/installation
+Chakra UI	https://www.chakra-ui.com/
+Ant Design	https://ant.design/components/table
+Ant Design	https://ant.design/components/overview
+Material Design	https://m3.material.io/components
+Grafana	https://play.grafana.org/
+Grafana	https://grafana.com/grafana/dashboards/
+Kibana	https://www.elastic.co/kibana
+Datadog	https://www.datadoghq.com/
+Semantic Scholar	https://www.semanticscholar.org/
+ESPN	https://www.espn.com/
+ESPN	https://www.espn.com/nba/standings
+NBA	https://www.nba.com/stats
+Strava	https://www.strava.com/
+AllTrails	https://www.alltrails.com/us/massachusetts
+OpenStreetMap	https://www.openstreetmap.org/#map=13/42.3601/-71.0589
+USGS	https://earthquake.usgs.gov/earthquakes/map/
+NASA	https://www.nasa.gov/
+NOAA	https://www.noaa.gov/
+WHO	https://www.who.int/
+Khan Academy	https://www.khanacademy.org/
+Coursera	https://www.coursera.org/
+edX	https://www.edx.org/
+Duolingo	https://www.duolingo.com/
+Codecademy	https://www.codecademy.com/catalog
+LeetCode	https://leetcode.com/problemset/
+HackerRank	https://www.hackerrank.com/
+Codeforces	https://codeforces.com/problemset
+Indie Hackers	https://www.indiehackers.com/
+Medium	https://medium.com/
+Dev.to	https://dev.to/
+CNN	https://www.cnn.com/weather
+Flightradar24	https://www.flightradar24.com/
+FlightAware	https://www.flightaware.com/live/
+MarineTraffic	https://www.marinetraffic.com/
+Google Finance	https://www.google.com/finance/
+CoinMarketCap	https://coinmarketcap.com/
+TradingView	https://www.tradingview.com/markets/
+Investing.com	https://www.investing.com/
+MarketWatch	https://www.marketwatch.com/
+Etherscan	https://etherscan.io/
+itch.io	https://itch.io/games
+Epic Games	https://store.epicgames.com/en-US/
+Lichess	https://lichess.org/
+Archive.org	https://archive.org/
+Project Gutenberg	https://www.gutenberg.org/ebooks/search/?sort_order=downloads
+Bluesky	https://bsky.app/
+500px	https://500px.com/popular
+DeviantArt	https://www.deviantart.com/
+ArtStation	https://www.artstation.com/
+Wix	https://www.wix.com/
+WordPress	https://wordpress.org/plugins/
+Vercel	https://vercel.com/
+DigitalOcean	https://www.digitalocean.com/pricing
+Postman	https://www.postman.com/
+Swagger	https://petstore.swagger.io/
+Sentry	https://sentry.io/
+PagerDuty	https://www.pagerduty.com/
+Speedtest	https://www.speedtest.net/
+Regex101	https://regex101.com/
+JSFiddle	https://jsfiddle.net/
+CodePen	https://codepen.io/trending
+Overleaf	https://www.overleaf.com/
+Mendeley	https://www.mendeley.com/

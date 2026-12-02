@@ -2,6 +2,7 @@
 
     python scripts/fetch_weights.py                 # every model folder in the repo
     python scripts/fetch_weights.py distill         # only weights/distill/
+    python scripts/fetch_weights.py ocr/reader      # only the OCR text readers (easyocr_onnx), weights/ocr/reader/
     python scripts/fetch_weights.py --screens       # the test screenshots, into data/screens/
 
 Screenshots of the test split are not in git (they are large, and live web pages change, so they
@@ -18,7 +19,7 @@ from fastparse import paths
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("folders", nargs="*", help="top-level folders to fetch (default: all)")
+    ap.add_argument("folders", nargs="*", help="folders to fetch, e.g. distill or ocr/reader (default: all)")
     ap.add_argument("--screens", action="store_true", help="fetch the test screenshots into data/screens/")
     args = ap.parse_args()
 

@@ -9,7 +9,7 @@ import json
 
 import numpy as np
 
-from fastparse.components.ocr_parts import SplitOCR, build_finder, build_reader
+from fastparse.components.ocr import SplitOCR, build_finder, build_reader
 from fastparse.components.omniparser_v2 import EasyOCRFullScreen
 from fastparse.eval.data import load_samples
 from fastparse.eval.ocr_bench import _jsonable
