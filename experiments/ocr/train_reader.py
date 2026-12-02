@@ -109,49 +109,34 @@ def load_records(min_conf: float) -> list[dict]:
     return [r for r in recs if r["text"] and (r["teacher_conf"] is None or r["teacher_conf"] >= min_conf)]
 
 
-def to_tensor(crop: np.ndarray, width: int) -> torch.Tensor:
-    """EasyOCR's NormalizePAD: [-1, 1], right-padded to `width` by repeating the last column."""
-    x = torch.from_numpy(crop.astype(np.float32) / 255.0).sub_(0.5).div_(0.5)[None]
-    if x.shape[-1] < width:
-        x = torch.cat([x, x[..., -1:].expand(1, x.shape[1], width - x.shape[-1])], dim=-1)
-    return x[..., :width]
-
-
 class Lines:
-    """Width-bucketed batches of (image tensor, target text)."""
+    """Width-bucketed batches of (input tensor, target text). Tensors come from the readers' own
+    preprocessing (easyocr_lines.batch_tensor = EasyOCR's AlignCollate), so training sees what inference sees."""
 
     def __init__(self, recs: list[dict], batch: int, max_width: int = 1024, seed: int = 0):
         from PIL import Image
 
-        self.items = []
+        self.items = []  # (grey crop, width once resized to 64 px high, text)
         for r in recs:
-            im = Image.open(DATA / r["path"])
-            if im.height != 64:  # narrow crops come out taller; AlignCollate resizes them to 64 high (bicubic)
-                im = im.resize((max(1, math.ceil(64 * im.width / im.height)), 64), Image.BICUBIC)
-            a = np.asarray(im)
-            if a.shape[1] > max_width:
-                continue
-            self.items.append((a, r["text"]))
+            a = np.asarray(Image.open(DATA / r["path"]))
+            w = math.ceil(64 * a.shape[1] / a.shape[0])  # narrow crops come out taller; AlignCollate resizes them
+            if w <= max_width:
+                self.items.append((a, w, r["text"]))
         self.batch, self.rng = batch, random.Random(seed)
 
     def __len__(self):
         return len(self.items)
 
     def batches(self, shuffle=True):
-        order = sorted(range(len(self.items)), key=lambda i: self.items[i][0].shape[1])
+        from fastparse.components.ocr.easyocr_lines import batch_tensor
+
+        order = sorted(range(len(self.items)), key=lambda i: self.items[i][1])
         chunks = [order[i:i + self.batch] for i in range(0, len(order), self.batch)]
         if shuffle:
             self.rng.shuffle(chunks)
         for ch in chunks:
-            w = max(64, math.ceil(max(self.items[i][0].shape[1] for i in ch) / 64) * 64)
-            yield torch.stack([to_tensor(self.items[i][0], w) for i in ch]), [self.items[i][1] for i in ch]
-
-
-def greedy_decode(logits: torch.Tensor, converter, ignore_idx) -> list[str]:
-    p = logits.softmax(-1).cpu().numpy()
-    p[:, :, ignore_idx] = 0
-    idx = p.argmax(-1)
-    return converter.decode_greedy(idx.reshape(-1), np.full(idx.shape[0], idx.shape[1]))
+            w = max(64, math.ceil(max(self.items[i][1] for i in ch) / 64) * 64)
+            yield batch_tensor([self.items[i][0] for i in ch], w), [self.items[i][2] for i in ch]
 
 
 # --------------------------------------------------------------------------- train
@@ -175,9 +160,10 @@ def main() -> None:
 
     import easyocr
 
+    from fastparse.components.ocr.easyocr_lines import converter, greedy_texts
+
     reader = easyocr.Reader(["en"], gpu=False, detector=False, quantize=False, verbose=False)
-    conv = reader.converter
-    ignore_idx = [reader.character.index(c) + 1 for c in set(reader.character) - set(reader.lang_char)]
+    conv = converter()
     teacher = reader.recognizer.eval()
     student = prune(teacher, args.width, args.width)
     dev = torch.device(args.device)
@@ -206,8 +192,8 @@ def main() -> None:
                 same = n = 0
                 for x, texts in data.batches(shuffle=False):
                     x = x.to(dev)
-                    pred = greedy_decode(model(x, None), conv, ignore_idx)
-                    ref = greedy_decode(teacher(x, None), conv, ignore_idx) if key == "dev_vs_teacher" else texts
+                    pred = greedy_texts(model(x, None).cpu())
+                    ref = greedy_texts(teacher(x, None).cpu()) if key == "dev_vs_teacher" else texts
                     same += sum(a == b for a, b in zip(pred, ref))
                     n += len(pred)
                 res[key] = same / max(1, n)

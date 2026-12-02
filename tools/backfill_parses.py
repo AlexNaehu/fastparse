@@ -69,7 +69,7 @@ def main() -> None:
     if args.dry_run:
         return
 
-    from fastparse.components.ocr_parts import build_reader
+    from fastparse.components.ocr import build_reader
 
     samples = {}
     readers: dict[str, object] = {}

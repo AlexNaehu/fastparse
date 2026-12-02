@@ -36,7 +36,8 @@ fastparse/                 the package; everything the eval runs lives here
   components/omniparser_v2.py   baseline components (YOLO11-m, EasyOCR, PaddleOCR, Florence-2)
   components/icon_classifier.py      icon captioner: batched INT8 label classifier (ONNX Runtime)
   components/florence2_compressed.py  icon captioner: pruned, quantized Florence-2
-  components/ocr_parts.py  OCR split into text finder + text reader (registries; SplitOCR plugs into a Pipeline)
+  components/ocr/          OCR split into text finder + text reader: base.py (interfaces, registry, SplitOCR),
+                           finders.py, readers.py, easyocr_lines.py (crops/tensors/decoding shared by readers)
   components/              new components go here, one file each
   icon_labels.py           fixed icon label list: clustering of Florence-2 captions
   eval/run.py              fastparse-eval CLI
@@ -148,7 +149,8 @@ or most text lost in merge. `--parses` can be repeated to combine runs.
 ## OCR work: text finder vs text reader
 
 OCR is two models: a **finder** (CRAFT, ~70% of CPU time) that locates text lines and a **reader** (EasyOCR's
-CRNN) that reads each line. `fastparse/components/ocr_parts.py` splits them so each can be swapped alone:
+CRNN) that reads each line. `fastparse/components/ocr/` splits them so each can be swapped alone
+(finders in `finders.py`, readers in `readers.py`; the old import name `ocr_parts` still works):
 add a class with `@register_finder("name")` (`find(image) -> pixel quads`) or `@register_reader("name")`
 (`read(image, quads) -> TextItems`). Constructor options go after a colon on the command line, e.g.
 `craft:canvas_size=1280` or `craft:weights=weights/craft/pruned50.pth`.
@@ -186,8 +188,17 @@ ignored, and each line gets its own DataLoader.
 | `easyocr` | the baseline reader |
 | `easyocr_fast` | same weights and preprocessing; lines grouped by padded width and read in batches (`batch_size=8`). Identical text to `easyocr` |
 | `easyocr_onnx:model=fp32` | `easyocr_fast`'s loop with the network in ONNX Runtime |
-| `easyocr_onnx:model=dyn_int8` | ONNX, dynamic INT8 on the LSTM/MatMul layers |
 | `easyocr_onnx:model=both_int8` (default) | ONNX, static INT8 convs (per-channel, calibrated on dev lines) + dynamic INT8 LSTM. 3.9 MB vs 15 MB |
+| `easyocr_onnx:model=p50_r5_both_int8` | 50% structured-pruned + distilled reader, same INT8. 1.0 MB |
+
+`easyocr_onnx` needs only its `.onnx` file (the character set and decoder come from EasyOCR's config, not
+its PyTorch weights). A reader that keeps EasyOCR's crops and decoding but swaps the network subclasses
+`BatchedEasyOCRReader` (`readers.py`) and returns the network from `_network()`.
+
+Registered pipelines with only the reader changed (detector, captioner, merge and CRAFT as `omniparser_v2`):
+`ocr_reader_fast`, `ocr_reader_int8`, `ocr_reader_p50_int8`, e.g.
+`fastparse-eval --pipeline ocr_reader_p50_int8 --split dev`. Any reader also works ad hoc with
+`fastparse-eval --pipeline omniparser_v2 --reader <spec>`.
 
 The team's readers (`both_int8`, `p50_r5_both_int8`, `p50_r5_fp32` and the `p50_r5` checkpoint) are on
 Hugging Face: `python scripts/fetch_weights.py ocr/reader` puts them in `weights/ocr/reader/` (git-ignored).
@@ -195,7 +206,7 @@ To make them yourself:
 
 ```bash
 python experiments/ocr/export_reader_onnx.py      # FP32 export; checks it against PyTorch
-python experiments/ocr/quantize_reader_onnx.py --method percentile   # INT8 variants; calibrated on dev, never test
+python experiments/ocr/quantize_reader_onnx.py --method percentile   # INT8 variants (dyn, conv, both); calibrated on dev
 python experiments/ocr/quantize_reader_onnx.py --method percentile --sensitivity   # per-conv sensitivity
 ```
 

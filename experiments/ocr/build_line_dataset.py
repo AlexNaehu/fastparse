@@ -73,9 +73,8 @@ def desktop_screens(index: list[dict]) -> dict[str, str]:
 def build_desktop(args) -> None:
     import urllib.request
 
-    from easyocr.utils import get_image_list, reformat_input
-
-    from fastparse.components.ocr_parts import EasyOCRReader, build_finder, is_axis_aligned
+    from fastparse.components.ocr import EasyOCRReader, build_finder
+    from fastparse.components.ocr.easyocr_lines import line_crops
     from fastparse.eval.data import load_samples
     from scripts.import_desktop_datasets import OSATLAS_ZIP, zip_members
 
@@ -107,12 +106,7 @@ def build_desktop(args) -> None:
             arr = np.asarray(img)
             quads = finder.find(arr)
             items = teacher.read(arr, quads)  # same order as the crops below (horizontal, then free)
-            _, grey = reformat_input(arr)
-            crops = []
-            for q in [q for q in quads if is_axis_aligned(q)] + [q for q in quads if not is_axis_aligned(q)]:
-                hl, fl = ([[int(q[0][0]), int(q[1][0]), int(q[0][1]), int(q[2][1])]], []) if is_axis_aligned(q) \
-                    else ([], [q])
-                crops += [c for _, c in get_image_list(hl, fl, grey, model_height=64)[0]]
+            crops = [c for _, c, _ in line_crops(arr, quads)]  # the reader's own crops, in its order
             if len(crops) != len(items):
                 print(f"  skip {sid}: {len(crops)} crops vs {len(items)} readings", flush=True)
                 continue

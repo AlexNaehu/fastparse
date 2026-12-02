@@ -5,7 +5,7 @@ import numpy as np
 import pytest
 from PIL import Image
 
-from fastparse.components import ocr_parts
+from fastparse.components import ocr as ocr_pkg
 from fastparse.components.base import TextItem
 from fastparse.eval import metrics, ocr_bench
 from fastparse.schema import Element, ParseResult
@@ -13,22 +13,22 @@ from fastparse.timing import StageTimer
 
 
 def test_parse_spec():
-    assert ocr_parts.parse_spec("craft") == ("craft", {})
-    assert ocr_parts.parse_spec("craft:canvas_size=1280, mag_ratio=0.5,quantize=False") == (
+    assert ocr_pkg.parse_spec("craft") == ("craft", {})
+    assert ocr_pkg.parse_spec("craft:canvas_size=1280, mag_ratio=0.5,quantize=False") == (
         "craft", {"canvas_size": 1280, "mag_ratio": 0.5, "quantize": False})
-    assert ocr_parts.parse_spec("craft:weights=weights/craft_p50.pth") == ("craft", {"weights": "weights/craft_p50.pth"})
+    assert ocr_pkg.parse_spec("craft:weights=weights/craft_p50.pth") == ("craft", {"weights": "weights/craft_p50.pth"})
     with pytest.raises(ValueError):
-        ocr_parts.parse_spec("craft:oops")
+        ocr_pkg.parse_spec("craft:oops")
     with pytest.raises(KeyError):
-        ocr_parts.build_finder("no_such_finder")
+        ocr_pkg.build_finder("no_such_finder")
 
 
 def test_quad_helpers():
-    q = ocr_parts.xyxy_to_quad(10, 20, 110, 40)
-    assert ocr_parts.is_axis_aligned(q)
-    assert not ocr_parts.is_axis_aligned([[10, 20], [110, 25], [110, 45], [10, 40]])
-    np.testing.assert_allclose(ocr_parts.quads_to_norm_xyxy([q], 200, 100), [[0.05, 0.2, 0.55, 0.4]])
-    assert ocr_parts.quads_to_norm_xyxy([], 200, 100).shape == (0, 4)
+    q = ocr_pkg.xyxy_to_quad(10, 20, 110, 40)
+    assert ocr_pkg.is_axis_aligned(q)
+    assert not ocr_pkg.is_axis_aligned([[10, 20], [110, 25], [110, 45], [10, 40]])
+    np.testing.assert_allclose(ocr_pkg.quads_to_norm_xyxy([q], 200, 100), [[0.05, 0.2, 0.55, 0.4]])
+    assert ocr_pkg.quads_to_norm_xyxy([], 200, 100).shape == (0, 4)
 
 
 class FakeFinder:
@@ -38,7 +38,7 @@ class FakeFinder:
         self.boxes = boxes
 
     def find(self, image):
-        return [ocr_parts.xyxy_to_quad(*b) for b in self.boxes]
+        return [ocr_pkg.xyxy_to_quad(*b) for b in self.boxes]
 
     def model_files(self):
         return []
@@ -60,7 +60,7 @@ class FakeReader:
 
 
 def test_split_ocr_times_both_halves():
-    ocr = ocr_parts.SplitOCR(FakeFinder(), FakeReader())
+    ocr = ocr_pkg.SplitOCR(FakeFinder(), FakeReader())
     timer = StageTimer()
     items = ocr.read(np.zeros((100, 200, 3), np.uint8), timer)
     assert [t.text for t in items] == ["Send"]
@@ -88,7 +88,7 @@ def test_finder_metrics():
 def test_gt_quads_round_outward():
     label = _label([Element(0, "text", [0.101, 0.101, 0.499, 0.499], False, text="hi"),
                     Element(1, "icon", [0, 0, 1, 1], True)])
-    assert ocr_bench.gt_quads(label) == [ocr_parts.xyxy_to_quad(20, 10, 100, 50)]
+    assert ocr_bench.gt_quads(label) == [ocr_pkg.xyxy_to_quad(20, 10, 100, 50)]
 
 
 @pytest.fixture
@@ -100,9 +100,9 @@ def tiny_split(tmp_path, monkeypatch):
     manifest = tmp_path / "manifest.json"
     manifest.write_text(json.dumps({"images": [{"id": "s1", "image": "screens/s1.png", "label": "s1.json",
                                                 "split": "test", "complexity": "simple"}], "sequences": []}))
-    monkeypatch.setitem(ocr_parts.FINDERS, "fake", FakeFinder)
-    monkeypatch.setitem(ocr_parts.FINDERS, "craft", FakeFinder)  # the default --reference
-    monkeypatch.setitem(ocr_parts.READERS, "fake", FakeReader)
+    monkeypatch.setitem(ocr_pkg.FINDERS, "fake", FakeFinder)
+    monkeypatch.setitem(ocr_pkg.FINDERS, "craft", FakeFinder)  # the default --reference
+    monkeypatch.setitem(ocr_pkg.READERS, "fake", FakeReader)
     monkeypatch.setattr(ocr_bench, "CACHE", tmp_path / "cache")
     return tmp_path, manifest
 
@@ -156,12 +156,12 @@ def test_detector_box_finder_converts_and_sorts():
         def model_files(self):
             return []
 
-    finder = object.__new__(ocr_parts.DetectorBoxFinder)
+    finder = object.__new__(ocr_pkg.DetectorBoxFinder)
     finder.detector = FakeDetector()
     quads = finder.find(np.zeros((100, 200, 3), np.uint8))
     # pixels, top-to-bottom; the zero-width box is dropped
     assert [q[0] + q[2] for q in quads] == [[20, 10, 80, 30], [100, 50, 180, 80]]
-    assert "yolo" in ocr_parts.FINDERS
+    assert "yolo" in ocr_pkg.FINDERS
 
 
 def test_bench_against_baseline_on_unlabeled_split(tiny_split, monkeypatch):
@@ -173,7 +173,7 @@ def test_bench_against_baseline_on_unlabeled_split(tiny_split, monkeypatch):
     base = _bench(tmp_path, manifest, "--split", "dev", "--labels", "baseline", "--finder", "craft")
     assert base["labels"] == "baseline" and base["run"].startswith("dev-vs-baseline__")
     assert base["reader_metrics"]["CER"] == 0 and base["finder_metrics"]["text_recall"] == 1.0
-    monkeypatch.setitem(ocr_parts.FINDERS, "far", lambda device="cpu": FakeFinder(boxes=((120, 60, 190, 90),)))
+    monkeypatch.setitem(ocr_pkg.FINDERS, "far", lambda device="cpu": FakeFinder(boxes=((120, 60, 190, 90),)))
     other = _bench(tmp_path, manifest, "--split", "dev", "--labels", "baseline", "--finder", "far")
     assert other["finder_metrics"]["text_recall"] == 0.0 and other["reader_metrics"]["CER"] == 1.0
 
@@ -194,7 +194,7 @@ def _text_screen():
         x, y = 20 + (i % 2) * 430, 15 + (i // 2) * 90
         x0, y0, x1, y1 = d.textbbox((x, y), w, font=font)
         d.text((x, y), w, fill="black", font=font)
-        quads.append(ocr_parts.xyxy_to_quad(x0 - 4, y0 - 4, x1 + 4, y1 + 4))
+        quads.append(ocr_pkg.xyxy_to_quad(x0 - 4, y0 - 4, x1 + 4, y1 + 4))
     quads.append([[600, 330], [800, 340], [798, 380], [598, 370]])  # a tilted (free) box, read last
     d.text((605, 340), "tilted", fill="black", font=font)
     return np.asarray(img), quads
@@ -202,7 +202,7 @@ def _text_screen():
 
 def _needs_easyocr():
     pytest.importorskip("easyocr")
-    if not (ocr_parts._easyocr_dir() / "english_g2.pth").exists():
+    if not (ocr_pkg._easyocr_dir() / "english_g2.pth").exists():
         pytest.skip("EasyOCR english_g2 weights not downloaded")
 
 
@@ -212,9 +212,9 @@ def test_fast_reader_matches_baseline_reader():
     img, quads = _text_screen()
     # quantize=False: what the baseline runs on a Mac. With "easyocr" the reader turns INT8 if anything earlier in
     # the process set torch's quantized engine (tests/test_florence2_compressed.py does), and scores would differ.
-    base = ocr_parts.build_reader("easyocr:quantize=False").read(img, quads)
+    base = ocr_pkg.build_reader("easyocr:quantize=False").read(img, quads)
     for spec in ("easyocr_fast", "easyocr_fast:batch_size=3", "easyocr_fast:batch_size=1"):
-        fast = ocr_parts.build_reader(spec).read(img, quads)
+        fast = ocr_pkg.build_reader(spec).read(img, quads)
         assert [t.text for t in fast] == [t.text for t in base], spec
         assert [t.bbox for t in fast] == [t.bbox for t in base], spec
         np.testing.assert_allclose([t.score for t in fast], [t.score for t in base], atol=1e-4)
@@ -229,9 +229,51 @@ def test_onnx_fp32_reader_matches_fast_reader():
     if not (paths.WEIGHTS / "ocr" / "reader" / "english_g2_fp32.onnx").exists():
         pytest.skip("run experiments/ocr/export_reader_onnx.py first")
     img, quads = _text_screen()
-    fast = ocr_parts.build_reader("easyocr_fast").read(img, quads)
-    onnx = ocr_parts.build_reader("easyocr_onnx:model=fp32").read(img, quads)
+    fast = ocr_pkg.build_reader("easyocr_fast").read(img, quads)
+    onnx = ocr_pkg.build_reader("easyocr_onnx:model=fp32").read(img, quads)
     assert [t.text for t in onnx] == [t.text for t in fast]
     np.testing.assert_allclose([t.score for t in onnx], [t.score for t in fast], atol=1e-3)
     with pytest.raises(FileNotFoundError):
-        ocr_parts.build_reader("easyocr_onnx:model=no_such_export")
+        ocr_pkg.build_reader("easyocr_onnx:model=no_such_export")
+
+
+def test_old_module_name_still_works():
+    from fastparse.components import ocr_parts
+
+    assert ocr_parts.build_reader is ocr_pkg.build_reader
+    assert ocr_parts.READERS is ocr_pkg.READERS  # one registry, whichever name registers into it
+    assert {"easyocr", "easyocr_fast", "easyocr_onnx"} <= set(ocr_pkg.READERS)
+    assert {"craft", "paddle_db", "yolo"} <= set(ocr_pkg.FINDERS)
+
+
+def test_onnx_reader_needs_no_pytorch_weights(monkeypatch):
+    """The ONNX reader runs from its .onnx file alone: building an EasyOCR Reader (which loads english_g2.pth)
+    would fail here."""
+    pytest.importorskip("easyocr")
+    pytest.importorskip("onnxruntime")
+    from fastparse import paths
+
+    if not (paths.WEIGHTS / "ocr" / "reader" / "english_g2_fp32.onnx").exists():
+        pytest.skip("no ONNX reader in weights/ocr/reader/")
+    import easyocr
+
+    def no_reader(*a, **k):
+        raise AssertionError("easyocr_onnx built an easyocr.Reader")
+
+    monkeypatch.setattr(easyocr, "Reader", no_reader)
+    img, quads = _text_screen()
+    items = ocr_pkg.build_reader("easyocr_onnx:model=fp32").read(img, quads)
+    assert any(t.text for t in items)
+
+
+def test_training_batches_match_reader_preprocessing():
+    """experiments/ocr/train_reader.py builds batches with the readers' own batch_tensor (EasyOCR's AlignCollate)."""
+    pytest.importorskip("easyocr")
+    from fastparse.components.ocr import easyocr_lines as L
+
+    img, quads = _text_screen()
+    lines = L.line_crops(img, quads)
+    assert lines and all(c.ndim == 2 and c.shape[0] == L.IMG_H for _, c, _ in lines[:-1])
+    _, crop, width = lines[0]
+    x = L.batch_tensor([crop, crop], width)
+    assert tuple(x.shape) == (2, 1, L.IMG_H, width) and float(x.min()) >= -1 and float(x.max()) <= 1

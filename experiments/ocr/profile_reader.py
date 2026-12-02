@@ -115,8 +115,7 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=paths.RESULTS / "ocr_bench")
     args = ap.parse_args()
 
-    from fastparse.components.ocr_parts import EasyOCRReader, is_axis_aligned
-    from easyocr.utils import reformat_input
+    from fastparse.components.ocr import EasyOCRReader
 
     samples = load_samples(args.split, labeled_only=False)[:args.limit]
     boxes = cached_boxes(args.finder, samples, "cpu")

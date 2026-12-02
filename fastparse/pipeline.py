@@ -258,3 +258,31 @@ def _icon_classifier(name: str, fp32_on_cpu: bool):
 
 _icon_classifier("icon_classifier", fp32_on_cpu=False)
 _icon_classifier("icon_classifier_fp32", fp32_on_cpu=True)
+
+
+# --------------------------------------------------------------------------- OCR text readers
+# Same detector, captioner, merge and text finder (CRAFT) as omniparser_v2; only the OCR text reader differs.
+# Readers: fastparse/components/ocr/readers.py. Results and how they were made: README "Faster text readers".
+
+def _ocr_reader_variant(name: str, reader: str, doc: str):
+    @register(name)
+    def build(device: str = "cpu", **kw) -> Pipeline:
+        from fastparse.components.ocr import SplitOCR, build_finder, build_reader
+        from fastparse.components.omniparser_v2 import Florence2Captioner, YoloDetector
+
+        ocr = SplitOCR(build_finder("craft", device), build_reader(reader, device))
+        return Pipeline(name, YoloDetector(device=device), ocr, Florence2Captioner(device=device, resize_crops=False),
+                        device=device, merge_iou=0.7, **kw)
+
+    build.__doc__ = f"{doc}\n\nText reader: ``{reader}``; everything else as ``omniparser_v2``."
+    return build
+
+
+_ocr_reader_variant("ocr_reader_fast", "easyocr_fast",
+                    "Baseline reader weights, lines read in batches: identical text, ~1.3x faster reader.")
+_ocr_reader_variant("ocr_reader_int8", "easyocr_onnx:model=both_int8",
+                    "Unpruned reader in ONNX Runtime INT8: ~3.9x faster reader, 3.9 MB. "
+                    "Fetch the weights first: ``python scripts/fetch_weights.py ocr/reader``.")
+_ocr_reader_variant("ocr_reader_p50_int8", "easyocr_onnx:model=p50_r5_both_int8",
+                    "50% structured-pruned + distilled reader, INT8: ~8.5x faster reader, 1.0 MB. "
+                    "Fetch the weights first: ``python scripts/fetch_weights.py ocr/reader``.")
