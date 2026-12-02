@@ -1,0 +1,2386 @@
+{
+ "run": "zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_baseline_fp32.onnx__easyocr_cpu_20261201-145126",
+ "finder": "craft_onnx:model=/Users/hmiller/Documents/tinyml/fastparse/weights/craft_prune/onnx/baseline/fp32.onnx",
+ "reader": "easyocr",
+ "boxes": "run",
+ "reference": "craft",
+ "device": "cpu",
+ "split": "zs150",
+ "labels": "baseline",
+ "time": "2026-12-01T14:56:58",
+ "env": {
+  "host": "Computer-Miller.local",
+  "os": "macOS-26.4-arm64-arm-64bit",
+  "python": "3.12.7",
+  "cpu": "Apple M5 Pro",
+  "logical_cores": 18,
+  "torch": "2.15.0",
+  "torch_threads": 6,
+  "device": "cpu",
+  "omniparser_commit": "a25511420c0785b4d1b92c0809aabf29cbb01285",
+  "ultralytics": "8.3.70",
+  "transformers": "4.45.2",
+  "easyocr": "1.7.2",
+  "onnxruntime": "1.32.0",
+  "git_commit": "fbfab85afb002f2887416a55592f5e3d02b288dc"
+ },
+ "protocol": {
+  "warmup": 0,
+  "repeats": 1,
+  "timed": [
+   "ocr",
+   "ocr.det",
+   "ocr.rec"
+  ]
+ },
+ "model_size_mb": {
+  "finder": 83.1,
+  "reader": 15.1,
+  "total": 98.2
+ },
+ "speed": {
+  "overall": {
+   "ocr": {
+    "median": 2009.2027290083934,
+    "p90": 3801.460099942051,
+    "n": 150
+   },
+   "ocr.det": {
+    "median": 1546.2749375146814,
+    "p90": 2393.1195958226454,
+    "n": 150
+   },
+   "ocr.rec": {
+    "median": 482.4716045113746,
+    "p90": 1399.487383395899,
+    "n": 150
+   }
+  },
+  "by_complexity": {
+   "simple": {
+    "ocr": {
+     "median": 1280.300104554044,
+     "p90": 2031.556287489366,
+     "n": 84
+    },
+    "ocr.det": {
+     "median": 794.2084579844959,
+     "p90": 1675.2152544795551,
+     "n": 84
+    },
+    "ocr.rec": {
+     "median": 390.40224999189377,
+     "p90": 617.1240453899372,
+     "n": 84
+    }
+   },
+   "medium": {
+    "ocr": {
+     "median": 3026.8791660200804,
+     "p90": 4126.81387522025,
+     "n": 47
+    },
+    "ocr.det": {
+     "median": 2176.0674999677576,
+     "p90": 2645.919058821164,
+     "n": 47
+    },
+    "ocr.rec": {
+     "median": 856.6663330420852,
+     "p90": 1512.7688415930606,
+     "n": 47
+    }
+   },
+   "busy": {
+    "ocr": {
+     "median": 3717.5707920687273,
+     "p90": 4554.99425821472,
+     "n": 19
+    },
+    "ocr.det": {
+     "median": 2292.4839169718325,
+     "p90": 2529.455450165551,
+     "n": 19
+    },
+    "ocr.rec": {
+     "median": 1276.0897499974817,
+     "p90": 2120.2797664212994,
+     "n": 19
+    }
+   }
+  },
+  "per_image": [
+   {
+    "id": "www-boxlifemagazine-com-aea546e2cf6c5d40",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 37,
+    "ms": {
+     "ocr.det": 1071.53858296806,
+     "ocr.rec": 450.98258304642513,
+     "ocr": 1522.521166014485
+    }
+   },
+   {
+    "id": "www-justsocialmedia-com-au-061d44a89e44524f",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 7,
+    "ms": {
+     "ocr.det": 614.7701249574311,
+     "ocr.rec": 68.93741700332612,
+     "ocr": 683.7075419607572
+    }
+   },
+   {
+    "id": "www-powermaxgroup-com-au-00f30db324e9620c",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 35,
+    "ms": {
+     "ocr.det": 1065.6884159543552,
+     "ocr.rec": 403.2087919767946,
+     "ocr": 1468.8972079311498
+    }
+   },
+   {
+    "id": "www-ozyasar-com-tr-8b8215070b3298ec",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 26,
+    "ms": {
+     "ocr.det": 643.6499170376919,
+     "ocr.rec": 311.97337503544986,
+     "ocr": 955.6232920731418
+    }
+   },
+   {
+    "id": "www-ntk-com-br-f29344fbc7924c29",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 61,
+    "ms": {
+     "ocr.det": 1110.8765839599073,
+     "ocr.rec": 645.669083984103,
+     "ocr": 1756.5456679440103
+    }
+   },
+   {
+    "id": "www-arthur-loyd-lille-com-34e54eee413215dc",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1280,
+     800
+    ],
+    "n_boxes": 32,
+    "ms": {
+     "ocr.det": 553.3550409600139,
+     "ocr.rec": 327.9939159983769,
+     "ocr": 881.3489569583908
+    }
+   },
+   {
+    "id": "www-datel-group-com-02de808d6444828f",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1280,
+     800
+    ],
+    "n_boxes": 15,
+    "ms": {
+     "ocr.det": 491.0287919919938,
+     "ocr.rec": 172.11683298228309,
+     "ocr": 663.1456249742769
+    }
+   },
+   {
+    "id": "www-bnz-co-nz-809cf31fa705b608",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 29,
+    "ms": {
+     "ocr.det": 1022.5779580068775,
+     "ocr.rec": 299.0586670348421,
+     "ocr": 1321.6366250417195
+    }
+   },
+   {
+    "id": "www-identiks-si-5ffa0b85b336322d",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 34,
+    "ms": {
+     "ocr.det": 1068.276041012723,
+     "ocr.rec": 427.54079098813236,
+     "ocr": 1495.8168320008554
+    }
+   },
+   {
+    "id": "www-norcaleng-com-d6e304107b1580d4",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 25,
+    "ms": {
+     "ocr.det": 1009.6242080326192,
+     "ocr.rec": 340.07154195569456,
+     "ocr": 1349.6957499883138
+    }
+   },
+   {
+    "id": "www-healthmetrics-com-ph-d849f6a97acf4a67",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 24,
+    "ms": {
+     "ocr.det": 622.3706669989042,
+     "ocr.rec": 261.4784579491243,
+     "ocr": 883.8491249480285
+    }
+   },
+   {
+    "id": "www-hydraulicspneumatics-com-e105d3ef314f523a",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 33,
+    "ms": {
+     "ocr.det": 674.5841669617221,
+     "ocr.rec": 430.57629198301584,
+     "ocr": 1105.160458944738
+    }
+   },
+   {
+    "id": "www-marketmuscles-com-b021e2131b1ba30f",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 42,
+    "ms": {
+     "ocr.det": 1056.0664579970762,
+     "ocr.rec": 471.74249996896833,
+     "ocr": 1527.8089579660445
+    }
+   },
+   {
+    "id": "www-gadgetguyswireless-com-d94f2088839831a5",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 20,
+    "ms": {
+     "ocr.det": 655.7700409903191,
+     "ocr.rec": 264.88454098580405,
+     "ocr": 920.6545819761232
+    }
+   },
+   {
+    "id": "www-onehome-se-6f81978936cc6050",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1024,
+     768
+    ],
+    "n_boxes": 41,
+    "ms": {
+     "ocr.det": 430.47170800855383,
+     "ocr.rec": 596.0184580180794,
+     "ocr": 1026.4901660266332
+    }
+   },
+   {
+    "id": "www-coloradocookie-com-ab50418e63824611",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 41,
+    "ms": {
+     "ocr.det": 693.9688330166973,
+     "ocr.rec": 418.136416003108,
+     "ocr": 1112.1052490198053
+    }
+   },
+   {
+    "id": "www-bankofupson-com-1789f517a6b600bd",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 21,
+    "ms": {
+     "ocr.det": 1018.3727920521051,
+     "ocr.rec": 238.00041701178998,
+     "ocr": 1256.373209063895
+    }
+   },
+   {
+    "id": "www-hydroforcepumps-co-uk-87daa4fa46b5beac",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 15,
+    "ms": {
+     "ocr.det": 621.252333978191,
+     "ocr.rec": 215.58945800643414,
+     "ocr": 836.8417919846252
+    }
+   },
+   {
+    "id": "www-aequitasinnovations-com-5ef9d23b2cb8e5b3",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 62,
+    "ms": {
+     "ocr.det": 713.4362080250867,
+     "ocr.rec": 700.6803750409745,
+     "ocr": 1414.1165830660611
+    }
+   },
+   {
+    "id": "www-salaambnb-com-5f0d1ca64b56142a",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1024,
+     768
+    ],
+    "n_boxes": 34,
+    "ms": {
+     "ocr.det": 423.48925000987947,
+     "ocr.rec": 426.19333299808204,
+     "ocr": 849.6825830079615
+    }
+   },
+   {
+    "id": "www-plusmedica-cl-cf85820e103f6a4f",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 30,
+    "ms": {
+     "ocr.det": 657.4131670058705,
+     "ocr.rec": 402.79829199425876,
+     "ocr": 1060.2114590001293
+    }
+   },
+   {
+    "id": "www-gemeaux-sat-ma-5e8125f9b361e547",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 34,
+    "ms": {
+     "ocr.det": 688.7457090197131,
+     "ocr.rec": 519.2852910258807,
+     "ocr": 1208.0310000455938
+    }
+   },
+   {
+    "id": "www-guacuparafusos-com-br-9bcf7f40b8ec973a",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 31,
+    "ms": {
+     "ocr.det": 627.3972910130396,
+     "ocr.rec": 391.66987501084805,
+     "ocr": 1019.0671660238877
+    }
+   },
+   {
+    "id": "www-lasd-us-86e12f98006c59bc",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 50,
+    "ms": {
+     "ocr.det": 1024.3891249992885,
+     "ocr.rec": 450.3762499662116,
+     "ocr": 1474.7653749655
+    }
+   },
+   {
+    "id": "www-tecgraf-com-br-6f9e948af2e3705e",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 35,
+    "ms": {
+     "ocr.det": 1023.0745419976301,
+     "ocr.rec": 368.66249999729916,
+     "ocr": 1391.7370419949293
+    }
+   },
+   {
+    "id": "www-ntlewis-com-2dccd29ce8dd309f",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 50,
+    "ms": {
+     "ocr.det": 666.1930830450729,
+     "ocr.rec": 512.4513749615289,
+     "ocr": 1178.6444580066018
+    }
+   },
+   {
+    "id": "www-05-ru-1d9b06c723ffdeeb",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 72,
+    "ms": {
+     "ocr.det": 1068.567709007766,
+     "ocr.rec": 643.0960419820622,
+     "ocr": 1711.6637509898283
+    }
+   },
+   {
+    "id": "www-mondospedizioni-com-3401ba5b36fb35b7",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 39,
+    "ms": {
+     "ocr.det": 676.5602499945089,
+     "ocr.rec": 513.3788340026513,
+     "ocr": 1189.9390839971602
+    }
+   },
+   {
+    "id": "www-healthliteracyinnovations-com-f9d8712bbf17ab00",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 70,
+    "ms": {
+     "ocr.det": 1100.114291999489,
+     "ocr.rec": 880.5127079831436,
+     "ocr": 1980.6269999826327
+    }
+   },
+   {
+    "id": "www-dimorestoricheitaliane-it-73c1ff92bee17570",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 34,
+    "ms": {
+     "ocr.det": 1014.2247499898076,
+     "ocr.rec": 350.81516596255824,
+     "ocr": 1365.0399159523658
+    }
+   },
+   {
+    "id": "www-mutuaterrassa-es-3bc116bf2019fd87",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 45,
+    "ms": {
+     "ocr.det": 1038.41687500244,
+     "ocr.rec": 391.75924996379763,
+     "ocr": 1430.1761249662377
+    }
+   },
+   {
+    "id": "www-thechurchonfire-com-dd67a0124afe5ad9",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 48,
+    "ms": {
+     "ocr.det": 1170.3322909888811,
+     "ocr.rec": 606.4005409716628,
+     "ocr": 1776.732831960544
+    }
+   },
+   {
+    "id": "www-cryptoradar-co-6561c2a851fcd3c1",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 37,
+    "ms": {
+     "ocr.det": 669.0143330488354,
+     "ocr.rec": 359.9464999861084,
+     "ocr": 1028.9608330349438
+    }
+   },
+   {
+    "id": "www-kingsbrook-org-a15704f4e20e07e3",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 25,
+    "ms": {
+     "ocr.det": 1015.2571250218898,
+     "ocr.rec": 212.10679097566754,
+     "ocr": 1227.3639159975573
+    }
+   },
+   {
+    "id": "www-bankrestaurants-com-02e89d4f28aab9b2",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 50,
+    "ms": {
+     "ocr.det": 1078.147332998924,
+     "ocr.rec": 501.9795830012299,
+     "ocr": 1580.1269160001539
+    }
+   },
+   {
+    "id": "www-entwoodlands-com-d76fb07b1eccc999",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 27,
+    "ms": {
+     "ocr.det": 643.7694170163013,
+     "ocr.rec": 336.9637919822708,
+     "ocr": 980.7332089985721
+    }
+   },
+   {
+    "id": "www-sctworldwide-com-688714711e0bd63d",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1366,
+     768
+    ],
+    "n_boxes": 30,
+    "ms": {
+     "ocr.det": 530.9157080482692,
+     "ocr.rec": 345.45216598780826,
+     "ocr": 876.3678740360774
+    }
+   },
+   {
+    "id": "www-acushnetalternativeheating-com-aef39e09f3a75da0",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 15,
+    "ms": {
+     "ocr.det": 626.5111249522306,
+     "ocr.rec": 199.82629199512303,
+     "ocr": 826.3374169473536
+    }
+   },
+   {
+    "id": "www-acuteautocare-com-33217c6a38890794",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 44,
+    "ms": {
+     "ocr.det": 1059.1418339754455,
+     "ocr.rec": 480.2449999842793,
+     "ocr": 1539.3868339597248
+    }
+   },
+   {
+    "id": "www-spartanmedspine-com-a8403d260b7c0380",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 19,
+    "ms": {
+     "ocr.det": 1026.2070000171661,
+     "ocr.rec": 278.020000027027,
+     "ocr": 1304.2270000441931
+    }
+   },
+   {
+    "id": "www-itexpressinc-com-439e1aa8d0d81f9c",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 28,
+    "ms": {
+     "ocr.det": 682.8457500087097,
+     "ocr.rec": 442.1988750109449,
+     "ocr": 1125.0446250196546
+    }
+   },
+   {
+    "id": "www-8020mkt-com-br-04ba147edbedf475",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 7,
+    "ms": {
+     "ocr.det": 615.1110420469195,
+     "ocr.rec": 67.24916701205075,
+     "ocr": 682.3602090589702
+    }
+   },
+   {
+    "id": "www-sparsity-technologies-com-4135716e53386247",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 36,
+    "ms": {
+     "ocr.det": 1005.7898340164684,
+     "ocr.rec": 337.3735839850269,
+     "ocr": 1343.1634180014953
+    }
+   },
+   {
+    "id": "www-missourifairplan-com-d56fe9e708c2702f",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 45,
+    "ms": {
+     "ocr.det": 714.1927080228925,
+     "ocr.rec": 633.4444160456769,
+     "ocr": 1347.6371240685694
+    }
+   },
+   {
+    "id": "www-conemaugh-org-d7f0d9f0641e1a07",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 42,
+    "ms": {
+     "ocr.det": 660.6205420102924,
+     "ocr.rec": 452.03741698060185,
+     "ocr": 1112.6579589908943
+    }
+   },
+   {
+    "id": "www-greenwichdealing-ch-15fee40f639a18fb",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 28,
+    "ms": {
+     "ocr.det": 1085.2579160127789,
+     "ocr.rec": 401.7172079766169,
+     "ocr": 1486.9751239893958
+    }
+   },
+   {
+    "id": "www-neptunesubs-com-925c2c62e5f6b728",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 36,
+    "ms": {
+     "ocr.det": 669.480292010121,
+     "ocr.rec": 410.09499999927357,
+     "ocr": 1079.5752920093946
+    }
+   },
+   {
+    "id": "www-salamandre-tm-fr-65b679c305e51d37",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 28,
+    "ms": {
+     "ocr.det": 654.2096250341274,
+     "ocr.rec": 373.85799997719005,
+     "ocr": 1028.0676250113174
+    }
+   },
+   {
+    "id": "www-invu-net-eb897db9e3e41c00",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 34,
+    "ms": {
+     "ocr.det": 1088.4033339680173,
+     "ocr.rec": 502.43716599652544,
+     "ocr": 1590.8404999645427
+    }
+   },
+   {
+    "id": "www-cryptopia-co-nz-5109af462632ae17",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 33,
+    "ms": {
+     "ocr.det": 1108.7029170012102,
+     "ocr.rec": 451.9302920089103,
+     "ocr": 1560.6332090101205
+    }
+   },
+   {
+    "id": "www-pupilgroup-com-88d287a960aa6093",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 13,
+    "ms": {
+     "ocr.det": 615.4177919961512,
+     "ocr.rec": 148.8363750395365,
+     "ocr": 764.2541670356877
+    }
+   },
+   {
+    "id": "www-guadalupe-school-org-f76a24b7684ee049",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 33,
+    "ms": {
+     "ocr.det": 1021.3995840167627,
+     "ocr.rec": 322.0861669979058,
+     "ocr": 1343.4857510146685
+    }
+   },
+   {
+    "id": "www-srperrott-com-61a5fe9322d69b49",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 7,
+    "ms": {
+     "ocr.det": 611.5014160168357,
+     "ocr.rec": 51.759791967924684,
+     "ocr": 663.2612079847604
+    }
+   },
+   {
+    "id": "www-itgs-be-81975d8dc8b21348",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 24,
+    "ms": {
+     "ocr.det": 648.4519580262713,
+     "ocr.rec": 290.7166250515729,
+     "ocr": 939.1685830778442
+    }
+   },
+   {
+    "id": "www-cryptoticker-io-b068aab85abf1847",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 36,
+    "ms": {
+     "ocr.det": 657.4249170371331,
+     "ocr.rec": 388.4860830148682,
+     "ocr": 1045.9110000520013
+    }
+   },
+   {
+    "id": "www-fabriccollections-com-57f44ea8fc64d042",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 49,
+    "ms": {
+     "ocr.det": 1101.3422909891233,
+     "ocr.rec": 441.06549996649846,
+     "ocr": 1542.4077909556217
+    }
+   },
+   {
+    "id": "www-odin-maskinfabrik-dk-8a1471d70237d1ad",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 23,
+    "ms": {
+     "ocr.det": 648.1132499757223,
+     "ocr.rec": 242.05600004643202,
+     "ocr": 890.1692500221543
+    }
+   },
+   {
+    "id": "www-meritelectronics-com-e705070464c29615",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 43,
+    "ms": {
+     "ocr.det": 687.1016250224784,
+     "ocr.rec": 447.2772920271382,
+     "ocr": 1134.3789170496166
+    }
+   },
+   {
+    "id": "www-odinsoftworks-com-be5e240136648cb4",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 5,
+    "ms": {
+     "ocr.det": 610.4279999854043,
+     "ocr.rec": 54.98708400409669,
+     "ocr": 665.415083989501
+    }
+   },
+   {
+    "id": "www-hfmlegal-com-ec56972cad904af6",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 25,
+    "ms": {
+     "ocr.det": 1030.1384999766015,
+     "ocr.rec": 278.9053329615854,
+     "ocr": 1309.0438329381868
+    }
+   },
+   {
+    "id": "www-eacpartners-com-au-ff0dfa5cbf37042f",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 14,
+    "ms": {
+     "ocr.det": 638.8202920206822,
+     "ocr.rec": 218.61254202667624,
+     "ocr": 857.4328340473585
+    }
+   },
+   {
+    "id": "www-plusfresc-cat-a31a96ebd0824dd1",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 31,
+    "ms": {
+     "ocr.det": 1034.832374949474,
+     "ocr.rec": 301.5321670100093,
+     "ocr": 1336.3645419594832
+    }
+   },
+   {
+    "id": "www-gpskal-com-br-fba87b4979581152",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 37,
+    "ms": {
+     "ocr.det": 1092.5700839725323,
+     "ocr.rec": 621.7198329977691,
+     "ocr": 1714.2899169703014
+    }
+   },
+   {
+    "id": "www-jobsite-co-uk-d1195177a7c42408",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 68,
+    "ms": {
+     "ocr.det": 814.1584159457125,
+     "ocr.rec": 1082.7895840047859,
+     "ocr": 1896.9479999504983
+    }
+   },
+   {
+    "id": "www-m-plus-kz-a62bbd62755b8531",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 16,
+    "ms": {
+     "ocr.det": 968.1193340220489,
+     "ocr.rec": 146.81950001977384,
+     "ocr": 1114.9388340418227
+    }
+   },
+   {
+    "id": "www-bankorion-com-299e59880b38d6da",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 33,
+    "ms": {
+     "ocr.det": 645.3607500297949,
+     "ocr.rec": 389.1346249729395,
+     "ocr": 1034.4953750027344
+    }
+   },
+   {
+    "id": "www-clarklift-be-f028b59c60a77855",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 52,
+    "ms": {
+     "ocr.det": 1100.0650829519145,
+     "ocr.rec": 481.71870899386704,
+     "ocr": 1581.7837919457816
+    }
+   },
+   {
+    "id": "www-lotter-liebherr-de-830ce4f70240ec93",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 85,
+    "ms": {
+     "ocr.det": 1278.7194169941358,
+     "ocr.rec": 1347.3222500178963,
+     "ocr": 2626.041667012032
+    }
+   },
+   {
+    "id": "www-eadoptonline-com-e68bafd868469e6a",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 33,
+    "ms": {
+     "ocr.det": 665.9184169839136,
+     "ocr.rec": 396.5556250186637,
+     "ocr": 1062.4740420025773
+    }
+   },
+   {
+    "id": "www-stemconsultants-net-061fdb651bb91d89",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1920,
+     1080
+    ],
+    "n_boxes": 33,
+    "ms": {
+     "ocr.det": 1022.3095419933088,
+     "ocr.rec": 363.41095803072676,
+     "ocr": 1385.7205000240356
+    }
+   },
+   {
+    "id": "www-evertonoliveira-com-3f1aee419383f23b",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 44,
+    "ms": {
+     "ocr.det": 662.6894170185551,
+     "ocr.rec": 460.25324997026473,
+     "ocr": 1122.9426669888198
+    }
+   },
+   {
+    "id": "www-infonxt-com-ccadf2b0bef78a70",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 37,
+    "ms": {
+     "ocr.det": 677.6128329802305,
+     "ocr.rec": 443.3920830488205,
+     "ocr": 1121.004916029051
+    }
+   },
+   {
+    "id": "www-ozonetel-com-d8b0721dbb25aa93",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 25,
+    "ms": {
+     "ocr.det": 630.4544169688597,
+     "ocr.rec": 283.5423329961486,
+     "ocr": 913.9967499650083
+    }
+   },
+   {
+    "id": "www-infoparlamento-it-805e5f9bd427904f",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1366,
+     768
+    ],
+    "n_boxes": 17,
+    "ms": {
+     "ocr.det": 501.1837499914691,
+     "ocr.rec": 164.05883303377777,
+     "ocr": 665.2425830252469
+    }
+   },
+   {
+    "id": "www-mediaprojectseast-co-uk-17ca0c822ff5b2aa",
+    "app": "screenparse",
+    "complexity": "simple",
+    "size": [
+     1440,
+     900
+    ],
+    "n_boxes": 83,
+    "ms": {
+     "ocr.det": 774.2585000232793,
+     "ocr.rec": 953.173583955504,
+     "ocr": 1727.4320839787833
+    }
+   },
+   {
+    "id": "windows_20240823_070447_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 68,
+    "ms": {
+     "ocr.det": 1990.877540956717,
+     "ocr.rec": 723.3748340513557,
+     "ocr": 2714.2523750080727
+    }
+   },
+   {
+    "id": "windows_20240823_131156_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 133,
+    "ms": {
+     "ocr.det": 2196.5396250016056,
+     "ocr.rec": 1403.3698340062983,
+     "ocr": 3599.909459007904
+    }
+   },
+   {
+    "id": "windows_20240823_075935_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 137,
+    "ms": {
+     "ocr.det": 2435.6754579930566,
+     "ocr.rec": 1416.397415974643,
+     "ocr": 3852.0728739676997
+    }
+   },
+   {
+    "id": "windows_20240828_115717_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 80,
+    "ms": {
+     "ocr.det": 1992.825332970824,
+     "ocr.rec": 1063.676999998279,
+     "ocr": 3056.502332969103
+    }
+   },
+   {
+    "id": "windows_20240827_022352_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 107,
+    "ms": {
+     "ocr.det": 2471.04237502208,
+     "ocr.rec": 1246.5284170466475,
+     "ocr": 3717.5707920687273
+    }
+   },
+   {
+    "id": "windows_20240827_022820_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 44,
+    "ms": {
+     "ocr.det": 1931.6326249972917,
+     "ocr.rec": 483.2245000288822,
+     "ocr": 2414.857125026174
+    }
+   },
+   {
+    "id": "windows_20240824_072938_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 86,
+    "ms": {
+     "ocr.det": 2319.6095409803092,
+     "ocr.rec": 1028.067291015759,
+     "ocr": 3347.6768319960684
+    }
+   },
+   {
+    "id": "windows_20240828_115748_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 101,
+    "ms": {
+     "ocr.det": 2304.9328749766573,
+     "ocr.rec": 1312.0340410387143,
+     "ocr": 3616.9669160153717
+    }
+   },
+   {
+    "id": "macos_20240905_110543_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 68,
+    "ms": {
+     "ocr.det": 2085.8499580062926,
+     "ocr.rec": 405.10429203277454,
+     "ocr": 2490.954250039067
+    }
+   },
+   {
+    "id": "windows_20240827_021552_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 154,
+    "ms": {
+     "ocr.det": 2292.4839169718325,
+     "ocr.rec": 1017.1761669917032,
+     "ocr": 3309.6600839635357
+    }
+   },
+   {
+    "id": "windows_20240823_074044_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 74,
+    "ms": {
+     "ocr.det": 2186.500832962338,
+     "ocr.rec": 1524.073791981209,
+     "ocr": 3710.574624943547
+    }
+   },
+   {
+    "id": "windows_20240824_073412_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 91,
+    "ms": {
+     "ocr.det": 2628.885582962539,
+     "ocr.rec": 1171.5821669786237,
+     "ocr": 3800.4677499411628
+    }
+   },
+   {
+    "id": "windows_20240824_074035_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 85,
+    "ms": {
+     "ocr.det": 2129.713415983133,
+     "ocr.rec": 897.1657500369474,
+     "ocr": 3026.8791660200804
+    }
+   },
+   {
+    "id": "windows_20240822_031727_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 106,
+    "ms": {
+     "ocr.det": 2300.1963749993593,
+     "ocr.rec": 840.7066250219941,
+     "ocr": 3140.9030000213534
+    }
+   },
+   {
+    "id": "windows_20240824_071255_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 50,
+    "ms": {
+     "ocr.det": 2092.146374983713,
+     "ocr.rec": 562.0523749967106,
+     "ocr": 2654.1987499804236
+    }
+   },
+   {
+    "id": "windows_20240827_024825_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 28,
+    "ms": {
+     "ocr.det": 1850.5675829946995,
+     "ocr.rec": 288.0187500268221,
+     "ocr": 2138.5863330215216
+    }
+   },
+   {
+    "id": "windows_20240824_071721_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 27,
+    "ms": {
+     "ocr.det": 1813.830458035227,
+     "ocr.rec": 223.94799999892712,
+     "ocr": 2037.778458034154
+    }
+   },
+   {
+    "id": "macos_20240905_112624_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 32,
+    "ms": {
+     "ocr.det": 1896.7413749778643,
+     "ocr.rec": 156.64175001438707,
+     "ocr": 2053.3831249922514
+    }
+   },
+   {
+    "id": "windows_20240824_075942_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 71,
+    "ms": {
+     "ocr.det": 2616.691292030737,
+     "ocr.rec": 1399.0559999947436,
+     "ocr": 4015.7472920254804
+    }
+   },
+   {
+    "id": "windows_20240827_023002_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 103,
+    "ms": {
+     "ocr.det": 2245.6008750014007,
+     "ocr.rec": 1072.3621669458225,
+     "ocr": 3317.9630419472232
+    }
+   },
+   {
+    "id": "macos_20240905_113118_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 46,
+    "ms": {
+     "ocr.det": 2064.858041005209,
+     "ocr.rec": 279.3928329483606,
+     "ocr": 2344.2508739535697
+    }
+   },
+   {
+    "id": "windows_20240822_031344_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 76,
+    "ms": {
+     "ocr.det": 2072.40762503352,
+     "ocr.rec": 588.4658340364695,
+     "ocr": 2660.8734590699896
+    }
+   },
+   {
+    "id": "windows_20240827_023519_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 96,
+    "ms": {
+     "ocr.det": 2308.3187920274213,
+     "ocr.rec": 996.5662910253741,
+     "ocr": 3304.8850830527954
+    }
+   },
+   {
+    "id": "windows_20240824_071428_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 61,
+    "ms": {
+     "ocr.det": 2087.6203749794513,
+     "ocr.rec": 705.8885419974104,
+     "ocr": 2793.5089169768617
+    }
+   },
+   {
+    "id": "windows_20240827_021828_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 151,
+    "ms": {
+     "ocr.det": 2258.731666021049,
+     "ocr.rec": 1170.1258330140263,
+     "ocr": 3428.8574990350753
+    }
+   },
+   {
+    "id": "macos_20240905_110501_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 32,
+    "ms": {
+     "ocr.det": 1976.8765000044368,
+     "ocr.rec": 178.39187500067055,
+     "ocr": 2155.2683750051074
+    }
+   },
+   {
+    "id": "windows_20240827_021251_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 97,
+    "ms": {
+     "ocr.det": 2176.0674999677576,
+     "ocr.rec": 912.3717090114951,
+     "ocr": 3088.4392089792527
+    }
+   },
+   {
+    "id": "macos_20240905_110732_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 24,
+    "ms": {
+     "ocr.det": 2020.6802919856273,
+     "ocr.rec": 192.73262500064448,
+     "ocr": 2213.4129169862717
+    }
+   },
+   {
+    "id": "windows_20240823_131439_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 100,
+    "ms": {
+     "ocr.det": 2405.42058396386,
+     "ocr.rec": 1131.359125021845,
+     "ocr": 3536.779708985705
+    }
+   },
+   {
+    "id": "windows_20240828_115850_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 83,
+    "ms": {
+     "ocr.det": 2090.2902910020202,
+     "ocr.rec": 633.1835419987328,
+     "ocr": 2723.473833000753
+    }
+   },
+   {
+    "id": "windows_20240828_115318_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 37,
+    "ms": {
+     "ocr.det": 1838.3337499690242,
+     "ocr.rec": 337.05062500666827,
+     "ocr": 2175.3843749756925
+    }
+   },
+   {
+    "id": "windows_20240822_031649_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 143,
+    "ms": {
+     "ocr.det": 2689.760709006805,
+     "ocr.rec": 1653.6080419900827,
+     "ocr": 4343.368750996888
+    }
+   },
+   {
+    "id": "windows_20240822_031536_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 154,
+    "ms": {
+     "ocr.det": 2743.624458031263,
+     "ocr.rec": 1793.198959028814,
+     "ocr": 4536.823417060077
+    }
+   },
+   {
+    "id": "windows_20240827_022541_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 59,
+    "ms": {
+     "ocr.det": 2205.5126660270616,
+     "ocr.rec": 801.3173330109566,
+     "ocr": 3006.8299990380183
+    }
+   },
+   {
+    "id": "windows_20240823_073129_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 113,
+    "ms": {
+     "ocr.det": 2274.3470419663936,
+     "ocr.rec": 1799.3264999822713,
+     "ocr": 4073.673541948665
+    }
+   },
+   {
+    "id": "macos_20240904_154416_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 146,
+    "ms": {
+     "ocr.det": 2347.175791976042,
+     "ocr.rec": 860.2095420355909,
+     "ocr": 3207.385334011633
+    }
+   },
+   {
+    "id": "windows_20240823_070843_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 117,
+    "ms": {
+     "ocr.det": 2055.9687499771826,
+     "ocr.rec": 1836.7069579544477,
+     "ocr": 3892.6757079316303
+    }
+   },
+   {
+    "id": "windows_20240827_024231_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 330,
+    "ms": {
+     "ocr.det": 2946.200750011485,
+     "ocr.rec": 2116.906833020039,
+     "ocr": 5063.107583031524
+    }
+   },
+   {
+    "id": "windows_20240823_073319_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 156,
+    "ms": {
+     "ocr.det": 2401.5062079997733,
+     "ocr.rec": 2133.7715000263415,
+     "ocr": 4535.277708026115
+    }
+   },
+   {
+    "id": "windows_20240824_073644_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 38,
+    "ms": {
+     "ocr.det": 1827.452874975279,
+     "ocr.rec": 326.31008297903463,
+     "ocr": 2153.7629579543136
+    }
+   },
+   {
+    "id": "windows_20240827_023250_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 86,
+    "ms": {
+     "ocr.det": 2123.9367080270313,
+     "ocr.rec": 860.3885000338778,
+     "ocr": 2984.325208060909
+    }
+   },
+   {
+    "id": "windows_20240823_184715_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "simple",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 93,
+    "ms": {
+     "ocr.det": 2027.993666997645,
+     "ocr.rec": 559.1155409929343,
+     "ocr": 2587.1092079905793
+    }
+   },
+   {
+    "id": "windows_20240828_115236_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 89,
+    "ms": {
+     "ocr.det": 2270.2944159973413,
+     "ocr.rec": 959.8658750182949,
+     "ocr": 3230.160291015636
+    }
+   },
+   {
+    "id": "windows_20240823_185246_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "simple",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 88,
+    "ms": {
+     "ocr.det": 1930.2438339800574,
+     "ocr.rec": 442.54133297363296,
+     "ocr": 2372.7851669536904
+    }
+   },
+   {
+    "id": "windows_20240827_020927_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 137,
+    "ms": {
+     "ocr.det": 3042.790375009645,
+     "ocr.rec": 2000.6624580128118,
+     "ocr": 5043.452833022457
+    }
+   },
+   {
+    "id": "windows_20240823_075244_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 99,
+    "ms": {
+     "ocr.det": 2304.171832976863,
+     "ocr.rec": 1276.0897499974817,
+     "ocr": 3580.2615829743445
+    }
+   },
+   {
+    "id": "macos_20240904_154323_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 72,
+    "ms": {
+     "ocr.det": 2023.673499992583,
+     "ocr.rec": 496.11383298179135,
+     "ocr": 2519.7873329743743
+    }
+   },
+   {
+    "id": "windows_20240824_072427_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 85,
+    "ms": {
+     "ocr.det": 2501.7551250057295,
+     "ocr.rec": 1308.6361249443144,
+     "ocr": 3810.391249950044
+    }
+   },
+   {
+    "id": "windows_20240827_023216_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 129,
+    "ms": {
+     "ocr.det": 3259.461583045777,
+     "ocr.rec": 2041.2385829840787,
+     "ocr": 5300.700166029856
+    }
+   },
+   {
+    "id": "macos_20240905_114523_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 73,
+    "ms": {
+     "ocr.det": 2079.991541977506,
+     "ocr.rec": 432.80704197240993,
+     "ocr": 2512.798583949916
+    }
+   },
+   {
+    "id": "windows_20240827_023447_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 121,
+    "ms": {
+     "ocr.det": 2304.396541963797,
+     "ocr.rec": 2329.4639170053415,
+     "ocr": 4633.860458969139
+    }
+   },
+   {
+    "id": "windows_20240827_025412_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 103,
+    "ms": {
+     "ocr.det": 2788.1815420114435,
+     "ocr.rec": 1505.2322080009617,
+     "ocr": 4293.413750012405
+    }
+   },
+   {
+    "id": "windows_20240823_071529_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 167,
+    "ms": {
+     "ocr.det": 2214.1911250073463,
+     "ocr.rec": 1181.0950410435908,
+     "ocr": 3395.286166050937
+    }
+   },
+   {
+    "id": "windows_20240824_074634_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 71,
+    "ms": {
+     "ocr.det": 1987.1364160208032,
+     "ocr.rec": 444.72299999324605,
+     "ocr": 2431.859416014049
+    }
+   },
+   {
+    "id": "macos_20240905_111324_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "simple",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 8,
+    "ms": {
+     "ocr.det": 1845.142041973304,
+     "ocr.rec": 52.35458299284801,
+     "ocr": 1897.496624966152
+    }
+   },
+   {
+    "id": "windows_20240827_021623_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 155,
+    "ms": {
+     "ocr.det": 2504.597916966304,
+     "ocr.rec": 1339.6991670015268,
+     "ocr": 3844.297083967831
+    }
+   },
+   {
+    "id": "windows_20240824_071123_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 56,
+    "ms": {
+     "ocr.det": 2092.420459026471,
+     "ocr.rec": 580.8530829963274,
+     "ocr": 2673.273542022798
+    }
+   },
+   {
+    "id": "windows_20240827_025721_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 97,
+    "ms": {
+     "ocr.det": 2249.812624999322,
+     "ocr.rec": 856.6663330420852,
+     "ocr": 3106.478958041407
+    }
+   },
+   {
+    "id": "windows_20240827_025037_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 64,
+    "ms": {
+     "ocr.det": 1975.6407919921912,
+     "ocr.rec": 1060.8769580139779,
+     "ocr": 3036.517750006169
+    }
+   },
+   {
+    "id": "windows_20240824_073959_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 75,
+    "ms": {
+     "ocr.det": 2288.4862089995295,
+     "ocr.rec": 882.8882079687901,
+     "ocr": 3171.3744169683196
+    }
+   },
+   {
+    "id": "windows_20240827_021727_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 73,
+    "ms": {
+     "ocr.det": 1963.8705420074984,
+     "ocr.rec": 565.793665999081,
+     "ocr": 2529.6642080065794
+    }
+   },
+   {
+    "id": "windows_20240824_070317_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 67,
+    "ms": {
+     "ocr.det": 2140.5367080005817,
+     "ocr.rec": 712.0889580110088,
+     "ocr": 2852.6256660115905
+    }
+   },
+   {
+    "id": "windows_20240823_184752_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 89,
+    "ms": {
+     "ocr.det": 2276.731916004792,
+     "ocr.rec": 979.4678330072202,
+     "ocr": 3256.199749012012
+    }
+   },
+   {
+    "id": "macos_20240904_150524_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 39,
+    "ms": {
+     "ocr.det": 1974.6365000028163,
+     "ocr.rec": 213.68095802608877,
+     "ocr": 2188.317458028905
+    }
+   },
+   {
+    "id": "windows_20240827_024158_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 105,
+    "ms": {
+     "ocr.det": 2180.165375000797,
+     "ocr.rec": 1469.549541012384,
+     "ocr": 3649.714916013181
+    }
+   },
+   {
+    "id": "windows_20240823_184233_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "simple",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 36,
+    "ms": {
+     "ocr.det": 1854.3578329845332,
+     "ocr.rec": 313.05833300575614,
+     "ocr": 2167.4161659902893
+    }
+   },
+   {
+    "id": "windows_20240827_020857_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 129,
+    "ms": {
+     "ocr.det": 2392.1877500251867,
+     "ocr.rec": 1307.636207959149,
+     "ocr": 3699.8239579843357
+    }
+   },
+   {
+    "id": "macos_20240905_110439_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 30,
+    "ms": {
+     "ocr.det": 1979.7987079946324,
+     "ocr.rec": 159.51595798833296,
+     "ocr": 2139.3146659829654
+    }
+   },
+   {
+    "id": "windows_20240823_073205_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "busy",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 106,
+    "ms": {
+     "ocr.det": 2241.249290993437,
+     "ocr.rec": 1727.6500000152737,
+     "ocr": 3968.899291008711
+    }
+   },
+   {
+    "id": "windows_20240822_031841_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 90,
+    "ms": {
+     "ocr.det": 2333.521666005254,
+     "ocr.rec": 985.4807500378229,
+     "ocr": 3319.0024160430767
+    }
+   },
+   {
+    "id": "windows_20240827_024909_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 71,
+    "ms": {
+     "ocr.det": 2424.510457960423,
+     "ocr.rec": 1066.3097919896245,
+     "ocr": 3490.8202499500476
+    }
+   },
+   {
+    "id": "windows_20240828_115632_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 96,
+    "ms": {
+     "ocr.det": 2224.952457996551,
+     "ocr.rec": 775.3987910109572,
+     "ocr": 3000.351249007508
+    }
+   },
+   {
+    "id": "windows_20240822_032049_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 77,
+    "ms": {
+     "ocr.det": 2056.547833024524,
+     "ocr.rec": 729.2375420220196,
+     "ocr": 2785.785375046544
+    }
+   },
+   {
+    "id": "macos_20240905_112850_screenshot",
+    "app": "osatlas_macos",
+    "complexity": "medium",
+    "size": [
+     2880,
+     1800
+    ],
+    "n_boxes": 93,
+    "ms": {
+     "ocr.det": 2201.354624994565,
+     "ocr.rec": 692.9404159891419,
+     "ocr": 2894.2950409837067
+    }
+   },
+   {
+    "id": "windows_20240827_024953_before_screenshot",
+    "app": "osatlas_windows",
+    "complexity": "medium",
+    "size": [
+     2560,
+     1440
+    ],
+    "n_boxes": 63,
+    "ms": {
+     "ocr.det": 1902.2653749561869,
+     "ocr.rec": 499.95108298026025,
+     "ocr": 2402.216457936447
+    }
+   }
+  ]
+ },
+ "reader_dynamic_int8": false,
+ "finder_metrics": {
+  "images": 150,
+  "gt_text_elements": 9333,
+  "boxes": 9338,
+  "text_recall": 0.9993571198971392,
+  "on_text_precision": 0.9988220175626472,
+  "ref_recall@0.5": 1.0,
+  "ref_precision@0.5": 1.0
+ },
+ "reader_metrics": {
+  "text_elements": 9333,
+  "chars": 154984,
+  "CER": 0.001896970009807464,
+  "CER_case_insensitive": 0.001896970009807464,
+  "text_recall": 0.9994642665809493,
+  "CER_contained": 0.00016130697362308366,
+  "text_recall_contained": 0.9994642665809493,
+  "pred_chars": 139613,
+  "pred_chars_unused": 23
+ }
+}

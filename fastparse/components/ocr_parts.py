@@ -295,3 +295,7 @@ class DetectorBoxFinder:
 
     def model_files(self) -> list[Path]:
         return self.detector.model_files()
+
+
+# Finders defined in their own files register on import.
+from fastparse.components import craft_onnx  # noqa: E402,F401  (craft_onnx: ONNX / pruned CRAFT, experiments/CRAFT-prune)

@@ -1,0 +1,33 @@
+{
+ "written": "2026-12-02T04:35:54Z",
+ "written_before": "any phaseG held-out result and any gold (test) run of a pruned model",
+ "gold_models": {
+  "craft": "craft (PyTorch FP32, the shipped baseline)",
+  "craft_onnx_int8": "weights/craft_prune/onnx/baseline/int8.onnx",
+  "p50_ft_int8": "weights/craft_prune/onnx/wanda_sp_50_unw_ph_ft/int8.onnx",
+  "p75_ft_int8": "weights/craft_prune/onnx/wanda_sp_75_unw_ph_ft/int8.onnx",
+  "paddle_db": "paddle_db (reference)"
+ },
+ "gold_protocol": "fastparse-ocr-bench --split test --labels gt --reader easyocr --warmup 1 --repeats 1, M5, one run per model, no reruns, no threshold or checkpoint changes after",
+ "checkpoints": "epoch10 of each fine-tune (fixed before held-out eval: last epoch, held-out F1 within noise of the best)",
+ "finalist_rule": "on zs150 held-out (labels=baseline): the faster of p50_ft_int8 / p75_ft_int8 whose text recall is within 3 points of craft_onnx_int8 and whose CER is at most 0.03 above it; if neither qualifies, p50_ft_int8. Decided before gold; gold only reports it.",
+ "note": "an INT8 model that fails to quantize or time is replaced by its FP32 ONNX for gold, stated in the report",
+ "finalist": {
+  "decided": "2026-12-02T05:44:00Z",
+  "qualifies": {
+   "p50_ft_int8": false,
+   "p75_ft_int8": false
+  },
+  "bar": {
+   "text_recall_min": 0.943,
+   "CER_max": 0.08
+  },
+  "choice": "p50_ft_int8 (default: neither qualifies)"
+ },
+ "post_gold_decision": {
+  "when": "2026-12-02T15:51:31+00:00",
+  "by": "Hunter",
+  "shipped": "p75_ft_int8",
+  "note": "made after the gold run, overriding the pre-committed finalist p50_ft_int8; see PLAN.md \u00a712 Decision"
+ }
+}

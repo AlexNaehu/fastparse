@@ -1,0 +1,301 @@
+{
+ "run": "dev-vs-baseline__craft_onnx_model=weights_craft_prune_onnx_baseline_int8.onnx__easyocr_cpu_20261201-135117",
+ "finder": "craft_onnx:model=weights/craft_prune/onnx/baseline/int8.onnx",
+ "reader": "easyocr",
+ "boxes": "run",
+ "reference": "craft",
+ "device": "cpu",
+ "split": "dev",
+ "labels": "baseline",
+ "time": "2026-12-01T13:52:05",
+ "env": {
+  "host": "Computer-Miller.local",
+  "os": "macOS-26.4-arm64-arm-64bit",
+  "python": "3.12.7",
+  "cpu": "Apple M5 Pro",
+  "logical_cores": 18,
+  "torch": "2.15.0",
+  "torch_threads": 6,
+  "device": "cpu",
+  "omniparser_commit": "a25511420c0785b4d1b92c0809aabf29cbb01285",
+  "ultralytics": "8.3.70",
+  "transformers": "4.45.2",
+  "easyocr": "1.7.2",
+  "onnxruntime": "1.32.0",
+  "git_commit": "fbfab85afb002f2887416a55592f5e3d02b288dc"
+ },
+ "protocol": {
+  "warmup": 1,
+  "repeats": 3,
+  "timed": [
+   "ocr",
+   "ocr.det",
+   "ocr.rec"
+  ]
+ },
+ "model_size_mb": {
+  "finder": 21.0,
+  "reader": 15.1,
+  "total": 36.1
+ },
+ "speed": {
+  "overall": {
+   "ocr": {
+    "median": 1079.756751016248,
+    "p90": 2551.83529201895,
+    "n": 11
+   },
+   "ocr.det": {
+    "median": 712.6258340431377,
+    "p90": 1785.3920420166105,
+    "n": 11
+   },
+   "ocr.rec": {
+    "median": 348.1663329876028,
+    "p90": 766.4432500023395,
+    "n": 11
+   }
+  },
+  "by_complexity": {
+   "busy": {
+    "ocr": {
+     "median": 2551.83529201895,
+     "p90": 3307.745592063293,
+     "n": 3
+    },
+    "ocr.det": {
+     "median": 1785.3920420166105,
+     "p90": 1962.0377084240317,
+     "n": 3
+    },
+    "ocr.rec": {
+     "median": 766.4432500023395,
+     "p90": 1345.7078836392611,
+     "n": 3
+    }
+   },
+   "simple": {
+    "ocr": {
+     "median": 955.6459999876097,
+     "p90": 1455.0520912918728,
+     "n": 4
+    },
+    "ocr.det": {
+     "median": 880.7810209982563,
+     "p90": 1336.1554831208196,
+     "n": 4
+    },
+    "ocr.rec": {
+     "median": 142.62181197409518,
+     "p90": 173.5090874019079,
+     "n": 4
+    }
+   },
+   "medium": {
+    "ocr": {
+     "median": 1063.431771035539,
+     "p90": 1705.4382047383117,
+     "n": 4
+    },
+    "ocr.det": {
+     "median": 708.5729585378431,
+     "p90": 1309.995975228958,
+     "n": 4
+    },
+    "ocr.rec": {
+     "median": 354.8588124976959,
+     "p90": 395.44222950935364,
+     "n": 4
+    }
+   }
+  },
+  "per_image": [
+   {
+    "id": "omni_demo_image",
+    "app": "Windows desktop",
+    "complexity": "busy",
+    "size": [
+     3240,
+     2160
+    ],
+    "n_boxes": 111,
+    "ms": {
+     "ocr.det": 1785.3920420166105,
+     "ocr.rec": 766.4432500023395,
+     "ocr": 2551.83529201895
+    }
+   },
+   {
+    "id": "omni_excel",
+    "app": "Excel",
+    "complexity": "busy",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_boxes": 78,
+    "ms": {
+     "ocr.det": 705.3218340151943,
+     "ocr.rec": 374.4349170010537,
+     "ocr": 1079.756751016248
+    }
+   },
+   {
+    "id": "omni_google_page",
+    "app": "Edge (Google)",
+    "complexity": "simple",
+    "size": [
+     3239,
+     2159
+    ],
+    "n_boxes": 24,
+    "ms": {
+     "ocr.det": 1379.0424580220133,
+     "ocr.rec": 159.5507079618983,
+     "ocr": 1538.5931659839116
+    }
+   },
+   {
+    "id": "omni_onenote",
+    "app": "OneNote",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_boxes": 42,
+    "ms": {
+     "ocr.det": 662.7140000346117,
+     "ocr.rec": 272.50408398685977,
+     "ocr": 935.2180840214714
+    }
+   },
+   {
+    "id": "omni_saved_image_demo",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_boxes": 69,
+    "ms": {
+     "ocr.det": 704.5200830325484,
+     "ocr.rec": 348.1663329876028,
+     "ocr": 1052.6864160201512
+    }
+   },
+   {
+    "id": "omni_teams",
+    "app": "VS Code + Teams",
+    "complexity": "busy",
+    "size": [
+     2824,
+     1827
+    ],
+    "n_boxes": 194,
+    "ms": {
+     "ocr.det": 2006.199125025887,
+     "ocr.rec": 1490.5240420484915,
+     "ocr": 3496.7231670743786
+    }
+   },
+   {
+    "id": "omni_windows",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     1280,
+     800
+    ],
+    "n_boxes": 21,
+    "ms": {
+     "ocr.det": 305.1762909744866,
+     "ocr.rec": 179.49125001905486,
+     "ocr": 484.6675409935415
+    }
+   },
+   {
+    "id": "omni_windows_home",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     3238,
+     2159
+    ],
+    "n_boxes": 4,
+    "ms": {
+     "ocr.det": 1236.0858750180341,
+     "ocr.rec": 24.037041992414743,
+     "ocr": 1260.1229170104489
+    }
+   },
+   {
+    "id": "omni_windows_multitab",
+    "app": "Edge (multi-tab)",
+    "complexity": "medium",
+    "size": [
+     3237,
+     2157
+    ],
+    "n_boxes": 74,
+    "ms": {
+     "ocr.det": 1566.0117500228807,
+     "ocr.rec": 409.9669170100242,
+     "ocr": 1975.978667032905
+    }
+   },
+   {
+    "id": "omni_windows_vm",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     1659,
+     1031
+    ],
+    "n_boxes": 18,
+    "ms": {
+     "ocr.det": 525.4761669784784,
+     "ocr.rec": 125.69291598629206,
+     "ocr": 651.1690829647705
+    }
+   },
+   {
+    "id": "omni_word",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_boxes": 69,
+    "ms": {
+     "ocr.det": 712.6258340431377,
+     "ocr.rec": 361.551292007789,
+     "ocr": 1074.1771260509267
+    }
+   }
+  ]
+ },
+ "reader_dynamic_int8": false,
+ "finder_metrics": {
+  "images": 11,
+  "gt_text_elements": 689,
+  "boxes": 704,
+  "text_recall": 0.9811320754716981,
+  "on_text_precision": 0.984375,
+  "ref_recall@0.5": 0.9753265602322206,
+  "ref_precision@0.5": 0.9545454545454546
+ },
+ "reader_metrics": {
+  "text_elements": 689,
+  "chars": 7186,
+  "CER": 0.03228499860840523,
+  "CER_case_insensitive": 0.030615084887280822,
+  "text_recall": 0.9811320754716981,
+  "CER_contained": 0.025327024770386862,
+  "text_recall_contained": 0.9854862119013063,
+  "pred_chars": 6712,
+  "pred_chars_unused": 30
+ }
+}
