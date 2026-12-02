@@ -1,0 +1,271 @@
+{
+ "wanda_sp_25": {
+  "map_corr": {
+   "region": 0.9370739672473563,
+   "affinity": 0.7440335033333774
+  },
+  "thresholds": {
+   "text_threshold": 0.6070147778061226,
+   "low_text": 0.35116316243056545,
+   "link_threshold": 0.11390122085094706
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_25_fp32.onnx_text_threshold=0.6070_low_text=0.3512_link_threshold=0.1139__easyocr_cpu_20261201-154820.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 2845,
+    "text_recall": 0.2462230793956927,
+    "on_text_precision": 0.9599297012302285,
+    "ref_recall@0.5": 0.18858427928892696,
+    "ref_precision@0.5": 0.6189806678383128
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 0.8219041965622258,
+    "CER_case_insensitive": 0.8206072884942962,
+    "text_recall": 0.24611593271188256,
+    "CER_contained": 0.8150454240437722,
+    "text_recall_contained": 0.25200900032144,
+    "pred_chars": 29282,
+    "pred_chars_unused": 548
+   }
+  }
+ },
+ "magnitude_25": {
+  "map_corr": {
+   "region": 0.8190367980706872,
+   "affinity": 0.8028159589600512
+  },
+  "thresholds": {
+   "text_threshold": 0.7007860571702951,
+   "low_text": 0.3560413129308998,
+   "link_threshold": 0.3117622250137817
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_magnitude_25_fp32.onnx_text_threshold=0.7008_low_text=0.3560_link_threshold=0.3118__easyocr_cpu_20261201-155221.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 2818,
+    "text_recall": 0.2538304939462124,
+    "on_text_precision": 0.9627395315826828,
+    "ref_recall@0.5": 0.19468837010066395,
+    "ref_precision@0.5": 0.64513839602555
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 0.7962757445929902,
+    "CER_case_insensitive": 0.7954692097248748,
+    "text_recall": 0.2539376406300225,
+    "CER_contained": 0.7873070768595468,
+    "text_recall_contained": 0.2630451087538841,
+    "pred_chars": 32438,
+    "pred_chars_unused": 784
+   }
+  }
+ },
+ "wanda_sp_50": {
+  "map_corr": {
+   "region": 0.32012659683821004,
+   "affinity": 0.24006824445738006
+  },
+  "thresholds": {
+   "text_threshold": 0.050191376358270645,
+   "low_text": 0.04640053966615572,
+   "link_threshold": 0.02073296722716112
+  },
+  "bench": null,
+  "skipped": "region map r 0.32 < 0.6"
+ },
+ "magnitude_50": {
+  "map_corr": {
+   "region": NaN,
+   "affinity": NaN
+  },
+  "thresholds": {
+   "text_threshold": 0.02674270048737526,
+   "low_text": 0.02674270048737526,
+   "link_threshold": 0.009227490052580833
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_magnitude_50_fp32.onnx_text_threshold=0.0267_low_text=0.0267_link_threshold=0.0092__easyocr_cpu_20261201-155905.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 150,
+    "text_recall": 0.00300010714668381,
+    "on_text_precision": 0.18,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 0.999916120373716,
+    "CER_case_insensitive": 0.9998645021421566,
+    "text_recall": 0.00300010714668381,
+    "CER_contained": 0.9998580498632117,
+    "text_recall_contained": 0.0022500803600128574,
+    "pred_chars": 295,
+    "pred_chars_unused": 273
+   }
+  }
+ },
+ "wanda_sp_75": {
+  "map_corr": {
+   "region": 0.1535793896700141,
+   "affinity": 0.1192960467038979
+  },
+  "thresholds": {
+   "text_threshold": 0.03521010306536053,
+   "low_text": 0.02101932169277252,
+   "link_threshold": 0.008626587703645293
+  },
+  "bench": null,
+  "skipped": "region map r 0.15 < 0.6"
+ },
+ "magnitude_75": {
+  "map_corr": {
+   "region": NaN,
+   "affinity": NaN
+  },
+  "thresholds": {
+   "text_threshold": 0.02674270048737526,
+   "low_text": 0.02674270048737526,
+   "link_threshold": 0.009227490052580833
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_magnitude_75_fp32.onnx_text_threshold=0.0267_low_text=0.0267_link_threshold=0.0092__easyocr_cpu_20261201-160143.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 150,
+    "text_recall": 0.00300010714668381,
+    "on_text_precision": 0.18,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 0.999916120373716,
+    "CER_case_insensitive": 0.9998645021421566,
+    "text_recall": 0.00300010714668381,
+    "CER_contained": 0.9998580498632117,
+    "text_recall_contained": 0.0022500803600128574,
+    "pred_chars": 295,
+    "pred_chars_unused": 273
+   }
+  }
+ },
+ "wanda_sp_50_unw": {
+  "map_corr": {
+   "region": 0.6010795361220481,
+   "affinity": 0.3970193515122722
+  },
+  "thresholds": {
+   "text_threshold": 0.05025564882341424,
+   "low_text": 0.04777221018050089,
+   "link_threshold": 0.02252301947754628
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_50_unw_fp32.onnx_text_threshold=0.0503_low_text=0.0478_link_threshold=0.0225__easyocr_cpu_20261201-160335.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 11530,
+    "text_recall": 0.6507018107789564,
+    "on_text_precision": 0.9569817866435386,
+    "ref_recall@0.5": 0.27886056971514245,
+    "ref_precision@0.5": 0.22584562012142237
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 0.5381587776802766,
+    "CER_case_insensitive": 0.5323775357456254,
+    "text_recall": 0.6505946640951462,
+    "CER_contained": 0.5273254013317503,
+    "text_recall_contained": 0.6528447444551592,
+    "pred_chars": 85623,
+    "pred_chars_unused": 3391
+   }
+  }
+ },
+ "random_50": {
+  "map_corr": {
+   "region": 0.23113064905983555,
+   "affinity": -0.08803343500116775
+  },
+  "thresholds": {
+   "text_threshold": 0.16438190670643243,
+   "low_text": 0.1297132968902588,
+   "link_threshold": 0.013832896947860718
+  },
+  "bench": null,
+  "skipped": "region map r 0.23 < 0.6"
+ },
+ "wanda_sp_75_unw": {
+  "map_corr": {
+   "region": 0.09018694466564398,
+   "affinity": 0.039949640055862934
+  },
+  "thresholds": {
+   "text_threshold": 0.025247512424779427,
+   "low_text": 0.015483610510309026,
+   "link_threshold": 0.00699245280000577
+  },
+  "bench": null,
+  "skipped": "region map r 0.09 < 0.6"
+ },
+ "wanda_sp_50_unw_ph": {
+  "map_corr": {
+   "region": 0.890681079651297,
+   "affinity": 0.8855176915989241
+  },
+  "thresholds": {
+   "text_threshold": 0.492189735300676,
+   "low_text": 0.27911938663160685,
+   "link_threshold": 0.2551026121654836
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_50_unw_ph_fp32.onnx_text_threshold=0.4922_low_text=0.2791_link_threshold=0.2551__easyocr_cpu_20261201-171543.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 8041,
+    "text_recall": 0.6107360977177756,
+    "on_text_precision": 0.9909215271732371,
+    "ref_recall@0.5": 0.39987149282501605,
+    "ref_precision@0.5": 0.4643701032209924
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 0.4918507716925618,
+    "CER_case_insensitive": 0.4890827440251897,
+    "text_recall": 0.6108432444015858,
+    "CER_contained": 0.4821142827646725,
+    "text_recall_contained": 0.6220936462016501,
+    "pred_chars": 78995,
+    "pred_chars_unused": 698
+   }
+  }
+ },
+ "wanda_sp_75_unw_ph": {
+  "map_corr": {
+   "region": 0.1478132933012275,
+   "affinity": 0.09107171065733621
+  },
+  "thresholds": {
+   "text_threshold": 0.1160430908203125,
+   "low_text": 0.024714108823954292,
+   "link_threshold": 0.005734457507343561
+  },
+  "bench": null,
+  "skipped": "region map r 0.15 < 0.6"
+ }
+}
