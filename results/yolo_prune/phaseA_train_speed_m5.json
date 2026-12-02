@@ -1,0 +1,51 @@
+{
+ "env": {
+  "host": "Computer-Miller.local",
+  "cpu": "Apple M5 Pro",
+  "logical_cores": 18,
+  "torch": "2.15.0",
+  "torch_threads": 1
+ },
+ "runs": [
+  {
+   "hw": [
+    1280,
+    1280
+   ],
+   "batch": 4,
+   "s_per_step": 1.365,
+   "img_per_s": 2.93,
+   "mps_alloc_GB": 17.9
+  },
+  {
+   "hw": [
+    1280,
+    1280
+   ],
+   "batch": 8,
+   "s_per_step": 2.752,
+   "img_per_s": 2.91,
+   "mps_alloc_GB": 34.3
+  },
+  {
+   "hw": [
+    1280,
+    800
+   ],
+   "batch": 4,
+   "s_per_step": 0.884,
+   "img_per_s": 4.52,
+   "mps_alloc_GB": 14.6
+  },
+  {
+   "hw": [
+    1280,
+    800
+   ],
+   "batch": 8,
+   "s_per_step": 1.774,
+   "img_per_s": 4.51,
+   "mps_alloc_GB": 22.3
+  }
+ ]
+}

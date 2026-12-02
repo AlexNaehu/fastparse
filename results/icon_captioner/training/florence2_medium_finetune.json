@@ -1,0 +1,87 @@
+{
+ "level": "medium",
+ "config": {
+  "window_sizes": [
+   8,
+   8,
+   4,
+   2
+  ],
+  "stage2_blocks": [
+   0,
+   2,
+   4,
+   6,
+   8
+  ],
+  "encoder_layers": [
+   0,
+   2,
+   5
+  ],
+  "decoder_layers": [
+   0,
+   2,
+   5
+  ],
+  "kept_token_ids": "9554 token ids, omitted in this copy"
+ },
+ "epochs": 5,
+ "train_icons": 100000,
+ "val_icons": 2000,
+ "history": [
+  {
+   "epoch": 0,
+   "val_exact_match": 0.0
+  },
+  {
+   "epoch": 1,
+   "train_loss": 0.9469937072766711,
+   "val_exact_match": 0.548,
+   "train_seconds": 384.0065369606018
+  },
+  {
+   "epoch": 2,
+   "train_loss": 0.47131475162170733,
+   "val_exact_match": 0.6095,
+   "train_seconds": 383.55313205718994
+  },
+  {
+   "epoch": 3,
+   "train_loss": 0.3247977943562181,
+   "val_exact_match": 0.637,
+   "train_seconds": 386.5056211948395
+  },
+  {
+   "epoch": 4,
+   "train_loss": 0.23633051768440724,
+   "val_exact_match": 0.666,
+   "train_seconds": 390.14089584350586
+  },
+  {
+   "epoch": 5,
+   "train_loss": 0.1939455565074673,
+   "val_exact_match": 0.671,
+   "train_seconds": 392.95923471450806
+  }
+ ],
+ "best_epoch": 5,
+ "kept_vocab_size": 9554,
+ "params_before": {
+  "vision_tower": 90368000,
+  "text_encoder": 43316736,
+  "decoder": 57500160,
+  "output_layer": 39389952,
+  "token_embeddings": 39389952,
+  "total": 231414016
+ },
+ "params_after": {
+  "vision_tower": 65067008,
+  "text_encoder": 22053120,
+  "decoder": 29144832,
+  "output_layer": 7337472,
+  "token_embeddings": 39389952,
+  "total": 163831552
+ },
+ "device": "mps"
+}

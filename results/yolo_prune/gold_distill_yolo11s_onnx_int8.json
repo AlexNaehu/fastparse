@@ -1,0 +1,63 @@
+{
+ "weights": "weights/yolo_prune/onnx/distill_yolo11s/int8.onnx",
+ "device": "cpu",
+ "detector": {
+  "all": {
+   "images": 150,
+   "gt_boxes": 8447,
+   "gt_small": 1845,
+   "recall@0.5": 0.4615839943175092,
+   "precision@0.5": 0.2034119365609349,
+   "recall_small@0.5": 0.45691056910569106,
+   "recall_contained": 0.4815910974310406,
+   "precision_contained": 0.21222871452420702,
+   "recall_small_contained": 0.4959349593495935,
+   "recall_click": 0.8179235231443116,
+   "precision_click": 0.36044449081803004,
+   "recall_small_click": 0.640650406504065,
+   "mAP@0.5:0.95": 0.09939075103467178,
+   "mAP@0.5": 0.1922659189784209,
+   "AP_small": 0.0969441703605051,
+   "AR_small@1000": 0.3553049718093285,
+   "mAP@0.5:0.95_1000": 0.09939075103467178
+  },
+  "web": {
+   "images": 94,
+   "gt_boxes": 3357,
+   "gt_small": 630,
+   "recall@0.5": 0.6169198689305928,
+   "precision@0.5": 0.20159641779421786,
+   "recall_small@0.5": 0.7142857142857143,
+   "recall_contained": 0.6508787607983318,
+   "precision_contained": 0.2126934683150005,
+   "recall_small_contained": 0.7761904761904762,
+   "recall_click": 0.9279118260351504,
+   "precision_click": 0.3032220383529641,
+   "recall_small_click": 0.8714285714285714,
+   "mAP@0.5:0.95": 0.1687252994407631,
+   "mAP@0.5": 0.2740425447600534,
+   "AP_small": 0.2930846213129791,
+   "AR_small@1000": 0.5393650793650793,
+   "mAP@0.5:0.95_1000": 0.1687252994407631
+  },
+  "desktop": {
+   "images": 56,
+   "gt_boxes": 5090,
+   "gt_small": 1215,
+   "recall@0.5": 0.35913555992141455,
+   "precision@0.5": 0.2055087127599775,
+   "recall_small@0.5": 0.3234567901234568,
+   "recall_contained": 0.3699410609037328,
+   "precision_contained": 0.2116919617762788,
+   "recall_small_contained": 0.3506172839506173,
+   "recall_click": 0.7453831041257367,
+   "precision_click": 0.4265317594154019,
+   "recall_small_click": 0.5209876543209877,
+   "mAP@0.5:0.95": 0.05177213432555011,
+   "mAP@0.5": 0.1383866659822191,
+   "AP_small": 0.018621675253142983,
+   "AR_small@1000": 0.2675246025738077,
+   "mAP@0.5:0.95_1000": 0.05177213432555011
+  }
+ }
+}

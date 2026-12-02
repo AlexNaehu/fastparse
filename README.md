@@ -34,8 +34,11 @@ fastparse/                 the package; everything the eval runs lives here
   paths.py                 repo paths and pinned model revisions
   components/base.py       Detector / OCR / Captioner interfaces
   components/omniparser_v2.py   baseline components (YOLO11-m, EasyOCR, PaddleOCR, Florence-2)
+  components/icon_classifier.py      icon captioner: batched INT8 label classifier (ONNX Runtime)
+  components/florence2_compressed.py  icon captioner: pruned, quantized Florence-2
   components/ocr_parts.py  OCR split into text finder + text reader (registries; SplitOCR plugs into a Pipeline)
   components/              new components go here, one file each
+  icon_labels.py           fixed icon label list: clustering of Florence-2 captions
   eval/run.py              fastparse-eval CLI
   eval/ocr_bench.py        fastparse-ocr-bench: OCR-only timing + accuracy, finder and reader scored separately
   eval/metrics.py          mAP, small-element recall, OCR CER, icon accuracy, model size
@@ -52,14 +55,15 @@ scripts/                   reusable tools
 experiments/               training notebooks and one-off studies; not imported by fastparse
   phase1/                  the studies behind docs/phase1_report.md
   distill/                 distilled detector: Colab notebook, how to share its weights
+  icon_captioner/          icon captioner: dataset, label list, classifier, pruned Florence-2 (see its README)
 tools/                     data collection: screenshots + draft labels, interaction recordings
   capture.py               macOS window + accessibility-tree labels
   capture_web.py           web page in headless Chromium + DOM labels (dom_labels.js); page lists in data/web_pages*.tsv
   draw_labels.py           label boxes over a screenshot, for checking by eye
   view_parses.py           HTML viewer: true labels vs. every pipeline stage (OCR, detector, merge, errors)
   apply_label_fixes.py     applies review fixes (data/labels/review.json) to draft labels
-tests/                     pytest
-data/                      manifest.json, screens/, labels/, sequences/
+tests/                     pytest (test_icon_*.py, test_classifier_export.py, test_florence2_compressed.py: icon captioner)
+data/                      manifest.json, screens/, labels/, sequences/, icon_labels/ (label list and its overrides)
 results/                   one JSON per eval run
 third_party/OmniParser     pinned upstream clone (not in git)
 weights/                   all model weights (not in git)

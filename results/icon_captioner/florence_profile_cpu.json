@@ -1,0 +1,158 @@
+{
+ "generate_total_ms": 2845.0347911566496,
+ "vision_tower": {
+  "ms": 2301.0168746113777,
+  "share": 0.8087833870305321
+ },
+ "text_encoder": {
+  "ms": 107.26945893839002,
+  "share": 0.037704093908384015
+ },
+ "decoder_layers": {
+  "ms": 272.1172906458378,
+  "share": 0.09564638418189902
+ },
+ "output_layer": {
+  "ms": 112.617626786232,
+  "share": 0.039583919021407565
+ },
+ "other_generate_overhead": {
+  "ms": 52.01354017481208,
+  "share": 0.018282215857777246
+ },
+ "decode_steps": 15,
+ "vision_tower_breakdown": {
+  "stages": [
+   {
+    "stage": 0,
+    "feature_map": "16x16",
+    "channels": 128,
+    "blocks": 1,
+    "window_size": 12,
+    "real_tokens": 256,
+    "padded_tokens": 576,
+    "pad_share": 0.5555555555555556,
+    "patch_embed_ms": 19.436083268374205,
+    "patch_embed_share": 0.00844673652019905,
+    "blocks_ms": 797.1534579992294,
+    "blocks_share": 0.346435294236537,
+    "params": 420864
+   },
+   {
+    "stage": 1,
+    "feature_map": "8x8",
+    "channels": 256,
+    "blocks": 1,
+    "window_size": 12,
+    "real_tokens": 64,
+    "padded_tokens": 144,
+    "pad_share": 0.5555555555555556,
+    "patch_embed_ms": 75.6341670639813,
+    "patch_embed_share": 0.03286988804754214,
+    "blocks_ms": 50.18620798364282,
+    "blocks_share": 0.02181044760574337,
+    "params": 1885184
+   },
+   {
+    "stage": 2,
+    "feature_map": "4x4",
+    "channels": 512,
+    "blocks": 9,
+    "window_size": 12,
+    "real_tokens": 16,
+    "padded_tokens": 144,
+    "pad_share": 0.8888888888888888,
+    "patch_embed_ms": 209.12154205143452,
+    "patch_embed_share": 0.09088222879145698,
+    "blocks_ms": 596.6077083721757,
+    "blocks_share": 0.2592800230867223,
+    "params": 58107904
+   },
+   {
+    "stage": 3,
+    "feature_map": "2x2",
+    "channels": 1024,
+    "blocks": 1,
+    "window_size": 12,
+    "real_tokens": 4,
+    "padded_tokens": 144,
+    "pad_share": 0.9722222222222222,
+    "patch_embed_ms": 359.9329157732427,
+    "patch_embed_share": 0.15642341424985523,
+    "blocks_ms": 192.3867091536522,
+    "blocks_share": 0.08360942993351349,
+    "params": 29954048
+   }
+  ],
+  "ops": {
+   "depthwise_conv_pos": {
+    "ms": 732.4465867131948,
+    "share": 0.31831430477314465
+   },
+   "spatial_attention": {
+    "ms": 646.1618752218783,
+    "share": 0.2808157916403849
+   },
+   "mlp": {
+    "ms": 180.8773740194738,
+    "share": 0.0786075825932491
+   },
+   "channel_attention": {
+    "ms": 75.1228746958077,
+    "share": 0.03264768525806457
+   },
+   "patch_embed": {
+    "ms": 664.1247081570327,
+    "share": 0.2886222676090534
+   },
+   "other": {
+    "ms": 2.283455803990364,
+    "share": 0.0009923681261033866
+   }
+  },
+  "block_ops_ms_by_stage": {
+   "0": {
+    "depthwise_conv_pos": 710.0204168818891,
+    "spatial_attention": 50.23933341726661,
+    "mlp": 24.99529207125306,
+    "channel_attention": 11.463792063295841
+   },
+   "1": {
+    "depthwise_conv_pos": 2.9164180159568787,
+    "spatial_attention": 23.1944159604609,
+    "mlp": 17.11725117638707,
+    "channel_attention": 6.431207992136478
+   },
+   "2": {
+    "depthwise_conv_pos": 18.18454312160611,
+    "spatial_attention": 402.69362553954124,
+    "mlp": 125.50091464072466,
+    "channel_attention": 49.54199958592653
+   },
+   "3": {
+    "depthwise_conv_pos": 1.325208693742752,
+    "spatial_attention": 170.03450030460954,
+    "mlp": 13.263916131109,
+    "channel_attention": 7.685875054448843
+   }
+  },
+  "tower_params": 90368000,
+  "model_params": 231414016,
+  "image_feature_source": [
+   "spatial_avg_pool",
+   "temporal_avg_pool"
+  ],
+  "image_tokens": 5,
+  "encoder_tokens": 13
+ },
+ "icons": 128,
+ "batch_size": 128,
+ "repeat_generate_ms": [
+  2845.0347911566496,
+  2849.5531659573317,
+  2834.5867921598256
+ ],
+ "torch": "2.15.0",
+ "torch_threads": 8,
+ "platform": "macOS-26.5.1-arm64-arm-64bit"
+}
