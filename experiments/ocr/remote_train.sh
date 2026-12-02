@@ -38,6 +38,7 @@ import torch
 print("torch", torch.__version__, "cuda", torch.cuda.is_available(),
       torch.cuda.get_device_name(0) if torch.cuda.is_available() else "")
 EOF
+[ -n "${SETUP_ONLY:-}" ] && { echo "environment ready: $VENV"; exit 0; }
 
 # --- 2. dataset ---------------------------------------------------------------------------------------
 DATA_DIR=$CACHE/reader_data/$DATA_REV
