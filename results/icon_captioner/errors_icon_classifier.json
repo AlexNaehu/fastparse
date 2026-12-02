@@ -1,0 +1,382 @@
+{
+ "n": 15374,
+ "label_agreement": 0.777,
+ "error_types": {
+  "label_to_other": 0.0844,
+  "other_to_label": 0.0448,
+  "label_to_different_label": 0.0939
+ },
+ "by_dataset": {
+  "omniact": {
+   "n": 372,
+   "label_agreement": 0.7446
+  },
+  "os_atlas": {
+   "n": 975,
+   "label_agreement": 0.7938
+  },
+  "screen2ax": {
+   "n": 2573,
+   "label_agreement": 0.8197
+  },
+  "screenparse": {
+   "n": 3947,
+   "label_agreement": 0.6843
+  },
+  "ui_vision": {
+   "n": 7507,
+   "label_agreement": 0.8106
+  }
+ },
+ "by_teacher_label_frequency": {
+  "1000_plus": {
+   "n": 3356,
+   "label_agreement": 0.8746
+  },
+  "100_to_299": {
+   "n": 2368,
+   "label_agreement": 0.663
+  },
+  "300_to_999": {
+   "n": 4052,
+   "label_agreement": 0.787
+  },
+  "other": {
+   "n": 4191,
+   "label_agreement": 0.8358
+  },
+  "under_100": {
+   "n": 1407,
+   "label_agreement": 0.5323
+  }
+ },
+ "top_confusions": [
+  {
+   "teacher": "other",
+   "variant": "blank",
+   "count": 41
+  },
+  {
+   "teacher": "close",
+   "variant": "other",
+   "count": 39
+  },
+  {
+   "teacher": "blank",
+   "variant": "other",
+   "count": 32
+  },
+  {
+   "teacher": "calendar",
+   "variant": "other",
+   "count": 31
+  },
+  {
+   "teacher": "other",
+   "variant": "close",
+   "count": 31
+  },
+  {
+   "teacher": "list",
+   "variant": "other",
+   "count": 25
+  },
+  {
+   "teacher": "a painting or painting tool",
+   "variant": "other",
+   "count": 21
+  },
+  {
+   "teacher": "sound",
+   "variant": "other",
+   "count": 20
+  },
+  {
+   "teacher": "close",
+   "variant": "mail",
+   "count": 20
+  },
+  {
+   "teacher": "empty screen",
+   "variant": "other",
+   "count": 19
+  },
+  {
+   "teacher": "other",
+   "variant": "calendar",
+   "count": 18
+  },
+  {
+   "teacher": "next",
+   "variant": "forward",
+   "count": 18
+  },
+  {
+   "teacher": "add",
+   "variant": "add new project project project",
+   "count": 17
+  },
+  {
+   "teacher": "drawing",
+   "variant": "other",
+   "count": 16
+  },
+  {
+   "teacher": "forward",
+   "variant": "next",
+   "count": 16
+  },
+  {
+   "teacher": "create a new document or file",
+   "variant": "close",
+   "count": 16
+  },
+  {
+   "teacher": "other",
+   "variant": "list",
+   "count": 15
+  },
+  {
+   "teacher": "other",
+   "variant": "mail",
+   "count": 14
+  },
+  {
+   "teacher": "blank",
+   "variant": "empty screen",
+   "count": 13
+  },
+  {
+   "teacher": "settings",
+   "variant": "other",
+   "count": 12
+  },
+  {
+   "teacher": "trash",
+   "variant": "other",
+   "count": 12
+  },
+  {
+   "teacher": "notepad",
+   "variant": "other",
+   "count": 12
+  },
+  {
+   "teacher": "image",
+   "variant": "other",
+   "count": 12
+  },
+  {
+   "teacher": "other",
+   "variant": "collapse",
+   "count": 12
+  },
+  {
+   "teacher": "other",
+   "variant": "minimize",
+   "count": 12
+  },
+  {
+   "teacher": "rectangle",
+   "variant": "square",
+   "count": 12
+  },
+  {
+   "teacher": "circle",
+   "variant": "other",
+   "count": 12
+  },
+  {
+   "teacher": "a person working",
+   "variant": "other",
+   "count": 12
+  },
+  {
+   "teacher": "a beach or ocean scene",
+   "variant": "other",
+   "count": 12
+  },
+  {
+   "teacher": "empty bar",
+   "variant": "other",
+   "count": 11
+  },
+  {
+   "teacher": "next",
+   "variant": "back",
+   "count": 11
+  },
+  {
+   "teacher": "table",
+   "variant": "window",
+   "count": 11
+  },
+  {
+   "teacher": "line",
+   "variant": "other",
+   "count": 11
+  },
+  {
+   "teacher": "square",
+   "variant": "rectangle",
+   "count": 11
+  },
+  {
+   "teacher": "a video game or video game",
+   "variant": "other",
+   "count": 11
+  },
+  {
+   "teacher": "next",
+   "variant": "other",
+   "count": 10
+  },
+  {
+   "teacher": "a horizontal orientation",
+   "variant": "other",
+   "count": 10
+  },
+  {
+   "teacher": "other",
+   "variant": "trash",
+   "count": 10
+  },
+  {
+   "teacher": "other",
+   "variant": "a painting or painting tool",
+   "count": 10
+  },
+  {
+   "teacher": "empty screen",
+   "variant": "blank",
+   "count": 10
+  }
+ ],
+ "worst_labels": [
+  {
+   "label": "create a new document or file",
+   "n": 44,
+   "label_agreement": 0.1818
+  },
+  {
+   "label": "a painting or painting tool",
+   "n": 32,
+   "label_agreement": 0.2812
+  },
+  {
+   "label": "music app",
+   "n": 24,
+   "label_agreement": 0.2917
+  },
+  {
+   "label": "design",
+   "n": 22,
+   "label_agreement": 0.3636
+  },
+  {
+   "label": "a horizontal orientation",
+   "n": 30,
+   "label_agreement": 0.3667
+  },
+  {
+   "label": "a horizontal bar of text",
+   "n": 35,
+   "label_agreement": 0.3714
+  },
+  {
+   "label": "create new item",
+   "n": 36,
+   "label_agreement": 0.4167
+  },
+  {
+   "label": "freeway",
+   "n": 21,
+   "label_agreement": 0.4286
+  },
+  {
+   "label": "colorblind",
+   "n": 20,
+   "label_agreement": 0.45
+  },
+  {
+   "label": "power button",
+   "n": 20,
+   "label_agreement": 0.45
+  },
+  {
+   "label": "empty bar",
+   "n": 37,
+   "label_agreement": 0.4595
+  },
+  {
+   "label": "subscript",
+   "n": 21,
+   "label_agreement": 0.4762
+  },
+  {
+   "label": "mountain view",
+   "n": 23,
+   "label_agreement": 0.4783
+  },
+  {
+   "label": "checkmark",
+   "n": 20,
+   "label_agreement": 0.5
+  },
+  {
+   "label": "horizontal",
+   "n": 24,
+   "label_agreement": 0.5
+  },
+  {
+   "label": "low angle",
+   "n": 22,
+   "label_agreement": 0.5
+  },
+  {
+   "label": "video",
+   "n": 20,
+   "label_agreement": 0.5
+  },
+  {
+   "label": "slide 1",
+   "n": 27,
+   "label_agreement": 0.5185
+  },
+  {
+   "label": "drawing",
+   "n": 42,
+   "label_agreement": 0.5238
+  },
+  {
+   "label": "linkedin",
+   "n": 30,
+   "label_agreement": 0.5333
+  },
+  {
+   "label": "empty screen",
+   "n": 122,
+   "label_agreement": 0.541
+  },
+  {
+   "label": "clipboard",
+   "n": 24,
+   "label_agreement": 0.5417
+  },
+  {
+   "label": "sound",
+   "n": 57,
+   "label_agreement": 0.5439
+  },
+  {
+   "label": "ruler",
+   "n": 22,
+   "label_agreement": 0.5455
+  },
+  {
+   "label": "add new tab",
+   "n": 54,
+   "label_agreement": 0.5741
+  }
+ ]
+}

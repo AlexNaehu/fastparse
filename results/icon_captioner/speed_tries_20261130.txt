@@ -1,0 +1,23 @@
+# Speed tries of the retrained pipelines, 2026-11-30 03:38 to 04:53, Apple M5 Pro, CPU, 8 threads, dev split.
+# One line per try of: fastparse-eval --pipeline <name> --device cpu --split dev --tasks speed
+# Medians in ms. The try with the lowest detector median was kept as results/icon_captioner/speed/<name>_cpu_*.json;
+# the other tries' result files were not kept. other-cpu = summed CPU percent of non-python processes at the end of the try.
+icon_classifier try 1 detector 286.406 caption 10.384 other-cpu 125 03:38
+icon_classifier_fp32 try 1 detector 272.158 caption 27.884 other-cpu 149 03:42
+florence2_light try 1 detector 303.61 caption 771.315 other-cpu 286 03:46
+florence2_light try 2 detector 317.01 caption 759.178 other-cpu 104 03:50
+florence2_light try 3 detector 317.917 caption 782.746 other-cpu 106 03:54
+florence2_medium try 1 detector 323.475 caption 480.659 other-cpu 123 03:58
+florence2_medium try 2 detector 318.24 caption 477.65 other-cpu 104 04:02
+florence2_medium try 3 detector 309.63 caption 470.749 other-cpu 143 04:07
+florence2_heavy try 1 detector 315.264 caption 355.512 other-cpu 115 04:11
+florence2_heavy try 2 detector 322.445 caption 357.909 other-cpu 124 04:15
+florence2_heavy try 3 detector 325.994 caption 368.287 other-cpu 119 04:19
+florence2_light_int8 try 1 detector 313.103 caption 744.167 other-cpu 102 04:23
+florence2_light_int8 try 2 detector 314.192 caption 734.89 other-cpu 116 04:27
+florence2_light_int8 try 3 detector 312.035 caption 718.167 other-cpu 107 04:32
+florence2_medium_int8 try 1 detector 311.383 caption 439.606 other-cpu 110 04:36
+florence2_medium_int8 try 2 detector 315.72 caption 447.163 other-cpu 109 04:40
+florence2_medium_int8 try 3 detector 316.919 caption 443.628 other-cpu 113 04:45
+florence2_heavy_int8 try 1 detector 320.863 caption 343.821 other-cpu 104 04:49
+florence2_heavy_int8 try 2 detector 283.9 caption 341.276 other-cpu 106 04:53

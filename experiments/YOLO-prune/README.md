@@ -34,6 +34,8 @@ python experiments/YOLO-prune/sweep.py                  # G: zero-shot sweep (pr
 bash   experiments/YOLO-prune/run_finetunes.sh 50       # H: output distillation, ~2 h per model on an M5 Pro
 python experiments/YOLO-prune/quantize.py all           # I: ONNX export, INT8 PTQ, fidelity + latency
 python experiments/YOLO-prune/gold_bootstrap.py         # J: gold metrics with paired bootstrap
+python experiments/YOLO-prune/m2_detector_bench.py --fetch  # poster table: every detector's CPU latency + gold
+                                                        #   mAP on one machine (team reference: M2 Pro)
 ```
 
 Files: `common.py` (data lists, fidelity, timing), `prune.py` (DepGraph groups, magnitude / Wanda-sp / FLAP

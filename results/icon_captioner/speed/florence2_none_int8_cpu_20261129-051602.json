@@ -1,0 +1,682 @@
+{
+ "run": "florence2_none_int8_cpu_20261129-051602",
+ "pipeline": "florence2_none_int8",
+ "device": "cpu",
+ "split": "dev",
+ "time": "2026-11-29T05:19:47",
+ "env": {
+  "host": "Alexs-MacBook-Pro.local",
+  "os": "macOS-26.5.1-arm64-arm-64bit",
+  "python": "3.12.16",
+  "cpu": "Apple M5 Pro",
+  "logical_cores": 18,
+  "torch": "2.15.0",
+  "torch_threads": 8,
+  "device": "cpu",
+  "omniparser_commit": "a25511420c0785b4d1b92c0809aabf29cbb01285",
+  "ultralytics": "8.3.70",
+  "transformers": "4.45.2",
+  "easyocr": "1.7.2",
+  "onnxruntime": "1.32.0",
+  "git_commit": "87681d4a524e0c38546466d348468bc6595a042e"
+ },
+ "protocol": {
+  "warmup": 2,
+  "repeats": 3,
+  "det_conf_map": 0.001
+ },
+ "components": {
+  "detector": "yolo11m_v2",
+  "ocr": "easyocr_fullscreen",
+  "captioner": "florence2_compressed_none_int8"
+ },
+ "model_size_mb": {
+  "detector": 40.6,
+  "ocr": 98.3,
+  "captioner": 417.0,
+  "total": 555.9
+ },
+ "ocr_dynamic_int8": true,
+ "speed": {
+  "overall": {
+   "caption": {
+    "median": 899.669,
+    "p90": 1531.303,
+    "n": 11
+   },
+   "caption.crop": {
+    "median": 0.586,
+    "p90": 0.908,
+    "n": 11
+   },
+   "caption.generate": {
+    "median": 494.541,
+    "p90": 764.671,
+    "n": 11
+   },
+   "caption.preprocess": {
+    "median": 3.459,
+    "p90": 5.701,
+    "n": 11
+   },
+   "caption.vision": {
+    "median": 397.415,
+    "p90": 734.917,
+    "n": 11
+   },
+   "detector": {
+    "median": 282.993,
+    "p90": 342.384,
+    "n": 11
+   },
+   "detector.inference": {
+    "median": 274.972,
+    "p90": 315.709,
+    "n": 11
+   },
+   "detector.postprocess": {
+    "median": 0.98,
+    "p90": 1.191,
+    "n": 11
+   },
+   "detector.preprocess": {
+    "median": 2.487,
+    "p90": 5.449,
+    "n": 11
+   },
+   "merge": {
+    "median": 10.148,
+    "p90": 20.56,
+    "n": 11
+   },
+   "ocr": {
+    "median": 3459.647,
+    "p90": 9810.528,
+    "n": 11
+   },
+   "ocr.det": {
+    "median": 2819.748,
+    "p90": 8150.932,
+    "n": 11
+   },
+   "ocr.rec": {
+    "median": 809.982,
+    "p90": 1792.496,
+    "n": 11
+   },
+   "postprocess": {
+    "median": 0.032,
+    "p90": 0.061,
+    "n": 11
+   },
+   "preprocess": {
+    "median": 1.821,
+    "p90": 5.694,
+    "n": 11
+   },
+   "total": {
+    "median": 4879.739,
+    "p90": 11112.539,
+    "n": 11
+   }
+  },
+  "by_complexity": {
+   "busy": {
+    "caption": {
+     "median": 1531.303,
+     "p90": 1540.2774,
+     "n": 3
+    },
+    "caption.crop": {
+     "median": 0.908,
+     "p90": 0.9431999999999999,
+     "n": 3
+    },
+    "caption.generate": {
+     "median": 764.671,
+     "p90": 793.587,
+     "n": 3
+    },
+    "caption.preprocess": {
+     "median": 5.701,
+     "p90": 5.7946,
+     "n": 3
+    },
+    "caption.vision": {
+     "median": 734.917,
+     "p90": 754.9066,
+     "n": 3
+    },
+    "detector": {
+     "median": 322.818,
+     "p90": 338.4708,
+     "n": 3
+    },
+    "detector.inference": {
+     "median": 300.061,
+     "p90": 312.5794,
+     "n": 3
+    },
+    "detector.postprocess": {
+     "median": 1.142,
+     "p90": 1.3668,
+     "n": 3
+    },
+    "detector.preprocess": {
+     "median": 3.241,
+     "p90": 3.2642,
+     "n": 3
+    },
+    "merge": {
+     "median": 20.56,
+     "p90": 35.6656,
+     "n": 3
+    },
+    "ocr": {
+     "median": 9810.528,
+     "p90": 10084.2392,
+     "n": 3
+    },
+    "ocr.det": {
+     "median": 6969.99,
+     "p90": 7816.6628,
+     "n": 3
+    },
+    "ocr.rec": {
+     "median": 1792.496,
+     "p90": 2907.2152,
+     "n": 3
+    },
+    "postprocess": {
+     "median": 0.044,
+     "p90": 0.0576,
+     "n": 3
+    },
+    "preprocess": {
+     "median": 3.425,
+     "p90": 5.0746,
+     "n": 3
+    },
+    "total": {
+     "median": 11112.539,
+     "p90": 11828.174200000001,
+     "n": 3
+    }
+   },
+   "simple": {
+    "caption": {
+     "median": 297.41949999999997,
+     "p90": 457.2334000000001,
+     "n": 4
+    },
+    "caption.crop": {
+     "median": 0.184,
+     "p90": 0.36340000000000006,
+     "n": 4
+    },
+    "caption.generate": {
+     "median": 183.136,
+     "p90": 217.4127,
+     "n": 4
+    },
+    "caption.preprocess": {
+     "median": 1.534,
+     "p90": 2.3291000000000004,
+     "n": 4
+    },
+    "caption.vision": {
+     "median": 112.30199999999999,
+     "p90": 244.17660000000004,
+     "n": 4
+    },
+    "detector": {
+     "median": 310.89,
+     "p90": 348.1838,
+     "n": 4
+    },
+    "detector.inference": {
+     "median": 292.15549999999996,
+     "p90": 319.8845,
+     "n": 4
+    },
+    "detector.postprocess": {
+     "median": 0.8594999999999999,
+     "p90": 1.1081,
+     "n": 4
+    },
+    "detector.preprocess": {
+     "median": 3.737,
+     "p90": 5.7549,
+     "n": 4
+    },
+    "merge": {
+     "median": 0.6174999999999999,
+     "p90": 1.7347000000000004,
+     "n": 4
+    },
+    "ocr": {
+     "median": 4930.668,
+     "p90": 8144.7346,
+     "n": 4
+    },
+    "ocr.det": {
+     "median": 4624.7775,
+     "p90": 7998.9904,
+     "n": 4
+    },
+    "ocr.rec": {
+     "median": 305.37850000000003,
+     "p90": 350.2928,
+     "n": 4
+    },
+    "postprocess": {
+     "median": 0.020999999999999998,
+     "p90": 0.026500000000000003,
+     "n": 4
+    },
+    "preprocess": {
+     "median": 3.203,
+     "p90": 5.6481,
+     "n": 4
+    },
+    "total": {
+     "median": 5637.1355,
+     "p90": 8863.8371,
+     "n": 4
+    }
+   },
+   "medium": {
+    "caption": {
+     "median": 975.3810000000001,
+     "p90": 1088.9084,
+     "n": 4
+    },
+    "caption.crop": {
+     "median": 0.586,
+     "p90": 0.6287,
+     "n": 4
+    },
+    "caption.generate": {
+     "median": 548.7135,
+     "p90": 610.4547,
+     "n": 4
+    },
+    "caption.preprocess": {
+     "median": 3.5940000000000003,
+     "p90": 3.7521,
+     "n": 4
+    },
+    "caption.vision": {
+     "median": 425.42650000000003,
+     "p90": 490.5702,
+     "n": 4
+    },
+    "detector": {
+     "median": 253.107,
+     "p90": 314.6547,
+     "n": 4
+    },
+    "detector.inference": {
+     "median": 243.82,
+     "p90": 290.97040000000004,
+     "n": 4
+    },
+    "detector.postprocess": {
+     "median": 0.996,
+     "p90": 1.1379000000000001,
+     "n": 4
+    },
+    "detector.preprocess": {
+     "median": 2.3925,
+     "p90": 4.5472,
+     "n": 4
+    },
+    "merge": {
+     "median": 10.995000000000001,
+     "p90": 11.8938,
+     "n": 4
+    },
+    "ocr": {
+     "median": 3254.376,
+     "p90": 7464.708900000001,
+     "n": 4
+    },
+    "ocr.det": {
+     "median": 2530.4674999999997,
+     "p90": 6595.9785,
+     "n": 4
+    },
+    "ocr.rec": {
+     "median": 816.014,
+     "p90": 909.4802000000001,
+     "n": 4
+    },
+    "postprocess": {
+     "median": 0.032,
+     "p90": 0.05860000000000001,
+     "n": 4
+    },
+    "preprocess": {
+     "median": 1.3439999999999999,
+     "p90": 4.532100000000001,
+     "n": 4
+    },
+    "total": {
+     "median": 4431.281,
+     "p90": 8630.214000000002,
+     "n": 4
+    }
+   }
+  },
+  "per_image": [
+   {
+    "id": "omni_demo_image",
+    "app": "Windows desktop",
+    "complexity": "busy",
+    "size": [
+     3240,
+     2160
+    ],
+    "n_elements": 152,
+    "ms": {
+     "caption": 932.838,
+     "caption.crop": 0.651,
+     "caption.generate": 494.541,
+     "caption.preprocess": 3.64,
+     "caption.vision": 433.97,
+     "detector": 342.384,
+     "detector.inference": 315.709,
+     "detector.postprocess": 1.142,
+     "detector.preprocess": 3.27,
+     "merge": 11.979,
+     "ocr": 9810.528,
+     "ocr.det": 8028.331,
+     "ocr.rec": 1792.496,
+     "postprocess": 0.044,
+     "preprocess": 5.487,
+     "total": 11112.539
+    }
+   },
+   {
+    "id": "omni_excel",
+    "app": "Excel",
+    "complexity": "busy",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_elements": 171,
+    "ms": {
+     "caption": 1542.521,
+     "caption.crop": 0.908,
+     "caption.generate": 800.816,
+     "caption.preprocess": 5.818,
+     "caption.vision": 734.917,
+     "detector": 243.102,
+     "detector.inference": 233.693,
+     "detector.postprocess": 0.98,
+     "detector.preprocess": 2.315,
+     "merge": 20.56,
+     "ocr": 3071.59,
+     "ocr.det": 2250.666,
+     "ocr.rec": 819.266,
+     "postprocess": 0.044,
+     "preprocess": 0.796,
+     "total": 4879.739
+    }
+   },
+   {
+    "id": "omni_google_page",
+    "app": "Edge (Google)",
+    "complexity": "simple",
+    "size": [
+     3239,
+     2159
+    ],
+    "n_elements": 52,
+    "ms": {
+     "caption": 520.543,
+     "caption.crop": 0.43,
+     "caption.generate": 220.896,
+     "caption.preprocess": 2.645,
+     "caption.vision": 296.202,
+     "detector": 352.211,
+     "detector.inference": 324.404,
+     "detector.postprocess": 1.178,
+     "detector.preprocess": 4.987,
+     "merge": 2.212,
+     "ocr": 7995.748,
+     "ocr.det": 7644.46,
+     "ocr.rec": 351.158,
+     "postprocess": 0.028,
+     "preprocess": 5.212,
+     "total": 8871.869
+    }
+   },
+   {
+    "id": "omni_onenote",
+    "app": "OneNote",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_elements": 83,
+    "ms": {
+     "caption": 657.738,
+     "caption.crop": 0.419,
+     "caption.generate": 314.457,
+     "caption.preprocess": 2.992,
+     "caption.vision": 354.101,
+     "detector": 258.57,
+     "detector.inference": 248.689,
+     "detector.postprocess": 1.014,
+     "detector.preprocess": 2.443,
+     "merge": 5.985,
+     "ocr": 3459.647,
+     "ocr.det": 2819.748,
+     "ocr.rec": 636.978,
+     "postprocess": 0.032,
+     "preprocess": 0.779,
+     "total": 4444.004
+    }
+   },
+   {
+    "id": "omni_saved_image_demo",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_elements": 127,
+    "ms": {
+     "caption": 1105.115,
+     "caption.crop": 0.586,
+     "caption.generate": 617.922,
+     "caption.preprocess": 3.762,
+     "caption.vision": 506.484,
+     "detector": 247.644,
+     "detector.inference": 238.951,
+     "detector.postprocess": 0.896,
+     "detector.preprocess": 2.342,
+     "merge": 11.916,
+     "ocr": 3046.183,
+     "ocr.det": 2238.838,
+     "ocr.rec": 809.982,
+     "postprocess": 0.032,
+     "preprocess": 0.867,
+     "total": 4418.558
+    }
+   },
+   {
+    "id": "omni_teams",
+    "app": "VS Code + Teams",
+    "complexity": "busy",
+    "size": [
+     2824,
+     1827
+    ],
+    "n_elements": 258,
+    "ms": {
+     "caption": 1531.303,
+     "caption.crop": 0.952,
+     "caption.generate": 764.671,
+     "caption.preprocess": 5.701,
+     "caption.vision": 759.904,
+     "detector": 322.818,
+     "detector.inference": 300.061,
+     "detector.postprocess": 1.423,
+     "detector.preprocess": 3.241,
+     "merge": 39.442,
+     "ocr": 10152.667,
+     "ocr.det": 6969.99,
+     "ocr.rec": 3185.895,
+     "postprocess": 0.061,
+     "preprocess": 3.425,
+     "total": 12007.083
+    }
+   },
+   {
+    "id": "omni_windows",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     1280,
+     800
+    ],
+    "n_elements": 27,
+    "ms": {
+     "caption": 263.361,
+     "caption.crop": 0.147,
+     "caption.generate": 155.302,
+     "caption.preprocess": 0.876,
+     "caption.vision": 101.82,
+     "detector": 259.488,
+     "detector.inference": 254.8,
+     "detector.postprocess": 0.686,
+     "detector.preprocess": 1.116,
+     "merge": 0.614,
+     "ocr": 1302.407,
+     "ocr.det": 955.984,
+     "ocr.rec": 348.274,
+     "postprocess": 0.016,
+     "preprocess": 0.505,
+     "total": 1820.896
+    }
+   },
+   {
+    "id": "omni_windows_home",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     3238,
+     2159
+    ],
+    "n_elements": 16,
+    "ms": {
+     "caption": 285.328,
+     "caption.crop": 0.208,
+     "caption.generate": 156.987,
+     "caption.preprocess": 1.592,
+     "caption.vision": 122.784,
+     "detector": 338.787,
+     "detector.inference": 309.339,
+     "detector.postprocess": 0.945,
+     "detector.preprocess": 6.084,
+     "merge": 0.199,
+     "ocr": 8208.586,
+     "ocr.det": 8150.932,
+     "ocr.rec": 57.844,
+     "postprocess": 0.023,
+     "preprocess": 5.835,
+     "total": 8845.096
+    }
+   },
+   {
+    "id": "omni_windows_multitab",
+    "app": "Edge (multi-tab)",
+    "complexity": "medium",
+    "size": [
+     3237,
+     2157
+    ],
+    "n_elements": 114,
+    "ms": {
+     "caption": 899.669,
+     "caption.crop": 0.647,
+     "caption.generate": 504.396,
+     "caption.preprocess": 3.459,
+     "caption.vision": 397.415,
+     "detector": 338.691,
+     "detector.inference": 309.091,
+     "detector.postprocess": 1.191,
+     "detector.preprocess": 5.449,
+     "merge": 10.148,
+     "ocr": 9181.164,
+     "ocr.det": 8214.363,
+     "ocr.rec": 946.952,
+     "postprocess": 0.07,
+     "preprocess": 5.694,
+     "total": 10424.304
+    }
+   },
+   {
+    "id": "omni_windows_vm",
+    "app": "Windows desktop",
+    "complexity": "simple",
+    "size": [
+     1659,
+     1031
+    ],
+    "n_elements": 30,
+    "ms": {
+     "caption": 309.511,
+     "caption.crop": 0.16,
+     "caption.generate": 209.285,
+     "caption.preprocess": 1.476,
+     "caption.vision": 98.433,
+     "detector": 282.993,
+     "detector.inference": 274.972,
+     "detector.postprocess": 0.774,
+     "detector.preprocess": 2.487,
+     "merge": 0.621,
+     "ocr": 1865.588,
+     "ocr.det": 1605.095,
+     "ocr.rec": 262.483,
+     "postprocess": 0.019,
+     "preprocess": 1.194,
+     "total": 2429.175
+    }
+   },
+   {
+    "id": "omni_word",
+    "app": "Word",
+    "complexity": "medium",
+    "size": [
+     1919,
+     1079
+    ],
+    "n_elements": 127,
+    "ms": {
+     "caption": 1051.093,
+     "caption.crop": 0.586,
+     "caption.generate": 593.031,
+     "caption.preprocess": 3.729,
+     "caption.vision": 453.438,
+     "detector": 246.283,
+     "detector.inference": 237.136,
+     "detector.postprocess": 0.978,
+     "detector.preprocess": 2.335,
+     "merge": 11.842,
+     "ocr": 3049.105,
+     "ocr.det": 2241.187,
+     "ocr.rec": 822.046,
+     "postprocess": 0.031,
+     "preprocess": 1.821,
+     "total": 4355.137
+    }
+   }
+  ]
+ }
+}

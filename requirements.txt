@@ -29,7 +29,6 @@ opencv-python-headless
 matplotlib
 openai==1.3.5          # imported at module level by OmniParser util/utils.py
 dill
-onnxruntime==1.32.0    # craft_onnx / craft_prune finders, yolo_prune detector
 
 # --- FastParse evaluation ---
 pycocotools            # detector mAP
@@ -44,3 +43,10 @@ pynput                 # input-event logging for interaction sequences
 pyobjc-framework-ApplicationServices ; sys_platform == "darwin"   # accessibility tree auto-labels
 pyobjc-framework-Quartz ; sys_platform == "darwin"
 pytest
+
+# --- Icon captioner (Alex) ---
+onnx                   # classifier export
+onnxruntime            # INT8 classifier inference; also craft_onnx / craft_prune finders, yolo_prune (tested 1.32.0)
+sentence-transformers  # caption embeddings for the label list
+scikit-learn           # caption clustering for the label list
+pyarrow<20             # parquet reading in fetch_screens.py; 20+ needs numpy 2
