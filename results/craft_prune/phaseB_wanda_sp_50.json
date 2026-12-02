@@ -1,0 +1,26 @@
+{
+ "env": {
+  "host": "Computer-Miller.local",
+  "cpu": "Apple M5 Pro",
+  "logical_cores": 18,
+  "torch": "2.15.0",
+  "torch_threads": 6
+ },
+ "timing_isolated": {
+  "onnx_fp32": {
+   "forward_ms_median": 692.0013329945505,
+   "forward_ms_p90": 992.6374996779487,
+   "find_ms_median": 725.5320624972228,
+   "find_ms_p90": 1011.615453613922,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   }
+  },
+  "torch_threads": 6
+ }
+}

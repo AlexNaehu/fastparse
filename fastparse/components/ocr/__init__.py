@@ -24,6 +24,8 @@ from fastparse.components.ocr.base import (FINDERS, READERS, Quad, SplitOCR, Tex
 from fastparse.components.ocr.finders import CraftFinder, DetectorBoxFinder, PaddleDBFinder  # noqa: F401
 from fastparse.components.ocr.readers import (BatchedEasyOCRReader, EasyOCRFastReader,  # noqa: F401
                                               EasyOCRONNXReader, EasyOCRReader)
+# Finders defined in their own files register on import.
+from fastparse.components import craft_onnx  # noqa: E402,F401  (craft_onnx / craft_prune: ONNX + pruned CRAFT, experiments/CRAFT-prune)
 
 __all__ = ["FINDERS", "READERS", "Quad", "SplitOCR", "TextFinder", "TextReader", "build_finder", "build_reader",
            "is_axis_aligned", "parse_spec", "quads_to_norm_xyxy", "register_finder", "register_reader", "xyxy_to_quad",

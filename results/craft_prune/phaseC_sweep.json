@@ -1,0 +1,931 @@
+{
+ "baseline": {
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_baseline_fp32.onnx__easyocr_cpu_20261201-145126.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 9338,
+    "text_recall": 0.9993571198971392,
+    "on_text_precision": 0.9988220175626472,
+    "ref_recall@0.5": 1.0,
+    "ref_precision@0.5": 1.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 0.001896970009807464,
+    "CER_case_insensitive": 0.001896970009807464,
+    "text_recall": 0.9994642665809493,
+    "CER_contained": 0.00016130697362308366,
+    "text_recall_contained": 0.9994642665809493,
+    "pred_chars": 139613,
+    "pred_chars_unused": 23
+   }
+  }
+ },
+ "wanda_sp_25": {
+  "pruning": {
+   "method": "wanda_sp",
+   "latency_weighted": true,
+   "compensated": true,
+   "flops_cut_target": 0.25,
+   "channel_ratio": 0.0322,
+   "gmacs_1088x1920": 563.0,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.2454,
+   "params": 20065690,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "16/64",
+    "basenet.slice1.3": "24/64",
+    "basenet.slice1.7": "80/128",
+    "basenet.slice1.10": "112/128",
+    "basenet.slice2.14": "240/256",
+    "basenet.slice2.17": "232/256",
+    "basenet.slice3.20": "248/256",
+    "basenet.slice3.24": "504/512",
+    "basenet.slice3.27": "504/512",
+    "basenet.slice4.30": "496/512",
+    "basenet.slice4.34": "512/512",
+    "basenet.slice4.37": "512/512",
+    "basenet.slice5.1": "1024/1024",
+    "basenet.slice5.2": "1024/1024",
+    "upconv1.conv.0": "512/512",
+    "upconv1.conv.3": "256/256",
+    "upconv2.conv.0": "256/256",
+    "upconv2.conv.3": "128/128",
+    "upconv3.conv.0": "128/128",
+    "upconv3.conv.3": "64/64",
+    "upconv4.conv.0": "64/64",
+    "upconv4.conv.3": "32/32",
+    "conv_cls.0": "16/32",
+    "conv_cls.2": "16/32",
+    "conv_cls.4": "8/16",
+    "conv_cls.6": "8/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 1024.258354009362,
+   "forward_ms_p90": 1452.9977872094605,
+   "find_ms_median": 1072.357083496172,
+   "find_ms_p90": 1520.9161415870767,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 169,
+    "ref_recall@0.5": 0.03471749489448604,
+    "ref_precision@0.5": 0.6035502958579881
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_25_fp32.onnx__easyocr_cpu_20261201-150449.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 683,
+    "text_recall": 0.05946640951462552,
+    "on_text_precision": 0.9751098096632503,
+    "ref_recall@0.5": 0.04422788605697151,
+    "ref_precision@0.5": 0.6046852122986823
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 0.9672933980281836,
+    "CER_case_insensitive": 0.9668804521757085,
+    "text_recall": 0.05946640951462552,
+    "CER_contained": 0.9665900996231869,
+    "text_recall_contained": 0.05946640951462552,
+    "pred_chars": 5585,
+    "pred_chars_unused": 60
+   }
+  },
+  "build_s": 538
+ },
+ "magnitude_25": {
+  "pruning": {
+   "method": "magnitude",
+   "latency_weighted": true,
+   "compensated": true,
+   "flops_cut_target": 0.25,
+   "channel_ratio": 0.0293,
+   "gmacs_1088x1920": 561.0,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.2481,
+   "params": 20406002,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "16/64",
+    "basenet.slice1.3": "16/64",
+    "basenet.slice1.7": "64/128",
+    "basenet.slice1.10": "80/128",
+    "basenet.slice2.14": "240/256",
+    "basenet.slice2.17": "256/256",
+    "basenet.slice3.20": "256/256",
+    "basenet.slice3.24": "512/512",
+    "basenet.slice3.27": "512/512",
+    "basenet.slice4.30": "512/512",
+    "basenet.slice4.34": "512/512",
+    "basenet.slice4.37": "512/512",
+    "basenet.slice5.1": "1024/1024",
+    "basenet.slice5.2": "1024/1024",
+    "upconv1.conv.0": "512/512",
+    "upconv1.conv.3": "256/256",
+    "upconv2.conv.0": "256/256",
+    "upconv2.conv.3": "128/128",
+    "upconv3.conv.0": "128/128",
+    "upconv3.conv.3": "64/64",
+    "upconv4.conv.0": "64/64",
+    "upconv4.conv.3": "32/32",
+    "conv_cls.0": "32/32",
+    "conv_cls.2": "32/32",
+    "conv_cls.4": "16/16",
+    "conv_cls.6": "16/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 991.8868954700883,
+   "forward_ms_p90": 1385.939517011866,
+   "find_ms_median": 1038.132375018904,
+   "find_ms_p90": 1549.3677833699621,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 872,
+    "ref_recall@0.5": 0.2079646017699115,
+    "ref_precision@0.5": 0.7006880733944955
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_magnitude_25_fp32.onnx__easyocr_cpu_20261201-151220.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 2412,
+    "text_recall": 0.21418622093646203,
+    "on_text_precision": 0.9842454394693201,
+    "ref_recall@0.5": 0.1593488969800814,
+    "ref_precision@0.5": 0.6169154228855721
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 0.8318407061374077,
+    "CER_case_insensitive": 0.8310793372219067,
+    "text_recall": 0.2144005143040823,
+    "CER_contained": 0.8277564135652713,
+    "text_recall_contained": 0.21750776813457623,
+    "pred_chars": 26080,
+    "pred_chars_unused": 455
+   }
+  },
+  "build_s": 456
+ },
+ "wanda_sp_50": {
+  "pruning": {
+   "method": "wanda_sp",
+   "latency_weighted": true,
+   "compensated": true,
+   "flops_cut_target": 0.5,
+   "channel_ratio": 0.0996,
+   "gmacs_1088x1920": 375.5,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.4967,
+   "params": 18215450,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "16/64",
+    "basenet.slice1.3": "16/64",
+    "basenet.slice1.7": "32/128",
+    "basenet.slice1.10": "32/128",
+    "basenet.slice2.14": "184/256",
+    "basenet.slice2.17": "136/256",
+    "basenet.slice3.20": "192/256",
+    "basenet.slice3.24": "480/512",
+    "basenet.slice3.27": "472/512",
+    "basenet.slice4.30": "472/512",
+    "basenet.slice4.34": "504/512",
+    "basenet.slice4.37": "512/512",
+    "basenet.slice5.1": "1024/1024",
+    "basenet.slice5.2": "1024/1024",
+    "upconv1.conv.0": "512/512",
+    "upconv1.conv.3": "256/256",
+    "upconv2.conv.0": "256/256",
+    "upconv2.conv.3": "128/128",
+    "upconv3.conv.0": "128/128",
+    "upconv3.conv.3": "64/64",
+    "upconv4.conv.0": "56/64",
+    "upconv4.conv.3": "8/32",
+    "conv_cls.0": "8/32",
+    "conv_cls.2": "8/32",
+    "conv_cls.4": "8/16",
+    "conv_cls.6": "8/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 692.0013329945505,
+   "forward_ms_p90": 992.6374996779487,
+   "find_ms_median": 725.5320624972228,
+   "find_ms_p90": 1011.615453613922,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_50_fp32.onnx__easyocr_cpu_20261201-151851.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 0,
+    "text_recall": 0.0,
+    "on_text_precision": 0.0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 1.0,
+    "CER_case_insensitive": 1.0,
+    "text_recall": 0.0,
+    "CER_contained": 1.0,
+    "text_recall_contained": 0.0,
+    "pred_chars": 0,
+    "pred_chars_unused": 0
+   }
+  },
+  "build_s": 327
+ },
+ "magnitude_50": {
+  "pruning": {
+   "method": "magnitude",
+   "latency_weighted": true,
+   "compensated": true,
+   "flops_cut_target": 0.5,
+   "channel_ratio": 0.0938,
+   "gmacs_1088x1920": 371.2,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.5024,
+   "params": 19028418,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "16/64",
+    "basenet.slice1.3": "16/64",
+    "basenet.slice1.7": "32/128",
+    "basenet.slice1.10": "32/128",
+    "basenet.slice2.14": "168/256",
+    "basenet.slice2.17": "64/256",
+    "basenet.slice3.20": "208/256",
+    "basenet.slice3.24": "512/512",
+    "basenet.slice3.27": "512/512",
+    "basenet.slice4.30": "512/512",
+    "basenet.slice4.34": "512/512",
+    "basenet.slice4.37": "512/512",
+    "basenet.slice5.1": "1024/1024",
+    "basenet.slice5.2": "1024/1024",
+    "upconv1.conv.0": "512/512",
+    "upconv1.conv.3": "256/256",
+    "upconv2.conv.0": "256/256",
+    "upconv2.conv.3": "128/128",
+    "upconv3.conv.0": "128/128",
+    "upconv3.conv.3": "64/64",
+    "upconv4.conv.0": "64/64",
+    "upconv4.conv.3": "8/32",
+    "conv_cls.0": "8/32",
+    "conv_cls.2": "8/32",
+    "conv_cls.4": "8/16",
+    "conv_cls.6": "8/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 670.5785005178768,
+   "forward_ms_p90": 956.8105422891676,
+   "find_ms_median": 684.2407294898294,
+   "find_ms_p90": 984.0605419653002,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_magnitude_50_fp32.onnx__easyocr_cpu_20261201-152406.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 0,
+    "text_recall": 0.0,
+    "on_text_precision": 0.0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 1.0,
+    "CER_case_insensitive": 1.0,
+    "text_recall": 0.0,
+    "CER_contained": 1.0,
+    "text_recall_contained": 0.0,
+    "pred_chars": 0,
+    "pred_chars_unused": 0
+   }
+  },
+  "build_s": 313
+ },
+ "wanda_sp_75": {
+  "pruning": {
+   "method": "wanda_sp",
+   "latency_weighted": true,
+   "compensated": true,
+   "flops_cut_target": 0.75,
+   "channel_ratio": 0.2344,
+   "gmacs_1088x1920": 189.8,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.7457,
+   "params": 13444906,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "16/64",
+    "basenet.slice1.3": "16/64",
+    "basenet.slice1.7": "32/128",
+    "basenet.slice1.10": "32/128",
+    "basenet.slice2.14": "64/256",
+    "basenet.slice2.17": "64/256",
+    "basenet.slice3.20": "64/256",
+    "basenet.slice3.24": "304/512",
+    "basenet.slice3.27": "208/512",
+    "basenet.slice4.30": "336/512",
+    "basenet.slice4.34": "488/512",
+    "basenet.slice4.37": "512/512",
+    "basenet.slice5.1": "1024/1024",
+    "basenet.slice5.2": "1024/1024",
+    "upconv1.conv.0": "512/512",
+    "upconv1.conv.3": "256/256",
+    "upconv2.conv.0": "256/256",
+    "upconv2.conv.3": "128/128",
+    "upconv3.conv.0": "120/128",
+    "upconv3.conv.3": "48/64",
+    "upconv4.conv.0": "16/64",
+    "upconv4.conv.3": "8/32",
+    "conv_cls.0": "8/32",
+    "conv_cls.2": "8/32",
+    "conv_cls.4": "8/16",
+    "conv_cls.6": "8/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 382.6676244789269,
+   "forward_ms_p90": 543.5082082927693,
+   "find_ms_median": 408.0695000302512,
+   "find_ms_p90": 583.0296627711505,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_75_fp32.onnx__easyocr_cpu_20261201-152825.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 0,
+    "text_recall": 0.0,
+    "on_text_precision": 0.0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 1.0,
+    "CER_case_insensitive": 1.0,
+    "text_recall": 0.0,
+    "CER_contained": 1.0,
+    "text_recall_contained": 0.0,
+    "pred_chars": 0,
+    "pred_chars_unused": 0
+   }
+  },
+  "build_s": 218
+ },
+ "magnitude_75": {
+  "pruning": {
+   "method": "magnitude",
+   "latency_weighted": true,
+   "compensated": true,
+   "flops_cut_target": 0.75,
+   "channel_ratio": 0.2344,
+   "gmacs_1088x1920": 179.5,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.7594,
+   "params": 13925466,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "16/64",
+    "basenet.slice1.3": "16/64",
+    "basenet.slice1.7": "32/128",
+    "basenet.slice1.10": "32/128",
+    "basenet.slice2.14": "64/256",
+    "basenet.slice2.17": "64/256",
+    "basenet.slice3.20": "64/256",
+    "basenet.slice3.24": "240/512",
+    "basenet.slice3.27": "128/512",
+    "basenet.slice4.30": "496/512",
+    "basenet.slice4.34": "512/512",
+    "basenet.slice4.37": "512/512",
+    "basenet.slice5.1": "1024/1024",
+    "basenet.slice5.2": "1024/1024",
+    "upconv1.conv.0": "512/512",
+    "upconv1.conv.3": "256/256",
+    "upconv2.conv.0": "256/256",
+    "upconv2.conv.3": "128/128",
+    "upconv3.conv.0": "128/128",
+    "upconv3.conv.3": "16/64",
+    "upconv4.conv.0": "16/64",
+    "upconv4.conv.3": "8/32",
+    "conv_cls.0": "8/32",
+    "conv_cls.2": "8/32",
+    "conv_cls.4": "8/16",
+    "conv_cls.6": "8/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 358.41827050899155,
+   "forward_ms_p90": 514.4221122085582,
+   "find_ms_median": 385.48862549941987,
+   "find_ms_p90": 544.9828835669905,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_magnitude_75_fp32.onnx__easyocr_cpu_20261201-153140.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 0,
+    "text_recall": 0.0,
+    "on_text_precision": 0.0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 1.0,
+    "CER_case_insensitive": 1.0,
+    "text_recall": 0.0,
+    "CER_contained": 1.0,
+    "text_recall_contained": 0.0,
+    "pred_chars": 0,
+    "pred_chars_unused": 0
+   }
+  },
+  "build_s": 191
+ },
+ "wanda_sp_50_unw": {
+  "pruning": {
+   "method": "wanda_sp",
+   "latency_weighted": false,
+   "compensated": true,
+   "flops_cut_target": 0.5,
+   "channel_ratio": 0.1641,
+   "gmacs_1088x1920": 371.4,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.5023,
+   "params": 13824298,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "16/64",
+    "basenet.slice1.3": "40/64",
+    "basenet.slice1.7": "72/128",
+    "basenet.slice1.10": "104/128",
+    "basenet.slice2.14": "184/256",
+    "basenet.slice2.17": "176/256",
+    "basenet.slice3.20": "184/256",
+    "basenet.slice3.24": "344/512",
+    "basenet.slice3.27": "384/512",
+    "basenet.slice4.30": "328/512",
+    "basenet.slice4.34": "336/512",
+    "basenet.slice4.37": "480/512",
+    "basenet.slice5.1": "1016/1024",
+    "basenet.slice5.2": "1000/1024",
+    "upconv1.conv.0": "480/512",
+    "upconv1.conv.3": "232/256",
+    "upconv2.conv.0": "240/256",
+    "upconv2.conv.3": "112/128",
+    "upconv3.conv.0": "112/128",
+    "upconv3.conv.3": "56/64",
+    "upconv4.conv.0": "56/64",
+    "upconv4.conv.3": "24/32",
+    "conv_cls.0": "8/32",
+    "conv_cls.2": "8/32",
+    "conv_cls.4": "8/16",
+    "conv_cls.6": "8/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 735.7244164741132,
+   "forward_ms_p90": 1050.817803805694,
+   "find_ms_median": 773.1469584978186,
+   "find_ms_p90": 1081.1927163042128,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_50_unw_fp32.onnx__easyocr_cpu_20261201-153709.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 0,
+    "text_recall": 0.0,
+    "on_text_precision": 0.0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 1.0,
+    "CER_case_insensitive": 1.0,
+    "text_recall": 0.0,
+    "CER_contained": 1.0,
+    "text_recall_contained": 0.0,
+    "pred_chars": 0,
+    "pred_chars_unused": 0
+   }
+  },
+  "build_s": 381
+ },
+ "random_50": {
+  "pruning": {
+   "method": "random",
+   "latency_weighted": false,
+   "compensated": true,
+   "flops_cut_target": 0.5,
+   "channel_ratio": 0.2695,
+   "gmacs_1088x1920": 371.0,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.5027,
+   "params": 10819922,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "40/64",
+    "basenet.slice1.3": "40/64",
+    "basenet.slice1.7": "96/128",
+    "basenet.slice1.10": "88/128",
+    "basenet.slice2.14": "184/256",
+    "basenet.slice2.17": "184/256",
+    "basenet.slice3.20": "176/256",
+    "basenet.slice3.24": "376/512",
+    "basenet.slice3.27": "368/512",
+    "basenet.slice4.30": "376/512",
+    "basenet.slice4.34": "360/512",
+    "basenet.slice4.37": "376/512",
+    "basenet.slice5.1": "744/1024",
+    "basenet.slice5.2": "752/1024",
+    "upconv1.conv.0": "368/512",
+    "upconv1.conv.3": "184/256",
+    "upconv2.conv.0": "168/256",
+    "upconv2.conv.3": "96/128",
+    "upconv3.conv.0": "80/128",
+    "upconv3.conv.3": "40/64",
+    "upconv4.conv.0": "40/64",
+    "upconv4.conv.3": "24/32",
+    "conv_cls.0": "24/32",
+    "conv_cls.2": "24/32",
+    "conv_cls.4": "8/16",
+    "conv_cls.6": "8/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 737.2517919866368,
+   "forward_ms_p90": 1064.9663291173056,
+   "find_ms_median": 780.9128750232048,
+   "find_ms_p90": 1099.0557204582728,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_random_50_fp32.onnx__easyocr_cpu_20261201-154351.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 0,
+    "text_recall": 0.0,
+    "on_text_precision": 0.0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 1.0,
+    "CER_case_insensitive": 1.0,
+    "text_recall": 0.0,
+    "CER_contained": 1.0,
+    "text_recall_contained": 0.0,
+    "pred_chars": 0,
+    "pred_chars_unused": 0
+   }
+  },
+  "build_s": 403
+ },
+ "wanda_sp_75_unw": {
+  "pruning": {
+   "method": "wanda_sp",
+   "latency_weighted": false,
+   "compensated": true,
+   "flops_cut_target": 0.75,
+   "channel_ratio": 0.4219,
+   "gmacs_1088x1920": 191.9,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.7427,
+   "params": 6652482,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "16/64",
+    "basenet.slice1.3": "32/64",
+    "basenet.slice1.7": "64/128",
+    "basenet.slice1.10": "64/128",
+    "basenet.slice2.14": "128/256",
+    "basenet.slice2.17": "128/256",
+    "basenet.slice3.20": "136/256",
+    "basenet.slice3.24": "248/512",
+    "basenet.slice3.27": "280/512",
+    "basenet.slice4.30": "224/512",
+    "basenet.slice4.34": "248/512",
+    "basenet.slice4.37": "336/512",
+    "basenet.slice5.1": "664/1024",
+    "basenet.slice5.2": "656/1024",
+    "upconv1.conv.0": "320/512",
+    "upconv1.conv.3": "160/256",
+    "upconv2.conv.0": "160/256",
+    "upconv2.conv.3": "80/128",
+    "upconv3.conv.0": "80/128",
+    "upconv3.conv.3": "40/64",
+    "upconv4.conv.0": "40/64",
+    "upconv4.conv.3": "8/32",
+    "conv_cls.0": "8/32",
+    "conv_cls.2": "8/32",
+    "conv_cls.4": "8/16",
+    "conv_cls.6": "8/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 398.6113329883665,
+   "forward_ms_p90": 571.862770820735,
+   "find_ms_median": 419.5321874867659,
+   "find_ms_p90": 610.5520916986279,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_75_unw_fp32.onnx__easyocr_cpu_20261201-161548.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 0,
+    "text_recall": 0.0,
+    "on_text_precision": 0.0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 1.0,
+    "CER_case_insensitive": 1.0,
+    "text_recall": 0.0,
+    "CER_contained": 1.0,
+    "text_recall_contained": 0.0,
+    "pred_chars": 0,
+    "pred_chars_unused": 0
+   }
+  },
+  "build_s": 223
+ },
+ "wanda_sp_50_unw_ph": {
+  "pruning": {
+   "method": "wanda_sp",
+   "latency_weighted": false,
+   "compensated": true,
+   "protect_head": true,
+   "flops_cut_target": 0.5,
+   "channel_ratio": 0.1641,
+   "gmacs_1088x1920": 378.9,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.4922,
+   "params": 13719922,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "16/64",
+    "basenet.slice1.3": "40/64",
+    "basenet.slice1.7": "72/128",
+    "basenet.slice1.10": "104/128",
+    "basenet.slice2.14": "184/256",
+    "basenet.slice2.17": "176/256",
+    "basenet.slice3.20": "184/256",
+    "basenet.slice3.24": "344/512",
+    "basenet.slice3.27": "384/512",
+    "basenet.slice4.30": "320/512",
+    "basenet.slice4.34": "328/512",
+    "basenet.slice4.37": "480/512",
+    "basenet.slice5.1": "1016/1024",
+    "basenet.slice5.2": "1000/1024",
+    "upconv1.conv.0": "480/512",
+    "upconv1.conv.3": "232/256",
+    "upconv2.conv.0": "232/256",
+    "upconv2.conv.3": "112/128",
+    "upconv3.conv.0": "112/128",
+    "upconv3.conv.3": "56/64",
+    "upconv4.conv.0": "56/64",
+    "upconv4.conv.3": "24/32",
+    "conv_cls.0": "32/32",
+    "conv_cls.2": "32/32",
+    "conv_cls.4": "16/16",
+    "conv_cls.6": "16/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 754.8656669969205,
+   "forward_ms_p90": 1082.536920486018,
+   "find_ms_median": 800.2576250000857,
+   "find_ms_p90": 1121.8887544819154,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_50_unw_ph_fp32.onnx__easyocr_cpu_20261201-170750.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 1,
+    "text_recall": 0.00010714668381013607,
+    "on_text_precision": 1.0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 0.9999483817684406,
+    "CER_case_insensitive": 0.9999483817684406,
+    "text_recall": 0.00010714668381013607,
+    "CER_contained": 0.9999483817684406,
+    "text_recall_contained": 0.00010714668381013607,
+    "pred_chars": 8,
+    "pred_chars_unused": 0
+   }
+  },
+  "build_s": 366
+ },
+ "wanda_sp_75_unw_ph": {
+  "pruning": {
+   "method": "wanda_sp",
+   "latency_weighted": false,
+   "compensated": true,
+   "protect_head": true,
+   "flops_cut_target": 0.75,
+   "channel_ratio": 0.4688,
+   "gmacs_1088x1920": 181.0,
+   "gmacs_baseline_1088x1920": 746.1,
+   "flops_cut": 0.7574,
+   "params": 5555746,
+   "params_baseline": 20770466,
+   "kept_by_layer": {
+    "basenet.slice1.0": "16/64",
+    "basenet.slice1.3": "32/64",
+    "basenet.slice1.7": "64/128",
+    "basenet.slice1.10": "64/128",
+    "basenet.slice2.14": "120/256",
+    "basenet.slice2.17": "128/256",
+    "basenet.slice3.20": "120/256",
+    "basenet.slice3.24": "232/512",
+    "basenet.slice3.27": "264/512",
+    "basenet.slice4.30": "216/512",
+    "basenet.slice4.34": "232/512",
+    "basenet.slice4.37": "304/512",
+    "basenet.slice5.1": "576/1024",
+    "basenet.slice5.2": "592/1024",
+    "upconv1.conv.0": "280/512",
+    "upconv1.conv.3": "144/256",
+    "upconv2.conv.0": "144/256",
+    "upconv2.conv.3": "64/128",
+    "upconv3.conv.0": "80/128",
+    "upconv3.conv.3": "40/64",
+    "upconv4.conv.0": "40/64",
+    "upconv4.conv.3": "8/32",
+    "conv_cls.0": "32/32",
+    "conv_cls.2": "32/32",
+    "conv_cls.4": "16/16",
+    "conv_cls.6": "16/16",
+    "conv_cls.8": "2/2"
+   },
+   "bn_recalibrated": true
+  },
+  "timing_onnx_fp32": {
+   "forward_ms_median": 394.2600209848024,
+   "forward_ms_p90": 562.8044631157536,
+   "find_ms_median": 427.52377048600465,
+   "find_ms_p90": 598.2995792117435,
+   "agreement_vs_baseline": {
+    "images": 50,
+    "identical_images": 0,
+    "ref_boxes": 2938,
+    "boxes": 0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   }
+  },
+  "bench": {
+   "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_75_unw_ph_fp32.onnx__easyocr_cpu_20261201-171233.json",
+   "finder_metrics": {
+    "images": 150,
+    "gt_text_elements": 9333,
+    "boxes": 1,
+    "text_recall": 0.0,
+    "on_text_precision": 0.0,
+    "ref_recall@0.5": 0.0,
+    "ref_precision@0.5": 0.0
+   },
+   "reader_metrics": {
+    "text_elements": 9333,
+    "chars": 154984,
+    "CER": 1.0,
+    "CER_case_insensitive": 1.0,
+    "text_recall": 0.0,
+    "CER_contained": 1.0,
+    "text_recall_contained": 0.0,
+    "pred_chars": 0,
+    "pred_chars_unused": 0
+   }
+  },
+  "build_s": 230
+ }
+}

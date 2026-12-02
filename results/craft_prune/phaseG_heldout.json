@@ -1,0 +1,324 @@
+{
+ "craft_onnx_fp32": {
+  "finder": "craft_onnx:model=/Users/hmiller/Documents/tinyml/fastparse/weights/craft_prune/onnx/baseline/fp32.onnx",
+  "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_baseline_fp32.onnx__easyocr_cpu_20261202-001820.json",
+  "finder_metrics": {
+   "images": 150,
+   "gt_text_elements": 9333,
+   "boxes": 9338,
+   "text_recall": 0.9993571198971392,
+   "on_text_precision": 0.9988220175626472,
+   "ref_recall@0.5": 1.0,
+   "ref_precision@0.5": 1.0
+  },
+  "reader_metrics": {
+   "text_elements": 9333,
+   "chars": 154984,
+   "CER": 0.001896970009807464,
+   "CER_case_insensitive": 0.001896970009807464,
+   "text_recall": 0.9994642665809493,
+   "CER_contained": 0.00016130697362308366,
+   "text_recall_contained": 0.9994642665809493,
+   "pred_chars": 139613,
+   "pred_chars_unused": 23
+  },
+  "speed": {
+   "ocr": {
+    "median": 1975.3333334519994,
+    "p90": 3569.9504418997094,
+    "n": 150
+   },
+   "ocr.det": {
+    "median": 1546.6012090037111,
+    "p90": 2334.3992207897827,
+    "n": 150
+   },
+   "ocr.rec": {
+    "median": 398.2867710001301,
+    "p90": 1150.5678327113856,
+    "n": 150
+   }
+  },
+  "model_size_mb": {
+   "finder": 83.1,
+   "reader": 15.1,
+   "total": 98.2
+  }
+ },
+ "craft_onnx_int8": {
+  "finder": "craft_onnx:model=/Users/hmiller/Documents/tinyml/fastparse/weights/craft_prune/onnx/baseline/int8.onnx",
+  "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_baseline_int8.onnx__easyocr_cpu_20261202-002338.json",
+  "finder_metrics": {
+   "images": 150,
+   "gt_text_elements": 9333,
+   "boxes": 9401,
+   "text_recall": 0.972463302260795,
+   "on_text_precision": 0.9900010637166259,
+   "ref_recall@0.5": 0.9616620261297922,
+   "ref_precision@0.5": 0.9552175300499947
+  },
+  "reader_metrics": {
+   "text_elements": 9333,
+   "chars": 154984,
+   "CER": 0.05041165539668611,
+   "CER_case_insensitive": 0.04929541113921437,
+   "text_recall": 0.9727847423122254,
+   "CER_contained": 0.025589738295565993,
+   "text_recall_contained": 0.9904639451408979,
+   "pred_chars": 139449,
+   "pred_chars_unused": 550
+  },
+  "speed": {
+   "ocr": {
+    "median": 1338.8585830107331,
+    "p90": 2886.600841657491,
+    "n": 150
+   },
+   "ocr.det": {
+    "median": 1012.5720000360161,
+    "p90": 1675.073841685662,
+    "n": 150
+   },
+   "ocr.rec": {
+    "median": 387.8639370086603,
+    "p90": 1130.7998002797829,
+    "n": 150
+   }
+  },
+  "model_size_mb": {
+   "finder": 21.0,
+   "reader": 15.1,
+   "total": 36.1
+  }
+ },
+ "p50_ft_fp32": {
+  "finder": "craft_onnx:model=/Users/hmiller/Documents/tinyml/fastparse/weights/craft_prune/onnx/wanda_sp_50_unw_ph_ft/fp32.onnx",
+  "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_50_unw_ph_ft_fp32.onnx__easyocr_cpu_20261202-002741.json",
+  "finder_metrics": {
+   "images": 150,
+   "gt_text_elements": 9333,
+   "boxes": 9223,
+   "text_recall": 0.9257473481195757,
+   "on_text_precision": 0.98276049007915,
+   "ref_recall@0.5": 0.9028699935746413,
+   "ref_precision@0.5": 0.9141277241678413
+  },
+  "reader_metrics": {
+   "text_elements": 9333,
+   "chars": 154984,
+   "CER": 0.09662287720022712,
+   "CER_case_insensitive": 0.09462267072730088,
+   "text_recall": 0.9257473481195757,
+   "CER_contained": 0.05275383265369329,
+   "text_recall_contained": 0.9574627665273759,
+   "pred_chars": 138501,
+   "pred_chars_unused": 1345
+  },
+  "speed": {
+   "ocr": {
+    "median": 1318.337957491167,
+    "p90": 2842.4317966739177,
+    "n": 150
+   },
+   "ocr.det": {
+    "median": 1019.5883334963582,
+    "p90": 1661.2667250155937,
+    "n": 150
+   },
+   "ocr.rec": {
+    "median": 368.1400834757369,
+    "p90": 1108.4586580749599,
+    "n": 150
+   }
+  },
+  "model_size_mb": {
+   "finder": 54.9,
+   "reader": 15.1,
+   "total": 70.0
+  }
+ },
+ "p50_ft_int8": {
+  "finder": "craft_onnx:model=/Users/hmiller/Documents/tinyml/fastparse/weights/craft_prune/onnx/wanda_sp_50_unw_ph_ft/int8.onnx",
+  "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_50_unw_ph_ft_int8.onnx__easyocr_cpu_20261202-003140.json",
+  "finder_metrics": {
+   "images": 150,
+   "gt_text_elements": 9333,
+   "boxes": 9219,
+   "text_recall": 0.9210328940319297,
+   "on_text_precision": 0.9831868966265321,
+   "ref_recall@0.5": 0.8938744913257657,
+   "ref_precision@0.5": 0.90541273456991
+  },
+  "reader_metrics": {
+   "text_elements": 9333,
+   "chars": 154984,
+   "CER": 0.10253316471377691,
+   "CER_case_insensitive": 0.1003781035461725,
+   "text_recall": 0.92124718739955,
+   "CER_contained": 0.058599597377793834,
+   "text_recall_contained": 0.9546769527483124,
+   "pred_chars": 138237,
+   "pred_chars_unused": 1491
+  },
+  "speed": {
+   "ocr": {
+    "median": 966.0720624378882,
+    "p90": 2452.8168957680464,
+    "n": 150
+   },
+   "ocr.det": {
+    "median": 684.2781669984106,
+    "p90": 1274.2592582711948,
+    "n": 150
+   },
+   "ocr.rec": {
+    "median": 378.36152099771425,
+    "p90": 1128.5702246997969,
+    "n": 150
+   }
+  },
+  "model_size_mb": {
+   "finder": 13.9,
+   "reader": 15.1,
+   "total": 29.0
+  }
+ },
+ "p75_ft_fp32": {
+  "finder": "craft_onnx:model=/Users/hmiller/Documents/tinyml/fastparse/weights/craft_prune/onnx/wanda_sp_75_unw_ph_ft/fp32.onnx",
+  "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_75_unw_ph_ft_fp32.onnx__easyocr_cpu_20261202-003457.json",
+  "finder_metrics": {
+   "images": 150,
+   "gt_text_elements": 9333,
+   "boxes": 8969,
+   "text_recall": 0.8917818493517625,
+   "on_text_precision": 0.9867320771546437,
+   "ref_recall@0.5": 0.8585350182051831,
+   "ref_precision@0.5": 0.8938566172371502
+  },
+  "reader_metrics": {
+   "text_elements": 9333,
+   "chars": 154984,
+   "CER": 0.1299424456718113,
+   "CER_case_insensitive": 0.1273486295359521,
+   "text_recall": 0.8918889960355727,
+   "CER_contained": 0.07413668507716925,
+   "text_recall_contained": 0.9384978034929818,
+   "pred_chars": 137858,
+   "pred_chars_unused": 2672
+  },
+  "speed": {
+   "ocr": {
+    "median": 928.5219795128796,
+    "p90": 2374.8992620036006,
+    "n": 150
+   },
+   "ocr.det": {
+    "median": 627.6367294776719,
+    "p90": 1173.8865794904996,
+    "n": 150
+   },
+   "ocr.rec": {
+    "median": 366.0636455169879,
+    "p90": 1125.7366708188783,
+    "n": 150
+   }
+  },
+  "model_size_mb": {
+   "finder": 22.2,
+   "reader": 15.1,
+   "total": 37.3
+  }
+ },
+ "p75_ft_int8": {
+  "finder": "craft_onnx:model=/Users/hmiller/Documents/tinyml/fastparse/weights/craft_prune/onnx/wanda_sp_75_unw_ph_ft/int8.onnx",
+  "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__craft_onnx_model=_Users_hmiller_Documents_tinyml_fastparse_weights_craft_prune_onnx_wanda_sp_75_unw_ph_ft_int8.onnx__easyocr_cpu_20261202-003805.json",
+  "finder_metrics": {
+   "images": 150,
+   "gt_text_elements": 9333,
+   "boxes": 8934,
+   "text_recall": 0.891353262616522,
+   "on_text_precision": 0.9855607790463399,
+   "ref_recall@0.5": 0.8586421075176698,
+   "ref_precision@0.5": 0.8974703380344751
+  },
+  "reader_metrics": {
+   "text_elements": 9333,
+   "chars": 154984,
+   "CER": 0.13528493263820782,
+   "CER_case_insensitive": 0.13260723687606463,
+   "text_recall": 0.8912461159327119,
+   "CER_contained": 0.07460770144014867,
+   "text_recall_contained": 0.9407478838529948,
+   "pred_chars": 138243,
+   "pred_chars_unused": 2969
+  },
+  "speed": {
+   "ocr": {
+    "median": 771.5582085074857,
+    "p90": 2242.2390755906235,
+    "n": 150
+   },
+   "ocr.det": {
+    "median": 424.54085452482104,
+    "p90": 993.9316047704779,
+    "n": 150
+   },
+   "ocr.rec": {
+    "median": 379.4532500032801,
+    "p90": 1169.9605214002074,
+    "n": 150
+   }
+  },
+  "model_size_mb": {
+   "finder": 5.7,
+   "reader": 15.1,
+   "total": 20.8
+  }
+ },
+ "paddle_db": {
+  "finder": "paddle_db",
+  "file": "/Users/hmiller/Documents/tinyml/fastparse/results/craft_prune/ocr_bench/zs150-vs-baseline__paddle_db__easyocr_cpu_20261202-004202.json",
+  "finder_metrics": {
+   "images": 150,
+   "gt_text_elements": 9333,
+   "boxes": 7030,
+   "text_recall": 0.6077359905710918,
+   "on_text_precision": 0.8150782361308677,
+   "ref_recall@0.5": 0.3968729920753909,
+   "ref_precision@0.5": 0.5271692745376956
+  },
+  "reader_metrics": {
+   "text_elements": 9333,
+   "chars": 154984,
+   "CER": 0.4962254168172198,
+   "CER_case_insensitive": 0.49163139420843444,
+   "text_recall": 0.6082717239901425,
+   "CER_contained": 0.2517485675940742,
+   "text_recall_contained": 0.7877424193721204,
+   "pred_chars": 127363,
+   "pred_chars_unused": 11335
+  },
+  "speed": {
+   "ocr": {
+    "median": 553.2078959804494,
+    "p90": 1278.4475660824683,
+    "n": 150
+   },
+   "ocr.det": {
+    "median": 104.0672495146282,
+    "p90": 112.9466829879675,
+    "n": 150
+   },
+   "ocr.rec": {
+    "median": 442.7224590035621,
+    "p90": 1171.8315541744232,
+    "n": 150
+   }
+  },
+  "model_size_mb": {
+   "finder": 4.0,
+   "reader": 15.1,
+   "total": 19.1
+  }
+ }
+}
