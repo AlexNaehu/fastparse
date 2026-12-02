@@ -277,3 +277,22 @@ def test_training_batches_match_reader_preprocessing():
     _, crop, width = lines[0]
     x = L.batch_tensor([crop, crop], width)
     assert tuple(x.shape) == (2, 1, L.IMG_H, width) and float(x.min()) >= -1 and float(x.max()) <= 1
+
+
+def test_reader_charset_with_extra_classes():
+    from fastparse.components.ocr.easyocr_lines import (BASE_CLASSES, EXTRA_CHARS, characters, converter,
+                                                       greedy_texts, to_charset)
+
+    assert len(characters()) == BASE_CLASSES - 1
+    chars = characters(BASE_CLASSES + 1)
+    assert chars[:-1] == characters() and chars[-1] == EXTRA_CHARS[0] == "°"
+    # a target the base model can't write falls back to ASCII; the extended one keeps it
+    assert to_charset("43° / 52°") == "43o / 52o"
+    assert to_charset("43° / 52°", BASE_CLASSES + 1) == "43° / 52°"
+    assert to_charset("Don’t — café") == "Don't - cafe"
+    assert to_charset("日本") is None
+    # greedy decoding picks the character list from the logits' class count
+    logits = np.full((1, 3, BASE_CLASSES + 1), -10.0, dtype=np.float32)
+    logits[0, 0, characters().index("4") + 1] = logits[0, 1, BASE_CLASSES] = logits[0, 2, 0] = 10.0
+    assert greedy_texts(logits) == ["4°"]
+    assert converter(BASE_CLASSES + 1).dict["°"] == BASE_CLASSES

@@ -87,6 +87,7 @@ class BatchedEasyOCRReader:
     """
 
     name = "batched"
+    n_classes = lines_lib.BASE_CLASSES  # retrained readers with extra characters have more (easyocr_lines.EXTRA_CHARS)
 
     def __init__(self, min_score: float = 0.0, batch_size: int = 8, second_pass: bool = True,
                  contrast_ths: float = 0.1, adjust_contrast: float = 0.5):
@@ -99,7 +100,7 @@ class BatchedEasyOCRReader:
     def _predict(self, crops: list[np.ndarray], width: int, contrast: float) -> list[tuple[str, float]]:
         batches = (lines_lib.batch_tensor(crops[i:i + self.batch_size], width, contrast)
                    for i in range(0, len(crops), self.batch_size))
-        return lines_lib.predict(self._network(), batches, width)
+        return lines_lib.predict(self._network(), batches, width, self.n_classes)
 
     def read(self, image: np.ndarray, quads: list[Quad]) -> list[TextItem]:
         if not quads:
@@ -156,7 +157,8 @@ class EasyOCRFastReader(BatchedEasyOCRReader):
 @register_reader("easyocr_onnx")
 class EasyOCRONNXReader(BatchedEasyOCRReader):
     """``easyocr_fast``'s loop with the network run by ONNX Runtime (CPU). It needs only the .onnx file: the
-    character set and decoder come from EasyOCR's config, not from its PyTorch weights.
+    character set and decoder come from EasyOCR's config, not from its PyTorch weights; a retrained reader
+    with extra output classes also reads the first (classes - 97) of ``easyocr_lines.EXTRA_CHARS``.
 
     ``model``: which export to load, ``weights/ocr/reader/english_g2_<model>.onnx``. The team's are on
     Hugging Face (``python scripts/fetch_weights.py ocr/reader``): ``both_int8`` (INT8 convs + LSTM),
@@ -186,6 +188,8 @@ class EasyOCRONNXReader(BatchedEasyOCRReader):
         if threads:
             so.intra_op_num_threads = int(threads)
         sess = ort.InferenceSession(str(self.onnx_path), so, providers=["CPUExecutionProvider"])
+        classes = sess.get_outputs()[0].shape[-1]
+        self.n_classes = classes if isinstance(classes, int) else lines_lib.BASE_CLASSES
 
         class _Runner:  # recognizer_predict calls model.eval() and model(image, text)
             def eval(self):

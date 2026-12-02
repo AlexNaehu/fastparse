@@ -15,14 +15,40 @@ from fastparse.components.ocr.base import Quad, is_axis_aligned
 
 IMG_H = 64  # english_g2's line height (easyocr.config imgH)
 MODEL = "english_g2"
+BASE_CLASSES = 97  # blank + english_g2's 96 characters
+# Characters english_g2 cannot output, appended as extra classes by retrained readers (train_reader.py
+# --extra-chars). A model with 97 + k outputs reads the first k of these. Never reorder: only append.
+EXTRA_CHARS = "°’‘“”–—•…×©®™→"
 
 
 @lru_cache(maxsize=None)
-def characters() -> str:
-    """The model's 96 output characters (class i + 1; class 0 is the CTC blank)."""
+def characters(n_classes: int = BASE_CLASSES) -> str:
+    """The output characters of a model with ``n_classes`` outputs (class i + 1; class 0 is the CTC blank):
+    english_g2's 96, then the first ``n_classes - 97`` of EXTRA_CHARS."""
     from easyocr.config import recognition_models
 
-    return recognition_models["gen2"][MODEL]["characters"]
+    extra = n_classes - BASE_CLASSES
+    if not 0 <= extra <= len(EXTRA_CHARS):
+        raise ValueError(f"a reader with {n_classes} classes: expected {BASE_CLASSES}..{BASE_CLASSES + len(EXTRA_CHARS)}")
+    return recognition_models["gen2"][MODEL]["characters"] + EXTRA_CHARS[:extra]
+
+
+def to_charset(text: str, n_classes: int = BASE_CLASSES) -> str | None:
+    """A target string a model with ``n_classes`` outputs can produce: accents stripped, typographic
+    characters it lacks mapped to ASCII; None when a character still can't be written."""
+    import unicodedata
+
+    chars = set(characters(n_classes))
+    fallback = {"’": "'", "‘": "'", "“": '"', "”": '"', "–": "-", "—": "-", "•": ".", "…": "...", "×": "x",
+                "°": "o", "→": "->", "\u00a0": " ", "©": "(c)", "®": "(R)", "™": "TM"}
+    out = []
+    for c in text:
+        if c not in chars:
+            c = fallback.get(c, unicodedata.normalize("NFKD", c).encode("ascii", "ignore").decode())
+            if not c or not set(c) <= chars:
+                return None
+        out.append(c)
+    return "".join(out)
 
 
 @lru_cache(maxsize=None)
@@ -39,11 +65,12 @@ def ignore_idx() -> tuple[int, ...]:
 
 
 @lru_cache(maxsize=None)
-def converter():
-    """EasyOCR's CTC label converter for english_g2 (greedy decoding needs only the character list)."""
+def converter(n_classes: int = BASE_CLASSES):
+    """EasyOCR's CTC label converter for a reader with ``n_classes`` outputs (greedy decoding needs only the
+    character list)."""
     from easyocr.utils import CTCLabelConverter
 
-    return CTCLabelConverter(characters())
+    return CTCLabelConverter(characters(n_classes))
 
 
 def line_crops(image: np.ndarray, quads: list[Quad]) -> list[tuple[list, np.ndarray, int]]:
@@ -70,12 +97,12 @@ def batch_tensor(crops: list[np.ndarray], width: int, contrast: float = 0.0):
                         adjust_contrast=contrast)([Image.fromarray(c, "L") for c in crops])
 
 
-def predict(model, batches, width: int) -> list[tuple[str, float]]:
+def predict(model, batches, width: int, n_classes: int = BASE_CLASSES) -> list[tuple[str, float]]:
     """(text, confidence) per line with EasyOCR's own recognizer_predict (softmax, ignored classes, greedy
     CTC, confidence). ``model(image, text)`` returns logits; ``batches`` yields input tensors of ``width``."""
     from easyocr.recognition import recognizer_predict
 
-    return [(t, float(s)) for t, s in recognizer_predict(model, converter(), batches, int(width / 10),
+    return [(t, float(s)) for t, s in recognizer_predict(model, converter(n_classes), batches, int(width / 10),
                                                          list(ignore_idx()), {}, "greedy", 5, device="cpu")]
 
 
@@ -86,4 +113,4 @@ def greedy_texts(logits) -> list[str]:
     p = torch.as_tensor(logits).float().softmax(-1).numpy()
     p[:, :, list(ignore_idx())] = 0
     idx = p.argmax(-1)
-    return converter().decode_greedy(idx.reshape(-1), np.full(idx.shape[0], idx.shape[1]))
+    return converter(p.shape[-1]).decode_greedy(idx.reshape(-1), np.full(idx.shape[0], idx.shape[1]))

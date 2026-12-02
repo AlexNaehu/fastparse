@@ -2,6 +2,7 @@
 
     python experiments/ocr/build_line_dataset.py desktop         # OS-Atlas Linux screenshots of non-test apps + dev
     python experiments/ocr/build_line_dataset.py synth --n 60000  # rendered UI-style lines
+    python experiments/ocr/build_line_dataset.py synth2 --n 60000 # hard cases: maps, outlines, tiny text, symbols
 
 Every line is stored the way the reader sees it: a grey crop resized to 64 px high by EasyOCR's own
 get_image_list (from a screenshot) or compute_ratio_and_resize (synthetic), as a PNG under
@@ -16,6 +17,13 @@ Sources and their targets:
   samples). Lines come from the baseline CRAFT; the target is the baseline reader's reading (the teacher).
 - synth: strings (wikitext words, UI phrases, numbers, dates, paths, shortcuts...) rendered with the Mac's
   fonts at several sizes, weights and colors. The target is the rendered string.
+- synth2: the cases the baseline reader gets wrong on real screens, with exact targets: text drawn over
+  maps, photos and gradients (blurred screenshot patches, smooth color fields with border/road lines),
+  white text with a dark outline or dark text with a halo, small caps, italics (sheared), tiny text
+  (7-13 px, upscaled to 64 px by the reader's own resize), low contrast, and characters english_g2 can't
+  output (easyocr_lines.EXTRA_CHARS: degree sign, curly quotes, dashes, bullets...). The box around the
+  text is jittered (loose, tight, sometimes clipping the top/bottom of the glyphs like a tight finder
+  box), so the reader doesn't depend on one finder's margins.
 
 Never reads the test split.
 """
@@ -34,6 +42,7 @@ from PIL import Image, ImageDraw, ImageFont
 ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from fastparse import paths  # noqa: E402
+from fastparse.components.ocr.easyocr_lines import EXTRA_CHARS  # noqa: E402
 from tools.capture import split_for  # noqa: E402
 
 OUT = paths.DATA / "reader_train"
@@ -247,14 +256,253 @@ def build_synth(args) -> None:
     print(f"[synth] {args.n} lines -> {OUT / 'synth.jsonl'}")
 
 
+# --------------------------------------------------------------------------- synthetic, hard cases (v2)
+
+CHARSET2 = CHARSET | set(EXTRA_CHARS)
+PLACE_WORDS = ["LAKE {}", "GULF OF {}", "{} RIVER", "{} BAY", "NORTH {}", "SOUTH {}", "{} SEA", "MOUNT {}",
+               "{} ISLAND", "{} STRAIT", "NEW {}", "{} COUNTY", "{} NATIONAL PARK", "{}", "{}", "{}"]
+
+
+def _proper_nouns(wiki: list[str]) -> list[str]:
+    words = {w for w in wiki if len(w) >= 4 and w.isalpha() and w[0].isupper() and w[1:].islower()}
+    return sorted(words) or [w for w in UI_WORDS if len(w) >= 4]
+
+
+def make_text2(rng: random.Random, wiki: list[str], nouns: list[str]) -> tuple[str, str]:
+    """(text, kind). kind 'place' asks for map-label styling."""
+    r = rng.random()
+    if r < 0.30:
+        return make_text(rng, wiki), "ui"
+    if r < 0.50:  # map labels: places, states, seas
+        s = rng.choice(PLACE_WORDS).format(rng.choice(nouns).upper())
+        if rng.random() < 0.3:
+            s = s.title()
+        return s, "place"
+    if r < 0.65:  # weather and measurements with the degree sign
+        t = lambda: rng.randint(-20, 110)  # noqa: E731
+        s = rng.choice([f"{t()}°", f"{t()}°", f"{t()}° / {t()}°", f"{t()}°F", f"{t()}°C", f"{t()}° {rng.choice(['F', 'C'])}",
+                        f"Feels like {t()}°", f"H: {t()}° L: {t()}°", f"{rng.uniform(0, 360):.1f}°",
+                        f"{rng.randint(0, 89)}°{rng.randint(0, 59)}' {rng.choice('NS')}", f"{t()}°  {rng.randint(0, 99)}%",
+                        f"{rng.choice(['Sun', 'Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat'])} {rng.randint(1, 31)}"])
+        return s, rng.choice(["place", "ui"])
+    if r < 0.85:  # typography english_g2 can't output
+        w = lambda: rng.choice(wiki or UI_WORDS)  # noqa: E731
+        u = lambda: rng.choice(UI_WORDS)  # noqa: E731
+        s = rng.choice([f"“{w()} {w()}”", f"‘{w()}’", f"{w()}’s {w()}", f"Don’t {u().lower()}", f"It’s {w()}",
+                        f"{rng.randint(1, 50)}–{rng.randint(51, 99)}", f"{w()} — {w()}", f"{u()} – {u()}",
+                        f"{u()} • {u()} • {u()}", f"• {w()} {w()}", f"{u()}…", f"Read more…", f"Loading…",
+                        f"© {rng.randint(1998, 2026)} {w()} Inc.", f"{w()}®", f"{w()}™", f"{rng.randint(1, 9)} × {rng.randint(1, 99)}",
+                        f"{rng.randint(640, 3840)}×{rng.randint(480, 2160)}", f"{u()} →", f"Next →", f"→ {u()}",
+                        f"{u()} · {u()}", f"{rng.randint(1, 59)} min · {u()}"])
+        return s, "ui"
+    s = " ".join(rng.choice(UI_WORDS) for _ in range(rng.randint(1, 3)))  # labels for small caps / italics
+    return s, "label"
+
+
+def _clean2(s: str) -> str:
+    s = "".join(c for c in s if c in CHARSET2).strip()
+    return re.sub(r" {2,}", " ", s)[:60].strip() or "OK"
+
+
+_TOFU: dict = {}
+
+
+def _font_has(font_path: Path, text: str) -> bool:
+    """Whether every non-ASCII character of text has a glyph in the font (not the .notdef box)."""
+    for c in {c for c in text if ord(c) > 126}:
+        key = (font_path, c)
+        if key not in _TOFU:
+            f = ImageFont.truetype(str(font_path), 24)
+            notdef = bytes(f.getmask("\U000F0000"))
+            _TOFU[key] = bytes(f.getmask(c)) != notdef
+        if not _TOFU[key]:
+            return False
+    return True
+
+
+def _smooth_field(rng: random.Random, w: int, h: int) -> np.ndarray:
+    """A map-like background: a few color blobs blended smoothly, sometimes with border/road lines."""
+    gw, gh = rng.randint(2, 6), rng.randint(2, 4)
+    if rng.random() < 0.5:  # weather-map palette (blues, greens, yellows, oranges)
+        pal = [(40, 90, 170), (60, 140, 190), (70, 170, 120), (120, 190, 80), (220, 200, 70), (230, 140, 60),
+               (200, 70, 60), (150, 80, 160)]
+        cells = [[rng.choice(pal) for _ in range(gw)] for _ in range(gh)]
+    else:
+        cells = [[tuple(rng.randint(0, 255) for _ in range(3)) for _ in range(gw)] for _ in range(gh)]
+    img = Image.fromarray(np.asarray(cells, np.uint8)).resize((w, h), Image.BICUBIC)
+    if rng.random() < 0.5:
+        d = ImageDraw.Draw(img)
+        for _ in range(rng.randint(1, 4)):
+            pts = [(rng.randint(0, w), rng.randint(0, h)) for _ in range(rng.randint(2, 4))]
+            d.line(pts, fill=tuple(rng.randint(150, 255) for _ in range(3)), width=rng.choice([1, 1, 2]))
+    return np.asarray(img)
+
+
+def _background(rng: random.Random, w: int, h: int, screens: list[np.ndarray]) -> tuple[np.ndarray, str]:
+    from PIL import ImageFilter
+
+    r = rng.random()
+    if r < 0.30 and screens:  # a real screenshot patch, blurred until its own text is illegible
+        s = rng.choice(screens)
+        H, W = s.shape[:2]
+        f = max(w / W, h / H, rng.uniform(0.5, 2.0))
+        s = np.asarray(Image.fromarray(s).resize((max(w, int(W * f)), max(h, int(H * f)))))
+        y, x = rng.randint(0, s.shape[0] - h), rng.randint(0, s.shape[1] - w)
+        patch = Image.fromarray(s[y:y + h, x:x + w]).filter(ImageFilter.GaussianBlur(rng.uniform(4, 9)))
+        return np.asarray(patch), "photo"
+    if r < 0.65:
+        return _smooth_field(rng, w, h), "map"
+    if r < 0.85:  # flat colored panel
+        return np.full((h, w, 3), [rng.randint(0, 255) for _ in range(3)], np.uint8), "flat"
+    a, b = [np.array([rng.randint(0, 255) for _ in range(3)], np.float32) for _ in range(2)]  # gradient
+    t = np.linspace(0, 1, w if rng.random() < 0.5 else h, dtype=np.float32)
+    g = a + (b - a) * t[:, None]
+    g = np.broadcast_to(g[None], (h, w, 3)) if len(t) == w else np.broadcast_to(g[:, None], (h, w, 3))
+    return np.ascontiguousarray(g.astype(np.uint8)), "gradient"
+
+
+def _draw_chars(layer: Image.Image, x: float, base: float, text: str, fonts: list, fill, stroke: int, stroke_fill):
+    d = ImageDraw.Draw(layer)
+    for c, f in zip(text, fonts):
+        d.text((x, base), c, font=f, fill=fill, anchor="ls", stroke_width=stroke, stroke_fill=stroke_fill)
+        x += f.getlength(c)
+
+
+def render_line2(rng: random.Random, text: str, kind: str, fonts: list[Path], screens: list[np.ndarray]):
+    """(RGB crop, label). The label differs from text only for small caps (shown in capitals)."""
+    tiny = rng.random() < 0.45
+    size = rng.randint(7, 13) if tiny else rng.randint(12, 28)
+    font_path = rng.choice([f for f in fonts if _font_has(f, text)] or fonts)
+    label = text
+    small_caps = kind in ("place", "label") and rng.random() < 0.35 and any(c.islower() for c in text)
+    if small_caps:  # lowercase letters drawn as smaller capitals
+        sc = rng.uniform(0.72, 0.85)
+        big, small = ImageFont.truetype(str(font_path), size), ImageFont.truetype(str(font_path), max(6, round(size * sc)))
+        chars = "".join(c.upper() for c in text)
+        fs = [small if c.islower() else big for c in text]
+        label = chars
+    else:
+        chars, fs = text, [ImageFont.truetype(str(font_path), size)] * len(text)
+    spacing = rng.choice([0, 0, 0, 1, 2]) if kind == "place" else 0  # letter-spaced map labels
+
+    outline = kind == "place" and rng.random() < 0.6 or rng.random() < 0.1
+    stroke = rng.choice([1, 1, 2]) if outline and size >= 9 else (1 if outline else 0)
+    pad = size + 4
+    adv = sum(f.getlength(c) for c, f in zip(chars, fs)) + spacing * size * 0.08 * len(chars)
+    layer = Image.new("RGBA", (int(adv) + 2 * pad, int(size * 1.6) + 2 * pad), (0, 0, 0, 0))
+
+    w, h = layer.size
+    bg, bg_kind = _background(rng, w, h, screens)
+    lum = float(bg.mean())
+    if outline:  # white on dark outline, or dark on a light halo
+        if rng.random() < 0.7:
+            fill, sfill = tuple(rng.randint(225, 255) for _ in range(3)), tuple(rng.randint(0, 60) for _ in range(3))
+        else:
+            fill, sfill = tuple(rng.randint(0, 50) for _ in range(3)), tuple(rng.randint(210, 255) for _ in range(3))
+    else:
+        contrast = rng.uniform(85, 125) if rng.random() < 0.2 else rng.uniform(130, 220)
+        v = lum - contrast if lum > 128 else lum + contrast
+        v = int(np.clip(v, 0, 255))
+        jitter = lambda: int(np.clip(v + rng.randint(-25, 25), 0, 255))  # noqa: E731
+        fill, sfill = (jitter(), jitter(), jitter()), None
+        if rng.random() < 0.15:
+            fill = rng.choice([(255, 255, 255), (20, 20, 20), (26, 115, 232), (220, 53, 69), (255, 210, 0)])
+    base = pad + size * 1.15
+    if spacing:
+        x = pad
+        for c, f in zip(chars, fs):
+            _draw_chars(layer, x, base, c, [f], fill + (255,), stroke, (sfill or fill) + (255,))
+            x += f.getlength(c) + spacing * size * 0.08
+    else:
+        _draw_chars(layer, pad, base, chars, fs, fill + (255,), stroke, (sfill or fill) + (255,))
+    if kind in ("place", "label") and rng.random() < 0.35 or rng.random() < 0.05:  # italic: shear the text layer
+        k = rng.uniform(0.12, 0.3)
+        layer = layer.transform(layer.size, Image.AFFINE, (1, k, -k * base, 0, 1, 0), Image.BICUBIC)
+    img = Image.fromarray(bg).convert("RGBA")
+    img.alpha_composite(layer)
+    arr = np.asarray(img.convert("RGB"))
+
+    alpha = np.asarray(layer)[:, :, 3]
+    ys, xs = np.nonzero(alpha > 40)
+    if len(xs) == 0:
+        return None, label
+    x0, x1, y0, y1 = xs.min(), xs.max() + 1, ys.min(), ys.max() + 1
+    th = y1 - y0
+    # finder-like box around the ink: loose or tight, sometimes clipping the top/bottom of the glyphs
+    if rng.random() < 0.15:
+        mt, mb = [int(-th * rng.uniform(0.0, 0.15)) for _ in range(2)]
+    else:
+        mt, mb = [int(th * rng.uniform(0.0, 0.45)) for _ in range(2)]
+    ml, mr = [int(th * rng.uniform(0.0, 0.6)) for _ in range(2)]
+    crop = arr[max(0, y0 - mt): min(h, y1 + mb), max(0, x0 - ml): min(w, x1 + mr)]
+    if crop.shape[0] < 4 or crop.shape[1] < 4:
+        return None, label
+    if not tiny and rng.random() < 0.3:  # softness of a scaled screenshot
+        f = rng.uniform(0.55, 0.85)
+        small_sz = (max(1, int(crop.shape[1] * f)), max(1, int(crop.shape[0] * f)))
+        crop = np.asarray(Image.fromarray(crop).resize(small_sz, Image.BILINEAR).resize((crop.shape[1], crop.shape[0]),
+                                                                                       Image.BILINEAR))
+    if rng.random() < 0.15:  # JPEG-compressed screenshots and map tiles
+        import io
+        buf = io.BytesIO()
+        Image.fromarray(crop).save(buf, "JPEG", quality=rng.randint(35, 85))
+        crop = np.asarray(Image.open(buf).convert("RGB"))
+    return crop, label
+
+
+def _screens_for_backgrounds() -> list[np.ndarray]:
+    """Non-test screenshots (OS-Atlas non-test apps from `desktop`, plus dev) used as blurred backgrounds."""
+    from fastparse.eval.data import load_samples
+
+    out = [np.asarray(Image.open(p).convert("RGB")) for p in sorted((OUT / "screens").glob("*.png"))]
+    out += [np.asarray(s.load_image().convert("RGB")) for s in load_samples("dev", labeled_only=False)]
+    return out
+
+
+def build_synth2(args) -> None:
+    from easyocr.utils import compute_ratio_and_resize, reformat_input
+
+    rng = random.Random(args.seed + 1)
+    fonts = [d / f for f in FONT_NAMES for d in FONT_DIRS if (d / f).exists()]
+    wiki = _wikitext()
+    nouns = _proper_nouns(wiki)
+    screens = _screens_for_backgrounds()
+    print(f"[synth2] {len(fonts)} fonts, {len(wiki):,} wikitext words, {len(nouns):,} proper nouns, "
+          f"{len(screens)} background screenshots", flush=True)
+    lines_dir = OUT / "lines" / "synth2"
+    lines_dir.mkdir(parents=True, exist_ok=True)
+    k = 0
+    with open(OUT / "synth2.jsonl", "w") as out:
+        while k < args.n:
+            text, kind = make_text2(rng, wiki, nouns)
+            text = _clean2(text)
+            try:
+                rgb, label = render_line2(rng, text, kind, fonts, screens)
+            except OSError:  # a font that can't lay out this size/text (FreeType errors); draw another line
+                continue
+            if rgb is None:
+                continue
+            _, grey = reformat_input(rgb)  # as the reader converts a screenshot (RGB treated as BGR)
+            crop, _ = compute_ratio_and_resize(grey, grey.shape[1], grey.shape[0], 64)
+            p = lines_dir / f"h{k:06d}.png"
+            Image.fromarray(crop).save(p)
+            out.write(json.dumps({"path": str(p.relative_to(OUT)), "text": label, "source": "synth2",
+                                  "app": "synthetic", "split": "train", "teacher_conf": None, "kind": kind},
+                                 ensure_ascii=False) + "\n")
+            k += 1
+            if k % 5000 == 0:
+                print(f"  {k}/{args.n}", flush=True)
+    print(f"[synth2] {args.n} lines -> {OUT / 'synth2.jsonl'}")
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("source", choices=["desktop", "synth"])
+    ap.add_argument("source", choices=["desktop", "synth", "synth2"])
     ap.add_argument("--n", type=int, default=60000, help="synthetic lines")
     ap.add_argument("--limit", type=int, default=None, help="desktop: at most this many OS-Atlas screenshots")
     ap.add_argument("--seed", type=int, default=0)
     args = ap.parse_args()
-    {"desktop": build_desktop, "synth": build_synth}[args.source](args)
+    {"desktop": build_desktop, "synth": build_synth, "synth2": build_synth2}[args.source](args)
 
 
 if __name__ == "__main__":
