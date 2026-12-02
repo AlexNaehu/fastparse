@@ -210,7 +210,9 @@ def test_fast_reader_matches_baseline_reader():
     """Batching lines by padded width must not change any line's text, score or box."""
     _needs_easyocr()
     img, quads = _text_screen()
-    base = ocr_parts.build_reader("easyocr").read(img, quads)
+    # quantize=False: what the baseline runs on a Mac. With "easyocr" the reader turns INT8 if anything earlier in
+    # the process set torch's quantized engine (tests/test_florence2_compressed.py does), and scores would differ.
+    base = ocr_parts.build_reader("easyocr:quantize=False").read(img, quads)
     for spec in ("easyocr_fast", "easyocr_fast:batch_size=3", "easyocr_fast:batch_size=1"):
         fast = ocr_parts.build_reader(spec).read(img, quads)
         assert [t.text for t in fast] == [t.text for t in base], spec
@@ -224,7 +226,7 @@ def test_onnx_fp32_reader_matches_fast_reader():
     pytest.importorskip("onnxruntime")
     from fastparse import paths
 
-    if not (paths.WEIGHTS / "ocr" / "english_g2_fp32.onnx").exists():
+    if not (paths.WEIGHTS / "ocr" / "reader" / "english_g2_fp32.onnx").exists():
         pytest.skip("run experiments/ocr/export_reader_onnx.py first")
     img, quads = _text_screen()
     fast = ocr_parts.build_reader("easyocr_fast").read(img, quads)

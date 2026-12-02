@@ -324,7 +324,7 @@ class EasyOCRONNXReader(EasyOCRFastReader):
     """``easyocr_fast`` with the recognizer run by ONNX Runtime (CPU): same crops, batching, second pass and
     greedy decoding, only the network differs.
 
-    ``model``: which export in weights/ocr/ to load, ``english_g2_<model>.onnx``. Make them with
+    ``model``: which export in weights/ocr/reader/ to load, ``english_g2_<model>.onnx``. Make them with
     ``experiments/ocr/export_reader_onnx.py`` (``fp32``) and ``experiments/ocr/quantize_reader_onnx.py``
     (``dyn_int8``: LSTM/MatMul dynamic INT8; ``conv_int8``: Conv static INT8; ``both_int8``: both).
     ``threads``: ONNX Runtime intra-op threads (None: ORT's default).
@@ -341,10 +341,11 @@ class EasyOCRONNXReader(EasyOCRFastReader):
 
         from fastparse import paths
 
-        self.onnx_path = paths.WEIGHTS / "ocr" / f"english_g2_{model}.onnx"
+        self.onnx_path = paths.WEIGHTS / "ocr" / "reader" / f"english_g2_{model}.onnx"
         if not self.onnx_path.exists():
-            raise FileNotFoundError(f"{self.onnx_path}: run experiments/ocr/export_reader_onnx.py "
-                                    "and quantize_reader_onnx.py first")
+            raise FileNotFoundError(f"{self.onnx_path}: fetch the team's readers with "
+                                    "`python scripts/fetch_weights.py ocr/reader`, or build them with "
+                                    "experiments/ocr/export_reader_onnx.py and quantize_reader_onnx.py")
         so = ort.SessionOptions()
         so.graph_optimization_level = ort.GraphOptimizationLevel.ORT_ENABLE_ALL
         if threads:

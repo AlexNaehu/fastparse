@@ -1,7 +1,7 @@
 """INT8 variants of the exported english_g2 reader with ONNX Runtime quantization.
 
-    python experiments/ocr/export_reader_onnx.py           # first: weights/ocr/english_g2_fp32.onnx
-    python experiments/ocr/quantize_reader_onnx.py         # -> weights/ocr/english_g2_{dyn,conv,both}_int8.onnx
+    python experiments/ocr/export_reader_onnx.py           # first: weights/ocr/reader/english_g2_fp32.onnx
+    python experiments/ocr/quantize_reader_onnx.py         # -> weights/ocr/reader/english_g2_{dyn,conv,both}_int8.onnx
 
 Variants:
 - dyn:  dynamic INT8 on LSTM / MatMul / Gemm (weights INT8, activations quantized on the fly)
@@ -28,7 +28,7 @@ ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(ROOT))
 from fastparse import paths  # noqa: E402
 
-OUT = paths.WEIGHTS / "ocr"
+OUT = paths.WEIGHTS / "ocr" / "reader"
 
 
 def line_tensors(split: str, limit: int | None = None) -> list[np.ndarray]:

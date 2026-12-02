@@ -17,7 +17,7 @@ Fine-tuning loss: CTC on the target text + KL distillation on the teacher's per-
 lines use the teacher's own reading (kept when its confidence >= --min-conf). Validation: the dev split's
 lines (agreement with the teacher) and held-out synthetic lines (exact match with the rendered text).
 
-Writes weights/ocr/english_g2_<name>.pth (state_dict + {"oc", "hidden"}) and a JSON log next to it.
+Writes weights/ocr/reader/english_g2_<name>.pth (state_dict + {"oc", "hidden"}) and a JSON log next to it.
 """
 from __future__ import annotations
 
@@ -38,7 +38,7 @@ sys.path.insert(0, str(ROOT))
 from fastparse import paths  # noqa: E402
 
 DATA = paths.DATA / "reader_train"
-OUT = paths.WEIGHTS / "ocr"
+OUT = paths.WEIGHTS / "ocr" / "reader"
 
 
 # --------------------------------------------------------------------------- pruning

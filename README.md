@@ -189,7 +189,9 @@ ignored, and each line gets its own DataLoader.
 | `easyocr_onnx:model=dyn_int8` | ONNX, dynamic INT8 on the LSTM/MatMul layers |
 | `easyocr_onnx:model=both_int8` (default) | ONNX, static INT8 convs (per-channel, calibrated on dev lines) + dynamic INT8 LSTM. 3.9 MB vs 15 MB |
 
-Make the ONNX models (in `weights/ocr/`, git-ignored) with:
+The team's readers (`both_int8`, `p50_r5_both_int8`, `p50_r5_fp32` and the `p50_r5` checkpoint) are on
+Hugging Face: `python scripts/fetch_weights.py ocr/reader` puts them in `weights/ocr/reader/` (git-ignored).
+To make them yourself:
 
 ```bash
 python experiments/ocr/export_reader_onnx.py      # FP32 export; checks it against PyTorch
@@ -208,8 +210,8 @@ After training, export the student and make its INT8 version, then read it as
 ```bash
 python experiments/ocr/build_line_dataset.py synth --n 60000 && python experiments/ocr/build_line_dataset.py desktop
 python experiments/ocr/train_reader.py --width 128 --name p50_r5 --desktop-repeat 5 --kd 2 --epochs 12
-python experiments/ocr/export_reader_onnx.py --weights weights/ocr/english_g2_p50_r5.pth
-python experiments/ocr/quantize_reader_onnx.py --fp32 weights/ocr/english_g2_p50_r5_fp32.onnx --method percentile --variants both
+python experiments/ocr/export_reader_onnx.py --weights weights/ocr/reader/english_g2_p50_r5.pth
+python experiments/ocr/quantize_reader_onnx.py --fp32 weights/ocr/reader/english_g2_p50_r5_fp32.onnx --method percentile --variants both
 ```
 
 Test split, cached CRAFT boxes, compared with the baseline reader's output (not the true labels). Times
