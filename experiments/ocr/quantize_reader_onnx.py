@@ -72,7 +72,8 @@ def greedy(logits: np.ndarray) -> list[tuple]:
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--fp32", type=Path, default=OUT / "english_g2_fp32.onnx")
+    ap.add_argument("--fp32", type=Path, default=OUT / "english_g2_fp32.onnx",
+                    help="FP32 export; english_g2_<name>_fp32.onnx gives english_g2_<name>_<variant>_int8.onnx")
     ap.add_argument("--calib-split", default="dev")
     ap.add_argument("--calib-lines", type=int, default=300)
     ap.add_argument("--method", default="minmax", choices=["minmax", "entropy", "percentile"])
@@ -92,7 +93,8 @@ def main() -> None:
     held, calib = lines[:200], lines[200:200 + args.calib_lines]
     print(f"{len(lines)} {args.calib_split} lines: {len(calib)} for calibration, {len(held)} held out")
 
-    pre = OUT / "english_g2_fp32_pre.onnx"
+    base = args.fp32.name.removesuffix("_fp32.onnx")  # english_g2 or english_g2_<name>
+    pre = OUT / f"{base}_fp32_pre.onnx"
     quant_pre_process(str(args.fp32), str(pre), skip_symbolic_shape=False)
 
     def fixed(x: np.ndarray, w: int = 256) -> np.ndarray:
@@ -120,12 +122,12 @@ def main() -> None:
               "percentile": CalibrationMethod.Percentile}[args.method]
     made = {"fp32": args.fp32}
     for v in args.variants.split(","):
-        path = OUT / f"english_g2_{v}_int8.onnx"
+        path = OUT / f"{base}_{v}_int8.onnx"
         if v == "dyn":
             quantize_dynamic(str(pre), str(path), op_types_to_quantize=["LSTM", "MatMul", "Gemm"],
                              weight_type=QuantType.QInt8)
         elif v in ("conv", "both"):
-            tmp = path if v == "conv" else OUT / "english_g2_conv_tmp.onnx"
+            tmp = path if v == "conv" else OUT / f"{base}_conv_tmp.onnx"
             quantize_static(str(pre), str(tmp), Reader(), quant_format=QuantFormat.QDQ, op_types_to_quantize=["Conv"],
                             per_channel=True, activation_type=QuantType.QUInt8, weight_type=QuantType.QInt8,
                             calibrate_method=method, nodes_to_exclude=excl)

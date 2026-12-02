@@ -193,6 +193,34 @@ python experiments/ocr/quantize_reader_onnx.py --method percentile   # INT8 vari
 python experiments/ocr/quantize_reader_onnx.py --method percentile --sensitivity   # per-conv sensitivity
 ```
 
+**Pruned readers.** `experiments/ocr/train_reader.py` prunes whole channels and LSTM units, keeping
+the largest-norm ones (`--width 128` keeps 50% of every layer). It then fine-tunes the smaller reader with
+CTC loss plus distillation from the baseline reader. Training lines come from
+`experiments/ocr/build_line_dataset.py`: rendered synthetic UI text, plus OS-Atlas Linux screenshots of
+apps outside the test split, labeled by the baseline reader. Dev lines are used only for validation.
+After training, export the student and make its INT8 version, then read it as
+`easyocr_onnx:model=<name>_both_int8`:
+
+```bash
+python experiments/ocr/build_line_dataset.py synth --n 60000 && python experiments/ocr/build_line_dataset.py desktop
+python experiments/ocr/train_reader.py --width 128 --name p50_r5 --desktop-repeat 5 --kd 2 --epochs 12
+python experiments/ocr/export_reader_onnx.py --weights weights/ocr/english_g2_p50_r5.pth
+python experiments/ocr/quantize_reader_onnx.py --fp32 weights/ocr/english_g2_p50_r5_fp32.onnx --method percentile --variants both
+```
+
+Test split, cached CRAFT boxes, compared with the baseline reader's output (not the true labels). Times
+are the reader's median per screenshot on the M2 CPU:
+
+| Reader | ms | Speedup | CER vs baseline | Size |
+|---|---|---|---|---|
+| `easyocr` (baseline) | 687 | 1.00× | 0.001 | 15.1 MB |
+| `easyocr_fast` | 527 | 1.31× | 0.001 | 15.1 MB |
+| `easyocr_onnx:model=both_int8` | 178 | 3.86× | 0.008 | 3.9 MB |
+| `easyocr_onnx:model=p50_r5_both_int8` | 81 | 8.47× | 0.035 | 1.0 MB |
+
+Some of the pruned reader's disagreement with the baseline is it fixing the baseline's own mistakes
+(e.g. "3.53 PM" → "3:53 PM"), so CER against the baseline is not accuracy.
+
 Compare readers on cached CRAFT boxes against the baseline's output:
 `fastparse-ocr-bench --split test --labels baseline --boxes cache --reader easyocr_onnx`.
 

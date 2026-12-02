@@ -1,6 +1,7 @@
 """Export EasyOCR's english_g2 text reader to ONNX (FP32), with dynamic batch and line width.
 
     python experiments/ocr/export_reader_onnx.py            # -> weights/ocr/english_g2_fp32.onnx
+    python experiments/ocr/export_reader_onnx.py --weights weights/ocr/english_g2_p50.pth   # -> english_g2_p50_fp32.onnx
 
 Input ``image``: float32 (batch, 1, 64, width), already normalized by EasyOCR's AlignCollate.
 Output ``logits``: (batch, width / 4 + 1, 97 classes) before softmax, as Model.forward returns them.
@@ -39,7 +40,9 @@ class LogitsOnly(torch.nn.Module):
 
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
-    ap.add_argument("--out", type=Path, default=paths.WEIGHTS / "ocr" / "english_g2_fp32.onnx")
+    ap.add_argument("--weights", type=Path, default=None,
+                    help="a pruned reader from train_reader.py (state_dict + oc/hidden); default: EasyOCR's english_g2")
+    ap.add_argument("--out", type=Path, default=None, help="default: weights/ocr/english_g2[_<name>]_fp32.onnx")
     ap.add_argument("--opset", type=int, default=17)
     args = ap.parse_args()
 
@@ -47,7 +50,16 @@ def main() -> None:
     import onnxruntime as ort
 
     reader = easyocr.Reader(["en"], gpu=False, detector=False, quantize=False, verbose=False)
-    model = LogitsOnly(reader.recognizer).eval()  # eval on the wrapper too, or BatchNorm exports in training mode
+    net = reader.recognizer
+    if args.weights:
+        from easyocr.model.vgg_model import Model
+
+        ck = torch.load(args.weights, map_location="cpu")
+        net = Model(1, ck["oc"], ck["hidden"], ck["state_dict"]["Prediction.weight"].shape[0])
+        net.load_state_dict(ck["state_dict"])
+    name = args.weights.stem.removeprefix("english_g2_") if args.weights else None
+    args.out = args.out or paths.WEIGHTS / "ocr" / (f"english_g2_{name}_fp32.onnx" if name else "english_g2_fp32.onnx")
+    model = LogitsOnly(net).eval()  # eval on the wrapper too, or BatchNorm exports in training mode
     args.out.parent.mkdir(parents=True, exist_ok=True)
     dummy = torch.randn(2, 1, 64, 256)
     torch.onnx.export(model, (dummy,), str(args.out), input_names=["image"], output_names=["logits"],
