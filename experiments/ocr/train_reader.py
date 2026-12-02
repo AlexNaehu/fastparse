@@ -232,6 +232,32 @@ class Lines:
             yield batch_tensor([self.items[i][0] for i in ch], w), [self.items[i][2] for i in ch]
 
 
+def prefetch(it, depth: int = 4):
+    """Build the next batches in a background thread while the GPU trains on the current one."""
+    import queue
+    import threading
+
+    q: queue.Queue = queue.Queue(depth)
+    done = object()
+
+    err: list[BaseException] = []
+
+    def work():
+        try:
+            for item in it:
+                q.put(item)
+        except BaseException as e:  # re-raised in the training loop, not lost in the thread
+            err.append(e)
+        finally:
+            q.put(done)
+
+    threading.Thread(target=work, daemon=True).start()
+    while (item := q.get()) is not done:
+        yield item
+    if err:
+        raise err[0]
+
+
 # --------------------------------------------------------------------------- train
 
 def main() -> None:
@@ -258,6 +284,10 @@ def main() -> None:
     ap.add_argument("--out", type=Path, default=OUT)
     ap.add_argument("--limit", type=int, default=None, help="training lines (smoke tests)")
     ap.add_argument("--seed", type=int, default=0)
+    ap.add_argument("--keep", choices=["latest", "best"], default="latest",
+                    help="english_g2_<name>.pth = the newest epoch (default) or the lowest real-val CER epoch")
+    ap.add_argument("--save-every", action=argparse.BooleanOptionalAction, default=True,
+                    help="also save english_g2_<name>_ep<N>.pth after every epoch")
     args = ap.parse_args()
     name = args.name or f"w{args.width}"
     torch.manual_seed(args.seed)
@@ -335,7 +365,7 @@ def main() -> None:
     args.out.mkdir(parents=True, exist_ok=True)
     for ep in range(1, args.epochs + 1):
         t0, tot, kd_share = time.time(), 0.0, []
-        for x, texts in tr.batches():
+        for x, texts in prefetch(tr.batches()):
             x = x.to(dev)
             sl = student(x, None)
             logp = sl.log_softmax(-1)
@@ -374,15 +404,23 @@ def main() -> None:
         log["evals"].append({"epoch": ep, "sec": round(time.time() - t0), **ev})
         # checkpoint choice: lowest real-val CER when there is a real val set, else dev agreement + synthetic
         score = -ev["real_cer"] if "real_cer" in ev else ev.get("dev_exact", 0) + ev.get("synth_exact", 0) + ev.get("synth2_exact", 0)
+        ck = {"state_dict": {k: v.cpu() for k, v in student.state_dict().items()},
+              "oc": args.width, "hidden": args.width, "n_classes": n_classes, "epoch": ep}
+        if args.save_every:  # every epoch kept, so a later epoch can be chosen over the CER pick
+            torch.save(ck, args.out / f"english_g2_{name}_ep{ep}.pth")
         if best is None or score > best:
             best = score
-            log["best_epoch"] = ep
-            torch.save({"state_dict": {k: v.cpu() for k, v in student.state_dict().items()},
-                        "oc": args.width, "hidden": args.width, "n_classes": n_classes}, args.out / f"english_g2_{name}.pth")
+            log["best_epoch"] = ep  # lowest real-val CER, recorded for reference
+            if args.keep == "best":
+                torch.save(ck, args.out / f"english_g2_{name}.pth")
+        if args.keep == "latest":
+            log["kept_epoch"] = ep
+            torch.save(ck, args.out / f"english_g2_{name}.pth")
         (args.out / f"english_g2_{name}.json").write_text(json.dumps(log, indent=1, ensure_ascii=False))
     log["train_minutes"] = round((time.time() - t_start) / 60, 1)
     (args.out / f"english_g2_{name}.json").write_text(json.dumps(log, indent=1, ensure_ascii=False))
-    print(f"best checkpoint (epoch {log['best_epoch']}) -> {args.out / f'english_g2_{name}.pth'}")
+    print(f"kept epoch {log.get('kept_epoch', log['best_epoch'])} (lowest real-val CER: epoch {log['best_epoch']}) "
+          f"-> {args.out / f'english_g2_{name}.pth'}")
     if os.environ.get("CB_AGENT"):  # Compute Balancer: report the result
         import subprocess
 

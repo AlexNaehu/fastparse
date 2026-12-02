@@ -15,7 +15,7 @@ bit for bit.
 
 Add a component with ``@register_finder("name")`` / ``@register_reader("name")``. Constructor keyword
 arguments can be set from the command line: ``--finder craft:canvas_size=1280,mag_ratio=0.5``,
-``--reader easyocr_onnx:model=p50_r5_both_int8``.
+``--reader easyocr_onnx:model=p50_v2_both_int8``.
 """
 from fastparse.components.ocr.base import (FINDERS, READERS, Quad, SplitOCR, TextFinder, TextReader,  # noqa: F401
                                            _easyocr_dir, _quad_to_xyxy, build_finder, build_reader,

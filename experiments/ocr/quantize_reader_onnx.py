@@ -9,7 +9,8 @@ Variants:
 - both: conv static + LSTM/MatMul dynamic
 
 Calibration uses line crops from the dev split (cached CRAFT boxes) and, with --calib-split, any other
-non-test split. Never the test split.
+non-test split, or ``real``: the real web training lines in data/reader_train/real/train.jsonl (no
+screenshots needed, e.g. on Colab). Never the test split. INT8 files are written next to the FP32 file.
 
 Each variant is checked on held-out dev lines: share of lines whose greedy CTC text matches FP32, and
 model ms per line at batch 1 and 8.
@@ -39,6 +40,22 @@ def line_tensors(split: str, limit: int | None = None) -> list[np.ndarray]:
 
     if split == "test":
         sys.exit("calibration must not use the test split")
+    if split == "real":
+        import json
+
+        from PIL import Image
+
+        sys.path.insert(0, str(ROOT / "experiments" / "ocr"))
+        from train_reader import _to_reader_crop
+
+        data = paths.DATA / "reader_train"
+        recs = [json.loads(ln) for ln in open(data / "real" / "train.jsonl", encoding="utf-8")]
+        random.Random(1).shuffle(recs)
+        out = []
+        for r in recs[:limit or 2000]:
+            a = _to_reader_crop(np.asarray(Image.open(data / r["path"]).convert("RGB")))
+            out.append(L.batch_tensor([a], max(64, -(-a.shape[1] // 64) * 64)).numpy())
+        return out
     samples = load_samples(split, labeled_only=False)[:limit]
     boxes = cached_boxes("craft", samples, "cpu")
     return [L.batch_tensor([crop], width).numpy()
@@ -76,7 +93,8 @@ def main() -> None:
     print(f"{len(lines)} {args.calib_split} lines: {len(calib)} for calibration, {len(held)} held out")
 
     base = args.fp32.name.removesuffix("_fp32.onnx")  # english_g2 or english_g2_<name>
-    pre = OUT / f"{base}_fp32_pre.onnx"
+    out_dir = args.fp32.parent
+    pre = out_dir / f"{base}_fp32_pre.onnx"
     quant_pre_process(str(args.fp32), str(pre), skip_symbolic_shape=False)
 
     def fixed(x: np.ndarray, w: int = 256) -> np.ndarray:
@@ -104,12 +122,12 @@ def main() -> None:
               "percentile": CalibrationMethod.Percentile}[args.method]
     made = {"fp32": args.fp32}
     for v in args.variants.split(","):
-        path = OUT / f"{base}_{v}_int8.onnx"
+        path = out_dir / f"{base}_{v}_int8.onnx"
         if v == "dyn":
             quantize_dynamic(str(pre), str(path), op_types_to_quantize=["LSTM", "MatMul", "Gemm"],
                              weight_type=QuantType.QInt8)
         elif v in ("conv", "both"):
-            tmp = path if v == "conv" else OUT / f"{base}_conv_tmp.onnx"
+            tmp = path if v == "conv" else out_dir / f"{base}_conv_tmp.onnx"
             quantize_static(str(pre), str(tmp), Reader(), quant_format=QuantFormat.QDQ, op_types_to_quantize=["Conv"],
                             per_channel=True, activation_type=QuantType.QUInt8, weight_type=QuantType.QInt8,
                             calibrate_method=method, nodes_to_exclude=excl)
@@ -123,7 +141,7 @@ def main() -> None:
         so = ort.SessionOptions()
         fp = ort.InferenceSession(str(args.fp32), so, providers=["CPUExecutionProvider"])
         ref = [text_of(fp.run(None, {"image": x})[0]) for x in held]
-        tmp = OUT / "english_g2_sens_tmp.onnx"
+        tmp = out_dir / "english_g2_sens_tmp.onnx"
         for i, name in enumerate([None] + convs):
             quantize_static(str(pre), str(tmp), Reader(), quant_format=QuantFormat.QDQ, op_types_to_quantize=["Conv"],
                             per_channel=True, activation_type=QuantType.QUInt8, weight_type=QuantType.QInt8,

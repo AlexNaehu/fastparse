@@ -162,7 +162,8 @@ class EasyOCRONNXReader(BatchedEasyOCRReader):
 
     ``model``: which export to load, ``weights/ocr/reader/english_g2_<model>.onnx``. The team's are on
     Hugging Face (``python scripts/fetch_weights.py ocr/reader``): ``both_int8`` (INT8 convs + LSTM),
-    ``p50_r5_both_int8`` (50% pruned + distilled, INT8), ``p50_r5_fp32``. Make others with
+    ``p50_v2_both_int8`` (v2: retrained on real web text, 111 classes incl. "°", 50% pruned + distilled, INT8;
+    recommended), ``p50_v2_fp32``, ``p50_r5_both_int8`` / ``p50_r5_fp32`` (v1). Make others with
     ``experiments/ocr/export_reader_onnx.py`` and ``quantize_reader_onnx.py``.
     ``threads``: ONNX Runtime intra-op threads (None: ORT's default).
     """

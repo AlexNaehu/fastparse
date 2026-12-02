@@ -286,3 +286,7 @@ _ocr_reader_variant("ocr_reader_int8", "easyocr_onnx:model=both_int8",
 _ocr_reader_variant("ocr_reader_p50_int8", "easyocr_onnx:model=p50_r5_both_int8",
                     "50% structured-pruned + distilled reader, INT8: ~8.5x faster reader, 1.0 MB. "
                     "Fetch the weights first: ``python scripts/fetch_weights.py ocr/reader``.")
+_ocr_reader_variant("ocr_reader_v2_int8", "easyocr_onnx:model=p50_v2_both_int8",
+                    "Reader v2: retrained on true text from real web pages (+ the degree sign and 13 other characters), "
+                    "50% structured-pruned + distilled, INT8: ~8.7x faster reader, 1.0 MB, real-val CER 0.023 vs the "
+                    "baseline's 0.036. Fetch the weights first: ``python scripts/fetch_weights.py ocr/reader``.")
