@@ -335,7 +335,9 @@ def render(data: dict) -> str:
 
 
 _FINDERS = {"craft": "CRAFT", "paddle_db": "PaddleOCR-DB", "yolo": "YOLO", "gt": "labeled boxes"}
-_OPTS = {"canvas_size": "{} px", "qnnpack": "int8 (qnnpack)", "batch_size": "batch {}", "min_score": "min conf {}"}
+_OPTS = {"canvas_size": "{} px", "qnnpack": "int8 (qnnpack)", "batch_size": "batch {}", "min_score": "min conf {}",
+         "model": "{}", "second_pass": "2nd pass {}", "threads": "{} threads"}
+_READERS = {"easyocr": "EasyOCR", "easyocr_fast": "EasyOCR batched", "easyocr_onnx": "EasyOCR ONNX"}
 
 
 def _spec(spec: str | None, names: dict) -> tuple[str, list[str]]:
@@ -356,13 +358,17 @@ def nice_name(info: dict) -> str:
         return "OmniParser v2 full pipeline" if info.get("pipeline") == "omniparser_v2" else (info.get("pipeline") or info["name"])
     fspec, rspec = info.get("finder_spec"), info.get("reader_spec")
     f, fo = _spec(fspec, _FINDERS)
-    r, ro = _spec(rspec, {"easyocr": "EasyOCR"})
+    r, ro = _spec(rspec, _READERS)
+    if rspec and rspec.startswith("easyocr_onnx") and not any("int8" in o or o == "fp32" for o in ro):
+        ro = ["both_int8"] + ro  # the reader's default model
     side = lambda n, o: n + (" " + ", ".join(o) if o else "")
     name = f"{side(f, fo)} → {side(r, ro)}"
     if info.get("kind") == "speed":
         return "Speed · " + name + ("  · reader only (cached boxes)" if info.get("boxes") == "cache" else "")
     if fspec == "craft" and rspec == "easyocr" and info.get("boxes") == "run":
         name = "Baseline: " + name
+    elif info.get("boxes") == "cache":
+        name += "  · reader only (cached boxes)"
     return name
 
 
@@ -410,16 +416,21 @@ def run_info(parses_dir: Path) -> dict:
 
 
 def run_kind(info: dict) -> str:
-    """baseline | speed (same models, timing a change) | components (different finder or reader settings)."""
-    if info.get("pipeline") != "ocr-bench":
-        return "baseline"
+    """baseline | speed (same output, timing a change) | components (different models or settings)."""
+    if info.get("pipeline") != "ocr-bench":  # full-pipeline runs
+        return "baseline" if info.get("pipeline") in ("omniparser_v2", None) else "components"
     f, r = info.get("finder_spec") or "", info.get("reader_spec") or ""
     rname, _, ropts = r.partition(":")
+    opts = dict(o.split("=", 1) for o in ropts.split(",") if "=" in o)
     if f == "craft" and rname == "easyocr":
         if not ropts and info.get("boxes") == "run":
             return "baseline"
-        if info.get("boxes") == "cache" or all(o.split("=")[0] in ("batch_size", "qnnpack") for o in ropts.split(",") if o):
+        if info.get("boxes") == "cache" or set(opts) <= {"batch_size", "qnnpack"}:
             return "speed"
+    # readers that keep the baseline's weights and text: batching (easyocr_fast) or the FP32 ONNX export
+    if f == "craft" and (rname == "easyocr_fast" and opts.get("quantize") not in ("True", "1")
+                         or rname == "easyocr_onnx" and opts.get("model") == "fp32"):
+        return "speed"
     return "components"
 
 

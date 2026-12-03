@@ -85,7 +85,7 @@ class BoxCache:
 
 def cached_boxes(spec: str, samples: list[Sample], device: str, refresh: bool = False) -> dict[str, list]:
     """Quads for every sample from the cache, running the finder once for any that are missing."""
-    from fastparse.components.ocr_parts import build_finder
+    from fastparse.components.ocr import build_finder
 
     cache, out, finder = BoxCache(spec), {}, None
     todo = [s.id for s in samples if refresh or cache.get(s.id) is None]
@@ -109,7 +109,7 @@ def baseline_labels(samples: list[Sample], device: str) -> dict[str, ParseResult
     Call before building any other reader: ``qnnpack=True`` switches the quantized engine for the whole
     process, which would turn this FP32 baseline reader into INT8 on ARM.
     """
-    from fastparse.components.ocr_parts import build_reader
+    from fastparse.components.ocr import build_reader
 
     cache = CACHE / _safe(f"baseline_labels__{BASELINE_FINDER}__{BASELINE_READER}")
     todo = [s for s in samples if not (cache / f"{s.id}.json").exists()]
@@ -130,7 +130,7 @@ def gt_text(label: ParseResult) -> list[Element]:
 
 def gt_quads(label: ParseResult) -> list:
     """Labeled text elements as pixel quads (rounded outward)."""
-    from fastparse.components.ocr_parts import xyxy_to_quad
+    from fastparse.components.ocr import xyxy_to_quad
 
     w, h = label.width, label.height
     return [xyxy_to_quad(math.floor(e.bbox[0] * w), math.floor(e.bbox[1] * h), math.ceil(e.bbox[2] * w),
@@ -189,7 +189,7 @@ def main(argv: list[str] | None = None) -> None:
 
     import torch
 
-    from fastparse.components.ocr_parts import build_finder, build_reader, quads_to_norm_xyxy
+    from fastparse.components.ocr import build_finder, build_reader, quads_to_norm_xyxy
     from fastparse.eval.run import env_info
 
     if args.threads:

@@ -38,3 +38,11 @@ done
 
 # No text finder: read the icon detector's boxes.
 bench --finder yolo --reader easyocr
+
+# --- Reader work (2026-12-01). All read the cached baseline CRAFT boxes, so only the reader changes.
+# The ONNX readers need weights/ocr/reader/: `python scripts/fetch_weights.py ocr/reader` (or build them with
+# export_reader_onnx.py / quantize_reader_onnx.py / train_reader.py, see the README).
+bench --boxes cache --finder craft --reader easyocr_fast                          # batched, identical text
+bench --boxes cache --finder craft --reader easyocr_onnx:model=fp32               # ONNX Runtime FP32 (not on HF: export_reader_onnx.py)
+bench --boxes cache --finder craft --reader easyocr_onnx:model=both_int8          # INT8 convs + LSTM
+bench --boxes cache --finder craft --reader easyocr_onnx:model=p50_r5_both_int8   # 50% pruned + distilled, INT8

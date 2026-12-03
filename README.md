@@ -36,7 +36,8 @@ fastparse/                 the package; everything the eval runs lives here
   components/omniparser_v2.py   baseline components (YOLO11-m, EasyOCR, PaddleOCR, Florence-2)
   components/icon_classifier.py      icon captioner: batched INT8 label classifier (ONNX Runtime)
   components/florence2_compressed.py  icon captioner: pruned, quantized Florence-2
-  components/ocr_parts.py  OCR split into text finder + text reader (registries; SplitOCR plugs into a Pipeline)
+  components/ocr/          OCR split into text finder + text reader: base.py (interfaces, registry, SplitOCR),
+                           finders.py, readers.py, easyocr_lines.py (crops/tensors/decoding shared by readers)
   components/              new components go here, one file each
   icon_labels.py           fixed icon label list: clustering of Florence-2 captions
   eval/run.py              fastparse-eval CLI
@@ -148,7 +149,8 @@ or most text lost in merge. `--parses` can be repeated to combine runs.
 ## OCR work: text finder vs text reader
 
 OCR is two models: a **finder** (CRAFT, ~70% of CPU time) that locates text lines and a **reader** (EasyOCR's
-CRNN) that reads each line. `fastparse/components/ocr_parts.py` splits them so each can be swapped alone:
+CRNN) that reads each line. `fastparse/components/ocr/` splits them so each can be swapped alone
+(finders in `finders.py`, readers in `readers.py`; the old import name `ocr_parts` still works):
 add a class with `@register_finder("name")` (`find(image) -> pixel quads`) or `@register_reader("name")`
 (`read(image, quads) -> TextItems`). Constructor options go after a colon on the command line, e.g.
 `craft:canvas_size=1280` or `craft:weights=weights/craft/pruned50.pth`.
@@ -174,6 +176,70 @@ CRAFT reference boxes once (~10 s per screenshot). The cache is keyed by spec st
 `--refresh-cache` after changing weights behind the same spec. Results go to `results/ocr_bench/`.
 Final numbers still come from the full pipeline: `fastparse-eval --pipeline omniparser_v2 --finder X --reader Y`.
 `SplitOCR(craft, easyocr)` gives output identical to the baseline (`experiments/ocr/check_split_equivalence.py`).
+
+### Faster text readers
+
+`experiments/ocr/profile_reader.py` shows where the baseline reader's time goes. On the test split, the
+BiLSTM is 60% and the CNN 34%. EasyOCR also reads **one line at a time on CPU**: its `batch_size` is
+ignored, and each line gets its own DataLoader.
+
+| Reader spec | What it is |
+|---|---|
+| `easyocr` | the baseline reader |
+| `easyocr_fast` | same weights and preprocessing; lines grouped by padded width and read in batches (`batch_size=8`). Identical text to `easyocr` |
+| `easyocr_onnx:model=fp32` | `easyocr_fast`'s loop with the network in ONNX Runtime |
+| `easyocr_onnx:model=both_int8` (default) | ONNX, static INT8 convs (per-channel, calibrated on dev lines) + dynamic INT8 LSTM. 3.9 MB vs 15 MB |
+| `easyocr_onnx:model=p50_r5_both_int8` | 50% structured-pruned + distilled reader, same INT8. 1.0 MB |
+
+`easyocr_onnx` needs only its `.onnx` file (the character set and decoder come from EasyOCR's config, not
+its PyTorch weights). A reader that keeps EasyOCR's crops and decoding but swaps the network subclasses
+`BatchedEasyOCRReader` (`readers.py`) and returns the network from `_network()`.
+
+Registered pipelines with only the reader changed (detector, captioner, merge and CRAFT as `omniparser_v2`):
+`ocr_reader_fast`, `ocr_reader_int8`, `ocr_reader_p50_int8`, e.g.
+`fastparse-eval --pipeline ocr_reader_p50_int8 --split dev`. Any reader also works ad hoc with
+`fastparse-eval --pipeline omniparser_v2 --reader <spec>`.
+
+The team's readers (`both_int8`, `p50_r5_both_int8`, `p50_r5_fp32` and the `p50_r5` checkpoint) are on
+Hugging Face: `python scripts/fetch_weights.py ocr/reader` puts them in `weights/ocr/reader/` (git-ignored).
+To make them yourself:
+
+```bash
+python experiments/ocr/export_reader_onnx.py      # FP32 export; checks it against PyTorch
+python experiments/ocr/quantize_reader_onnx.py --method percentile   # INT8 variants (dyn, conv, both); calibrated on dev
+python experiments/ocr/quantize_reader_onnx.py --method percentile --sensitivity   # per-conv sensitivity
+```
+
+**Pruned readers.** `experiments/ocr/train_reader.py` prunes whole channels and LSTM units, keeping
+the largest-norm ones (`--width 128` keeps 50% of every layer). It then fine-tunes the smaller reader with
+CTC loss plus distillation from the baseline reader. Training lines come from
+`experiments/ocr/build_line_dataset.py`: rendered synthetic UI text, plus OS-Atlas Linux screenshots of
+apps outside the test split, labeled by the baseline reader. Dev lines are used only for validation.
+After training, export the student and make its INT8 version, then read it as
+`easyocr_onnx:model=<name>_both_int8`:
+
+```bash
+python experiments/ocr/build_line_dataset.py synth --n 60000 && python experiments/ocr/build_line_dataset.py desktop
+python experiments/ocr/train_reader.py --width 128 --name p50_r5 --desktop-repeat 5 --kd 2 --epochs 12
+python experiments/ocr/export_reader_onnx.py --weights weights/ocr/reader/english_g2_p50_r5.pth
+python experiments/ocr/quantize_reader_onnx.py --fp32 weights/ocr/reader/english_g2_p50_r5_fp32.onnx --method percentile --variants both
+```
+
+Test split, cached CRAFT boxes, compared with the baseline reader's output (not the true labels). Times
+are the reader's median per screenshot on the M2 CPU:
+
+| Reader | ms | Speedup | CER vs baseline | Size |
+|---|---|---|---|---|
+| `easyocr` (baseline) | 687 | 1.00× | 0.001 | 15.1 MB |
+| `easyocr_fast` | 527 | 1.31× | 0.001 | 15.1 MB |
+| `easyocr_onnx:model=both_int8` | 178 | 3.86× | 0.008 | 3.9 MB |
+| `easyocr_onnx:model=p50_r5_both_int8` | 81 | 8.47× | 0.035 | 1.0 MB |
+
+Some of the pruned reader's disagreement with the baseline is it fixing the baseline's own mistakes
+(e.g. "3.53 PM" → "3:53 PM"), so CER against the baseline is not accuracy.
+
+Compare readers on cached CRAFT boxes against the baseline's output:
+`fastparse-ocr-bench --split test --labels baseline --boxes cache --reader easyocr_onnx`.
 
 ## Sharing weights (Hugging Face)
 

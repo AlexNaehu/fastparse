@@ -22,6 +22,7 @@ einops==0.8.0
 accelerate
 huggingface_hub
 easyocr
+onnxscript==0.7.2      # torch.onnx.export of the OCR reader (experiments/ocr/export_reader_onnx.py)
 paddlepaddle==3.3.1
 paddleocr==2.10.0
 setuptools
@@ -45,8 +46,8 @@ pyobjc-framework-Quartz ; sys_platform == "darwin"
 pytest
 
 # --- Icon captioner (Alex) ---
-onnx                   # classifier export
-onnxruntime            # INT8 classifier inference
+onnx                   # classifier export; OCR reader export + INT8 (experiments/ocr/)
+onnxruntime            # INT8 classifier inference; easyocr_onnx reader; craft_onnx / craft_prune finders, yolo_prune (tested 1.32.0)
 sentence-transformers  # caption embeddings for the label list
 scikit-learn           # caption clustering for the label list
 pyarrow<20             # parquet reading in fetch_screens.py; 20+ needs numpy 2
