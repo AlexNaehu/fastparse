@@ -42,7 +42,7 @@ DETECTORS = {
     "baseline_torch_fp32": paths.WEIGHTS / "icon_detect" / "model.pt",
     "baseline_onnx_fp32": paths.WEIGHTS / "yolo_prune" / "final" / "baseline_fp32.onnx",
     "pruned_onnx_int8": paths.WEIGHTS / "yolo_prune" / "final" / "wanda_sp_50_ft_int8.onnx",
-    "distilled_onnx_int8": paths.WEIGHTS / "distill" / "yolo11s_1280_kd_v1" / "best_int8.onnx",
+    "distilled_onnx_int8": paths.WEIGHTS / "distill" / "yolo11s_1280_omniparser_kd" / "best_int8_openvino_model",
 }
 LABELS = {
     "baseline_torch_fp32": "YOLO11-m, PyTorch FP32 (baseline)",
@@ -104,10 +104,16 @@ def run_one(name: str, out_dir: Path, limit: int | None = None):
     from fastparse.eval.metrics import detector_metrics
     from fastparse.timing import StageTimer
 
+    # weights = DETECTORS[name]
+    # samples = [s for s in load_samples("test") if s.label_path][:limit]
+    # images = [(s.id, np.asarray(s.load_image())) for s in samples]
+    # det = make_detector(weights, device="cpu")
+    from fastparse.components.omniparser_v2 import YoloDetector
+
     weights = DETECTORS[name]
     samples = [s for s in load_samples("test") if s.label_path][:limit]
     images = [(s.id, np.asarray(s.load_image())) for s in samples]
-    det = make_detector(weights, device="cpu")
+    det = YoloDetector(weights, device="cpu", imgsz=1280)
 
     t0 = time.time()
     timing = time_detector(det, images, warmup=2, repeats=3)
@@ -126,7 +132,9 @@ def run_one(name: str, out_dir: Path, limit: int | None = None):
     print(f"[{name}] gold: mAP@0.5 {gold['all']['mAP@0.5']:.4f}, mAP@0.5:0.95 {gold['all']['mAP@0.5:0.95']:.4f}, "
           f"recall@0.5 {gold['all']['recall@0.5']:.4f}", flush=True)
 
-    size_mb = round(weights.stat().st_size / 1e6, 1)
+    # size_mb = round(weights.stat().st_size / 1e6, 1)
+    total_bytes = sum(f.stat().st_size for f in weights.rglob("*") if f.is_file()) if weights.is_dir() else weights.stat().st_size
+    size_mb = round(total_bytes / 1e6, 1)
     (out_dir / f"{name}.json").write_text(json.dumps(
         {"detector": name, "label": LABELS[name], "weights": str(weights.relative_to(paths.ROOT)), "size_mb": size_mb,
          "imgsz": 1280, "n_screens": len(samples), "protocol": {"warmup": 2, "repeats": 3, "map_conf": MAP_CONF},
